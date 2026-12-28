@@ -1,0 +1,78 @@
+# Dựng lại trang Thư viện từ content/library của kho english-kids-vietnam.
+# Chỉ lấy bản đã qua kiểm thử và đăng thành công ở kho chính. Không có truyện mới thì dừng ngay.
+name: Đăng Thư viện
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  APP: vietkids-english/english-kids-vietnam
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      moi: ${{ steps.xem.outputs.moi }}
+    steps:
+      - id: xem
+        name: Có truyện mới không
+        run: |
+          set -euo pipefail
+          sha=$(gh api "repos/$APP/actions/workflows/deploy.yml/runs?branch=main&status=success&per_page=1" --jq '.workflow_runs[0].head_sha')
+          tree=$(gh api "repos/$APP/contents/content?ref=$sha" --jq '.[] | select(.name=="library") | .sha')
+          [ -n "$sha" ] && [ -n "$tree" ]
+          cu=$(curl -sf "https://vietkids-english.github.io/vietkids-library/index.json?t=$(date +%s)" | jq -r .tree || true)
+          echo "Kho chính $sha, truyện $tree, đang đăng ${cu:-chưa có}"
+          if [ "$tree" != "$cu" ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then echo "moi=1"; fi >> "$GITHUB_OUTPUT"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "tree=$tree" >> "$GITHUB_OUTPUT"
+      - name: Dựng trang
+        if: steps.xem.outputs.moi
+        run: |
+          set -euo pipefail
+          git clone --no-checkout --filter=blob:none --depth 1 "https://github.com/$APP.git" app
+          cd app
+          git sparse-checkout set content/library tools
+          git fetch --depth 1 --filter=blob:none origin "${{ steps.xem.outputs.sha }}"
+          git checkout -q FETCH_HEAD
+          node tools/pack.mjs
+          TREE="${{ steps.xem.outputs.tree }}" node tools/thu-vien.mjs dung ../site
+          cp LICENSE-CONTENT.txt ../site/
+          echo '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/english-kids-vietnam/"><title>VietKids English</title><a href="/english-kids-vietnam/">VietKids English</a>' > ../site/index.html
+          touch ../site/.nojekyll
+          du -sm ../site
+      - if: steps.xem.outputs.moi
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.moi
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dang.outputs.page_url }}
+    steps:
+      - id: dang
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      # GitHub tắt lịch chạy ở kho 60 ngày không có thay đổi, nên mỗi lần đăng ghi lại một dòng.
+      - name: Ghi lần đăng
+        run: |
+          set -euo pipefail
+          f="repos/$GITHUB_REPOSITORY/contents/lan-dang-gan-nhat.txt"
+          old=$(gh api "$f" --jq .sha 2>/dev/null || true)
+          [[ "$old" =~ ^[0-9a-f]{40}$ ]] || old=
+          gh api -X PUT "$f" -f message="Đăng Thư viện" -f content="$(date -u +%FT%TZ | base64 -w0)" ${old:+-f sha="$old"} >/dev/null
