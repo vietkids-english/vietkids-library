@@ -1,0 +1,600 @@
+{
+ "id": "vn-co-loa",
+ "pack": "lib-vn-co-loa",
+ "title": "The Golden Turtle and Co Loa Citadel",
+ "titleVi": "Rùa Vàng và thành Cổ Loa",
+ "emoji": "🐢",
+ "level": "g4",
+ "origin": "Vietnamese legend \"An Duong Vuong xay thanh Co Loa\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Do not give up, and be thankful for good help.",
+  "vi": "Đừng bỏ cuộc, và hãy biết ơn người giúp mình.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "king",
+   "vi": "vua",
+   "img": "🤴",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "citadel",
+   "vi": "thành luỹ",
+   "img": "🏯",
+   "audio": "audio/w-citadel.mp3"
+  },
+  {
+   "word": "wall",
+   "vi": "bức tường",
+   "img": "🧱",
+   "audio": "audio/w-wall.mp3"
+  },
+  {
+   "word": "turtle",
+   "vi": "con rùa",
+   "img": "🐢",
+   "audio": "audio/w-turtle.mp3"
+  },
+  {
+   "word": "rooster",
+   "vi": "gà trống",
+   "img": "🐓",
+   "audio": "audio/w-rooster.mp3"
+  },
+  {
+   "word": "claw",
+   "vi": "móng vuốt",
+   "img": "🐾",
+   "audio": "audio/w-claw.mp3"
+  },
+  {
+   "word": "crossbow",
+   "vi": "nỏ",
+   "img": "🏹",
+   "audio": "audio/w-crossbow.mp3"
+  },
+  {
+   "word": "snail",
+   "vi": "con ốc",
+   "img": "🐌",
+   "audio": "audio/w-snail.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "🏞️ 🧱 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long, long ago, there was a king called An Duong Vuong.",
+     "vi": "Ngày xửa ngày xưa, có vua An Dương Vương.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king wanted a strong citadel to keep his people safe.",
+     "vi": "Vua muốn có một toà thành vững chắc để che chở dân.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He chose flat land near a river. \"We will build it here!\"",
+     "vi": "Vua chọn một vùng đất bằng ven sông. \"Ta sẽ xây thành ở đây!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everybody came to help. Men dug, and women carried earth.",
+     "vi": "Ai nấy cùng góp sức. Đàn ông đào, đàn bà gánh đất.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A boy called Nam came with his father, a builder.",
+     "vi": "Cậu bé Nam cũng theo cha, một người thợ xây.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam had a very small basket.",
+     "vi": "Nam có một cái sọt bé tí.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He filled it, emptied it and filled it again.",
+     "vi": "Cậu xúc đầy, đổ ra, rồi lại xúc đầy.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at me!\" he said proudly. \"I am building a citadel!\"",
+     "vi": "\"Nhìn con này!\" cậu hãnh diện nói. \"Con đang xây thành đây!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🧱 💥 😟 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After many days, the first wall stood tall.",
+     "vi": "Sau nhiều ngày, bức tường đầu tiên đã cao sừng sững.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the next morning, it was only a big heap of earth.",
+     "vi": "Thế mà sáng hôm sau, nó chỉ còn là đống đất to.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king stared at it for a long time.",
+     "vi": "Vua đứng nhìn hồi lâu.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Build it again,\" said the king. They built it again.",
+     "vi": "\"Đắp lại,\" vua truyền. Mọi người đắp lại.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It fell again. They built it a third time, very carefully.",
+     "vi": "Tường lại đổ. Lần thứ ba, họ đắp thật cẩn thận.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And in the morning? Crash! It was flat again.",
+     "vi": "Đến sáng thì sao? Ầm! Lại bằng địa.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My basket is tired,\" said Nam, \"and so is my back.\"",
+     "vi": "\"Cái sọt của cháu mệt lắm rồi,\" Nam nói, \"lưng cháu cũng thế.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People began to whisper. \"Something does not want this citadel.\"",
+     "vi": "Người ta bắt đầu thì thào: \"Có thứ gì không muốn toà thành này.\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌙 👂 🌫️ ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night the king did not sleep. He watched the wall himself.",
+     "vi": "Đêm ấy vua không ngủ. Vua tự mình canh tường.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam brought him water and stayed by his side.",
+     "vi": "Nam mang nước đến và ở lại bên vua.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The moon hid behind a cloud. Frogs stopped singing.",
+     "vi": "Trăng nấp sau mây. Ếch nhái im bặt.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you afraid?\" asked the king.",
+     "vi": "\"Cháu sợ không?\" vua hỏi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Nam. His knees said yes.",
+     "vi": "\"Không ạ,\" Nam đáp. Hai đầu gối cậu thì bảo có.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At midnight, they heard a loud rumble. The ground shook.",
+     "vi": "Nửa đêm, có tiếng ầm ầm vang lên. Mặt đất rung chuyển.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dust flew everywhere, and the wall fell.",
+     "vi": "Bụi bay mù mịt, bức tường đổ sụp.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king ran forward with his torch. He saw nobody at all.",
+     "vi": "Vua cầm đuốc lao tới. Chẳng thấy một bóng người.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is there?\" he shouted. Only the wind answered.",
+     "vi": "\"Ai đó?\" vua quát. Chỉ có tiếng gió đáp lại.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "👴 🌊 🐢 ~✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, an old man with white hair came to the king.",
+     "vi": "Sáng ra, một cụ già tóc bạc phơ đến gặp vua.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not be sad,\" he said. \"Wait for the messenger from the water.\"",
+     "vi": "\"Bệ hạ đừng buồn,\" cụ nói. \"Hãy đợi sứ giả từ dưới nước lên.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the next sunrise, the king waited by the river.",
+     "vi": "Sớm hôm sau, lúc mặt trời mọc, vua ra bờ sông chờ.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then something bright came up. It was a huge golden turtle!",
+     "vi": "Rồi một vật sáng loá nổi lên. Một con rùa vàng khổng lồ!",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good morning,\" said the turtle. Nam dropped his water jar.",
+     "vi": "\"Chào buổi sáng,\" rùa cất tiếng. Nam đánh rơi cả bình nước.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It talks!\" The king bowed and asked the turtle to be his guest.",
+     "vi": "\"Rùa biết nói!\" Vua cúi chào và mời rùa về làm khách.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With drums and flags, they took the golden guest home.",
+     "vi": "Trống giong cờ mở, họ rước vị khách vàng về.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏔️ 🐓 🌙 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A thousand-year-old white rooster lives on that mountain,\" said the turtle.",
+     "vi": "\"Trên núi kia có tinh gà trắng nghìn năm tuổi,\" rùa nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Its magic pushes your walls down.\"",
+     "vi": "\"Phép của nó xô đổ tường thành của bệ hạ.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, the king and the turtle stayed at a small inn below.",
+     "vi": "Tối ấy, vua cùng rùa nghỉ ở quán trọ dưới chân núi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Late at night came a sound. Knock! Knock! Knock!",
+     "vi": "Đêm khuya có tiếng động. Cộc! Cộc! Cộc!",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Open the door,\" said a high voice. \"Cluck... I mean, hello!\"",
+     "vi": "\"Mở cửa,\" một giọng the thé gọi. \"Cục tác... à nhầm, xin chào!\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go away!\" said the turtle. The knocking went on and on.",
+     "vi": "\"Đi đi!\" rùa quát. Tiếng gõ cứ dai dẳng mãi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, the village roosters crowed. The sun rose, and the spirit flew away.",
+     "vi": "Cuối cùng gà trong làng gáy vang. Trời sáng, yêu tinh bay biến.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🐌 🧱 🛶 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The builders began again. This time the walls went round and round.",
+     "vi": "Thợ lại khởi công. Lần này tường thành chạy vòng quanh, vòng quanh.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They looked like a giant snail shell.",
+     "vi": "Trông như một cái vỏ ốc khổng lồ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Deep water lay beside the walls, and boats could move along it.",
+     "vi": "Cạnh tường là hào nước sâu, thuyền bè qua lại được.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The spirit never came back. Every morning, the walls were still standing!",
+     "vi": "Yêu tinh không trở lại nữa. Sáng nào tường cũng vẫn đứng vững!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam was so happy that he ran along them.",
+     "vi": "Nam mừng quá, chạy dọc theo tường.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He turned left, then left again. \"Where am I?\"",
+     "vi": "Cậu rẽ trái, rồi lại rẽ trái. \"Mình đang ở đâu thế này?\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Help!\" he called. \"I built this citadel, and I am lost in it!\"",
+     "vi": "\"Cứu cháu với!\" cậu gọi. \"Cháu xây thành này mà lại lạc trong đó!\"",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🐢 🐾 🏹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon the golden turtle had to go back to the sea.",
+     "vi": "Chẳng bao lâu, rùa vàng phải trở về biển.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What if enemies come?\" asked the king.",
+     "vi": "\"Nếu giặc đến thì sao?\" vua hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The turtle gave him one of its claws.",
+     "vi": "Rùa tặng vua một chiếc vuốt của mình.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Use this well,\" it said, \"and never be careless.\"",
+     "vi": "\"Hãy khéo dùng,\" rùa dặn, \"và chớ bao giờ lơ là.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the turtle waved a golden foot and went under the waves.",
+     "vi": "Rồi rùa vẫy chiếc chân vàng và lặn vào sóng.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A clever craftsman, Cao Lo, used the claw to make a great crossbow.",
+     "vi": "Người thợ tài giỏi Cao Lỗ dùng chiếc vuốt làm một cây nỏ lớn.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say it could shoot many arrows at once.",
+     "vi": "Người ta kể nó bắn một lúc được rất nhiều mũi tên.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam wanted to touch it. \"Only with your eyes!\" said Cao Lo.",
+     "vi": "Nam muốn sờ thử. \"Chỉ được sờ bằng mắt thôi!\" Cao Lỗ bảo.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏮 🐌 👧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, parts of the old earth walls are still there, in Ha Noi.",
+     "vi": "Ngày nay, ở Hà Nội vẫn còn những đoạn thành đất xưa.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People there have dug up thousands of bronze arrowheads.",
+     "vi": "Ở đó người ta đã đào được hàng nghìn mũi tên đồng.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One spring, a girl called Lan went to the festival at Co Loa.",
+     "vi": "Một mùa xuân nọ, bé Lan đi hội đầu năm ở Cổ Loa.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She heard drums and saw bright flags.",
+     "vi": "Bé nghe trống thúc và thấy cờ bay rực rỡ.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she found a little snail by a pond.",
+     "vi": "Rồi bé thấy một con ốc nhỏ bên bờ ao.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She followed its shell with her finger, round and round.",
+     "vi": "Bé lấy ngón tay dò theo vỏ ốc, vòng quanh, vòng quanh.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Loa is an old word for a shell like that,\" said Grandma.",
+     "vi": "\"Loa là tiếng xưa chỉ loại ốc xoắn như thế đấy,\" bà bảo.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now I know!\" said Lan. \"The old city curls like a snail!\"",
+     "vi": "\"Cháu hiểu rồi!\" Lan reo. \"Thành xưa cuộn tròn như vỏ ốc!\"",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-co-loa-q1",
+   "type": "choice",
+   "prompt": "What did the king want to build?",
+   "promptVi": "Vua muốn xây gì?",
+   "img": "🏯",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A golden house."
+    },
+    {
+     "text": "A big boat."
+    },
+    {
+     "text": "A strong citadel."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-co-loa-q2",
+   "type": "choice",
+   "prompt": "Who helped the king after the walls fell?",
+   "promptVi": "Ai giúp vua sau khi tường đổ?",
+   "img": "🐢",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A white horse."
+    },
+    {
+     "text": "A green frog."
+    },
+    {
+     "text": "A golden turtle."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-co-loa-q3",
+   "type": "choice",
+   "prompt": "When did the rooster spirit fly away?",
+   "promptVi": "Tinh gà bay đi khi nào?",
+   "img": "🌅",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "When morning came."
+    },
+    {
+     "text": "When it rained."
+    },
+    {
+     "text": "When Nam shouted."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-co-loa-q4",
+   "type": "choice",
+   "prompt": "What did Cao Lo make with the claw?",
+   "promptVi": "Cao Lỗ làm gì bằng chiếc vuốt?",
+   "img": "🏹",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A basket."
+    },
+    {
+     "text": "A tray."
+    },
+    {
+     "text": "A crossbow."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-co-loa-q5",
+   "type": "choice",
+   "prompt": "Why did the snail help Lan understand the name?",
+   "promptVi": "Vì sao con ốc giúp bé Lan hiểu tên thành?",
+   "img": "🐌",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The walls curl like its shell."
+    },
+    {
+     "text": "The king kept many snails."
+    },
+    {
+     "text": "Snails built the walls."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

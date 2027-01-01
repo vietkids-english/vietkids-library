@@ -1,0 +1,153 @@
+{
+  "id": "lib-r-at-the-zoo",
+  "strand": "B",
+  "level": "g1",
+  "title": "At the Zoo",
+  "titleVi": "Ở sở thú",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/r-at-the-zoo",
+  "bytes": 425671,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 534,
+      "sha": "810118b508d4e23e"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 11565,
+      "sha": "1077f5f05b6c06b9"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 22029,
+      "sha": "7c69a244a931138f"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23469,
+      "sha": "766865b0b964c0da"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 16941,
+      "sha": "ad3d42fd1abca466"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16749,
+      "sha": "ec21b0cd357ef7bd"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 16269,
+      "sha": "2b91536257f67416"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 25677,
+      "sha": "bd0700df5f877d81"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 21741,
+      "sha": "c67036f09efc043f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 9837,
+      "sha": "4a2e48a5c5705bcb"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13196,
+      "sha": "1ce63676156b8b5b"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13005,
+      "sha": "60c5c2bce2f51d2b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12620,
+      "sha": "de53506189b9e60e"
+    },
+    {
+      "path": "audio/w-elephant.mp3",
+      "bytes": 11756,
+      "sha": "7ad7d5ba52f6ebb1"
+    },
+    {
+      "path": "audio/w-giraffe.mp3",
+      "bytes": 10604,
+      "sha": "3cd85d1b0b89c8e7"
+    },
+    {
+      "path": "audio/w-long.mp3",
+      "bytes": 9740,
+      "sha": "03bb5558a62684f5"
+    },
+    {
+      "path": "audio/w-monkey.mp3",
+      "bytes": 10604,
+      "sha": "7818e61da238aabb"
+    },
+    {
+      "path": "audio/w-tiger.mp3",
+      "bytes": 11036,
+      "sha": "73c3227b832276cc"
+    },
+    {
+      "path": "audio/w-zoo.mp3",
+      "bytes": 9164,
+      "sha": "600e5fa64d8eaeca"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 27322,
+      "sha": "b5b656b16a88e2b1"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 29896,
+      "sha": "a7ab474d5c11b6fd"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17376,
+      "sha": "4f7a490bec30fa73"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18664,
+      "sha": "81117b66674170fe"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 26732,
+      "sha": "ec3e25d99cf14958"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 17662,
+      "sha": "9ffddfc6646c5a5a"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 17542,
+      "sha": "cc75af80e8e18aeb"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3941,
+      "sha": "bd04dde0b889e49f"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

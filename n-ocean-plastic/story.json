@@ -1,0 +1,663 @@
+{
+ "id": "n-ocean-plastic",
+ "pack": "lib-n-ocean-plastic",
+ "title": "The Journey of a Plastic Bottle",
+ "titleVi": "Hành trình của chiếc chai nhựa",
+ "emoji": "🧴",
+ "level": "g5",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Plastic does not just go away. Use less, use things again, and never throw plastic into nature.",
+  "vi": "Nhựa không tự biến mất. Hãy dùng ít đi, dùng lại đồ cũ và đừng bao giờ vứt nhựa ra thiên nhiên.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bottle",
+   "vi": "cái chai",
+   "img": "🧴",
+   "audio": "audio/w-bottle.mp3"
+  },
+  {
+   "word": "drain",
+   "vi": "cống thoát nước",
+   "img": "🕳️",
+   "audio": "audio/w-drain.mp3"
+  },
+  {
+   "word": "current",
+   "vi": "dòng hải lưu",
+   "img": "🌀",
+   "audio": "audio/w-current.mp3"
+  },
+  {
+   "word": "rubbish",
+   "vi": "rác",
+   "img": "🗑️",
+   "audio": "audio/w-rubbish.mp3"
+  },
+  {
+   "word": "microplastics",
+   "vi": "vi nhựa",
+   "img": "🔬",
+   "audio": "audio/w-microplastics.mp3"
+  },
+  {
+   "word": "reduce",
+   "vi": "giảm bớt",
+   "img": "⬇️",
+   "audio": "audio/w-reduce.mp3"
+  },
+  {
+   "word": "reuse",
+   "vi": "dùng lại",
+   "img": "🔁",
+   "audio": "audio/w-reuse.mp3"
+  },
+  {
+   "word": "recycle",
+   "vi": "tái chế",
+   "img": "♻️",
+   "audio": "audio/w-recycle.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "ocean",
+   "art": "🧴 🥤 📝 ~😏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One hot afternoon, Leo bought a bottle of water on his way home from school.",
+     "vi": "Một buổi chiều nóng nực, trên đường đi học về, Leo mua một chai nước.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He drank it all in five minutes. Then he had a funny idea.",
+     "vi": "Cậu tu một hơi, năm phút là hết sạch. Rồi cậu nảy ra một ý ngộ nghĩnh.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On a small piece of paper, he wrote, \"This bottle belongs to Leo the Great. Please bow.\"",
+     "vi": "Cậu viết lên mẩu giấy nhỏ: \"Chai này của Leo Vĩ Đại. Xin hãy cúi chào.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pushed the paper inside and closed the cap tightly. \"Maybe I'll find you one day,\" he said.",
+     "vi": "Cậu nhét mẩu giấy vào, vặn nắp thật chặt. \"Biết đâu có ngày tớ tìm lại được cậu,\" cậu nói.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was a bin across the road. Leo looked at it, and it looked very far.",
+     "vi": "Bên kia đường có thùng rác. Leo nhìn sang, thấy sao mà xa thế.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He dropped the bottle beside the road. Clack, clack, it rolled away, and Leo went home for dinner.",
+     "vi": "Cậu thả cái chai xuống lề đường. Lóc cóc, lóc cóc, cái chai lăn đi, còn Leo về nhà ăn cơm.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🌧️ 🕳️ 💦 ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, dark clouds covered the town. Rain hit the roofs like a thousand little drums.",
+     "vi": "Đêm ấy, mây đen kéo kín thị trấn. Mưa dội xuống mái nhà như nghìn cái trống con.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Water ran down the street. It picked up leaves, a lost sandal and one bottle with a paper inside.",
+     "vi": "Nước chảy tràn mặt đường. Nó cuốn theo lá cây, một chiếc dép lạc và một cái chai có mẩu giấy.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bottle spun round and round. Then, whoosh, it dropped into a drain.",
+     "vi": "Cái chai xoay tít. Rồi \"ào\" một cái, nó rơi tọt xuống cống.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was black and noisy down there. Bump! The bottle hit a wall.",
+     "vi": "Dưới ấy tối om và ầm ĩ. Cộp! Cái chai va vào thành cống.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The drain did not clean the water or stop the rubbish. It led straight to a canal.",
+     "vi": "Cống không lọc nước, cũng không giữ rác lại. Nó dẫn thẳng ra con kênh.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At home, Leo slept well. He had already forgotten his great bottle.",
+     "vi": "Ở nhà, Leo ngủ ngon lành. Cậu đã quên béng cái chai vĩ đại của mình.",
+     "audio": "audio/l12.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🦆 🌾 🧺 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "By morning, the canal had carried the bottle into a wide brown river.",
+     "vi": "Sáng ra, con kênh đã đưa cái chai vào một dòng sông rộng nước nâu đục.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It floated past green rice fields. A duck swam up and gave it a hard peck. Tock!",
+     "vi": "Nó trôi qua những ruộng lúa xanh. Một chú vịt bơi tới, mổ một phát thật mạnh. Cốc!",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Quack,\" said the duck. This meant, \"Not food,\" and it swam away.",
+     "vi": "\"Cạp,\" vịt kêu. Nghĩa là \"Không ăn được\", rồi nó bơi đi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Farther down, a grandmother was washing clothes on some stone steps. She saw the bottle float by.",
+     "vi": "Xuôi xuống nữa, một bà cụ đang giặt đồ bên bậc đá. Bà trông thấy cái chai trôi qua.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Another one!\" she said, shaking her head. She reached out with a stick, but it was too far.",
+     "vi": "\"Lại một cái nữa!\" bà lắc đầu nói. Bà vươn que khều, nhưng xa quá.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The river did not wait. It took the bottle under a bridge and on to the sea.",
+     "vi": "Dòng sông chẳng đợi ai. Nó đưa cái chai chui qua cầu rồi xuôi ra biển.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🌊 🌀 🍲 ~😧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sea was bigger than anything. The bottle bobbed up and down among the waves.",
+     "vi": "Biển rộng hơn mọi thứ. Cái chai dập dềnh giữa những con sóng.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out here, strong currents move like rivers inside the ocean. They can carry rubbish for thousands of kilometres.",
+     "vi": "Ngoài này, những dòng hải lưu chảy mạnh như sông giữa biển. Chúng có thể mang rác đi hàng nghìn cây số.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In some places, currents go round in huge circles. Rubbish gathers in the middle, in \"garbage patches\".",
+     "vi": "Có nơi, hải lưu chảy thành những vòng tròn khổng lồ. Rác dồn vào giữa, thành các \"vùng rác\".",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A garbage patch is not an island. You could not walk on it.",
+     "vi": "Vùng rác không phải hòn đảo. Bạn không thể đi bộ trên đó được.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is more like a thin soup, with many tiny bits of plastic and some bigger things.",
+     "vi": "Nó giống một nồi canh loãng hơn, lổn nhổn vô số mẩu nhựa li ti và vài món to.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Our bottle did not travel that far. It stayed near the coast, where something was swimming below.",
+     "vi": "Cái chai của chúng ta không đi xa đến thế. Nó quanh quẩn gần bờ, nơi có con gì đang bơi bên dưới.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🐢 🛍️ 🛶 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A green turtle was looking for lunch. Suddenly she saw something soft and white.",
+     "vi": "Một con rùa xanh đang đi kiếm bữa trưa. Bỗng nó thấy một thứ gì mềm mềm, trăng trắng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A jellyfish!\" That is what she seemed to think. It was really a plastic bag.",
+     "vi": "\"Sứa!\" Hình như nó nghĩ thế. Thật ra đó là một cái túi ni-lông.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She bit it and tried to swallow. The bag stuck in her mouth and would not come out.",
+     "vi": "Nó đớp lấy, cố nuốt. Cái túi mắc trong miệng, gỡ mãi không ra.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Luckily, an old fisherman saw her splashing. He pulled his small boat alongside.",
+     "vi": "May sao, một bác ngư dân già thấy nó quẫy nước. Bác chèo chiếc thuyền nhỏ áp lại.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Easy, easy,\" he said. Slowly and gently, he pulled out the long, wet bag.",
+     "vi": "\"Nào, nào, yên nhé,\" bác nói. Chậm rãi, nhẹ nhàng, bác kéo cái túi dài ướt nhẹp ra.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The turtle took a big breath and dived. Many sea animals are not so lucky.",
+     "vi": "Rùa hít một hơi dài rồi lặn mất. Nhiều loài vật biển không được may mắn như thế.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "☀️ 🔬 🐟 ~😬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Day after day, the sun shone on the floating rubbish, and the waves threw it about.",
+     "vi": "Ngày qua ngày, nắng chiếu xuống đám rác trôi nổi, còn sóng thì nhồi nó tới tấp.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old cup near our bottle had floated for years. It cracked, and the pieces broke again.",
+     "vi": "Một cái cốc cũ cạnh chai của ta đã trôi nhiều năm. Nó nứt ra, rồi các mảnh lại vỡ tiếp.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The smallest pieces are called microplastics. Some are smaller than a grain of rice.",
+     "vi": "Những mảnh nhỏ nhất gọi là vi nhựa. Có mảnh còn bé hơn hạt gạo.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A little silver fish saw one. \"Yum!\" Gulp.",
+     "vi": "Một chú cá bạc nhỏ trông thấy một mảnh. \"Ngon!\" Ực.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, a bigger fish ate the little fish, and the plastic went with it.",
+     "vi": "Sau đó, một con cá lớn nuốt chú cá nhỏ, mảnh nhựa cũng đi theo.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People eat fish too. Plastic can travel from the street to the sea and back to our table.",
+     "vi": "Con người cũng ăn cá. Nhựa có thể đi từ mặt đường ra biển rồi quay về mâm cơm.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, a big wave pushed our bottle back onto the land.",
+     "vi": "Một hôm, một con sóng lớn đẩy cái chai của chúng ta trở lại bờ.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🏖️ 🧤 📋 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Two months later, Leo's class went to clean a beach. Dr. Kim, a sea scientist, led them.",
+     "vi": "Hai tháng sau, lớp Leo đi dọn một bãi biển. Dẫn đầu là cô Kim, một tiến sĩ nghiên cứu biển.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't only pick things up,\" she said. \"Count them too. What do we find most?\"",
+     "vi": "\"Đừng chỉ nhặt thôi,\" cô nói. \"Phải đếm nữa. Mình gặp thứ gì nhiều nhất?\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo worked with his classmate Lan. He picked things up, and she wrote.",
+     "vi": "Leo làm cặp với bạn cùng lớp tên Lan. Cậu nhặt, cô bé ghi.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Straw. Bag. Bag. Fishing net. Another bag,\" said Leo. \"Who leaves all this here?\"",
+     "vi": "\"Ống hút. Túi. Túi. Lưới đánh cá. Lại túi,\" Leo đọc. \"Ai vứt lắm thế không biết?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some people drop it here,\" said Dr. Kim. \"Some of it travels from towns far away.\"",
+     "vi": "\"Có thứ người ta vứt ngay tại đây,\" cô Kim nói. \"Có thứ trôi từ những thị trấn xa tới.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well, people in those towns are very lazy,\" said Leo. He pulled another bottle out of the sand.",
+     "vi": "\"Thế thì dân mấy thị trấn đó lười thật,\" Leo nói. Cậu moi thêm một cái chai lên khỏi cát.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🧴 📝 😳 ~🙈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There was something inside this one. Leo opened it and unrolled a small piece of paper.",
+     "vi": "Trong cái chai này có gì đó. Leo mở nắp và vuốt phẳng một mẩu giấy nhỏ.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A message!\" cried Lan. She took it and read loudly, \"This bottle belongs to Leo the Great.\"",
+     "vi": "\"Thư trong chai!\" Lan reo lên. Cô giật lấy, đọc to: \"Chai này của Leo Vĩ Đại.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She stopped and looked at him. \"Please bow,\" she finished slowly.",
+     "vi": "Cô ngừng lại, nhìn cậu. \"Xin hãy cúi chào,\" cô chậm rãi đọc nốt.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody said a word. Leo's ears turned red, then his whole face.",
+     "vi": "Không ai nói gì. Tai Leo đỏ lên, rồi đỏ cả mặt.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Lan bowed very low, and the whole class burst out laughing.",
+     "vi": "Rồi Lan cúi chào sát đất, cả lớp cười ồ lên.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There was only a very small chance of finding it,\" said Dr. Kim. \"Most lost bottles are never seen again.\"",
+     "vi": "\"Cơ hội tìm lại được nhỏ lắm,\" cô Kim nói. \"Phần lớn chai bị vứt đi chẳng ai thấy lại.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was the lazy one,\" said Leo quietly.",
+     "vi": "\"Người lười chính là em,\" Leo lí nhí.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🚰 🧹 💡 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, Leo sat beside Dr. Kim. \"I'll come every week and pick up bottles,\" he said.",
+     "vi": "Lát sau, Leo ngồi cạnh cô Kim. \"Tuần nào em cũng ra nhặt chai,\" cậu nói.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's kind,\" she said. \"Now imagine that water is running over the top of your bath.\"",
+     "vi": "\"Thế thì tốt quá,\" cô nói. \"Giờ em thử tưởng tượng nước đang tràn khỏi bồn tắm nhà em.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There's water all over the floor,\" she went on. \"Do you dry the floor first or turn off the tap?\"",
+     "vi": "\"Nước lênh láng khắp sàn,\" cô nói tiếp. \"Em lau sàn trước hay khoá vòi trước?\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The tap, of course! If I don't, I'll dry the floor all day.\"",
+     "vi": "\"Khoá vòi chứ ạ! Không thì em lau cả ngày cũng không xong.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sea is our floor,\" said Dr. Kim. \"What is the tap?\"",
+     "vi": "\"Biển là cái sàn nhà,\" cô Kim nói. \"Thế vòi nước là gì?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo thought about five minutes of drinking. \"Me, buying a new bottle every day,\" he said.",
+     "vi": "Leo nghĩ đến năm phút uống nước. \"Là em, ngày nào cũng mua chai mới,\" cậu đáp.",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "♻️ 🌱 👕 ~😃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in class, Dr. Kim said, \"Remember three words. Reduce, reuse, recycle.\"",
+     "vi": "Về lớp, cô Kim bảo: \"Các em nhớ ba việc. Giảm bớt, dùng lại, tái chế.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Reduce comes first,\" she explained. \"It means using less. Bring your own water bottle and bag.\"",
+     "vi": "\"Giảm bớt đứng đầu,\" cô giải thích. \"Nghĩa là dùng ít đi. Hãy mang theo bình nước và túi của mình.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Reuse means using a thing again.\" She cut an old bottle and made a little plant pot.",
+     "vi": "\"Dùng lại là lấy đồ cũ dùng tiếp.\" Cô cắt một cái chai cũ làm chậu cây.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Recycle means making something new,\" said Dr. Kim. \"Some bottles become thread for T-shirts.\"",
+     "vi": "\"Tái chế là làm ra đồ mới,\" cô Kim nói. \"Có loại chai được làm thành sợi để may áo.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She held up a drink can. \"A new can from an old one needs much less electricity than one from rock.\"",
+     "vi": "Cô giơ một lon nước lên. \"Làm lon mới từ lon cũ tốn ít điện hơn nhiều so với làm từ quặng.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can Leo the Great become a T-shirt?\" asked Lan.",
+     "vi": "\"Leo Vĩ Đại có thành cái áo được không cô?\" Lan hỏi.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only his bottle,\" said Dr. Kim, and everybody laughed.",
+     "vi": "\"Chỉ cái chai của bạn ấy thôi,\" cô Kim đáp, cả lớp cười ồ.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🚰 🌱 🥬 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next week, many of the children brought their own water bottles. The school put big water jars in the hall.",
+     "vi": "Tuần sau, nhiều bạn mang theo bình nước riêng. Nhà trường đặt mấy bình nước lớn ngoài hành lang.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was not perfect. On Monday, Leo forgot his bottle.",
+     "vi": "Mọi chuyện chưa hoàn hảo. Thứ Hai, Leo quên bình.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you going to buy one?\" asked Lan, and she watched him carefully.",
+     "vi": "\"Cậu định mua chai nước à?\" Lan hỏi, mắt nhìn chằm chằm.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at the shop. Then he borrowed a clean cup and filled it from a water jar.",
+     "vi": "Leo nhìn về phía quán. Rồi cậu mượn một cái cốc sạch, rót nước từ bình lớn.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "By the classroom door, his old bottle had a new job. Little green vegetables were growing in it.",
+     "vi": "Bên cửa lớp, cái chai cũ của cậu đã có việc mới. Những cây rau xanh nhỏ đang mọc trong đó.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo gave them some water. \"Stay here this time,\" he told the bottle. \"The sea can manage without you.\"",
+     "vi": "Leo tưới cho rau. \"Lần này ở yên đây nhé,\" cậu dặn cái chai. \"Biển không cần cậu đâu.\"",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-ocean-plastic-q1",
+   "type": "choice",
+   "prompt": "Why did the bottle reach the river?",
+   "promptVi": "Vì sao cái chai ra được sông?",
+   "img": "🌧️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Leo threw it off a bridge."
+    },
+    {
+     "text": "Rain washed it into a drain that led there."
+    },
+    {
+     "text": "A duck carried it there."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-ocean-plastic-q2",
+   "type": "choice",
+   "prompt": "What did the turtle think the plastic bag was?",
+   "promptVi": "Con rùa tưởng cái túi ni-lông là gì?",
+   "img": "🐢",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A small fish."
+    },
+    {
+     "text": "Some seaweed."
+    },
+    {
+     "text": "A jellyfish."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-ocean-plastic-q3",
+   "type": "choice",
+   "prompt": "What is a garbage patch like?",
+   "promptVi": "Vùng rác trên biển trông thế nào?",
+   "img": "🌀",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A big net full of bottles."
+    },
+    {
+     "text": "A thin soup with many tiny bits."
+    },
+    {
+     "text": "An island you can walk on."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-ocean-plastic-q4",
+   "type": "choice",
+   "prompt": "Why did Leo's face turn red on the beach?",
+   "promptVi": "Vì sao ở bãi biển Leo đỏ mặt?",
+   "img": "😳",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The bottle he complained about was his own."
+    },
+    {
+     "text": "Lan took his sack."
+    },
+    {
+     "text": "The sun was very hot."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-ocean-plastic-q5",
+   "type": "choice",
+   "prompt": "In Dr. Kim's example, what is like turning off the tap?",
+   "promptVi": "Trong ví dụ của cô Kim, việc gì giống như khoá vòi nước?",
+   "img": "🚰",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Using fewer new bottles."
+    },
+    {
+     "text": "Cleaning the beach every week."
+    },
+    {
+     "text": "Counting the rubbish."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

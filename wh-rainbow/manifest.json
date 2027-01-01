@@ -1,0 +1,158 @@
+{
+  "id": "lib-wh-rainbow",
+  "strand": "B",
+  "level": "g1",
+  "title": "Why Do We See Rainbows?",
+  "titleVi": "Vì sao có cầu vồng?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-rainbow",
+  "bytes": 508200,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 568,
+      "sha": "54404e9ddbd9fd63"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 38829,
+      "sha": "648c2f3ab743d4ef"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27885,
+      "sha": "ec906f17d9d1dd72"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 35277,
+      "sha": "6726a0754b87df2b"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 31821,
+      "sha": "36213cc1ffeb39f6"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 70029,
+      "sha": "6527923a46528432"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 20109,
+      "sha": "1075d798eb545be4"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 26253,
+      "sha": "be33593cf8567ac8"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 34509,
+      "sha": "69e7092955fd5b5d"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 28269,
+      "sha": "dcd56e05de884762"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15597,
+      "sha": "63721d34bda47944"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11853,
+      "sha": "088d0956afa21c4e"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13197,
+      "sha": "e221b54e3b8977b1"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13293,
+      "sha": "a6ee165ffc638f66"
+    },
+    {
+      "path": "audio/w-behind.mp3",
+      "bytes": 9596,
+      "sha": "16c80941f33b8f6b"
+    },
+    {
+      "path": "audio/w-colors.mp3",
+      "bytes": 11756,
+      "sha": "90753e8e8d0ba65a"
+    },
+    {
+      "path": "audio/w-hose.mp3",
+      "bytes": 9884,
+      "sha": "49ddf8304727c928"
+    },
+    {
+      "path": "audio/w-rainbow.mp3",
+      "bytes": 11180,
+      "sha": "65c402f5b3d1b744"
+    },
+    {
+      "path": "audio/w-raindrop.mp3",
+      "bytes": 11324,
+      "sha": "d49fed81cad4019d"
+    },
+    {
+      "path": "audio/w-sunlight.mp3",
+      "bytes": 11468,
+      "sha": "779cdf135de19a97"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 11738,
+      "sha": "19d8855fda3830f0"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 11162,
+      "sha": "00a74b68c1b284f9"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 11826,
+      "sha": "3f88a3aa1d6e068e"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 3162,
+      "sha": "fc9e751561e74471"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 7642,
+      "sha": "c49d5c04ea92711f"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 7420,
+      "sha": "9817d18cad054d03"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 17672,
+      "sha": "2da84516bedf2855"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4881,
+      "sha": "ee35f6f93d99ace6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

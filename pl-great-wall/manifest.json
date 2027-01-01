@@ -1,0 +1,138 @@
+{
+  "id": "lib-pl-great-wall",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Great Wall of China",
+  "titleVi": "Vạn Lý Trường Thành",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách địa danh VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pl-great-wall",
+  "bytes": 380896,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 501,
+      "sha": "8538e964dffac968"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 28269,
+      "sha": "3fd6338e942c316c"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 28941,
+      "sha": "315b0b3fdcab434e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23757,
+      "sha": "c86df2823a7e3b5f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 30477,
+      "sha": "58c716da3d814653"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15693,
+      "sha": "8e734a6828f0fbe9"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 31533,
+      "sha": "fbff21dcb141a2a4"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 23757,
+      "sha": "0501ad5ffec07e61"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 10317,
+      "sha": "e86bb9f3effb85f5"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 16077,
+      "sha": "0c44ac915d9e1b7b"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13773,
+      "sha": "9c87bf16f71214b1"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 10701,
+      "sha": "7757e6f5126867ad"
+    },
+    {
+      "path": "audio/w-build.mp3",
+      "bytes": 10604,
+      "sha": "07fb80f97362be89"
+    },
+    {
+      "path": "audio/w-china.mp3",
+      "bytes": 10460,
+      "sha": "0d8c0169c3d1babd"
+    },
+    {
+      "path": "audio/w-long.mp3",
+      "bytes": 9740,
+      "sha": "03bb5558a62684f5"
+    },
+    {
+      "path": "audio/w-smoke.mp3",
+      "bytes": 10604,
+      "sha": "74f1287f31a6c8e5"
+    },
+    {
+      "path": "audio/w-tower.mp3",
+      "bytes": 9884,
+      "sha": "416bf1d5b6b39c73"
+    },
+    {
+      "path": "audio/w-wall.mp3",
+      "bytes": 10892,
+      "sha": "0dd7aaaae99a388a"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 10618,
+      "sha": "012e7163a0fad0cf"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17748,
+      "sha": "9bfe102dfedd0c61"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17012,
+      "sha": "148c64a07720cdd4"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 21720,
+      "sha": "327673d73f9218c2"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 13736,
+      "sha": "de929ff5fece73f1"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4082,
+      "sha": "851493b571af9a7c"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

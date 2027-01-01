@@ -1,0 +1,143 @@
+{
+  "id": "lib-n-hello-moon",
+  "strand": "A",
+  "level": "k",
+  "title": "Hello, Moon!",
+  "titleVi": "Chào Trăng ơi!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-hello-moon",
+  "bytes": 372922,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 501,
+      "sha": "cbbce9914cc1b5af"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 17613,
+      "sha": "76507689ee2752db"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 24429,
+      "sha": "229c17d8932c4ff4"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 25869,
+      "sha": "45c54fcde3275c81"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 24141,
+      "sha": "9f7b099aa1d2e181"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16653,
+      "sha": "b7b9011aadf5df36"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18093,
+      "sha": "f29fbe309d207c9b"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 26541,
+      "sha": "fef0dc292d15715f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 9741,
+      "sha": "b37ec4aae7fef8d0"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13101,
+      "sha": "d923fd1bfe0e3f94"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15500,
+      "sha": "d9cfa7e323743835"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13196,
+      "sha": "f1f98f52537cddd6"
+    },
+    {
+      "path": "audio/w-firefly.mp3",
+      "bytes": 12620,
+      "sha": "9a7ff5cc3acd9aef"
+    },
+    {
+      "path": "audio/w-moon.mp3",
+      "bytes": 10028,
+      "sha": "7ce96ee4f90cbbbc"
+    },
+    {
+      "path": "audio/w-night.mp3",
+      "bytes": 10028,
+      "sha": "792ed3d09679ddc9"
+    },
+    {
+      "path": "audio/w-owl.mp3",
+      "bytes": 9452,
+      "sha": "886b0a6d275456e1"
+    },
+    {
+      "path": "audio/w-quiet.mp3",
+      "bytes": 11036,
+      "sha": "b320ab821c189d33"
+    },
+    {
+      "path": "audio/w-star.mp3",
+      "bytes": 10892,
+      "sha": "c9a6240246e0f47d"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 9678,
+      "sha": "795958b7458120be"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10928,
+      "sha": "26f6ffd6334d6cb3"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 16454,
+      "sha": "6540e7980882eb62"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28332,
+      "sha": "00e125505d5ae629"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16610,
+      "sha": "78a071066d944a75"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 17674,
+      "sha": "2472159719e2026a"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3812,
+      "sha": "b4dd6c204ae485ce"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

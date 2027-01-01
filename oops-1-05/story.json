@@ -1,0 +1,513 @@
+{
+ "id": "oops-1-05",
+ "pack": "lib-oops-1-05",
+ "title": "Goalkeeper Hai Anh",
+ "titleVi": "Thủ môn Hải Anh",
+ "emoji": "🥅",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 5",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Quiet friends can do great things too.",
+  "vi": "Bạn ít nói cũng làm được việc lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ball",
+   "vi": "quả bóng",
+   "img": "⚽",
+   "audio": "audio/w-ball.mp3"
+  },
+  {
+   "word": "goal",
+   "vi": "khung thành",
+   "img": "🥅",
+   "audio": "audio/w-goal.mp3"
+  },
+  {
+   "word": "kick",
+   "vi": "đá",
+   "img": "🦵",
+   "audio": "audio/w-kick.mp3"
+  },
+  {
+   "word": "pencil",
+   "vi": "bút chì",
+   "img": "✏️",
+   "audio": "audio/w-pencil.mp3"
+  },
+  {
+   "word": "puddle",
+   "vi": "vũng nước",
+   "img": "💧",
+   "audio": "audio/w-puddle.mp3"
+  },
+  {
+   "word": "cake",
+   "vi": "cái bánh",
+   "img": "🍰",
+   "audio": "audio/w-cake.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "⚽ 🍰 🤢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, 3A8 plays football with 3A5.",
+     "vi": "Hôm nay lớp 3A8 đá bóng với lớp 3A5.",
+     "audio": "audio/a01.mp3",
+     "say": 3.27
+    },
+    {
+     "who": "narrator",
+     "en": "By the field, there is a very big puddle.",
+     "vi": "Cạnh sân có một vũng nước to đùng.",
+     "audio": "audio/a02.mp3",
+     "say": 2.38
+    },
+    {
+     "who": "narrator",
+     "en": "Vu is the goalkeeper. But today, Vu can't stand up.",
+     "vi": "Vũ là thủ môn. Nhưng hôm nay Vũ không đứng dậy nổi.",
+     "audio": "audio/a03.mp3",
+     "say": 4.09
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "I ate ten banana cakes. Ten was too many. Nine was OK.",
+     "vi": "Tớ ăn mười cái bánh chuối. Mười thì hơi nhiều. Chín thì vẫn ổn.",
+     "audio": "audio/a04.mp3",
+     "say": 4.21
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh is drawing something. Nobody looks.",
+     "vi": "Hải Anh đang vẽ gì đó. Chẳng ai để ý.",
+     "audio": "audio/a05.mp3",
+     "say": 2.51
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🥅 📒 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "We need a new goalkeeper! Who can do it?",
+     "vi": "Mình cần thủ môn mới! Ai bắt được?",
+     "audio": "audio/a06.mp3",
+     "say": 2.14
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone takes one step back. But not Hai Anh. She is drawing.",
+     "vi": "Cả đội lùi một bước. Trừ Hải Anh. Bạn đang mải vẽ.",
+     "audio": "audio/a07.mp3",
+     "say": 5.19
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Hai Anh! You are the new goalkeeper! Great!",
+     "vi": "Hải Anh! Cậu là thủ môn mới! Tuyệt!",
+     "audio": "audio/a08.mp3",
+     "say": 3.7
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "But I am drawing.",
+     "vi": "Nhưng tớ đang vẽ.",
+     "audio": "audio/a09.mp3",
+     "say": 1.57
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "You can draw in the goal. Just don't let the ball in.",
+     "vi": "Cậu cứ vẽ trong khung thành. Đừng cho bóng lọt vào là được.",
+     "audio": "audio/a10.mp3",
+     "say": 3.27
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "OK. I can try.",
+     "vi": "Ừ. Để tớ thử.",
+     "audio": "audio/a11.mp3",
+     "say": 1.49
+    },
+    {
+     "who": "narrator",
+     "en": "The whistle goes. Hai Anh sits down with her pencil.",
+     "vi": "Còi vang lên. Hải Anh ngồi xuống với cây bút chì.",
+     "audio": "audio/a12.mp3",
+     "say": 3.18
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "✏️ ⚽ 📒",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Here comes the ball! It is very fast!",
+     "vi": "Bóng đến kìa! Nhanh lắm!",
+     "audio": "audio/a13.mp3",
+     "say": 2.75
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh drops her pencil. She bends down.",
+     "vi": "Hải Anh đánh rơi bút chì. Bạn cúi xuống nhặt.",
+     "audio": "audio/a14.mp3",
+     "say": 2.47
+    },
+    {
+     "who": "narrator",
+     "en": "Boing! The ball hits her book and flies away.",
+     "vi": "Bộp! Bóng trúng quyển sổ rồi văng đi mất.",
+     "audio": "audio/a15.mp3",
+     "say": 3.46
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "What a save!",
+     "vi": "Cản quá đỉnh!",
+     "audio": "audio/a16.mp3",
+     "say": 1.51
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "My pencil is OK.",
+     "vi": "Bút chì của tớ không sao.",
+     "audio": "audio/a17.mp3",
+     "say": 2.18
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🦋 ⚽ 🥅",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "The ball again! Hai Anh, look!",
+     "vi": "Bóng lại đến! Hải Anh, nhìn kìa!",
+     "audio": "audio/a18.mp3",
+     "say": 2.06
+    },
+    {
+     "who": "narrator",
+     "en": "But Hai Anh is looking at a butterfly.",
+     "vi": "Nhưng Hải Anh đang mải ngắm một con bướm.",
+     "audio": "audio/a19.mp3",
+     "say": 2.59
+    },
+    {
+     "who": "narrator",
+     "en": "She sits down to draw it. The ball hits the post.",
+     "vi": "Bạn ngồi xuống vẽ bướm. Bóng đập trúng cột dọc.",
+     "audio": "audio/a20.mp3",
+     "say": 2.79
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "She is a genius!",
+     "vi": "Cậu ấy là thiên tài!",
+     "audio": "audio/a21.mp3",
+     "say": 1.79
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "It is a very nice butterfly.",
+     "vi": "Con bướm này xinh lắm.",
+     "audio": "audio/a22.mp3",
+     "say": 1.64
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🦵 😎 🥅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now the teams change sides.",
+     "vi": "Giờ hai đội đổi sân.",
+     "audio": "audio/a23.mp3",
+     "say": 1.97
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam forgets. Minh Nam always forgets.",
+     "vi": "Minh Nam quên mất. Minh Nam lúc nào cũng quên.",
+     "audio": "audio/a24.mp3",
+     "say": 3.29
+    },
+    {
+     "who": "narrator",
+     "en": "He gets the ball. He runs past one, two, three friends.",
+     "vi": "Bạn cướp được bóng. Bạn vượt qua một, hai, ba bạn cùng đội.",
+     "audio": "audio/a25.mp3",
+     "say": 3.82
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Watch me! This is the best kick in the world!",
+     "vi": "Xem tớ đây! Cú sút đỉnh nhất thế giới!",
+     "audio": "audio/a26.mp3",
+     "say": 2.42
+    },
+    {
+     "who": "narrator",
+     "en": "It is a beautiful kick. It goes to his own goal.",
+     "vi": "Cú sút đẹp tuyệt. Bay thẳng vào khung thành đội mình.",
+     "audio": "audio/a27.mp3",
+     "say": 3.13
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh catches it.",
+     "vi": "Hải Anh bắt được.",
+     "audio": "audio/a28.mp3",
+     "say": 1.08
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Minh Nam... we are on your team.",
+     "vi": "Minh Nam ơi... tớ đội cậu mà.",
+     "audio": "audio/a29.mp3",
+     "say": 2.22
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⚽ ☁️ 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "One minute left! No goals!",
+     "vi": "Còn một phút! Chưa ai ghi bàn!",
+     "audio": "audio/a30.mp3",
+     "say": 2.34
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Hai Anh! Kick the ball! Kick it!",
+     "vi": "Hải Anh! Đá bóng đi! Đá đi!",
+     "audio": "audio/a31.mp3",
+     "say": 2.38
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh closes her eyes. She kicks.",
+     "vi": "Hải Anh nhắm mắt. Bạn đá.",
+     "audio": "audio/a32.mp3",
+     "say": 2.25
+    },
+    {
+     "who": "narrator",
+     "en": "The ball goes up, and up, and up.",
+     "vi": "Quả bóng bay lên, lên nữa, lên mãi.",
+     "audio": "audio/a33.mp3",
+     "say": 2.34
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Goodbye, ball.",
+     "vi": "Tạm biệt nhé, bóng ơi.",
+     "audio": "audio/a34.mp3",
+     "say": 0.99
+    },
+    {
+     "who": "narrator",
+     "en": "Then it comes down. In the other goal!",
+     "vi": "Rồi nó rơi xuống. Trúng ngay khung thành bên kia!",
+     "audio": "audio/a35.mp3",
+     "say": 2.99
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Goal!",
+     "vi": "Vào!",
+     "audio": "audio/a36.mp3",
+     "say": 1.14
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🎉 👧 🏆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone jumps and shouts around Hai Anh.",
+     "vi": "Cả đội nhảy nhót, reo hò quanh Hải Anh.",
+     "audio": "audio/a37.mp3",
+     "say": 2.43
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Can I colour my picture now?",
+     "vi": "Giờ tớ tô màu tranh được chưa?",
+     "audio": "audio/a38.mp3",
+     "say": 1.33
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "My tummy is OK now. Is there more cake?",
+     "vi": "Bụng tớ đỡ rồi. Còn bánh không?",
+     "audio": "audio/a39.mp3",
+     "say": 1.93
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Hooray for us! I am flying!",
+     "vi": "Hoan hô đội mình! Tớ bay đây!",
+     "audio": "audio/a40.mp3",
+     "say": 2.93
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💦 🖼️ 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh Nam jumps very high. He lands in the puddle.",
+     "vi": "Minh Nam nhảy thật cao. Bạn rơi tõm xuống vũng nước.",
+     "audio": "audio/a41.mp3",
+     "say": 3.39
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh shows her picture to everyone.",
+     "vi": "Hải Anh giơ bức tranh cho cả đội xem.",
+     "audio": "audio/a42.mp3",
+     "say": 1.97
+    },
+    {
+     "who": "narrator",
+     "en": "It is Minh Nam in a puddle. She drew it before the game.",
+     "vi": "Đó là Minh Nam ngồi trong vũng nước. Bạn vẽ từ trước trận đấu.",
+     "audio": "audio/a43.mp3",
+     "say": 3.67
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "She can see the future!",
+     "vi": "Cậu ấy nhìn thấy tương lai!",
+     "audio": "audio/a44.mp3",
+     "say": 1.93
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a45.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-05-q1",
+   "type": "choice",
+   "prompt": "Why can't Vu play?",
+   "promptVi": "Vì sao Vũ không đá được?",
+   "img": "🍰",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He ate too many cakes"
+    },
+    {
+     "text": "He is drawing"
+    },
+    {
+     "text": "He has no shoes"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "oops-1-05-q2",
+   "type": "choice",
+   "prompt": "What does Hai Anh take to the goal?",
+   "promptVi": "Hải Anh cầm gì vào khung thành?",
+   "img": "📒",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A bag"
+    },
+    {
+     "text": "A cake"
+    },
+    {
+     "text": "Her book"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "oops-1-05-q3",
+   "type": "choice",
+   "prompt": "Where does Minh Nam land?",
+   "promptVi": "Minh Nam rơi xuống đâu?",
+   "img": "💦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "In a puddle"
+    },
+    {
+     "text": "On a chair"
+    },
+    {
+     "text": "In the goal"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "oops"
+}

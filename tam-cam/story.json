@@ -1,0 +1,669 @@
+{
+ "id": "tam-cam",
+ "pack": "lib-tam-cam",
+ "title": "Tam and Cam",
+ "titleVi": "Tấm Cám",
+ "emoji": "👘",
+ "level": "g5",
+ "origin": "Vietnamese fairy tale \"Tam Cam\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Good and kind people will be happy in the end; lies and cruelty never win.",
+  "vi": "Ở hiền gặp lành; dối trá, độc ác không bao giờ thắng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "stepmother",
+   "vi": "mì ghẻ",
+   "img": "👩",
+   "audio": "audio/w-stepmother.mp3"
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3"
+  },
+  {
+   "word": "festival",
+   "vi": "lễ hội",
+   "img": "🎉",
+   "audio": "audio/w-festival.mp3"
+  },
+  {
+   "word": "slipper",
+   "vi": "chiếc hài",
+   "img": "👠",
+   "audio": "audio/w-slipper.mp3"
+  },
+  {
+   "word": "palace",
+   "vi": "cung điện",
+   "img": "🏯",
+   "audio": "audio/w-palace.mp3"
+  },
+  {
+   "word": "loom",
+   "vi": "khung cửi",
+   "img": "🧶",
+   "audio": "audio/w-loom.mp3"
+  },
+  {
+   "word": "kind",
+   "vi": "hiền lành",
+   "img": "💛",
+   "audio": "audio/w-kind.mp3"
+  },
+  {
+   "word": "jealous",
+   "vi": "ghen tị",
+   "img": "😒",
+   "audio": "audio/w-jealous.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👧 🧺 🦐 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, there was a kind girl called Tam. Her mother died when she was small.",
+     "vi": "Ngày xưa có một cô gái hiền lành tên là Tấm. Mẹ cô mất từ khi cô còn nhỏ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her father married again, and then he died too.",
+     "vi": "Cha cô lấy vợ khác, rồi ít lâu sau cũng qua đời.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So Tam lived with her stepmother and her half-sister, Cam.",
+     "vi": "Thế là Tấm sống với dì ghẻ và cô em cùng cha khác mẹ là Cám.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tam cut grass, carried water and cooked rice. Cam slept late and ate sweet cakes.",
+     "vi": "Tấm cắt cỏ, gánh nước, nấu cơm. Cám thì ngủ nướng và ăn bánh ngọt.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, the stepmother held up a new red silk top.",
+     "vi": "Một buổi sáng, dì ghẻ giơ ra chiếc yếm lụa đỏ mới tinh.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go to the fields, both of you,\" she said. \"The one who catches more shrimp and fish may wear this.\"",
+     "vi": "\"Cả hai đứa ra đồng đi,\" dì nói. \"Đứa nào bắt được nhiều tôm tép hơn thì được mặc cái này.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tam's eyes shone. She had never had anything so pretty.",
+     "vi": "Mắt Tấm sáng lên. Cô chưa bao giờ có thứ gì đẹp đến thế.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👧 👧 🧺 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tam worked in the mud all morning. Soon her basket was full.",
+     "vi": "Tấm lội bùn cả buổi sáng. Chẳng mấy chốc giỏ đã đầy.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cam chased butterflies and picked flowers. Her basket was empty.",
+     "vi": "Cám mải đuổi bướm, hái hoa. Giỏ của nó trống trơn.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sister Tam,\" said Cam sweetly, \"your head is all muddy. Wash it, or Mother will scold you.\"",
+     "vi": "\"Chị Tấm ơi,\" Cám ngọt ngào nói, \"đầu chị lấm hết rồi. Gội đi kẻo mẹ mắng.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, little sister,\" said Tam, and she bent over the stream.",
+     "vi": "\"Cảm ơn em,\" Tấm nói rồi cúi xuống dòng suối.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When she looked up, Cam was gone. So were all the fish.",
+     "vi": "Khi cô ngẩng lên, Cám đã đi mất. Tôm cá cũng chẳng còn.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tam sat on the bank and cried. She cried until the water buffaloes turned to look.",
+     "vi": "Tấm ngồi trên bờ khóc. Cô khóc đến nỗi mấy con trâu cũng quay lại nhìn.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "✨ 👴 👧 🐟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then a soft light appeared, and there stood Ong But, a kind old spirit.",
+     "vi": "Rồi một làn sáng dịu hiện ra, và ông Bụt đứng đó, râu tóc bạc phơ, hiền từ.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why are you crying, child?\" he asked. Tam told him everything.",
+     "vi": "\"Vì sao con khóc?\" ông Bụt hỏi. Tấm kể hết cho ông nghe.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look in your basket,\" he said. \"Is there really nothing left?\"",
+     "vi": "\"Con nhìn trong giỏ xem,\" ông bảo. \"Chẳng còn lại gì thật sao?\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the bottom was one tiny fish. Tam called him Bong.",
+     "vi": "Dưới đáy giỏ còn một chú cá bống bé xíu. Tấm gọi nó là Bống.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Keep him in the well,\" said Ong But. \"Share your rice with him. Call him like this.\"",
+     "vi": "\"Nuôi nó dưới giếng,\" ông Bụt nói. \"Chia cơm cho nó. Và gọi nó thế này.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every day, Tam hid half of her rice and sang, \"Bong, dear Bong, come up and eat!\"",
+     "vi": "Ngày nào Tấm cũng giấu nửa bát cơm và hát: \"Bống bống bang bang, lên ăn cơm vàng cơm bạc nhà ta!\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little fish grew fat and shiny. He was her only friend.",
+     "vi": "Chú cá béo tròn, bóng loáng. Đó là người bạn duy nhất của cô.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐟 🕳️ 👧 🐓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "However, the stepmother was watching. One day, she sent Tam far away with the buffalo.",
+     "vi": "Nhưng dì ghẻ đã để ý. Một hôm, dì sai Tấm lùa trâu đi thật xa.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she and Cam went to the well and sang Tam's song. Poor Bong swam up, and they cooked him.",
+     "vi": "Rồi dì và Cám ra giếng hát bài của Tấm. Bống tội nghiệp bơi lên, và họ đem nấu mất.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, Tam sang and sang, but nothing came up.",
+     "vi": "Chiều về, Tấm hát mãi, hát mãi mà chẳng thấy gì nổi lên.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A rooster crowed, \"Give me some rice, and I will find his bones!\"",
+     "vi": "Một con gà trống gáy: \"Cho ta nắm thóc, ta bới xương cho!\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old spirit appeared again. \"Do not cry,\" he said.",
+     "vi": "Ông Bụt lại hiện ra. \"Đừng khóc,\" ông nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Put the bones in four jars. Bury them under the four legs of your bed.\"",
+     "vi": "\"Bỏ xương vào bốn cái lọ, chôn dưới bốn chân giường.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What will happen?\" asked Tam. Ong But only smiled. \"Wait and see.\"",
+     "vi": "\"Rồi sẽ thế nào ạ?\" Tấm hỏi. Ông Bụt chỉ mỉm cười: \"Cứ đợi rồi con sẽ thấy.\"",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌾 🐦 🐦 👧 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Some months later, the king held a great festival. The whole village put on its best clothes.",
+     "vi": "Vài tháng sau, nhà vua mở hội lớn. Cả làng diện những bộ quần áo đẹp nhất.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"May I go too?\" asked Tam.",
+     "vi": "\"Con đi với được không ạ?\" Tấm hỏi.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The stepmother poured a basket of brown paddy into a basket of white rice and mixed them.",
+     "vi": "Dì ghẻ đổ một thúng thóc vào một thúng gạo rồi trộn đều.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Of course,\" she said, \"as soon as you separate these. No rice, no dinner!\"",
+     "vi": "\"Được chứ,\" dì nói, \"nhặt riêng ra xong thì đi. Không xong thì nhịn cơm!\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a job for a whole month. Tam began to cry.",
+     "vi": "Việc ấy làm cả tháng mới xong. Tấm òa khóc.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Down came the little sparrows of the old spirit. Peck, peck! Soon there were two neat piles.",
+     "vi": "Đàn chim sẻ của ông Bụt sà xuống. Lích rích! Chẳng mấy chốc đã thành hai đống gọn gàng.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have nothing to wear,\" said Tam sadly.",
+     "vi": "\"Con không có áo mặc,\" Tấm buồn bã nói.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🏺 👗 👠 🐎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Dig up your jars,\" said the old spirit.",
+     "vi": "\"Con đào mấy cái lọ lên,\" ông Bụt bảo.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the first jar was a silk dress. In the second was a red top and a silk belt.",
+     "vi": "Lọ thứ nhất có chiếc áo lụa. Lọ thứ hai có yếm đỏ và thắt lưng lụa.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the third were two embroidered slippers. They fitted her as softly as two leaves.",
+     "vi": "Lọ thứ ba là đôi hài thêu. Chúng ôm chân cô, êm như hai chiếc lá.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And in the fourth was a tiny horse, which grew big when it touched the ground!",
+     "vi": "Còn trong lọ thứ tư là một chú ngựa tí hon, chạm đất liền lớn phổng lên!",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tam rode fast. At a stream, one slipper slipped off her foot into the water.",
+     "vi": "Tấm phi ngựa thật nhanh. Đến con suối, một chiếc hài tuột khỏi chân rơi xuống nước.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was no time to look for it. The drums of the festival were already beating.",
+     "vi": "Không còn thời gian để tìm. Trống hội đã thùng thùng rồi.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🤴 👠 👧 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The king's elephant stopped at the stream and would not move. A soldier found the slipper in the water.",
+     "vi": "Voi của vua đến suối thì đứng lại không chịu đi. Một người lính mò được chiếc hài dưới nước.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a small, pretty shoe!\" said the king. \"The girl who can wear it will be my wife.\"",
+     "vi": "\"Chiếc hài nhỏ xinh quá!\" nhà vua nói. \"Cô gái nào đi vừa sẽ là vợ ta.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every girl tried. Cam pushed and pushed until her face was red.",
+     "vi": "Cô nào cũng thử. Cám nhét lấy nhét để đến đỏ bừng mặt.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You?\" laughed the stepmother when Tam stepped up.",
+     "vi": "\"Mày á?\" dì ghẻ cười khẩy khi Tấm bước lên.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Yet the slipper fitted perfectly. Then Tam took the other one out of her bag.",
+     "vi": "Vậy mà chiếc hài vừa như in. Rồi Tấm lấy từ trong túi ra chiếc còn lại.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That very day, she went to the palace in a royal carriage.",
+     "vi": "Ngay hôm đó, cô được kiệu rước về cung.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌴 👩 👧 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Still, Tam did not forget her father. On his memorial day, she came home to help.",
+     "vi": "Tuy vậy, Tấm không quên cha. Đến ngày giỗ, cô về nhà phụ giúp.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Climb the tall palm and pick some nuts for him,\" said the stepmother.",
+     "vi": "\"Con trèo lên cây cau hái một buồng cúng cha đi,\" dì ghẻ bảo.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "While Tam was at the top, the woman chopped the trunk. The tree fell into the pond.",
+     "vi": "Khi Tấm đang ở ngọn, dì chặt gốc. Cây đổ xuống ao.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tam was gone. Jealous Cam put on her clothes and went to the palace instead.",
+     "vi": "Tấm không còn nữa. Cô Cám ghen tị mặc quần áo của chị, vào cung thế chỗ.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a golden bird flew after her. It sang, \"Wash my husband's shirt carefully!\"",
+     "vi": "Rồi một con chim vàng anh bay theo. Nó hót: \"Giặt áo chồng tao thì giặt cho sạch!\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Golden bird,\" said the sad king, \"if you are my wife, fly into my sleeve.\" It did!",
+     "vi": "\"Vàng ảnh vàng anh,\" nhà vua buồn bã nói, \"có phải vợ anh, chui vào tay áo.\" Chim chui vào thật!",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌳 🧶 🔥 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Cam got rid of the bird. From its feathers, two tall trees grew, and the king rested in their shade.",
+     "vi": "Cám lại tìm cách hại con chim. Từ lông chim mọc lên hai cây xoan đào, vua thường nằm nghỉ dưới bóng.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cam cut down the trees and made a loom from the wood.",
+     "vi": "Cám đốn cây, lấy gỗ đóng khung cửi.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When she sat at it, the loom said, \"Creak, creak! You took your sister's husband!\"",
+     "vi": "Cám vừa ngồi dệt, khung cửi đã kêu: \"Cót ca cót két, lấy tranh chồng chị!\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cam jumped up, pale with fear. She burned the loom and threw the ashes far away.",
+     "vi": "Cám nhảy dựng lên, sợ tái mặt. Cô ta đốt khung cửi, đổ tro đi thật xa.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From the ashes, beside a country road, grew a thi tree, a kind of persimmon.",
+     "vi": "Từ đống tro, bên đường làng, mọc lên một cây thị.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had only one fruit, round, golden and sweet-smelling.",
+     "vi": "Cây chỉ có đúng một quả, tròn vàng và thơm nức.",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🟡 👵 👧 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An old woman saw it. \"Fruit, dear fruit, drop into my bag,\" she said. \"I will only smell you, not eat you.\"",
+     "vi": "Bà lão trông thấy, bảo: \"Thị ơi thị, rụng vào bị bà, bà để bà ngửi chứ bà không ăn.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! The fruit fell. She took it home.",
+     "vi": "Bộp! Quả thị rụng xuống. Bà mang về nhà.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon strange things happened. Her floor was swept, and her rice was hot.",
+     "vi": "Rồi chuyện lạ xảy ra. Nhà bà được quét sạch, cơm canh nóng hổi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, she only pretended to go to market. She peeped through the door.",
+     "vi": "Một hôm, bà giả vờ đi chợ. Bà nấp nhìn qua khe cửa.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A beautiful girl stepped out of the fruit! The old woman ran in and tore up the golden skin.",
+     "vi": "Một cô gái xinh đẹp bước ra từ quả thị! Bà chạy ùa vào xé vụn vỏ thị.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now you cannot hide,\" she laughed. \"Stay and be my daughter.\"",
+     "vi": "\"Giờ con hết trốn nhé,\" bà cười. \"Ở lại làm con của bà.\"",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🍃 🤴 👧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, the king passed by and stopped for a drink at the old woman's stall.",
+     "vi": "Một hôm, nhà vua đi qua, ghé hàng nước của bà lão.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With the drink came betel leaves, folded like the wings of a bird.",
+     "vi": "Bà mời trầu, miếng trầu têm cánh phượng rất khéo.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His heart beat fast. \"Who made these? Only my wife could fold them like this.\"",
+     "vi": "Tim vua đập rộn. \"Ai têm trầu này? Chỉ vợ ta mới têm được thế.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My daughter did, sir,\" said the old woman.",
+     "vi": "\"Thưa, con gái già têm ạ,\" bà lão đáp.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tam came out. For a long moment, neither of them could speak. Then the king took her hands.",
+     "vi": "Tấm bước ra. Hồi lâu, cả hai không nói nên lời. Rồi vua nắm lấy tay cô.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When Tam returned to the palace, the stepmother and Cam ran away, and they never came back.",
+     "vi": "Khi Tấm trở về cung, mẹ con Cám bỏ trốn, không bao giờ quay lại.",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "tam-cam-q1",
+   "type": "choice",
+   "prompt": "How did Cam get all the fish?",
+   "promptVi": "Cám lấy hết tôm cá bằng cách nào?",
+   "img": "🐟",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Tam gave them to her."
+    },
+    {
+     "text": "She took them while Tam washed her hair."
+    },
+    {
+     "text": "She bought them at the market."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "tam-cam-q2",
+   "type": "choice",
+   "prompt": "Who helped Tam with the mixed rice?",
+   "promptVi": "Ai giúp Tấm nhặt thóc gạo?",
+   "img": "🐦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Little sparrows."
+    },
+    {
+     "text": "The king's elephant."
+    },
+    {
+     "text": "Cam."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "tam-cam-q3",
+   "type": "choice",
+   "prompt": "How did the king find Tam the first time?",
+   "promptVi": "Lần đầu nhà vua tìm ra Tấm nhờ đâu?",
+   "img": "👠",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A letter."
+    },
+    {
+     "text": "A slipper."
+    },
+    {
+     "text": "A song."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "tam-cam-q4",
+   "type": "choice",
+   "prompt": "Where did Tam hide near the end?",
+   "promptVi": "Gần cuối truyện Tấm ẩn mình ở đâu?",
+   "img": "🟡",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "In a well."
+    },
+    {
+     "text": "In a jar."
+    },
+    {
+     "text": "In a golden fruit."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "tam-cam-q5",
+   "type": "choice",
+   "prompt": "Why did the king know Tam was near?",
+   "promptVi": "Vì sao vua biết Tấm ở gần đó?",
+   "img": "🍃",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Only she folded betel leaves like that."
+    },
+    {
+     "text": "He heard her singing."
+    },
+    {
+     "text": "He saw her horse."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

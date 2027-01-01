@@ -1,0 +1,153 @@
+{
+  "id": "lib-sch-wobbly-tooth",
+  "strand": "B",
+  "level": "g1",
+  "title": "My Wobbly Tooth",
+  "titleVi": "Chiếc răng lung lay",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện học đường VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/sch-wobbly-tooth",
+  "bytes": 464901,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 534,
+      "sha": "87233b588ec7dcf2"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 26541,
+      "sha": "970e4b5e098a1bda"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 17133,
+      "sha": "87cfc406560c1881"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 32781,
+      "sha": "c0b86fbb20ceb3d5"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 33741,
+      "sha": "87afac3bc78f623f"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27117,
+      "sha": "a8c681f3f6a41a0a"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 21165,
+      "sha": "42180e06cc1b6c45"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 35085,
+      "sha": "0629c708b6af2037"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 19149,
+      "sha": "e9f6431f4d21c9a4"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13293,
+      "sha": "647d4c393ad8fc7a"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13101,
+      "sha": "625863d01de20d7d"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11565,
+      "sha": "4a36ed79aa6a1458"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15068,
+      "sha": "73e8feb8340e0910"
+    },
+    {
+      "path": "audio/w-baby-tooth.mp3",
+      "bytes": 12908,
+      "sha": "070b2eba5a5c8d91"
+    },
+    {
+      "path": "audio/w-brave.mp3",
+      "bytes": 10892,
+      "sha": "9a368a89d9a02cee"
+    },
+    {
+      "path": "audio/w-grow.mp3",
+      "bytes": 9884,
+      "sha": "215ea5de727b5cda"
+    },
+    {
+      "path": "audio/w-new.mp3",
+      "bytes": 8588,
+      "sha": "4203a3ef8ae3110c"
+    },
+    {
+      "path": "audio/w-tooth.mp3",
+      "bytes": 9596,
+      "sha": "1772c264155ed8f3"
+    },
+    {
+      "path": "audio/w-wobbly.mp3",
+      "bytes": 10172,
+      "sha": "1cbb318cb1100c69"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17410,
+      "sha": "f3fe571f9df85348"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15470,
+      "sha": "e9fe14b4dc8e0a0b"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15008,
+      "sha": "b872dc4e30822a1f"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 23064,
+      "sha": "3a3ab10f00d8c9ca"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 30880,
+      "sha": "a692eae055fb2e48"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 14072,
+      "sha": "84fcf9b36a3c8b31"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 16214,
+      "sha": "120741a8629366ce"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4470,
+      "sha": "7615210a51103715"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

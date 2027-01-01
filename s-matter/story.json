@@ -1,0 +1,544 @@
+{
+ "id": "s-matter",
+ "pack": "lib-s-matter",
+ "title": "Solid, Liquid, Gas",
+ "titleVi": "Rắn, lỏng, khí",
+ "emoji": "💧",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Water can be a solid, a liquid or a gas.",
+  "vi": "Nước có thể ở thể rắn, thể lỏng hoặc thể khí.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ice",
+   "vi": "nước đá",
+   "img": "❄️",
+   "audio": "audio/w-ice.mp3"
+  },
+  {
+   "word": "solid",
+   "vi": "chất rắn",
+   "img": "🧱",
+   "audio": "audio/w-solid.mp3"
+  },
+  {
+   "word": "melt",
+   "vi": "tan chảy",
+   "img": "💧",
+   "audio": "audio/w-melt.mp3"
+  },
+  {
+   "word": "liquid",
+   "vi": "chất lỏng",
+   "img": "🥛",
+   "audio": "audio/w-liquid.mp3"
+  },
+  {
+   "word": "gas",
+   "vi": "chất khí",
+   "img": "💨",
+   "audio": "audio/w-gas.mp3"
+  },
+  {
+   "word": "kettle",
+   "vi": "ấm đun nước",
+   "img": "♨️",
+   "audio": "audio/w-kettle.mp3"
+  },
+  {
+   "word": "drop",
+   "vi": "giọt nước",
+   "img": "💧",
+   "audio": "audio/w-drop.mp3"
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "☀️ ❄️ 🦆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is a very hot day.",
+     "vi": "Hôm nay trời nóng ơi là nóng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am melting!\" says Ben.",
+     "vi": "\"Cháu sắp chảy ra mất!\" Ben kêu.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa opens the freezer and takes out a mould.",
+     "vi": "Ông mở ngăn đá, lấy ra một cái khuôn.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out comes a little ice duck.",
+     "vi": "Một chú vịt đá nhỏ xíu chui ra.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is cold, clear and hard.",
+     "vi": "Chú lạnh, trong veo và cứng.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ice is a solid,\" says Grandpa.",
+     "vi": "\"Nước đá là chất rắn,\" ông nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A solid keeps its shape.\"",
+     "vi": "\"Chất rắn giữ nguyên hình dạng.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben puts the duck on a plate by the window.",
+     "vi": "Ben đặt chú vịt lên đĩa bên cửa sổ.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stay here, Duck,\" he says.",
+     "vi": "\"Vịt ở yên đây nhé,\" bạn dặn.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🔍 🍽️ ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ben plays with his cars.",
+     "vi": "Ben chơi ô tô.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he comes back.",
+     "vi": "Lúc sau bạn quay lại.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The duck is very small now.",
+     "vi": "Chú vịt giờ bé tẹo.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, there is no duck at all!",
+     "vi": "Một lát nữa thì chẳng còn vịt đâu cả!",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A thief!\" shouts Ben. \"A duck thief!\"",
+     "vi": "\"Có trộm!\" Ben hét. \"Trộm vịt!\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks under the table.",
+     "vi": "Bạn ngó xuống gầm bàn.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks in the shoes.",
+     "vi": "Bạn ngó vào trong giày.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks at Grandpa.",
+     "vi": "Bạn nhìn sang ông.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not look at me,\" says Grandpa. \"Look at the plate.\"",
+     "vi": "\"Đừng nhìn ông,\" ông nói. \"Nhìn cái đĩa kìa.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben looks. There is only a little water on it.",
+     "vi": "Ben nhìn. Trên đĩa chỉ còn một ít nước.",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "💧 🥛 🥣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The duck did not run away,\" says Grandpa.",
+     "vi": "\"Vịt không chạy đi đâu,\" ông nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The hot air makes the ice melt.\"",
+     "vi": "\"Trời nóng làm đá tan ra.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now it is water. Water is a liquid.\"",
+     "vi": "\"Giờ nó là nước. Nước là chất lỏng.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa pours it into a tall glass.",
+     "vi": "Ông rót nước vào cái cốc cao.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water is tall and thin.",
+     "vi": "Nước cao và gầy.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he pours it into a bowl.",
+     "vi": "Rồi ông rót sang cái bát.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the water is low and wide.",
+     "vi": "Giờ nước lùn và rộng.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A liquid takes the shape of its cup,\" says Grandpa.",
+     "vi": "\"Đựng vào đâu, chất lỏng có hình ở đó,\" ông nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Duck is a bowl now!\" says Ben.",
+     "vi": "\"Vịt thành cái bát rồi!\" Ben nói.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "♨️ 💨 👓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can the water go away again?\" asks Ben.",
+     "vi": "\"Nước có đi mất nữa được không ông?\" Ben hỏi.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Watch, but stay back,\" says Grandpa. \"It is very hot.\"",
+     "vi": "\"Nhìn nhé, nhưng đứng xa ra,\" ông dặn. \"Nóng lắm đấy.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa boils the water in a kettle.",
+     "vi": "Ông đun nước trong ấm.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some water turns into a gas.",
+     "vi": "Một phần nước biến thành chất khí.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "We cannot see the gas.",
+     "vi": "Chất khí ấy mắt ta không thấy được.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It goes all over the room.",
+     "vi": "Nó lan đi khắp phòng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Near the kettle, we see a white cloud of tiny drops.",
+     "vi": "Gần ấm có đám mây trắng gồm những giọt li ti.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa's glasses turn white too.",
+     "vi": "Kính của ông cũng mờ trắng.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ben? Where are you?\" says Grandpa.",
+     "vi": "\"Ben ơi? Cháu đâu rồi?\" ông hỏi.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🥘 ❄️ 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa wipes his glasses.",
+     "vi": "Ông lau kính.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He holds a cold lid over the white cloud.",
+     "vi": "Ông giơ cái vung lạnh lên trên đám mây trắng.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon there are little drops under the lid.",
+     "vi": "Chẳng mấy chốc dưới vung đọng đầy giọt nước.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He moves the lid far away from the kettle.",
+     "vi": "Ông đem vung ra thật xa cái ấm.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! One drop falls into Ben's cup.",
+     "vi": "Tõm! Một giọt rơi vào cốc của Ben.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! Then another drop falls into the cup.",
+     "vi": "Tõm! Thêm một giọt nữa rơi vào cốc.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The gas touches the cold lid,\" says Grandpa.",
+     "vi": "\"Chất khí chạm vào cái vung lạnh,\" ông nói.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It turns back into water.\"",
+     "vi": "\"Nó lại biến thành nước.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello again, Duck!\" says Ben to the cup.",
+     "vi": "\"Lại gặp nhau rồi, Vịt ơi!\" Ben chào cái cốc.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "❄️ 🛏️ 🦆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ben pours the water into the duck mould.",
+     "vi": "Ben đổ nước vào khuôn vịt.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa puts it in the freezer.",
+     "vi": "Ông cất khuôn vào ngăn đá.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good night, Duck,\" says Ben.",
+     "vi": "\"Chúc Vịt ngủ ngon,\" Ben nói.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, there is a new duck!",
+     "vi": "Sáng hôm sau đã có một chú vịt mới!",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is solid again.",
+     "vi": "Chú lại cứng rồi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben makes up a song.",
+     "vi": "Ben nghĩ ra một bài hát.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Duck is ice, duck is water, duck is in the air!\"",
+     "vi": "\"Vịt là đá, vịt là nước, vịt bay trong không khí!\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a very hot day,\" says Grandpa.",
+     "vi": "\"Hôm nay lại nóng lắm đấy,\" ông nói.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben looks at Duck. \"Quick!\" he says. \"Back in the freezer!\"",
+     "vi": "Ben nhìn Vịt. \"Nhanh!\" bạn kêu. \"Vào lại ngăn đá thôi!\"",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-matter-q1",
+   "type": "choice",
+   "prompt": "What is ice?",
+   "promptVi": "Nước đá là gì?",
+   "img": "❄️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A gas"
+    },
+    {
+     "text": "A solid"
+    },
+    {
+     "text": "A liquid"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-matter-q2",
+   "type": "choice",
+   "prompt": "Why does the ice duck disappear?",
+   "promptVi": "Vì sao chú vịt đá biến mất?",
+   "img": "💧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It flies out of the window."
+    },
+    {
+     "text": "It melts into water on a hot day."
+    },
+    {
+     "text": "A thief takes it."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-matter-q3",
+   "type": "choice",
+   "prompt": "What shape does water take?",
+   "promptVi": "Nước có hình gì?",
+   "img": "🥣",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Always a ball"
+    },
+    {
+     "text": "The shape of its cup"
+    },
+    {
+     "text": "Always a duck"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-matter-q4",
+   "type": "choice",
+   "prompt": "What turns white near the kettle?",
+   "promptVi": "Cái gì bị mờ trắng gần ấm nước?",
+   "img": "👓",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Grandpa's glasses"
+    },
+    {
+     "text": "The toy cars"
+    },
+    {
+     "text": "Ben's shoes"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-matter-q5",
+   "type": "choice",
+   "prompt": "How can water become a solid again?",
+   "promptVi": "Làm sao để nước lại thành chất rắn?",
+   "img": "🦆",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Boil it in a kettle."
+    },
+    {
+     "text": "Put it in the freezer."
+    },
+    {
+     "text": "Leave it in the sun."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "lib-s-plant-parts",
+  "strand": "B",
+  "level": "g2",
+  "title": "Parts of a Plant",
+  "titleVi": "Các bộ phận của cây",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-plant-parts",
+  "bytes": 463699,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 532,
+      "sha": "0d7122f606368e24"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27885,
+      "sha": "09702a55d5f7f79e"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 28461,
+      "sha": "fd8255b7825871c0"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 26445,
+      "sha": "38a87c22020772d3"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25485,
+      "sha": "b139efe86b260761"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 23373,
+      "sha": "32cfd50c2b4b84ea"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 22893,
+      "sha": "08a2ecdcd3d1d4a8"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 28941,
+      "sha": "cd7fc3bdbaf53261"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 38829,
+      "sha": "d5ac8024707eeb3d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12621,
+      "sha": "3211e9f71755aaac"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11853,
+      "sha": "36a4409126993cf5"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11469,
+      "sha": "1ad2fda96de36a13"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 8973,
+      "sha": "8c2c6c243b498658"
+    },
+    {
+      "path": "audio/w-flower.mp3",
+      "bytes": 10892,
+      "sha": "dac06bd85a98aa13"
+    },
+    {
+      "path": "audio/w-fruit.mp3",
+      "bytes": 10460,
+      "sha": "c0295de1aef91011"
+    },
+    {
+      "path": "audio/w-leaves.mp3",
+      "bytes": 11036,
+      "sha": "605003801b6692b1"
+    },
+    {
+      "path": "audio/w-roots.mp3",
+      "bytes": 10604,
+      "sha": "6ac420745dac7c39"
+    },
+    {
+      "path": "audio/w-seeds.mp3",
+      "bytes": 10172,
+      "sha": "95809cd14d62351b"
+    },
+    {
+      "path": "audio/w-stem.mp3",
+      "bytes": 10460,
+      "sha": "bce17fee6f3260f6"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 26500,
+      "sha": "67d6e745100fa9fe"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20328,
+      "sha": "39e74cc5fa61556b"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 9850,
+      "sha": "71dfada4493b3eb2"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 11440,
+      "sha": "5d298e3c7584eae4"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 23450,
+      "sha": "6490e3caab3faa47"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 10612,
+      "sha": "add1d251d185824c"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 25746,
+      "sha": "8802f6940cba99ec"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4389,
+      "sha": "96ca89d51eff4390"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

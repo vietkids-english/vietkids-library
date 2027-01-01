@@ -1,0 +1,708 @@
+{
+ "id": "n-polar",
+ "pack": "lib-n-polar",
+ "title": "At the Ends of the Earth",
+ "titleVi": "Ở hai đầu Trái Đất",
+ "emoji": "🐧",
+ "level": "g4",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The Arctic and Antarctica are far away, but we share one Earth with them. Saving energy helps.",
+  "vi": "Bắc Cực và Nam Cực ở rất xa, nhưng ta chung một Trái Đất. Tiết kiệm năng lượng là góp một tay.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "Arctic",
+   "vi": "Bắc Cực",
+   "img": "❄️",
+   "audio": "audio/w-arctic.mp3"
+  },
+  {
+   "word": "Antarctica",
+   "vi": "châu Nam Cực",
+   "img": "🗻",
+   "audio": "audio/w-antarctica.mp3"
+  },
+  {
+   "word": "polar bear",
+   "vi": "gấu Bắc Cực",
+   "img": "🐻",
+   "audio": "audio/w-polar-bear.mp3"
+  },
+  {
+   "word": "penguin",
+   "vi": "chim cánh cụt",
+   "img": "🐧",
+   "audio": "audio/w-penguin.mp3"
+  },
+  {
+   "word": "seal",
+   "vi": "hải cẩu",
+   "img": "🌊",
+   "audio": "audio/w-seal.mp3"
+  },
+  {
+   "word": "fur",
+   "vi": "bộ lông",
+   "img": "🧥",
+   "audio": "audio/w-fur.mp3"
+  },
+  {
+   "word": "fat",
+   "vi": "mỡ",
+   "img": "🥓",
+   "audio": "audio/w-fat.mp3"
+  },
+  {
+   "word": "melt",
+   "vi": "tan chảy",
+   "img": "💧",
+   "audio": "audio/w-melt.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "snow",
+   "art": "🖍️ 🐻 🐧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh had drawn the best picture of his life.",
+     "vi": "Minh vừa vẽ xong bức tranh đẹp nhất đời mình.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A huge white polar bear was running after a little penguin.",
+     "vi": "Một chú gấu trắng khổng lồ đang rượt theo một chú cánh cụt bé tí.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The penguin had very big, round eyes.",
+     "vi": "Chú cánh cụt mắt tròn xoe.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look!\" said Minh. \"He is running for his life!\"",
+     "vi": "\"Xem này!\" Minh nói. \"Nó đang chạy bán sống bán chết!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked for a long time. \"That is wrong,\" she said.",
+     "vi": "Mia ngắm nghía một hồi. \"Sai rồi,\" bạn nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The legs?\" asked Minh.",
+     "vi": "\"Cái chân à?\" Minh hỏi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. Polar bears do not eat penguins.\"",
+     "vi": "\"Không. Gấu trắng không ăn chim cánh cụt.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bears eat everything!\" said Minh.",
+     "vi": "\"Gấu thì cái gì chẳng ăn!\" Minh cãi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I bet one ice cream that you are wrong,\" said Mia.",
+     "vi": "\"Tớ cá một que kem là cậu sai,\" Mia nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Chocolate!\" said Minh.",
+     "vi": "\"Kem sô-cô-la nhé!\" Minh đáp.",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🌐 ⬆️ ⬇️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They took the picture to Ms. Hoa.",
+     "vi": "Hai bạn mang tranh đến hỏi cô Hoa.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She got the globe.",
+     "vi": "Cô đi lấy quả địa cầu.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Find the two white places,\" she said.",
+     "vi": "\"Các con tìm hai chỗ màu trắng nào,\" cô bảo.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh found one at the top. Mia found one at the bottom.",
+     "vi": "Minh tìm được một chỗ ở trên đỉnh. Mia tìm được một chỗ dưới đáy.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The top is the Arctic,\" said Ms. Hoa. \"The bottom is Antarctica.\"",
+     "vi": "\"Trên đỉnh là Bắc Cực,\" cô Hoa nói. \"Dưới đáy là châu Nam Cực.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Polar bears live only in the north.\"",
+     "vi": "\"Gấu trắng chỉ sống ở phương bắc.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wild penguins live almost only in the south.\"",
+     "vi": "\"Cánh cụt hoang dã thì hầu như chỉ sống ở phương nam.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh put one finger on each white place. They were very far apart.",
+     "vi": "Minh đặt mỗi ngón tay lên một chỗ trắng. Hai chỗ xa nhau tít.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So they never meet?\"",
+     "vi": "\"Thế là chúng chẳng bao giờ gặp nhau ạ?\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not in the wild,\" said Ms. Hoa.",
+     "vi": "\"Ngoài tự nhiên thì không,\" cô Hoa đáp.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe the bear can take a plane,\" said Minh.",
+     "vi": "\"Biết đâu gấu đi máy bay,\" Minh nói.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🐻 🌊 ⏳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Then what does my bear eat?\" asked Minh.",
+     "vi": "\"Thế gấu của con ăn gì ạ?\" Minh hỏi.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Close your eyes,\" said Ms. Hoa. \"We are going north.\"",
+     "vi": "\"Nhắm mắt lại nào,\" cô Hoa nói. \"Mình lên phương bắc.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Arctic is mostly sea. In the cold, the top of the sea freezes.\"",
+     "vi": "\"Bắc Cực phần lớn là biển. Trời lạnh, mặt biển đóng thành băng.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your bear walks on that ice. He is hunting seals.\"",
+     "vi": "\"Chú gấu của con đi trên băng ấy. Nó đang săn hải cẩu.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Seals swim under the ice, but they must breathe.\"",
+     "vi": "\"Hải cẩu bơi dưới băng, nhưng chúng phải thở.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They use small holes in the ice.\"",
+     "vi": "\"Chúng ngoi qua những cái lỗ nhỏ trên băng.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the bear lies beside a hole and waits.\"",
+     "vi": "\"Thế là gấu nằm bên miệng lỗ mà chờ.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sometimes he waits for hours.\"",
+     "vi": "\"Có khi nó chờ mấy tiếng liền.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked at Minh. \"You cannot even wait for soup to cool.\"",
+     "vi": "Mia liếc Minh. \"Cậu thì chờ canh nguội còn không nổi.\"",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🧥 ⚫ 🥓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Is the bear not cold?\" asked Mia.",
+     "vi": "\"Gấu không lạnh ạ?\" Mia hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He wears very good clothes,\" said Ms. Hoa.",
+     "vi": "\"Nó mặc áo tốt lắm,\" cô Hoa nói.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"His fur looks white, but each hair has no colour.\"",
+     "vi": "\"Lông gấu trông trắng, nhưng từng sợi lại không có màu.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And under the fur, his skin is black!\"",
+     "vi": "\"Còn dưới lớp lông, da nó màu đen!\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Black?\" Minh looked at his white bear and felt tricked.",
+     "vi": "\"Đen ạ?\" Minh nhìn chú gấu trắng mình vẽ, thấy như bị lừa.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Under the skin, there is a thick layer of fat.\"",
+     "vi": "\"Dưới da còn có một lớp mỡ dày.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The fur and the fat keep the heat inside his body.\"",
+     "vi": "\"Lông và mỡ giữ hơi ấm ở lại trong người nó.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have some fat too,\" said Minh, and he patted his tummy.",
+     "vi": "\"Con cũng có ít mỡ,\" Minh nói rồi vỗ vỗ bụng.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then you can wear shorts to the North Pole,\" said Mia.",
+     "vi": "\"Thế cậu cứ mặc quần đùi lên Bắc Cực đi,\" Mia bảo.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🗻 ❄️ 🌡️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now let's go south,\" said Ms. Hoa.",
+     "vi": "\"Giờ mình xuống phương nam,\" cô Hoa nói.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Antarctica is different. It is land, with mountains.\"",
+     "vi": "\"Châu Nam Cực thì khác. Đó là đất liền, có cả núi.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But you can't see most of the land.\"",
+     "vi": "\"Nhưng phần lớn đất ấy con không nhìn thấy được.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is under ice about two kilometres thick, on average.\"",
+     "vi": "\"Nó nằm dưới lớp băng dày trung bình khoảng hai ki-lô-mét.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia tried to think of it. \"Is that higher than our school?\"",
+     "vi": "Mia cố hình dung. \"Thế có cao hơn trường mình không ạ?\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Much, much higher!\"",
+     "vi": "\"Cao hơn nhiều, nhiều lắm!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is also the coldest place on Earth.\"",
+     "vi": "\"Đó cũng là nơi lạnh nhất Trái Đất.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 1983, a station there measured minus eighty-nine degrees.\"",
+     "vi": "\"Năm 1983, một trạm ở đó đo được âm tám mươi chín độ.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh shivered, although it was thirty degrees in the classroom.",
+     "vi": "Minh rùng mình, dù trong lớp đang ba mươi độ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I don't want my ice cream there,\" he said.",
+     "vi": "\"Con chẳng thèm ăn kem ở đấy đâu,\" bạn nói.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🐧 🥚 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Who lives in such a cold place?\" asked Minh.",
+     "vi": "\"Lạnh thế thì ai mà sống nổi ạ?\" Minh hỏi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your penguin's big cousin, the emperor penguin.\"",
+     "vi": "\"Họ hàng to xác của chú cánh cụt con vẽ: cánh cụt hoàng đế.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The mother lays one egg. Then she goes to sea to eat.\"",
+     "vi": "\"Chim mẹ đẻ một quả trứng, rồi ra biển kiếm ăn.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The father keeps the egg warm on his feet.\"",
+     "vi": "\"Chim bố ủ trứng trên bàn chân.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He does this for about two months, in the dark winter.\"",
+     "vi": "\"Bố giữ trứng như thế khoảng hai tháng, giữa mùa đông tối mịt.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What does he eat?\"",
+     "vi": "\"Thế bố ăn gì ạ?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nothing at all.\"",
+     "vi": "\"Chẳng ăn gì cả.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The fathers stand together in a big group against the wind.\"",
+     "vi": "\"Các ông bố đứng chụm lại thành đàn lớn để chắn gió.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They take turns in the warm middle.\"",
+     "vi": "\"Họ thay nhau vào đứng chỗ giữa cho ấm.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh was quiet. His own dad got grumpy if dinner was late.",
+     "vi": "Minh lặng thinh. Bố bạn mới đói bữa tối một tí đã cáu.",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🌡️ 💧 🚲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ms. Hoa put ice in a bowl. It began to melt.",
+     "vi": "Cô Hoa thả viên đá vào bát. Đá bắt đầu tan.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Both ends of the Earth are getting warmer,\" she said.",
+     "vi": "\"Cả hai đầu Trái Đất đều đang ấm lên,\" cô nói.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In the Arctic, there is less sea ice than before.\"",
+     "vi": "\"Ở Bắc Cực, băng trên biển ít hơn trước.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So bears have less time to hunt.\"",
+     "vi": "\"Nên gấu có ít thời gian đi săn hơn.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia watched the little cube. \"Can we stop it?\"",
+     "vi": "Mia nhìn viên đá bé dần. \"Mình ngăn được không ạ?\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not alone. But many people together can do a lot.\"",
+     "vi": "\"Một mình thì không. Nhưng nhiều người cùng làm thì được nhiều việc lắm.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Using less coal and oil helps.\"",
+     "vi": "\"Dùng ít than và dầu đi là giúp được.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We can switch off lights, walk, or ride a bike.\"",
+     "vi": "\"Mình có thể tắt đèn thừa, đi bộ hay đạp xe.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh got up and turned off the light by the door.",
+     "vi": "Minh đứng dậy tắt luôn cái đèn cạnh cửa.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"For my bear,\" he said.",
+     "vi": "\"Vì chú gấu của tớ,\" bạn nói.",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🍦 ✉️ 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After school, Minh bought Mia a chocolate ice cream.",
+     "vi": "Tan học, Minh mua cho Mia một que kem sô-cô-la.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It melted fast, like the ice in the bowl.",
+     "vi": "Kem chảy nhanh, y như viên đá trong bát.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You won,\" he said. It was hard to say.",
+     "vi": "\"Cậu thắng,\" bạn nói. Câu ấy khó nói thật.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked at him, then gave him the first bite.",
+     "vi": "Mia nhìn bạn, rồi đưa bạn cắn miếng đầu tiên.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, Minh made a new picture.",
+     "vi": "Tối đó, Minh vẽ một bức tranh mới.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bear sat at the top, and the penguin sat at the bottom.",
+     "vi": "Gấu ngồi tít trên đỉnh, cánh cụt ngồi tít dưới đáy.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each held a letter.",
+     "vi": "Mỗi con cầm một lá thư.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What do the letters say?\" asked Mia the next day.",
+     "vi": "\"Thư viết gì thế?\" hôm sau Mia hỏi.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The bear says, 'I never ate you.'\"",
+     "vi": "\"Gấu viết: Tớ chưa ăn thịt cậu bao giờ đâu.\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And the penguin?\"",
+     "vi": "\"Còn cánh cụt?\"",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Keep your ice cold. I will keep mine.\"",
+     "vi": "\"Giữ băng của cậu lạnh nhé. Tớ cũng giữ băng của tớ.\"",
+     "audio": "audio/l80.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-polar-q1",
+   "type": "choice",
+   "prompt": "Why can wild polar bears not eat penguins?",
+   "promptVi": "Vì sao gấu trắng hoang dã không ăn được cánh cụt?",
+   "img": "🐻",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Penguins swim too fast."
+    },
+    {
+     "text": "Bears only eat fruit."
+    },
+    {
+     "text": "They live at different ends of the Earth."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-polar-q2",
+   "type": "choice",
+   "prompt": "What colour is a polar bear's skin?",
+   "promptVi": "Da gấu Bắc Cực màu gì?",
+   "img": "⚫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Pink."
+    },
+    {
+     "text": "White."
+    },
+    {
+     "text": "Black."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-polar-q3",
+   "type": "choice",
+   "prompt": "How does the bear hunt seals?",
+   "promptVi": "Gấu săn hải cẩu thế nào?",
+   "img": "🌊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It calls them with a song."
+    },
+    {
+     "text": "It runs after them on land."
+    },
+    {
+     "text": "It waits beside a hole in the ice."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-polar-q4",
+   "type": "choice",
+   "prompt": "Who keeps the emperor penguin egg warm?",
+   "promptVi": "Ai giữ ấm trứng cánh cụt hoàng đế?",
+   "img": "🥚",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A seal."
+    },
+    {
+     "text": "The father."
+    },
+    {
+     "text": "The mother."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-polar-q5",
+   "type": "choice",
+   "prompt": "Why did Minh buy Mia an ice cream?",
+   "promptVi": "Vì sao Minh mua kem cho Mia?",
+   "img": "🍦",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She drew a picture for him."
+    },
+    {
+     "text": "It was her birthday."
+    },
+    {
+     "text": "He lost the bet."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

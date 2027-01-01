@@ -1,0 +1,765 @@
+{
+ "id": "s-inventions",
+ "pack": "lib-s-inventions",
+ "title": "Great Inventions",
+ "titleVi": "Những phát minh vĩ đại",
+ "emoji": "⚙️",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Many inventions start with a small problem and a curious mind. Try, fail and try again.",
+  "vi": "Nhiều phát minh bắt đầu từ một chuyện phiền nho nhỏ và một đầu óc tò mò. Cứ thử, sai rồi thử lại.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "invention",
+   "vi": "phát minh",
+   "img": "⚙️",
+   "audio": "audio/w-invention.mp3"
+  },
+  {
+   "word": "wheel",
+   "vi": "bánh xe",
+   "img": "🎡",
+   "audio": "audio/w-wheel.mp3"
+  },
+  {
+   "word": "paper",
+   "vi": "giấy",
+   "img": "📜",
+   "audio": "audio/w-paper.mp3"
+  },
+  {
+   "word": "print",
+   "vi": "in",
+   "img": "🖨️",
+   "audio": "audio/w-print.mp3"
+  },
+  {
+   "word": "glasses",
+   "vi": "kính mắt",
+   "img": "👓",
+   "audio": "audio/w-glasses.mp3"
+  },
+  {
+   "word": "telephone",
+   "vi": "điện thoại",
+   "img": "☎️",
+   "audio": "audio/w-telephone.mp3"
+  },
+  {
+   "word": "bulb",
+   "vi": "bóng đèn",
+   "img": "💡",
+   "audio": "audio/w-bulb.mp3"
+  },
+  {
+   "word": "oven",
+   "vi": "lò",
+   "img": "🍲",
+   "audio": "audio/w-oven.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "📶 😫 📦 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On a rainy afternoon, the internet stopped working. Minh was in the middle of a game.",
+     "vi": "Một chiều mưa, mạng Internet tắt ngúm. Minh đang chơi dở ván game.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No!\" he cried. He shook the tablet and held it high above his head.",
+     "vi": "\"Không!\" cậu kêu lên. Cậu lắc cái máy tính bảng rồi giơ tít lên quá đầu.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My life is over,\" said Minh, and he fell onto the sofa.",
+     "vi": "\"Đời cháu thế là hết,\" Minh nói rồi đổ vật xuống ghế sô pha.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba did not look sorry at all. In fact, he looked very pleased.",
+     "vi": "Ông Ba chẳng tỏ vẻ thương cảm tí nào. Thậm chí trông ông rất khoái chí.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" he said. \"Now I can show you my time machine.\"",
+     "vi": "\"Tốt,\" ông nói. \"Giờ ông mới có dịp cho cháu xem cỗ máy thời gian.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pulled an old wooden box from under the bed. It was covered in dust.",
+     "vi": "Ông lôi từ gầm giường ra một chiếc hộp gỗ cũ, bụi phủ dày.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh sat up. \"That's only a box.\"",
+     "vi": "Minh ngồi dậy. \"Có mỗi cái hộp thôi mà ông.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Open it,\" said Grandpa, \"and be careful where you travel.\"",
+     "vi": "\"Mở ra đi,\" ông bảo, \"và cẩn thận kẻo đi lạc thời đại.\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎡 🏺 🐂 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "First, Minh took out a little wooden cart with two round wheels.",
+     "vi": "Trước tiên, Minh lấy ra một chiếc xe bò gỗ bé xíu có hai bánh tròn.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I made it for your father,\" said Grandpa. \"He broke it on the first day.\"",
+     "vi": "\"Ông làm cho bố cháu đấy,\" ông nói. \"Ngay hôm đầu bố cháu đã làm gãy.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh rolled it across the floor. \"Wheels are boring. Everything has wheels.\"",
+     "vi": "Minh đẩy xe lăn trên sàn. \"Bánh xe chán lắm ạ. Cái gì chẳng có bánh.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now, yes. But someone thought of the first one over five thousand years ago.\"",
+     "vi": "\"Bây giờ thì thế. Nhưng hơn năm nghìn năm trước mới có người nghĩ ra cái đầu tiên.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many experts think early wheels helped people make pots, not travel.\"",
+     "vi": "\"Nhiều chuyên gia cho rằng những bánh xe đầu tiên dùng để làm đồ gốm, không phải để đi.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A potter turned a flat round wheel and shaped wet clay on it.",
+     "vi": "Người thợ gốm xoay một cái bàn tròn dẹt và nặn đất sét ướt trên đó.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Later, someone put wheels under a cart. Then an ox could pull much heavier things.\"",
+     "vi": "\"Về sau, có người lắp bánh vào gầm xe. Thế là con bò kéo được đồ nặng hơn nhiều.\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "📜 🌳 🖌️ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Under the cart lay a thin, soft sheet, the colour of rice milk.",
+     "vi": "Dưới chiếc xe là một tờ gì đó mỏng và mềm, màu trắng ngà như sữa gạo.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't pull it!\" said Grandpa. \"That is do paper. People here make it from the bark of the do tree.\"",
+     "vi": "\"Đừng kéo mạnh!\" ông nhắc. \"Giấy dó đấy. Người mình làm nó từ vỏ cây dó.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the window, Minh saw little threads inside.",
+     "vi": "Đưa ra cửa sổ, Minh thấy những sợi nhỏ li ti bên trong.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Paper was first made in China, about two thousand years ago,\" Grandpa said.",
+     "vi": "\"Giấy ra đời ở Trung Quốc, khoảng hai nghìn năm trước,\" ông nói.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A man called Cai Lun found a much better way to make it.\"",
+     "vi": "\"Một người tên là Thái Luân đã tìm ra cách làm giấy tốt hơn hẳn.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What did people write on before?\"",
+     "vi": "\"Trước đó người ta viết lên đâu ạ?\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bamboo, which was heavy, or silk, which was expensive.\"",
+     "vi": "\"Lên thẻ tre thì nặng, lên lụa thì đắt.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh thought about carrying bamboo homework to school. He held the paper more gently.",
+     "vi": "Minh tưởng tượng cảnh vác bài tập bằng tre đến trường. Cậu cầm tờ giấy nhẹ tay hơn hẳn.",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🖨️ 🌳 📚 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next came a wooden block with a fish cut into it, black with ink.",
+     "vi": "Tiếp theo là khúc gỗ khắc hình con cá, đen sì mực.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa brushed fresh ink on it, and Minh pressed some paper on top.",
+     "vi": "Ông quét mực mới lên, còn Minh úp giấy lên trên và ấn xuống.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lifted the paper. A fish! He made more, even one on his arm.",
+     "vi": "Cậu nhấc tờ giấy lên. Một con cá! Cậu in thêm mấy con, cả một con lên cánh tay.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People in Asia printed with wooden blocks more than a thousand years ago,\" said Grandpa.",
+     "vi": "\"Người châu Á đã in bằng bản khắc gỗ từ hơn một nghìn năm trước,\" ông nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Later, around 1450, Gutenberg built a printing machine in Europe.\"",
+     "vi": "\"Về sau, khoảng năm 1450, Gutenberg chế ra máy in ở châu Âu.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It used small metal letters that could be moved and used again.",
+     "vi": "Máy dùng những con chữ kim loại nhỏ, xếp đổi chỗ và dùng lại được.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So people could make many books much faster,\" said Minh.",
+     "vi": "\"Thế là in được nhiều sách nhanh hơn hẳn ạ,\" Minh nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Right, and you don't need to print on your nose.\"",
+     "vi": "\"Đúng, và cháu cũng không cần in lên mũi đâu.\"",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👓 🔍 👴 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh found a pair of huge old glasses and put them on over his own. The room jumped.",
+     "vi": "Minh tìm thấy một cặp kính cũ to đùng và đeo chồng lên kính mình. Cả căn phòng như nhảy dựng.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa, your head is enormous!\"",
+     "vi": "\"Ông ơi, đầu ông to khủng khiếp!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those are my old reading glasses. Give me my head back.\"",
+     "vi": "\"Kính đọc sách cũ của ông đấy. Trả ông cái đầu bình thường đây.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People in Italy made the first glasses about seven hundred years ago.",
+     "vi": "Người Ý làm ra cặp kính đeo mắt đầu tiên khoảng bảy trăm năm trước.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The glass is curved, so it bends the light,\" said Grandpa.",
+     "vi": "\"Mắt kính cong nên nó bẻ lệch đường đi của ánh sáng,\" ông nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Old people could read and sew again. Think how happy they were!\"",
+     "vi": "\"Người già lại đọc sách, khâu vá được. Cháu thử nghĩ họ mừng cỡ nào!\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh took off both pairs. Without his own glasses, Grandpa became a soft brown cloud.",
+     "vi": "Minh tháo cả hai cặp kính ra. Không có kính của mình, ông biến thành một đám mây nâu mờ mờ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He quickly put his own glasses back on. \"Thank you, people of Italy,\" he said.",
+     "vi": "Cậu vội đeo lại kính của mình. \"Cảm ơn người nước Ý,\" cậu nói.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "☎️ 🧍 ⏳ ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the bottom of the box sat a heavy black telephone with a curly wire.",
+     "vi": "Dưới đáy hộp là chiếc điện thoại đen nặng trịch, dây xoắn tít.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh touched the round part with holes and waited. \"Where is the screen?\"",
+     "vi": "Minh sờ vào cái vòng tròn đục lỗ rồi chờ. \"Màn hình đâu ạ?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No screen. Alexander Graham Bell got the right to make his telephone in 1876.\"",
+     "vi": "\"Không có màn hình. Alexander Graham Bell được cấp bằng sáng chế điện thoại năm 1876.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When I was young, our street had no telephones at home.\"",
+     "vi": "\"Hồi ông còn trẻ, cả phố ông chẳng nhà nào có điện thoại.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I walked to the post office and waited in a long line to call my mother.\"",
+     "vi": "\"Ông đi bộ ra bưu điện, xếp hàng dài chờ đến lượt gọi cho mẹ.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How long did you wait?\"",
+     "vi": "\"Ông chờ bao lâu ạ?\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sometimes an hour. Then I talked for three minutes, because it cost a lot.\"",
+     "vi": "\"Có khi cả tiếng. Xong chỉ nói được ba phút, vì đắt lắm.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh was quiet.",
+     "vi": "Minh lặng đi.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "💡 🔬 🌙 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The rain got heavier, and the room grew dark. Grandpa held up an old light bulb.",
+     "vi": "Mưa nặng hạt, căn phòng tối dần. Ông giơ lên một chiếc bóng đèn cũ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at the thin wire inside. When electricity goes through it, it gets so hot that it shines.\"",
+     "vi": "\"Nhìn sợi dây mảnh bên trong này. Điện chạy qua, nó nóng đến mức phát sáng.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Edison invented it,\" said Minh. \"We learned that!\"",
+     "vi": "\"Edison phát minh ra nó ạ,\" Minh nói. \"Bọn cháu học rồi!\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He was important, but many people worked on electric light.\"",
+     "vi": "\"Ông ấy rất quan trọng, nhưng nhiều người cùng mày mò làm đèn điện.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hard part was the wire. It often burned out very quickly.",
+     "vi": "Khó nhất là sợi dây. Nó thường cháy đứt rất nhanh.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Edison and his team tried thousands of materials to find a good one.",
+     "vi": "Edison và các cộng sự đã thử hàng nghìn vật liệu để tìm ra loại tốt.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thousands?\" said Minh. \"I stop after two.\"",
+     "vi": "\"Hàng nghìn ạ?\" Minh nói. \"Cháu thử hai lần là bỏ.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know,\" said Grandpa. \"I have seen your shoelaces.\"",
+     "vi": "\"Ông biết,\" ông đáp. \"Ông thấy dây giày của cháu rồi.\"",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "✈️ 🌬️ 👬 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When the rain stopped, Minh found a toy plane with a broken wing. He folded a paper one.",
+     "vi": "Mưa tạnh, Minh tìm thấy chiếc máy bay đồ chơi gãy cánh. Cậu gấp một chiếc bằng giấy.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He threw it from the balcony. It dived straight into a pot of herbs.",
+     "vi": "Cậu phóng nó từ ban công. Nó cắm đầu thẳng vào chậu rau thơm.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Wright brothers had days like that,\" said Grandpa.",
+     "vi": "\"Anh em nhà Wright cũng từng có những ngày như thế,\" ông nói.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Orville and Wilbur Wright repaired bicycles. They also dreamed of flying.",
+     "vi": "Orville và Wilbur Wright làm nghề sửa xe đạp. Họ còn mơ được bay.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They studied birds, built gliders, crashed, and fixed them again.",
+     "vi": "Họ quan sát chim, đóng tàu lượn, rơi, rồi lại sửa.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1903, their plane with an engine finally flew. The first flight lasted only twelve seconds.",
+     "vi": "Năm 1903, chiếc máy bay gắn động cơ của họ cuối cùng cũng bay. Chuyến đầu chỉ kéo dài mười hai giây.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only twelve?\" Minh changed the wings and threw again. His plane flew for three.",
+     "vi": "\"Có mười hai giây ạ?\" Minh chỉnh lại cánh rồi phóng tiếp. Máy bay của cậu bay được ba giây.",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🍫 🍿 🍲 ~🤣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa felt hungry and gave Minh a chocolate bar. It had been in his pocket. It was very soft.",
+     "vi": "Ông đói bụng, đưa Minh thanh sô cô la. Nó nằm trong túi ông nãy giờ. Mềm nhũn.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Great!\" said Grandpa. \"That is how an invention began.\"",
+     "vi": "\"Hay quá!\" ông nói. \"Có một phát minh bắt đầu y như thế.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "About eighty years ago, an engineer, Percy Spencer, stood near a part of a radar machine.",
+     "vi": "Khoảng tám mươi năm trước, kỹ sư Percy Spencer đứng gần một bộ phận của máy ra đa.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The story says a sweet bar in his pocket melted. He did not just feel cross.",
+     "vi": "Chuyện kể rằng thanh kẹo trong túi ông chảy ra. Ông không chỉ bực mình rồi thôi.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He asked, \"Why?\" Then he put corn near the machine. Pop, pop, pop!",
+     "vi": "Ông tự hỏi: \"Sao thế nhỉ?\" Rồi ông đặt ngô gần cỗ máy. Bốp, bốp, bốp!",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Invisible waves were heating the food. That was the start of the microwave oven.",
+     "vi": "Những con sóng vô hình đang làm nóng thức ăn. Lò vi sóng ra đời từ đó.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So an accident can help,\" said Minh.",
+     "vi": "\"Vậy là sự cố cũng có ích ạ,\" Minh nói.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only if somebody is curious.\"",
+     "vi": "\"Chỉ khi có người tò mò thôi.\"",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🥫 🚪 💊 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At six, Grandma asked, \"Ba, did you take your medicine this morning?\" Grandpa had forgotten again.",
+     "vi": "Sáu giờ tối, bà hỏi: \"Ông nó, sáng nay uống thuốc chưa?\" Ông lại quên.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh looked at the box, then at an empty can. He had work to do.",
+     "vi": "Minh nhìn chiếc hộp, rồi nhìn cái lon rỗng. Cậu có việc phải làm rồi.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every morning after breakfast, Grandpa opened the back door to see his plants.",
+     "vi": "Sáng nào ăn xong, ông cũng mở cửa sau ra thăm cây.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'll put pebbles in the can and hang it there. When the door moves, it will rattle.\"",
+     "vi": "\"Cháu bỏ sỏi vào lon rồi treo ở đó. Cửa mà động là nó kêu lạch cạch.\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first time, the string was too long, and the cat sat on the can.",
+     "vi": "Lần đầu, dây dài quá, con mèo ngồi luôn lên cái lon.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The second time, it was too short, and nothing made a sound.",
+     "vi": "Lần thứ hai, dây ngắn quá, chẳng nghe tiếng gì.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh did not stop. He remembered Edison and cut new string.",
+     "vi": "Minh không bỏ cuộc. Cậu nhớ tới Edison rồi cắt sợi dây mới.",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🚪 🔔 📶 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Grandpa finished his rice soup and opened the back door.",
+     "vi": "Sáng hôm sau, ông ăn xong bát cháo rồi mở cửa sau.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Clack, clack, rattle! Grandma nearly dropped her spoon.",
+     "vi": "Lạch cạch, xủng xoẻng! Bà suýt đánh rơi cái thìa.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Medicine!\" shouted Minh from under his blanket.",
+     "vi": "\"Uống thuốc!\" Minh hét vọng ra từ trong chăn.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa laughed until he had to sit down. Then he took his medicine.",
+     "vi": "Ông cười đến phải ngồi xuống. Rồi ông uống thuốc.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He held the can and looked at it for ages.",
+     "vi": "Ông cầm cái lon ngắm mãi.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Put my invention in the box,\" said Minh.",
+     "vi": "\"Ông cất phát minh của cháu vào hộp đi,\" Minh nói.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet,\" said Grandpa softly. \"I want to hear it every morning.\"",
+     "vi": "\"Chưa được,\" ông khẽ nói. \"Sáng nào ông cũng muốn nghe nó kêu.\"",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the tablet beeped. The internet was back.",
+     "vi": "Rồi máy tính bảng kêu tít. Mạng đã có lại.",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh didn't hear it. He was busy looking for a better can.",
+     "vi": "Minh chẳng nghe thấy. Cậu còn đang bận tìm một cái lon xịn hơn.",
+     "audio": "audio/l86.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-inventions-q1",
+   "type": "choice",
+   "prompt": "What did Grandpa call his old box?",
+   "promptVi": "Ông gọi chiếc hộp cũ là gì?",
+   "img": "📦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "His treasure bank."
+    },
+    {
+     "text": "His time machine."
+    },
+    {
+     "text": "His computer."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-inventions-q2",
+   "type": "choice",
+   "prompt": "What did early wheels probably help people do?",
+   "promptVi": "Những bánh xe đầu tiên có lẽ giúp người ta làm gì?",
+   "img": "🏺",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Make pots."
+    },
+    {
+     "text": "Fly in the sky."
+    },
+    {
+     "text": "Catch fish."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-inventions-q3",
+   "type": "choice",
+   "prompt": "How did Grandpa call his mother when he was young?",
+   "promptVi": "Hồi trẻ ông gọi điện cho mẹ bằng cách nào?",
+   "img": "☎️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He waited in line at the post office."
+    },
+    {
+     "text": "He borrowed Grandma's tablet."
+    },
+    {
+     "text": "He used his mobile phone at home."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-inventions-q4",
+   "type": "choice",
+   "prompt": "Why did Percy Spencer discover something new?",
+   "promptVi": "Vì sao Percy Spencer khám phá ra điều mới?",
+   "img": "🍫",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He wanted to sell more sweets."
+    },
+    {
+     "text": "He was curious about why the sweet bar melted."
+    },
+    {
+     "text": "He was trying to make a telephone."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-inventions-q5",
+   "type": "choice",
+   "prompt": "Why didn't Minh notice the internet was back?",
+   "promptVi": "Vì sao Minh không để ý mạng đã có lại?",
+   "img": "📶",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He was fast asleep."
+    },
+    {
+     "text": "Grandpa had hidden the tablet."
+    },
+    {
+     "text": "He was having fun with his own invention."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

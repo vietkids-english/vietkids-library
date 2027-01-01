@@ -1,0 +1,133 @@
+{
+  "id": "lib-pl-niagara",
+  "strand": "A",
+  "level": "k",
+  "title": "Niagara Falls",
+  "titleVi": "Thác Niagara",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách địa danh VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pl-niagara",
+  "bytes": 368435,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 480,
+      "sha": "b5be35ed2fd032b8"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27597,
+      "sha": "add8a0d4ed0fac81"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 23661,
+      "sha": "f74e11f6636d335b"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 29517,
+      "sha": "343999673d79f070"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 18285,
+      "sha": "e3d2a7c4d307d1cb"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25197,
+      "sha": "d948518956c6974f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 28653,
+      "sha": "e3cfa5c7202846c2"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13293,
+      "sha": "eca6eef037b7fa94"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14157,
+      "sha": "ebcdcdb882852c8f"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12813,
+      "sha": "0435eaeee80ab931"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14780,
+      "sha": "8b626ae2f641127a"
+    },
+    {
+      "path": "audio/w-boat.mp3",
+      "bytes": 9596,
+      "sha": "5414647fc0478276"
+    },
+    {
+      "path": "audio/w-loud.mp3",
+      "bytes": 10028,
+      "sha": "35718904387272cb"
+    },
+    {
+      "path": "audio/w-rainbow.mp3",
+      "bytes": 11324,
+      "sha": "b688458250911b00"
+    },
+    {
+      "path": "audio/w-raincoat.mp3",
+      "bytes": 12332,
+      "sha": "22f991ceadab0156"
+    },
+    {
+      "path": "audio/w-waterfall.mp3",
+      "bytes": 11756,
+      "sha": "73d730e2e757af1c"
+    },
+    {
+      "path": "audio/w-wet.mp3",
+      "bytes": 10028,
+      "sha": "54a404ce57f17d5a"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12436,
+      "sha": "db9ec9fa04935c61"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20216,
+      "sha": "a015ca8bd14d36ef"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 14812,
+      "sha": "93817a0ce7fc59a5"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 32056,
+      "sha": "210b7fee9ca61ae9"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11770,
+      "sha": "cbfd259d2ad635f4"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3648,
+      "sha": "72553501f26abc39"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

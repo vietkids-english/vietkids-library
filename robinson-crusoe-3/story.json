@@ -1,0 +1,565 @@
+{
+ "id": "robinson-crusoe-3",
+ "pack": "lib-robinson-crusoe-3",
+ "title": "Robinson Crusoe 3: Friday",
+ "titleVi": "Rô-bin-xơn Cru-xô 3: Người bạn Thứ Sáu",
+ "emoji": "👣",
+ "level": "g4",
+ "origin": "Daniel Defoe's novel (1719)",
+ "originVi": "Tiểu thuyết của Daniel Defoe (1719) · Chương 3",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Good friends learn from each other and help each other.",
+  "vi": "Bạn tốt thì học hỏi lẫn nhau và giúp đỡ nhau.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "footprint",
+   "vi": "dấu chân",
+   "img": "👣",
+   "audio": "audio/w-footprint.mp3"
+  },
+  {
+   "word": "canoe",
+   "vi": "thuyền độc mộc",
+   "img": "🛶",
+   "audio": "audio/w-canoe.mp3"
+  },
+  {
+   "word": "hide",
+   "vi": "trốn",
+   "img": "🙈",
+   "audio": "audio/w-hide.mp3"
+  },
+  {
+   "word": "friend",
+   "vi": "người bạn",
+   "img": "🤝",
+   "audio": "audio/w-friend.mp3"
+  },
+  {
+   "word": "language",
+   "vi": "ngôn ngữ",
+   "img": "🗣️",
+   "audio": "audio/w-language.mp3"
+  },
+  {
+   "word": "captain",
+   "vi": "thuyền trưởng",
+   "img": "👨‍✈️",
+   "audio": "audio/w-captain.mp3"
+  },
+  {
+   "word": "plan",
+   "vi": "kế hoạch",
+   "img": "💡",
+   "audio": "audio/w-plan.mp3"
+  },
+  {
+   "word": "journey",
+   "vi": "chuyến đi",
+   "img": "🧭",
+   "audio": "audio/w-journey.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "👣 🧔 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "For fifteen years, Robinson lived alone on his island with his animals.",
+     "vi": "Suốt mười lăm năm, Rô-bin-xơn sống một mình trên đảo cùng các bạn thú của mình.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But one morning, he found a footprint in the wet sand.",
+     "vi": "Nhưng một buổi sáng, ông phát hiện một dấu chân trên cát ướt.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a person's footprint, with five toes and a heel.",
+     "vi": "Đó là dấu chân người, có năm ngón và gót chân.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked all around. There was only one footprint, nothing more.",
+     "vi": "Ông nhìn khắp xung quanh. Chỉ có đúng một dấu chân, ngoài ra chẳng có gì.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who was here? Where did they go?\" Robinson whispered.",
+     "vi": "\"Ai đã ở đây? Họ đi đâu rồi?\" Rô-bin-xơn thì thầm.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He ran home and climbed over his fence. He pulled up the ladder fast.",
+     "vi": "Ông chạy về nhà, trèo qua hàng rào. Ông vội kéo cái thang lên.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, he could not sleep. Every little sound made him jump.",
+     "vi": "Đêm đó, ông không sao ngủ được. Mỗi tiếng động nhỏ cũng làm ông giật mình.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🛶 🔥 🙈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After that, Robinson was very careful. He walked quietly and never made big fires.",
+     "vi": "Từ đó, Rô-bin-xơn rất cẩn thận. Ông đi lại nhẹ nhàng và không bao giờ đốt lửa to.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Years later, from a hilltop, he saw some canoes on a beach far away.",
+     "vi": "Nhiều năm sau, từ trên đỉnh đồi, ông thấy mấy chiếc thuyền độc mộc trên một bãi biển xa.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some visitors came from another island. They sat around a fire and shouted loudly.",
+     "vi": "Có mấy vị khách từ hòn đảo khác tới. Họ ngồi quanh đống lửa và la hét ầm ĩ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These men are dangerous,\" thought Robinson. \"I must hide.\"",
+     "vi": "\"Những người này nguy hiểm,\" Rô-bin-xơn nghĩ. \"Mình phải trốn đi.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lay behind the bushes and did not move.",
+     "vi": "Ông nằm sau bụi cây, không nhúc nhích.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next day, the canoes went away. \"Will they come back?\" he wondered.",
+     "vi": "Hôm sau, những chiếc thuyền rời đi. \"Liệu họ có quay lại không?\" ông tự hỏi.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🏃 🧔 ☂️ 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After twenty-five years on the island, the canoes came again.",
+     "vi": "Sau hai mươi lăm năm trên đảo, những chiếc thuyền độc mộc lại đến.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a young man ran away from the group. He ran very fast towards Robinson's hill.",
+     "vi": "Bỗng một chàng trai chạy vụt khỏi đám người. Anh chạy rất nhanh về phía ngọn đồi của Rô-bin-xơn.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two of the visitors ran after him.",
+     "vi": "Hai người trong đám khách đuổi theo anh.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He needs help!\" thought Robinson. His heart was beating fast.",
+     "vi": "\"Anh ấy cần giúp đỡ!\" Rô-bin-xơn nghĩ. Tim ông đập thình thịch.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He jumped out of the bushes with his hairy hat and his big umbrella.",
+     "vi": "Ông nhảy ra khỏi bụi cây, đầu đội mũ lông lá, tay cầm cái ô to.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go away!\" he shouted in his loudest voice. \"Go away!\"",
+     "vi": "\"Đi đi!\" ông hét bằng giọng to nhất. \"Đi ngay!\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The two men stared at the strange, hairy man. Then they ran back to their canoes and paddled away.",
+     "vi": "Hai người kia trố mắt nhìn người đàn ông kỳ lạ, lông lá. Rồi họ chạy về thuyền và chèo đi mất.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🤝 🧔 👨🏾 😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The young man stood still. He was out of breath, and he looked afraid.",
+     "vi": "Chàng trai đứng yên. Anh thở hổn hển và trông có vẻ sợ hãi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Robinson put down his umbrella and smiled.",
+     "vi": "Rô-bin-xơn đặt cái ô xuống và mỉm cười.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He touched his chest. \"My name is Robinson,\" he said slowly.",
+     "vi": "Ông chạm tay vào ngực. \"Tên tôi là Rô-bin-xơn,\" ông nói chậm rãi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The young man smiled and said his own name. But Robinson could not say it at all!",
+     "vi": "Chàng trai mỉm cười và nói tên mình. Nhưng Rô-bin-xơn không tài nào phát âm được!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Today is Friday,\" said Robinson. \"Can I call you Friday?\"",
+     "vi": "\"Hôm nay là thứ Sáu,\" Rô-bin-xơn nói. \"Tôi gọi anh là Thứ Sáu nhé?\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The young man laughed. \"Fri-day!\" he said, and he clapped his hands.",
+     "vi": "Chàng trai bật cười. \"Thứ... Sáu!\" anh nói rồi vỗ tay.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That was the beginning of a great friendship.",
+     "vi": "Đó là khởi đầu của một tình bạn tuyệt vời.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🗣️ 🐟 🦜 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Robinson and Friday did not speak the same language. So they taught each other.",
+     "vi": "Rô-bin-xơn và Thứ Sáu không nói cùng một ngôn ngữ. Thế là họ dạy nhau.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Robinson taught Friday English words, like \"bread\", \"goat\" and \"friend\".",
+     "vi": "Rô-bin-xơn dạy Thứ Sáu những từ tiếng Anh, như \"bread\" (bánh mì), \"goat\" (con dê) và \"friend\" (người bạn).",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Friday taught Robinson words from his language. He showed him how to catch fish with his hands.",
+     "vi": "Thứ Sáu dạy Rô-bin-xơn những từ trong tiếng của mình. Anh còn chỉ ông cách bắt cá bằng tay.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Poll said, \"Poor Robin Crusoe!\"",
+     "vi": "Một hôm, Poll nói: \"Rô-bin Cru-xô tội nghiệp!\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Friday jumped in surprise. \"The bird can talk!\" he cried.",
+     "vi": "Thứ Sáu giật nảy mình. \"Con chim biết nói kìa!\" anh kêu lên.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Robin is not poor now,\" laughed Robinson. \"Now I have a friend.\"",
+     "vi": "\"Rô-bin bây giờ đâu còn tội nghiệp nữa,\" Rô-bin-xơn cười. \"Giờ tôi có một người bạn rồi.\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🛶 🪓 ❄️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Friday was very good at making canoes. Robinson had good tools from the ship.",
+     "vi": "Thứ Sáu rất giỏi làm thuyền độc mộc. Còn Rô-bin-xơn có những dụng cụ tốt từ con tàu.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, they made a big, strong canoe from a tree. It took many weeks.",
+     "vi": "Họ cùng nhau đẽo một chiếc thuyền độc mộc to, chắc chắn từ một thân cây. Mất nhiều tuần liền.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the evenings, they sat by the fire. Robinson told Friday about England.",
+     "vi": "Buổi tối, họ ngồi bên bếp lửa. Rô-bin-xơn kể cho Thứ Sáu nghe về nước Anh.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In winter, white snow falls from the sky,\" he said. \"It is very cold.\"",
+     "vi": "\"Mùa đông, tuyết trắng rơi từ trên trời xuống,\" ông nói. \"Lạnh lắm.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Friday's eyes grew wide. \"Cold and white? I want to see that!\"",
+     "vi": "Mắt Thứ Sáu mở to. \"Lạnh và trắng ư? Tôi muốn được thấy!\"",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🚢 👨‍✈️ ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Three years later, a big English ship came near the island. But something was wrong.",
+     "vi": "Ba năm sau, một con tàu lớn của nước Anh đến gần hòn đảo. Nhưng có điều gì đó không ổn.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some bad sailors took the ship from their captain. They left him on the beach.",
+     "vi": "Mấy tên thủy thủ xấu đã cướp con tàu khỏi tay thuyền trưởng. Chúng bỏ ông lại trên bãi biển.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Robinson and Friday walked up to the captain. He stared at Robinson's hairy clothes.",
+     "vi": "Rô-bin-xơn và Thứ Sáu đi đến chỗ thuyền trưởng. Ông trố mắt nhìn bộ quần áo lông lá của Rô-bin-xơn.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who are you?\" asked the captain.",
+     "vi": "\"Các anh là ai?\" thuyền trưởng hỏi.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am English, like you,\" said Robinson. \"My friend and I can help you.\"",
+     "vi": "\"Tôi là người Anh, như ông,\" Rô-bin-xơn đáp. \"Bạn tôi và tôi có thể giúp ông.\"",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌙 🌳 💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, the bad sailors came to the beach again. Friday had a clever plan.",
+     "vi": "Đêm đó, bọn thủy thủ xấu lại lên bãi biển. Thứ Sáu có một kế hoạch thông minh.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He hid in the dark forest and called, \"Hello! Over here!\"",
+     "vi": "Anh nấp trong khu rừng tối và gọi: \"Này! Ở đây này!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sailors ran towards the voice. Then Friday called again from another place.",
+     "vi": "Bọn thủy thủ chạy về phía tiếng gọi. Rồi Thứ Sáu lại gọi từ một chỗ khác.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They ran up hills and down hills. They fell into streams and bushes.",
+     "vi": "Chúng chạy lên đồi, xuống đồi. Chúng ngã xuống suối, vấp vào bụi cây.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, they sat down, tired and lost. \"We give up!\" they cried.",
+     "vi": "Cuối cùng, chúng ngồi phịch xuống, mệt lử và lạc đường. \"Chúng tôi xin thua!\" chúng kêu lên.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody was hurt, and the captain got his ship back.",
+     "vi": "Không ai bị thương, và thuyền trưởng giành lại được con tàu.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🚢 🧔 👨🏾 🦜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the nineteenth of December, 1686, Robinson left his island. He was there for twenty-eight years!",
+     "vi": "Ngày mười chín tháng Mười Hai năm 1686, Rô-bin-xơn rời hòn đảo. Ông đã sống ở đó hai mươi tám năm!",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took his goat-skin hat, his umbrella and his parrot.",
+     "vi": "Ông mang theo chiếc mũ da dê, cái ô và chú vẹt.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will you come with me, Friday?\" he asked.",
+     "vi": "\"Anh có đi cùng tôi không, Thứ Sáu?\" ông hỏi.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes!\" said Friday. \"I want to see the snow!\"",
+     "vi": "\"Có chứ!\" Thứ Sáu đáp. \"Tôi muốn được ngắm tuyết!\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The two friends stood side by side and looked back at the island.",
+     "vi": "Hai người bạn đứng bên nhau, ngoái nhìn hòn đảo.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Goodbye, little island,\" said Robinson softly. Their long journey home began.",
+     "vi": "\"Tạm biệt, hòn đảo nhỏ,\" Rô-bin-xơn khẽ nói. Chuyến đi dài về nhà bắt đầu.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "robinson-crusoe-3-q1",
+   "type": "choice",
+   "prompt": "What did Robinson find in the wet sand?",
+   "promptVi": "Rô-bin-xơn thấy gì trên cát ướt?",
+   "img": "👣",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A canoe"
+    },
+    {
+     "text": "A footprint"
+    },
+    {
+     "text": "A parrot feather"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "robinson-crusoe-3-q2",
+   "type": "choice",
+   "prompt": "How did Robinson scare the two men away?",
+   "promptVi": "Rô-bin-xơn làm hai người kia sợ bỏ chạy bằng cách nào?",
+   "img": "☂️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He threw stones at them."
+    },
+    {
+     "text": "He hid their canoes."
+    },
+    {
+     "text": "He jumped out with his umbrella and shouted."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "robinson-crusoe-3-q3",
+   "type": "choice",
+   "prompt": "Why did Robinson call his friend Friday?",
+   "promptVi": "Vì sao Rô-bin-xơn gọi bạn mình là Thứ Sáu?",
+   "img": "📅",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Friday liked fish."
+    },
+    {
+     "text": "Friday came on a big ship."
+    },
+    {
+     "text": "They met on a Friday."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "robinson-crusoe-3-q4",
+   "type": "choice",
+   "prompt": "What did Friday teach Robinson?",
+   "promptVi": "Thứ Sáu đã dạy Rô-bin-xơn điều gì?",
+   "img": "🐟",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "How to grow rice"
+    },
+    {
+     "text": "How to make clay pots"
+    },
+    {
+     "text": "How to catch fish with his hands"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "robinson-crusoe-3-q5",
+   "type": "choice",
+   "prompt": "Why did Friday want to go to England?",
+   "promptVi": "Vì sao Thứ Sáu muốn đến nước Anh?",
+   "img": "❄️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The captain told him to go."
+    },
+    {
+     "text": "He wanted to find gold."
+    },
+    {
+     "text": "He wanted to see the snow."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

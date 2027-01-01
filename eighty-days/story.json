@@ -1,0 +1,723 @@
+{
+ "id": "eighty-days",
+ "pack": "lib-eighty-days",
+ "title": "Eighty Days 1: The Great Bet",
+ "titleVi": "80 ngày vòng quanh thế giới 1: Vụ cá cược lớn",
+ "emoji": "🌍",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1872)",
+ "originVi": "Tiểu thuyết của Jules Verne (1872) · Chương 1",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "People trust a person who keeps a promise.",
+  "vi": "Người biết giữ lời hứa là người đáng tin cậy.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "servant",
+   "vi": "người hầu",
+   "img": "🧑‍🍳",
+   "audio": "audio/w-servant.mp3"
+  },
+  {
+   "word": "club",
+   "vi": "câu lạc bộ",
+   "img": "🏛️",
+   "audio": "audio/w-club.mp3"
+  },
+  {
+   "word": "thief",
+   "vi": "kẻ trộm",
+   "img": "🦹",
+   "audio": "audio/w-thief.mp3"
+  },
+  {
+   "word": "steamship",
+   "vi": "tàu thủy chạy bằng hơi nước",
+   "img": "🚢",
+   "audio": "audio/w-steamship.mp3"
+  },
+  {
+   "word": "bet",
+   "vi": "cá cược",
+   "img": "🤝",
+   "audio": "audio/w-bet.mp3"
+  },
+  {
+   "word": "detective",
+   "vi": "thám tử",
+   "img": "🕵️",
+   "audio": "audio/w-detective.mp3"
+  },
+  {
+   "word": "bank note",
+   "vi": "tờ tiền",
+   "img": "💷",
+   "audio": "audio/w-bank-note.mp3"
+  },
+  {
+   "word": "master",
+   "vi": "ông chủ",
+   "img": "🎩",
+   "audio": "audio/w-master.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🎩 🕰️+ ☕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In London, in 1872, there lived a very unusual man. His name was Phileas Fogg.",
+     "vi": "Ở Luân Đôn, năm 1872, có một người đàn ông rất khác thường. Tên ông là Phileas Fogg.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was rich, tall and quiet. He never hurried, and he was never, ever late.",
+     "vi": "Ông giàu có, cao ráo và ít nói. Ông không bao giờ vội vã, và cũng không bao giờ đến muộn.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every morning, he woke up at eight o'clock. At twenty-three minutes past eight, he had tea and toast.",
+     "vi": "Sáng nào ông cũng thức dậy lúc tám giờ. Đúng tám giờ hai mươi ba phút, ông uống trà và ăn bánh mì nướng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At half past eleven, he walked to his club.",
+     "vi": "Mười một giờ rưỡi, ông đi bộ đến câu lạc bộ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took exactly 575 steps with his right foot and 576 steps with his left foot.",
+     "vi": "Ông bước đúng 575 bước chân phải và 576 bước chân trái.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody knew where his money came from. Nobody knew much about him at all.",
+     "vi": "Không ai biết tiền của ông từ đâu mà có. Cũng chẳng ai biết gì nhiều về ông.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mr. Fogg is not a man,\" people said. \"He is a clock!\"",
+     "vi": "\"Ông Fogg không phải là người,\" người ta nói. \"Ông ấy là cái đồng hồ!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎩 👨 ⌚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the second of October, Mr. Fogg sent his servant away. The poor man made a terrible mistake.",
+     "vi": "Ngày mùng hai tháng Mười, ông Fogg cho người hầu nghỉ việc. Anh chàng tội nghiệp đã phạm một lỗi khủng khiếp.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He brought Mr. Fogg some warm water, but it was two degrees too cold!",
+     "vi": "Anh ta mang nước ấm cho ông Fogg, mà nước lại nguội mất hai độ!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That same morning, a cheerful young Frenchman came to ask for the job.",
+     "vi": "Ngay sáng hôm đó, một chàng trai Pháp vui vẻ đến xin việc.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My name is Passepartout, sir,\" he said. \"I was a singer, then a circus rider, and then a fireman.",
+     "vi": "\"Thưa ông, tôi tên là Passepartout,\" anh nói. \"Tôi từng là ca sĩ, rồi diễn xiếc trên lưng ngựa, rồi làm lính cứu hỏa.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now I am tired. I want a quiet life in a quiet house.\"",
+     "vi": "Giờ tôi mệt rồi. Tôi muốn sống yên tĩnh trong một ngôi nhà yên tĩnh.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What time is it?\" asked Mr. Fogg.",
+     "vi": "\"Bây giờ là mấy giờ?\" ông Fogg hỏi.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout pulled out a big silver watch. \"It is eleven twenty-two, sir.\"",
+     "vi": "Passepartout rút ra chiếc đồng hồ bạc to. \"Thưa ông, mười một giờ hai mươi hai ạ.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your watch is four minutes slow,\" said Mr. Fogg. \"Never mind. From this moment, you work for me.\"",
+     "vi": "\"Đồng hồ của anh chậm bốn phút,\" ông Fogg nói. \"Không sao. Từ giây phút này, anh làm việc cho tôi.\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👨 🕰️+ 🏠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Passepartout looked around his new home. Every room was clean and tidy.",
+     "vi": "Passepartout ngắm nghía ngôi nhà mới. Phòng nào cũng sạch sẽ, gọn gàng.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was a clock in every room, and all the clocks showed the same second.",
+     "vi": "Phòng nào cũng có đồng hồ, và tất cả chạy khớp nhau đến từng giây.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In his bedroom, he found a long list on the wall. It told him what to do every minute of the day.",
+     "vi": "Trong phòng ngủ, anh thấy một danh sách dài trên tường. Nó ghi anh phải làm gì vào từng phút trong ngày.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout laughed and rubbed his hands. \"This is perfect!\" he said.",
+     "vi": "Passepartout bật cười, xoa xoa hai tay. \"Thế này thì tuyệt!\" anh nói.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My new master never travels. He never even runs! At last, I can have a quiet life.\"",
+     "vi": "\"Ông chủ mới của mình chẳng bao giờ đi xa. Ông ấy còn chẳng chạy bao giờ! Cuối cùng mình cũng được yên thân.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Poor Passepartout! He was wrong. He was very, very wrong.",
+     "vi": "Tội nghiệp Passepartout! Anh đã nhầm. Nhầm to rồi.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎩 👨 ♣️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, Mr. Fogg was playing cards with five friends at his club. Everyone was talking about the same thing.",
+     "vi": "Tối hôm đó, ông Fogg chơi bài với năm người bạn ở câu lạc bộ. Ai nấy đều bàn về cùng một chuyện.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Three days before, a thief walked into the Bank of England. He took fifty-five thousand pounds!",
+     "vi": "Ba hôm trước, một tên trộm đã vào Ngân hàng Anh. Hắn lấy đi năm mươi lăm nghìn bảng!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The police will never catch him,\" said Mr. Stuart. \"The world is so big.\"",
+     "vi": "\"Cảnh sát không bao giờ bắt được hắn đâu,\" ông Stuart nói. \"Thế giới rộng lớn quá.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It was big once,\" said Mr. Fogg quietly.",
+     "vi": "\"Ngày xưa thì rộng,\" ông Fogg khẽ nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Once? What do you mean? Is the world smaller now?\" asked Mr. Stuart.",
+     "vi": "\"Ngày xưa ư? Ý ông là sao? Giờ thế giới nhỏ lại à?\" ông Stuart hỏi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In a way, yes,\" said another friend. \"Now we have fast trains and steamships.",
+     "vi": "\"Theo một nghĩa nào đó thì đúng,\" một người bạn khác nói. \"Giờ ta có tàu hỏa nhanh và tàu thủy chạy bằng hơi nước.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, a person can go around the world in three months.\"",
+     "vi": "Ngày nay, người ta có thể đi vòng quanh thế giới trong ba tháng.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In eighty days,\" said Mr. Fogg. He did not even look up from his cards.",
+     "vi": "\"Trong tám mươi ngày,\" ông Fogg nói. Ông còn chẳng rời mắt khỏi quân bài.",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌍+ 🚂 🚢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One man opened a newspaper. \"He is right! Look, here is the plan.",
+     "vi": "Một người mở tờ báo ra. \"Ông ấy nói đúng! Xem này, kế hoạch đây.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From London to Egypt, seven days. From Egypt to India, thirteen days.",
+     "vi": "Từ Luân Đôn đến Ai Cập, bảy ngày. Từ Ai Cập đến Ấn Độ, mười ba ngày.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Across India by train, three days. Then thirteen days by ship to Hong Kong.",
+     "vi": "Đi tàu hỏa xuyên Ấn Độ, ba ngày. Rồi mười ba ngày tàu thủy đến Hồng Kông.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Six days to Japan. Then twenty-two days across the great Pacific Ocean to America.",
+     "vi": "Sáu ngày đến Nhật Bản. Rồi hai mươi hai ngày vượt Thái Bình Dương mênh mông sang Mỹ.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Seven days across America by train. And the last nine days, back to London.\"",
+     "vi": "Bảy ngày tàu hỏa xuyên nước Mỹ. Và chín ngày cuối cùng, trở về Luân Đôn.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The men counted on their fingers. Seven, twenty, twenty-three, thirty-six...",
+     "vi": "Mấy người đàn ông bấm đốt ngón tay. Bảy, hai mươi, hai mươi ba, ba mươi sáu...",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was true. It was eighty days exactly!",
+     "vi": "Đúng thật. Vừa tròn tám mươi ngày!",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👨 ~😠 🎩 💰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"That is only on paper!\" laughed Mr. Stuart. \"What about storms? What about broken trains? What about bad luck?\"",
+     "vi": "\"Đấy là trên giấy thôi!\" ông Stuart cười. \"Thế bão thì sao? Tàu hỏng thì sao? Xui xẻo thì sao?\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are all in my plan,\" said Mr. Fogg.",
+     "vi": "\"Tôi đã tính cả rồi,\" ông Fogg nói.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then why don't you try it yourself?\" shouted Mr. Stuart.",
+     "vi": "\"Thế sao ông không tự đi thử xem?\" ông Stuart lớn tiếng.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I would like that very much,\" said Mr. Fogg.",
+     "vi": "\"Tôi rất sẵn lòng,\" ông Fogg đáp.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The room went silent. Someone dropped a card.",
+     "vi": "Cả phòng lặng đi. Có người đánh rơi một quân bài.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have twenty thousand pounds in the bank,\" he went on. \"I will bet all of it.\"",
+     "vi": "\"Tôi có hai mươi nghìn bảng trong ngân hàng,\" ông nói tiếp. \"Tôi cược tất.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Twenty thousand pounds!\" cried his friends. \"One small accident, and you will lose it all!\"",
+     "vi": "\"Hai mươi nghìn bảng!\" các bạn ông kêu lên. \"Chỉ một sự cố nhỏ thôi là ông mất sạch!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A good traveller is ready for accidents,\" said Mr. Fogg.",
+     "vi": "\"Người đi xa có kinh nghiệm thì luôn sẵn sàng cho sự cố,\" ông Fogg nói.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎩 🤝 👨 🕗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"When will you start?\" asked Mr. Stuart.",
+     "vi": "\"Khi nào ông khởi hành?\" ông Stuart hỏi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tonight,\" said Mr. Fogg. \"There is a train at a quarter to nine.\"",
+     "vi": "\"Tối nay,\" ông Fogg đáp. \"Có một chuyến tàu lúc chín giờ kém mười lăm.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tonight?\" Mr. Stuart nearly fell off his chair.",
+     "vi": "\"Tối nay á?\" Ông Stuart suýt ngã khỏi ghế.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg opened his small notebook. \"Today is Wednesday, the second of October.",
+     "vi": "Ông Fogg mở cuốn sổ nhỏ. \"Hôm nay là thứ Tư, mùng hai tháng Mười.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "I will be back in this room on Saturday, the twenty-first of December, at a quarter to nine in the evening.",
+     "vi": "Tôi sẽ trở lại căn phòng này vào thứ Bảy, hai mươi mốt tháng Mười Hai, lúc chín giờ kém mười lăm tối.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If I am on time, you will give me twenty thousand pounds. If I am one minute late, you will get mine.\"",
+     "vi": "Nếu tôi về đúng giờ, các ông trả tôi hai mươi nghìn bảng. Nếu tôi muộn một phút, tiền của tôi là của các ông.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They shook hands. \"Go home and get ready!\" said his friends.",
+     "vi": "Họ bắt tay nhau. \"Ông về chuẩn bị đi chứ!\" các bạn ông giục.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am always ready,\" said Mr. Fogg. And he calmly finished his game of cards.",
+     "vi": "\"Lúc nào tôi cũng sẵn sàng,\" ông Fogg nói. Rồi ông bình thản chơi nốt ván bài.",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👨 ~😮 🎩 🧳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At ten to eight, the front door opened. Passepartout jumped. The list said that his master came home at midnight!",
+     "vi": "Tám giờ kém mười, cửa trước mở ra. Passepartout giật bắn mình. Danh sách ghi là nửa đêm ông chủ mới về cơ mà!",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are leaving in ten minutes,\" said Mr. Fogg. \"We are going around the world.\"",
+     "vi": "\"Mười phút nữa chúng ta lên đường,\" ông Fogg nói. \"Chúng ta sẽ đi vòng quanh thế giới.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout's mouth fell open. \"Around the... around the world?\"",
+     "vi": "Passepartout há hốc miệng. \"Vòng quanh... vòng quanh thế giới ạ?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In eighty days. So we cannot lose a minute.\"",
+     "vi": "\"Trong tám mươi ngày. Nên không được phí một phút nào.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But... the suitcases, sir?\"",
+     "vi": "\"Nhưng... còn va li thì sao, thưa ông?\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No suitcases. Just one small bag. Take two shirts and three pairs of socks for each of us.\"",
+     "vi": "\"Không va li gì cả. Chỉ một túi nhỏ thôi. Mang cho mỗi người hai áo sơ mi và ba đôi tất.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout ran to his room and sat down on the bed. \"And I wanted a quiet life!\" he said.",
+     "vi": "Passepartout chạy về phòng, ngồi phịch xuống giường. \"Thế mà mình chỉ muốn sống yên tĩnh!\" anh than.",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎩 👩 🧒 💷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At eight o'clock, the bag was ready. Mr. Fogg put a thick pile of bank notes inside it.",
+     "vi": "Tám giờ, chiếc túi đã sẵn sàng. Ông Fogg bỏ vào đó một xấp tiền dày cộp.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take good care of this bag,\" he said. \"Half of my money is in it: twenty thousand pounds.\"",
+     "vi": "\"Giữ chiếc túi này cẩn thận nhé,\" ông nói. \"Một nửa tài sản của tôi ở trong đó: hai mươi nghìn bảng.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout nearly dropped it. Suddenly the little bag felt as heavy as gold!",
+     "vi": "Passepartout suýt đánh rơi. Bỗng nhiên chiếc túi nhỏ nặng như vàng!",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Outside the station, a poor woman was standing in the rain with a small child. She had no shoes.",
+     "vi": "Bên ngoài nhà ga, một người phụ nữ nghèo đứng dưới mưa cùng một em nhỏ. Chị không có giày.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg stopped. He gave her all the money that he won at cards that evening.",
+     "vi": "Ông Fogg dừng lại. Ông đưa cho chị tất cả số tiền ông thắng bài tối hôm đó.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am glad that I met you,\" he said, and he walked on.",
+     "vi": "\"Tôi rất vui vì được gặp chị,\" ông nói rồi bước tiếp.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout's eyes were wet. Perhaps his master was not a clock. Perhaps he had a heart.",
+     "vi": "Mắt Passepartout rưng rưng. Có lẽ ông chủ không phải là cái đồng hồ. Có lẽ ông có một trái tim.",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚂+ 👨 ~😱 🎩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Five friends were waiting beside the train. \"You can check my passport when I come back,\" Mr. Fogg told them.",
+     "vi": "Năm người bạn đang chờ bên đoàn tàu. \"Khi tôi về, các ông cứ kiểm tra hộ chiếu của tôi,\" ông Fogg bảo họ.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We trust you,\" they said. \"But please, don't be late!\"",
+     "vi": "\"Chúng tôi tin ông,\" họ nói. \"Nhưng ông nhớ đừng về muộn đấy!\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At a quarter to nine, a whistle blew. The train moved slowly into the dark and the rain.",
+     "vi": "Chín giờ kém mười lăm, còi tàu vang lên. Đoàn tàu từ từ lăn bánh vào bóng tối và màn mưa.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, Passepartout gave a terrible cry.",
+     "vi": "Bỗng Passepartout kêu lên một tiếng thảm thiết.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is it?\" asked Mr. Fogg.",
+     "vi": "\"Có chuyện gì vậy?\" ông Fogg hỏi.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My lamp, sir! I forgot to turn off the gas lamp in my bedroom!\"",
+     "vi": "\"Cái đèn, thưa ông! Tôi quên tắt đèn ga trong phòng ngủ!\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very well,\" said Mr. Fogg calmly. \"It will burn for eighty days. And you will pay for the gas.\"",
+     "vi": "\"Được thôi,\" ông Fogg bình thản nói. \"Nó sẽ cháy suốt tám mươi ngày. Và anh sẽ trả tiền ga.\"",
+     "audio": "audio/l73.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📰 👮 ~😮 ✉️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon, everyone in London was talking about Phileas Fogg. A few people thought that he could win.",
+     "vi": "Chẳng mấy chốc, cả Luân Đôn bàn tán về Phileas Fogg. Vài người nghĩ ông có thể thắng.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Most people laughed. \"Eighty days? He is crazy! Nobody should bet so much money!\" they said.",
+     "vi": "Phần lớn thì cười. \"Tám mươi ngày ư? Ông ta điên rồi! Chẳng ai nên cược nhiều tiền như thế!\" họ nói.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, one week later, a short message arrived at the main police station in London.",
+     "vi": "Rồi một tuần sau, một bức điện ngắn gửi đến sở cảnh sát Luân Đôn.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It came from Egypt, from a detective called Fix. The chief of police read it twice.",
+     "vi": "Bức điện gửi từ Ai Cập, của một thám tử tên là Fix. Ông cảnh sát trưởng đọc đi đọc lại hai lần.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It said, \"I have found the bank thief. His name is Phileas Fogg.\"",
+     "vi": "Bức điện viết: \"Tôi đã tìm ra tên trộm ngân hàng. Tên hắn là Phileas Fogg.\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Was it true? Was the quiet man with all the clocks really a thief?",
+     "vi": "Có thật không? Người đàn ông trầm lặng với bao nhiêu chiếc đồng hồ ấy, lẽ nào lại là kẻ trộm?",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "eighty-days-q1",
+   "type": "choice",
+   "prompt": "Why did Mr. Fogg send his old servant away?",
+   "promptVi": "Vì sao ông Fogg cho người hầu cũ nghỉ việc?",
+   "img": "🌡️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The servant was a thief."
+    },
+    {
+     "text": "The servant lost his watch."
+    },
+    {
+     "text": "The water was two degrees too cold."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-q2",
+   "type": "choice",
+   "prompt": "What did Passepartout want in his new job?",
+   "promptVi": "Passepartout mong muốn gì ở công việc mới?",
+   "img": "🏠",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A quiet life."
+    },
+    {
+     "text": "A lot of money."
+    },
+    {
+     "text": "A long journey."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-q3",
+   "type": "choice",
+   "prompt": "What will happen if Mr. Fogg comes back late?",
+   "promptVi": "Nếu ông Fogg về muộn thì sao?",
+   "img": "⏰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He must start again."
+    },
+    {
+     "text": "He will go to prison."
+    },
+    {
+     "text": "He will lose his money."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-q4",
+   "type": "choice",
+   "prompt": "Why did Passepartout cry out on the train?",
+   "promptVi": "Vì sao Passepartout kêu lên trên tàu?",
+   "img": "🚂",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He forgot to turn off his lamp."
+    },
+    {
+     "text": "He saw the bank thief."
+    },
+    {
+     "text": "He lost the bag of money."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-q5",
+   "type": "choice",
+   "prompt": "How do we know that Mr. Fogg was kind?",
+   "promptVi": "Nhờ đâu ta biết ông Fogg tốt bụng?",
+   "img": "❤️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He gave money to a poor woman."
+    },
+    {
+     "text": "He played cards every day."
+    },
+    {
+     "text": "He was never late."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

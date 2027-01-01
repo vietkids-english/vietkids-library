@@ -1,0 +1,158 @@
+{
+  "id": "lib-s-magnets",
+  "strand": "B",
+  "level": "g2",
+  "title": "Magic Magnets",
+  "titleVi": "Nam châm kỳ diệu",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-magnets",
+  "bytes": 443172,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 557,
+      "sha": "10250e9d017986ab"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16365,
+      "sha": "eaa476f9008efee4"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 37005,
+      "sha": "3184885562354841"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24909,
+      "sha": "a112a93b1bddc758"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 24621,
+      "sha": "6851a904925d6c14"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 29805,
+      "sha": "ae5971af3033068e"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 9740,
+      "sha": "0a2021dcbd3edaaf"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 33741,
+      "sha": "af7cdcd8a8e7ded0"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 19053,
+      "sha": "abf031decf1406ce"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 18285,
+      "sha": "6cd886b6810489c4"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11852,
+      "sha": "5597ea1b30a07844"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11661,
+      "sha": "56b0bae186c6459a"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13677,
+      "sha": "c56ab4c99b2e76a7"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14348,
+      "sha": "b0bf62b3f97f63f0"
+    },
+    {
+      "path": "audio/w-magnet.mp3",
+      "bytes": 11180,
+      "sha": "f15682ed73328217"
+    },
+    {
+      "path": "audio/w-metal.mp3",
+      "bytes": 9740,
+      "sha": "3d5cf1a4b8490d1c"
+    },
+    {
+      "path": "audio/w-paper.mp3",
+      "bytes": 10172,
+      "sha": "a74dfc6fbdca6eec"
+    },
+    {
+      "path": "audio/w-pull.mp3",
+      "bytes": 9884,
+      "sha": "de7a70ec09cbdfbd"
+    },
+    {
+      "path": "audio/w-push.mp3",
+      "bytes": 9596,
+      "sha": "b60e2150b19ec62f"
+    },
+    {
+      "path": "audio/w-wood.mp3",
+      "bytes": 9740,
+      "sha": "4b370034f624914e"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 22688,
+      "sha": "dcac9f4e8e101ab4"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15674,
+      "sha": "9e2a5f032bf9d60c"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 12164,
+      "sha": "a02af74b050c2379"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 8376,
+      "sha": "55222b47fc359218"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 12172,
+      "sha": "4236a27bece055be"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 19796,
+      "sha": "8f45b137c649046b"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 21996,
+      "sha": "a8a16d561b3b22d5"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4375,
+      "sha": "66fa1d1b9ae00de4"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

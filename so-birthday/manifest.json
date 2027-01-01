@@ -1,0 +1,143 @@
+{
+  "id": "lib-so-birthday",
+  "strand": "B",
+  "level": "g1",
+  "title": "Happy Birthday, Mia!",
+  "titleVi": "Chúc mừng sinh nhật Mia!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-birthday",
+  "bytes": 406230,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 533,
+      "sha": "31dd93bd23afcb04"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25005,
+      "sha": "0b9c25a80cd9f730"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16653,
+      "sha": "fe31340acd83d796"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18861,
+      "sha": "86b4c7d17f4fe6d7"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 18861,
+      "sha": "a974735e7970eac4"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 26733,
+      "sha": "61a7dc3bfbbd4626"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 16941,
+      "sha": "0c16bc9166ce9255"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 24429,
+      "sha": "48e8e5b780f265a9"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30669,
+      "sha": "3ee09762229b9393"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 9453,
+      "sha": "e9e3dfdc6ed45ee0"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13773,
+      "sha": "fce0d7be59aa812b"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11277,
+      "sha": "da6e58e5471484b1"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15356,
+      "sha": "cd650e3fe92fc70b"
+    },
+    {
+      "path": "audio/w-birthday.mp3",
+      "bytes": 12476,
+      "sha": "ef31934d613e64aa"
+    },
+    {
+      "path": "audio/w-candle.mp3",
+      "bytes": 11180,
+      "sha": "40d37b6b6ab9940c"
+    },
+    {
+      "path": "audio/w-gift.mp3",
+      "bytes": 10460,
+      "sha": "fc3bb28c78a2488f"
+    },
+    {
+      "path": "audio/w-party.mp3",
+      "bytes": 11180,
+      "sha": "2966dc2a9a7003b1"
+    },
+    {
+      "path": "audio/w-seven.mp3",
+      "bytes": 10460,
+      "sha": "2ee24c69844dbf3d"
+    },
+    {
+      "path": "audio/w-wish.mp3",
+      "bytes": 10028,
+      "sha": "c92acff894e2a86d"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12602,
+      "sha": "9405f218fcd4bfd9"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20728,
+      "sha": "f96090df27698a2e"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21990,
+      "sha": "5e5471b9ac5707e5"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26638,
+      "sha": "19550806f183d9fb"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 25796,
+      "sha": "9283b48b90b95594"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4148,
+      "sha": "082e85f585cac585"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

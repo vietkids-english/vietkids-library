@@ -1,0 +1,153 @@
+{
+  "id": "lib-pp-goodall",
+  "strand": "B",
+  "level": "g2",
+  "title": "Jane and the Chimpanzees",
+  "titleVi": "Jane và những chú tinh tinh",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-goodall",
+  "bytes": 558402,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 596,
+      "sha": "ec114510bbd87f19"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 30477,
+      "sha": "ac8391bc00189e68"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19053,
+      "sha": "a3a342fe5dbc0aec"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 28940,
+      "sha": "575c0346b2cd9e27"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 22413,
+      "sha": "39dc7ff9d9636887"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 35085,
+      "sha": "76fa4400f8057bfc"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 28269,
+      "sha": "b6f0e869839e30cc"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 29901,
+      "sha": "dbddc48a7ff5858d"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 39021,
+      "sha": "267f86681b1fcefc"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 30669,
+      "sha": "c7fcfcf29a65cc4c"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27981,
+      "sha": "8209811a366f17b1"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13197,
+      "sha": "ef917469688efcab"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15405,
+      "sha": "6dcebeaafd02910f"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14541,
+      "sha": "e12c1134d156c747"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13293,
+      "sha": "933954128503b20b"
+    },
+    {
+      "path": "audio/w-africa.mp3",
+      "bytes": 10748,
+      "sha": "8e4da674bbb67a54"
+    },
+    {
+      "path": "audio/w-chimpanzee.mp3",
+      "bytes": 12332,
+      "sha": "300855bf4c6ab76d"
+    },
+    {
+      "path": "audio/w-forest.mp3",
+      "bytes": 10892,
+      "sha": "7065e743f991395f"
+    },
+    {
+      "path": "audio/w-notebook.mp3",
+      "bytes": 11324,
+      "sha": "81df555229646962"
+    },
+    {
+      "path": "audio/w-tool.mp3",
+      "bytes": 9740,
+      "sha": "935b461fa7adb017"
+    },
+    {
+      "path": "audio/w-watch.mp3",
+      "bytes": 10316,
+      "sha": "1a3e9a35f8df52ef"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 22244,
+      "sha": "db1bb1d0a5204c10"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 33122,
+      "sha": "4e1ebed2fe08d642"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21346,
+      "sha": "43c2c93ae70b5d6a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28154,
+      "sha": "a825d1b2ed57f56d"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 34242,
+      "sha": "dc85ccf9a418b888"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5101,
+      "sha": "29f2b69d4541dd6d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

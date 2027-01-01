@@ -1,0 +1,153 @@
+{
+  "id": "lib-wh-stars",
+  "strand": "B",
+  "level": "g1",
+  "title": "Why Do Stars Twinkle?",
+  "titleVi": "Vì sao các vì sao lấp lánh?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-stars",
+  "bytes": 433355,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 527,
+      "sha": "67211b87398874e8"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 34797,
+      "sha": "76b4da59c91ff7a7"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 37677,
+      "sha": "ccd726a6ab9d5cb1"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 26541,
+      "sha": "52bc159420fbe563"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 29133,
+      "sha": "ae8e143cc9a91036"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27981,
+      "sha": "5438542da22262fe"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 23085,
+      "sha": "91b5736e56207c61"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 16269,
+      "sha": "5584cf24796e3f7b"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29037,
+      "sha": "0dd3e407d65ef295"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13197,
+      "sha": "46312cb765472a80"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 10989,
+      "sha": "15c7f4d6616b670a"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14829,
+      "sha": "57d26e362ac1f2cd"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13197,
+      "sha": "ad7b132067f972fd"
+    },
+    {
+      "path": "audio/w-air.mp3",
+      "bytes": 9308,
+      "sha": "9ba3c364d417b16d"
+    },
+    {
+      "path": "audio/w-far.mp3",
+      "bytes": 9452,
+      "sha": "40d75bb7bf545625"
+    },
+    {
+      "path": "audio/w-planet.mp3",
+      "bytes": 11036,
+      "sha": "434c0318986a1139"
+    },
+    {
+      "path": "audio/w-star.mp3",
+      "bytes": 10892,
+      "sha": "63b20c779d919e7f"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9020,
+      "sha": "646e75e61a3396c3"
+    },
+    {
+      "path": "audio/w-twinkle.mp3",
+      "bytes": 10604,
+      "sha": "e4bec3f9b168b3d4"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20762,
+      "sha": "b71963d3a74b6c8e"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19526,
+      "sha": "427f8e52758dd228"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 8572,
+      "sha": "8418e4673beda80c"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 8990,
+      "sha": "29b1abbe940700ac"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11588,
+      "sha": "7f9ab6369a08a95f"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12950,
+      "sha": "dea1c7fdae3a4a7a"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 8632,
+      "sha": "a46b0b076f8b25a5"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4764,
+      "sha": "28360b71413c6ff0"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

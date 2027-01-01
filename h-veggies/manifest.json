@@ -1,0 +1,138 @@
+{
+  "id": "lib-h-veggies",
+  "strand": "A",
+  "level": "k",
+  "title": "Green Power",
+  "titleVi": "Sức mạnh rau xanh",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/h-veggies",
+  "bytes": 360039,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 475,
+      "sha": "c5fd58591cd47ade"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 12333,
+      "sha": "4ff5c96f5b5c5f03"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 26733,
+      "sha": "1a6cc2c8287f80af"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15405,
+      "sha": "3f1aec37dcd7bfba"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 14157,
+      "sha": "589272771df8c9e1"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 14492,
+      "sha": "76bda3d21a32ad72"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 27309,
+      "sha": "64eb82e61b6ea3a5"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 24333,
+      "sha": "a38aab88141c786b"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14637,
+      "sha": "6eac4d242b925f7b"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 16364,
+      "sha": "d9268b71befc5831"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14061,
+      "sha": "1b1e0386ae16e313"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13196,
+      "sha": "067bd4d484461654"
+    },
+    {
+      "path": "audio/w-carrot.mp3",
+      "bytes": 10172,
+      "sha": "7993efac3a7a7fd9"
+    },
+    {
+      "path": "audio/w-corn.mp3",
+      "bytes": 9884,
+      "sha": "8558adbc256cf9be"
+    },
+    {
+      "path": "audio/w-eat.mp3",
+      "bytes": 9164,
+      "sha": "e81b145ccca0ecf7"
+    },
+    {
+      "path": "audio/w-strong.mp3",
+      "bytes": 11468,
+      "sha": "4579d38337392a3a"
+    },
+    {
+      "path": "audio/w-vegetables.mp3",
+      "bytes": 12476,
+      "sha": "52739103d29308c8"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 21644,
+      "sha": "4eb2c75da37eee52"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20812,
+      "sha": "26010483560934ec"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19580,
+      "sha": "e8d7431e0f767cbd"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12924,
+      "sha": "3b74b15fa227c26f"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21310,
+      "sha": "a453fdbb44db763d"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 13532,
+      "sha": "d2dc32656e5cbfcd"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3578,
+      "sha": "d2bdb512213121cd"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "lib-h-helper",
+  "strand": "B",
+  "level": "g2",
+  "title": "Little Helpers",
+  "titleVi": "Những người giúp việc nhỏ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/h-helper",
+  "bytes": 432241,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 532,
+      "sha": "557861736e5af92e"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25101,
+      "sha": "91db0eb37610f5e3"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 11373,
+      "sha": "86f5c11d3cd46629"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18573,
+      "sha": "dd6ae41984f44cc0"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 12621,
+      "sha": "b017cdd07695679b"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 17421,
+      "sha": "db57b7cc0d0693c0"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24525,
+      "sha": "7312e8620e9a701a"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 36717,
+      "sha": "e69a2a80e6f022d8"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 23661,
+      "sha": "e8954431d7779910"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12429,
+      "sha": "fdf574367155bc2d"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 10989,
+      "sha": "443b4bee9ed15c78"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11181,
+      "sha": "7cbea69a9494dafe"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13772,
+      "sha": "86a991cbc129e913"
+    },
+    {
+      "path": "audio/w-dishes.mp3",
+      "bytes": 10604,
+      "sha": "9bb4d85b4c8b8463"
+    },
+    {
+      "path": "audio/w-help.mp3",
+      "bytes": 10172,
+      "sha": "a9a350e5bc6d24e4"
+    },
+    {
+      "path": "audio/w-plants.mp3",
+      "bytes": 10604,
+      "sha": "c9d8df61ba3273ef"
+    },
+    {
+      "path": "audio/w-sweep.mp3",
+      "bytes": 10028,
+      "sha": "4b07d964b9eb0a1e"
+    },
+    {
+      "path": "audio/w-table.mp3",
+      "bytes": 10172,
+      "sha": "8d926e3f3c8c29e3"
+    },
+    {
+      "path": "audio/w-tired.mp3",
+      "bytes": 10892,
+      "sha": "ee76d1136d7fa958"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 22314,
+      "sha": "bc7dbe98f1ffe57f"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20590,
+      "sha": "2dfb6df40a22bbc0"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 9666,
+      "sha": "437fc55736c32543"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 19790,
+      "sha": "b37f1e02506ee1cd"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 29484,
+      "sha": "9f5fe1308c25cf68"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 15148,
+      "sha": "c99b950734dc1e24"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 29712,
+      "sha": "8234c23f31416765"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4170,
+      "sha": "7ce95d8b76ae7365"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

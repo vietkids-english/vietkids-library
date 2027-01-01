@@ -1,0 +1,723 @@
+{
+ "id": "n-ha-long",
+ "pack": "lib-n-ha-long",
+ "title": "Islands of Stone",
+ "titleVi": "Những hòn đảo đá",
+ "emoji": "🏝️",
+ "level": "g5",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Old stories touch our hearts, and science feeds our minds. Both can teach us to protect a wonderful place.",
+  "vi": "Truyện xưa chạm đến trái tim, khoa học nuôi trí óc. Cả hai đều dạy ta giữ gìn một nơi tuyệt đẹp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bay",
+   "vi": "vịnh",
+   "img": "🚤",
+   "audio": "audio/w-bay.mp3"
+  },
+  {
+   "word": "limestone",
+   "vi": "đá vôi",
+   "img": "⛰️",
+   "audio": "audio/w-limestone.mp3"
+  },
+  {
+   "word": "fossil",
+   "vi": "hóa thạch",
+   "img": "🐚",
+   "audio": "audio/w-fossil.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🔦",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "stalactite",
+   "vi": "nhũ đá",
+   "img": "💧",
+   "audio": "audio/w-stalactite.mp3"
+  },
+  {
+   "word": "kayak",
+   "vi": "thuyền kayak",
+   "img": "🚣",
+   "audio": "audio/w-kayak.mp3"
+  },
+  {
+   "word": "pebble",
+   "vi": "viên sỏi",
+   "img": "⚪",
+   "audio": "audio/w-pebble.mp3"
+  },
+  {
+   "word": "heritage",
+   "vi": "di sản",
+   "img": "🏛️",
+   "audio": "audio/w-heritage.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sea",
+   "art": "🚢 🌫️ 🏝️ ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The boat left the harbour early in the morning. The sea was flat, and thick mist covered everything.",
+     "vi": "Con thuyền rời bến từ sáng sớm. Mặt biển phẳng lặng, sương dày phủ kín mọi thứ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't see anything,\" said Mia. \"Did we pay to look at a cloud?\"",
+     "vi": "\"Em chẳng thấy gì cả,\" Mia nói. \"Mình mua vé để ngắm mây à?\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a huge dark shape appeared. It had a round head and wide shoulders.",
+     "vi": "Bỗng một khối đen khổng lồ hiện ra. Nó có cái đầu tròn và đôi vai rộng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A giant!\" she cried, and she hid behind Grandpa Ba.",
+     "vi": "\"Người khổng lồ!\" bạn kêu lên rồi nấp sau ông Ba.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sun came out. The giant was an island of grey rock, with green trees on top.",
+     "vi": "Mặt trời ló ra. Người khổng lồ hóa ra là một đảo đá xám, trên đỉnh mọc đầy cây xanh.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Behind it stood another one, and another. Stone islands were everywhere.",
+     "vi": "Sau nó lại một đảo, rồi một đảo nữa. Đâu đâu cũng là đảo đá.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🐉 💎 🌊 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Who put them all here?\" asked Mia.",
+     "vi": "\"Ai đặt bao nhiêu đảo ở đây thế ông?\" Mia hỏi.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa sat down on a wooden bench. \"The old story says a mother dragon and her children did.\"",
+     "vi": "Ông ngồi xuống chiếc ghế gỗ. \"Truyện xưa kể là rồng mẹ cùng đàn con.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, enemy ships came from the sea. The dragons flew down from the sky to help our people.\"",
+     "vi": "\"Ngày xưa, thuyền giặc kéo đến từ biển. Đàn rồng từ trời bay xuống giúp dân ta.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They blew jewels out of their mouths. The jewels turned into islands, like a great stone wall.\"",
+     "vi": "\"Rồng phun ngọc từ miệng ra. Ngọc hóa thành đảo, như bức tường đá khổng lồ.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The enemy ships crashed into them, and the country was saved.\"",
+     "vi": "\"Thuyền giặc đâm vào đảo, và đất nước được bình yên.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ha Long means the dragon comes down,\" said Grandpa proudly.",
+     "vi": "\"Hạ Long nghĩa là rồng đáp xuống,\" ông tự hào nói.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked into the green water. \"Is the baby dragon still down there?\"",
+     "vi": "Mia nhìn xuống làn nước xanh. \"Rồng con còn ở dưới đó không ạ?\"",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🐚 🔍 🏖️ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At noon, they stopped at a tiny beach. Minh found something in a grey rock.",
+     "vi": "Buổi trưa, thuyền ghé một bãi cát bé xíu. Minh thấy một thứ lạ trên tảng đá xám.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It looked like a shell, but it was part of the stone.",
+     "vi": "Đó là hình một con sò, nhưng nó là một phần của đá.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How did a shell get inside a stone?\" he asked.",
+     "vi": "\"Sao con sò lại chui được vào trong đá ạ?\" cậu hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa put on his glasses. \"That looks like a fossil, what is left of something very old.\"",
+     "vi": "Ông đeo kính vào. \"Trông như hóa thạch, dấu tích của sinh vật từ rất xưa.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The dragon story warms the heart,\" he said. \"This rock tells the science story.\"",
+     "vi": "\"Chuyện rồng làm ấm lòng,\" ông nói. \"Còn tảng đá này kể chuyện khoa học.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hundreds of millions of years ago,\" Grandpa went on, \"there was a warm sea here.\"",
+     "vi": "\"Hàng trăm triệu năm trước,\" ông kể tiếp, \"nơi đây là một vùng biển ấm.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Were you there?\" asked Mia.",
+     "vi": "\"Hồi đó ông có ở đấy không ạ?\" Mia hỏi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm old, but not that old!\" laughed Grandpa.",
+     "vi": "\"Ông già thật, nhưng chưa già đến thế!\" ông cười.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🐚 🌊 ⛰️ ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa piled three towels on the deck. \"That sea was full of shells, corals and tiny creatures.\"",
+     "vi": "Ông chồng ba chiếc khăn lên sàn thuyền. \"Biển ấy có sò ốc, san hô và vô số sinh vật tí hon.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When they died, their hard parts sank to the bottom.\"",
+     "vi": "\"Khi chúng chết, phần cứng chìm xuống đáy.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"More fell on top,\" he went on, \"and more, for millions of years.\"",
+     "vi": "\"Lớp mới phủ lên,\" ông kể tiếp, \"rồi lại thêm, suốt hàng triệu năm.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pressed the towels with both hands. \"The weight pressed the bottom layers very hard. Slowly, they became limestone.\"",
+     "vi": "Ông dùng hai tay ấn lên chồng khăn. \"Sức nặng ép các lớp dưới thật chặt. Dần dần, chúng thành đá vôi.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But we're not under the sea now,\" said Minh. \"Look, the rock is high above my head.\"",
+     "vi": "\"Nhưng giờ mình có ở dưới biển đâu ạ,\" Minh nói. \"Đá cao quá đầu cháu kìa.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ground moves,\" said Grandpa. \"Too slowly to feel. Over a very long time, it pushed the old sea floor up.\"",
+     "vi": "\"Mặt đất có chuyển động,\" ông đáp. \"Chậm đến mức không cảm thấy. Qua rất lâu, nó đẩy đáy biển xưa lên.\"",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🌧️ 🧪 ✨ ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Then why isn't it one big flat piece?\" asked Minh.",
+     "vi": "\"Thế sao nó không phải một mảng phẳng to ạ?\" Minh hỏi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ask the rain,\" said Grandpa. \"Rainwater is a little bit sour. It eats limestone, very slowly.\"",
+     "vi": "\"Hỏi mưa ấy,\" ông nói. \"Nước mưa hơi chua. Nó ăn mòn đá vôi, rất chậm.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia laughed. \"Water can't eat stone!\"",
+     "vi": "Mia cười. \"Nước sao ăn được đá ạ!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa borrowed some vinegar from the cook. Vinegar is much more sour than rain.",
+     "vi": "Ông xin bác đầu bếp chút giấm. Giấm chua hơn nước mưa nhiều.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia dropped a little onto a small piece of limestone. It began to fizz, and tiny bubbles appeared.",
+     "vi": "Mia nhỏ một chút lên mẩu đá vôi nhỏ. Đá bắt đầu xèo xèo, bọt li ti nổi lên.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's cooking!\" she shouted.",
+     "vi": "\"Đá đang sôi!\" bạn hét lên.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Grandpa, \"it's slowly disappearing. Rain does the same, and it has had millions of years.\"",
+     "vi": "\"Không,\" ông đáp, \"nó đang tan dần đấy. Mưa cũng làm vậy, mà mưa có hàng triệu năm.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In all that time, rain opened cracks and made valleys between the hills,\" he said.",
+     "vi": "\"Qua ngần ấy thời gian, mưa khoét rộng khe nứt, tạo thung lũng giữa đồi núi,\" ông nói.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🧊 🌊 ⛰️ ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Valleys?\" said Minh. \"But I only see water.\"",
+     "vi": "\"Thung lũng ạ?\" Minh nói. \"Cháu chỉ thấy nước thôi.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa put some stones in a tub and gave Minh a cup of water.",
+     "vi": "Ông xếp mấy hòn đá vào chậu rồi đưa Minh một cốc nước.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A very cold time is called an ice age,\" said Grandpa. \"Much of the world's water was locked in ice.\"",
+     "vi": "\"Thời kỳ rất lạnh gọi là kỷ băng hà,\" ông nói. \"Khi ấy rất nhiều nước trên thế giới bị giữ trong băng.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the sea was much lower,\" he said. \"People could walk here.\"",
+     "vi": "\"Vì thế mực biển thấp hơn nhiều,\" ông nói. \"Người ta đi bộ được ở chỗ này.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then the world grew warmer, and the ice melted. Pour now!\"",
+     "vi": "\"Rồi Trái Đất ấm lên, băng tan. Cháu đổ đi!\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh poured slowly. The water filled the low places. Only the tops of the stones stayed dry.",
+     "vi": "Minh đổ từ từ. Nước ngập các chỗ trũng. Chỉ đỉnh mấy hòn đá còn khô.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Islands!\" said Minh.",
+     "vi": "\"Thành đảo rồi!\" Minh reo.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nearly two thousand of them in our bay,\" said Grandpa.",
+     "vi": "\"Vịnh mình có gần hai nghìn hòn như thế,\" ông nói.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🔦 💧 👃 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They climbed up to Sung Sot Cave. Its name means the cave of surprises.",
+     "vi": "Cả nhà leo lên hang Sửng Sốt. Tên hang nghĩa là hang đầy bất ngờ.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was huge inside. Stone shapes hung from the roof like frozen waterfalls.",
+     "vi": "Bên trong rộng mênh mông. Đá rủ từ trần xuống như thác nước đóng băng.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These are stalactites,\" said Grandpa. \"Water drips through the rock and leaves a tiny bit of stone behind.\"",
+     "vi": "\"Đây là nhũ đá,\" ông nói. \"Nước rỉ qua đá và để lại một chút xíu đá.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They grow very slowly. Fingers leave oil and dirt on them, so please don't touch.\"",
+     "vi": "\"Chúng lớn cực kỳ chậm. Ngón tay để lại mồ hôi và bụi bẩn, nên đừng sờ nhé.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh's hand was already halfway there. He pulled it back and hid it behind him.",
+     "vi": "Tay Minh đã vươn ra được nửa đường. Cậu rụt lại, giấu ra sau lưng.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was only pointing!\"",
+     "vi": "\"Cháu chỉ chỉ tay thôi mà!\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! A cold drop fell right on the end of his nose.",
+     "vi": "Tách! Một giọt nước lạnh rơi trúng chóp mũi cậu.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The cave is touching you instead,\" said Mia.",
+     "vi": "\"Thế là hang sờ anh rồi,\" Mia nói.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🚣 🐒 🌿 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, they got into kayaks and paddled towards Luon Cave. It was a low tunnel through a mountain.",
+     "vi": "Sau đó, mọi người xuống thuyền kayak, chèo về phía hang Luồn. Đó là một đường hầm thấp xuyên núi.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Heads down!\" said Grandpa. The rock passed just above their hats.",
+     "vi": "\"Cúi đầu xuống!\" ông nhắc. Vòm đá lướt ngay trên mũ.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the other side was a round lagoon, with tall cliffs all around it. It was very quiet.",
+     "vi": "Phía bên kia là một hồ tròn, vách đá cao bao quanh. Yên tĩnh vô cùng.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Monkeys jumped from branch to branch. One stared at Mia's banana.",
+     "vi": "Khỉ chuyền từ cành này sang cành khác. Một chú nhìn chằm chằm quả chuối của Mia.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is that the famous golden-headed langur?\" asked Minh.",
+     "vi": "\"Đấy có phải con voọc đầu vàng nổi tiếng không ạ?\" Minh hỏi.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, that's an ordinary monkey. The langur lives only on Cat Ba Island, next to this bay.\"",
+     "vi": "\"Không, đó là khỉ thường. Voọc đầu vàng chỉ sống ở đảo Cát Bà, sát vịnh này.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Once there were very few. Today there are about a hundred, and people guard them carefully.\"",
+     "vi": "\"Có thời chúng còn rất ít. Nay được khoảng một trăm con, và người ta bảo vệ chúng rất cẩn thận.\"",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🏠 🐕 👧 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way back, they visited Cua Van, an old fishing village on the water.",
+     "vi": "Trên đường về, cả nhà ghé Cửa Vạn, một làng chài cổ trên mặt nước.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A girl called Linh waved from a floating raft. A brown dog slept beside her.",
+     "vi": "Một cô bé tên Linh đứng trên chiếc bè nổi vẫy tay. Bên cạnh là chú chó nâu đang ngủ.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Does your dog ever go for a walk?\" asked Mia.",
+     "vi": "\"Chó của bạn có được đi dạo không?\" Mia hỏi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He walks to that end and back,\" said Linh. \"Then he needs a rest.\"",
+     "vi": "\"Nó đi đến đầu kia rồi quay lại,\" Linh đáp. \"Xong là phải nằm nghỉ.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My grandma was born on a boat,\" she said. \"Families here fished and slept on the water.\"",
+     "vi": "\"Bà tớ sinh ra trên thuyền đấy,\" bạn kể. \"Người làng tớ đánh cá và ngủ ngay trên mặt nước.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 2014, many families moved onto land. Now Linh goes to school there.",
+     "vi": "Năm 2014, nhiều gia đình chuyển lên bờ. Giờ Linh đi học trên đó.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We still come back to work,\" she said. \"This water is our home.\"",
+     "vi": "\"Người làng tớ vẫn quay lại làm việc,\" bạn nói. \"Vùng nước này là nhà của bọn tớ.\"",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🗑️ 🛍️ 🌍 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Linh rowed with them for a while. Suddenly, Mia saw something white under the water.",
+     "vi": "Linh chèo thuyền đi cùng một đoạn. Bỗng Mia thấy vật gì trăng trắng lập lờ dưới nước.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A jellyfish!\" she said. It was a plastic bag. A piece of white foam floated after it.",
+     "vi": "\"Sứa kìa!\" bạn nói. Hóa ra là túi ni lông. Một mẩu xốp trắng trôi theo sau.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia lifted the bag out with her paddle. Linh caught the foam in her net.",
+     "vi": "Mia lấy mái chèo vớt chiếc túi lên. Linh dùng vợt hớt mẩu xốp.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sea animals can swallow these things,\" said Grandpa. \"That can kill them.\"",
+     "vi": "\"Sinh vật biển có thể nuốt phải mấy thứ này,\" ông nói. \"Như thế chúng có thể chết.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This bay has been a World Heritage site since 1994,\" he added.",
+     "vi": "\"Vịnh này là Di sản Thế giới từ năm 1994,\" ông nói thêm.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now people try to use less plastic here,\" said Linh.",
+     "vi": "\"Giờ người ta đang cố dùng ít nhựa hơn ở đây,\" Linh nói.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked at her own plastic straw. She put it carefully into her pocket.",
+     "vi": "Mia nhìn chiếc ống hút nhựa của mình. Bạn cẩn thận cất nó vào túi.",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🌅 ⚪ 🏝️ ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the evening, the islands turned purple and gold. Minh sat on the beach, holding a smooth pebble.",
+     "vi": "Chiều xuống, những hòn đảo ngả tím và vàng. Minh ngồi trên bãi, tay cầm một viên sỏi nhẵn.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wanted to take it home. \"It's only a small one,\" he said.",
+     "vi": "Cậu muốn mang nó về. \"Chỉ là viên bé tí thôi mà,\" cậu nói.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is,\" said Grandpa. \"And how many visitors come here?\"",
+     "vi": "\"Đúng là bé,\" ông đáp. \"Thế có bao nhiêu khách đến đây?\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh thought about millions of hands and millions of small pebbles.",
+     "vi": "Minh nghĩ đến hàng triệu bàn tay và hàng triệu viên sỏi nhỏ.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Which story do you believe?\" Mia asked him. \"The dragons or the rock?\"",
+     "vi": "\"Anh tin chuyện nào?\" Mia hỏi. \"Chuyện rồng hay chuyện đá?\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The rock tells my head how it happened,\" said Minh. \"The dragons tell my heart to protect it.\"",
+     "vi": "\"Chuyện đá cho cái đầu anh biết nó hình thành thế nào,\" Minh đáp. \"Chuyện rồng bảo trái tim anh hãy giữ gìn.\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he gave the pebble back to the sea. Plip!",
+     "vi": "Rồi cậu trả viên sỏi về biển. Tõm!",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-ha-long-q1",
+   "type": "choice",
+   "prompt": "What did Mia think the dark shape in the mist was?",
+   "promptVi": "Mia tưởng khối đen trong sương là gì?",
+   "img": "🌫️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A giant."
+    },
+    {
+     "text": "A whale."
+    },
+    {
+     "text": "A ship."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-ha-long-q2",
+   "type": "choice",
+   "prompt": "How did most limestone here begin?",
+   "promptVi": "Đá vôi ở đây bắt đầu từ đâu?",
+   "img": "🐚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "From shells, corals and tiny sea creatures."
+    },
+    {
+     "text": "From dragon jewels."
+    },
+    {
+     "text": "From melted ice."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-ha-long-q3",
+   "type": "choice",
+   "prompt": "What happened when Mia put vinegar on limestone?",
+   "promptVi": "Nhỏ giấm lên đá vôi thì sao?",
+   "img": "🧪",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It turned into gold."
+    },
+    {
+     "text": "It fizzed and made bubbles."
+    },
+    {
+     "text": "It grew bigger."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-ha-long-q4",
+   "type": "choice",
+   "prompt": "Why did the valleys become sea?",
+   "promptVi": "Vì sao thung lũng thành biển?",
+   "img": "🌊",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The islands slowly sank into the mud."
+    },
+    {
+     "text": "It rained hard for one week."
+    },
+    {
+     "text": "Ice melted and the sea rose."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-ha-long-q5",
+   "type": "choice",
+   "prompt": "Why did Minh put the pebble back?",
+   "promptVi": "Vì sao Minh trả lại viên sỏi?",
+   "img": "⚪",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Linh said it was her pebble."
+    },
+    {
+     "text": "It was too heavy to carry."
+    },
+    {
+     "text": "If every visitor took one, the bay would lose a lot."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

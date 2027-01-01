@@ -1,0 +1,143 @@
+{
+  "id": "lib-north-wind",
+  "strand": "B",
+  "level": "g1",
+  "title": "The North Wind and the Sun",
+  "titleVi": "Gió Bấc và Mặt Trời",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện ngụ ngôn Aesop (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/north-wind",
+  "bytes": 383938,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 528,
+      "sha": "566ff963963e43b9"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 19437,
+      "sha": "204fab12c6517151"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 39213,
+      "sha": "6fddbc1837401118"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17805,
+      "sha": "76636edd1a5e85b7"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 37197,
+      "sha": "42cbe15d0d6f611e"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 17805,
+      "sha": "adb15638e9ecc213"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24045,
+      "sha": "326c85f64d811b89"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 19725,
+      "sha": "fcd91e42f61ddd9c"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 15405,
+      "sha": "0e314b1be94982c6"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14060,
+      "sha": "0998e5a88054ad89"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12332,
+      "sha": "9af165491ed662ff"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15789,
+      "sha": "9a3f127a6af7cd70"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13485,
+      "sha": "91a9f627d834aa0a"
+    },
+    {
+      "path": "audio/w-blow.mp3",
+      "bytes": 10028,
+      "sha": "cf453ac0649172b8"
+    },
+    {
+      "path": "audio/w-coat.mp3",
+      "bytes": 9020,
+      "sha": "85db685f9c454c61"
+    },
+    {
+      "path": "audio/w-gentle.mp3",
+      "bytes": 11324,
+      "sha": "b9c8a0bf26035ad4"
+    },
+    {
+      "path": "audio/w-strong.mp3",
+      "bytes": 11324,
+      "sha": "d2965004bb307757"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9020,
+      "sha": "646e75e61a3396c3"
+    },
+    {
+      "path": "audio/w-wind.mp3",
+      "bytes": 10028,
+      "sha": "caaed1fd7d9b5476"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12436,
+      "sha": "362d4648fff76c39"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 16162,
+      "sha": "193627f183469bb7"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 12770,
+      "sha": "6201950566e096fd"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15790,
+      "sha": "a75f04a3475b788e"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 15192,
+      "sha": "3c19af414c5124c5"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4018,
+      "sha": "067139ad5cd2b005"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

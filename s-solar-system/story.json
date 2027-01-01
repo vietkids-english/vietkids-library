@@ -1,0 +1,526 @@
+{
+ "id": "s-solar-system",
+ "pack": "lib-s-solar-system",
+ "title": "Our Solar System",
+ "titleVi": "Hệ Mặt Trời",
+ "emoji": "🚀",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Our solar system has eight planets, and Earth is our home.",
+  "vi": "Hệ Mặt Trời có tám hành tinh, và Trái Đất là nhà của chúng ta.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rocket",
+   "vi": "tên lửa",
+   "img": "🚀",
+   "audio": "audio/w-rocket.mp3"
+  },
+  {
+   "word": "Sun",
+   "vi": "Mặt Trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "star",
+   "vi": "ngôi sao",
+   "img": "⭐",
+   "audio": "audio/w-star.mp3"
+  },
+  {
+   "word": "planet",
+   "vi": "hành tinh",
+   "img": "🌍",
+   "audio": "audio/w-planet.mp3"
+  },
+  {
+   "word": "hot",
+   "vi": "nóng",
+   "img": "🔥",
+   "audio": "audio/w-hot.mp3"
+  },
+  {
+   "word": "cold",
+   "vi": "lạnh",
+   "img": "❄️",
+   "audio": "audio/w-cold.mp3"
+  },
+  {
+   "word": "ring",
+   "vi": "vành đai",
+   "img": "⭕",
+   "audio": "audio/w-ring.mp3"
+  },
+  {
+   "word": "soup",
+   "vi": "món canh",
+   "img": "🍲",
+   "audio": "audio/w-soup.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "space",
+   "art": "📦 🚀 🐶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hoa and Minh have a big box in the yard.",
+     "vi": "Hoa và Minh có một cái thùng to ngoài sân.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is our rocket!\" says Hoa.",
+     "vi": "\"Đây là tên lửa của bọn mình!\" Hoa nói.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And this is our pilot,\" says Minh.",
+     "vi": "\"Còn đây là phi công,\" Minh nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pilot is a little brown dog.",
+     "vi": "Phi công là một chú chó nâu bé xíu.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sits in the best seat and licks his nose.",
+     "vi": "Chú ngồi ghế đẹp nhất và liếm mũi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The children wear cooking pots as hats.",
+     "vi": "Hai bạn đội nồi làm mũ.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three, two, one!\" they shout.",
+     "vi": "\"Ba, hai, một!\" hai bạn hô.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Boom! Up, up, up we go!\"",
+     "vi": "\"Bùm! Bay lên, bay lên, bay lên nào!\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dog says, \"Woof!\"",
+     "vi": "Chú chó đáp: \"Gâu!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "space",
+   "art": "☀️ 🔥 🌑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "First, they see the Sun.",
+     "vi": "Đầu tiên, hai bạn thấy Mặt Trời.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is so big and so hot!\" says Minh.",
+     "vi": "\"Nó to quá, nóng quá!\" Minh nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Sun is a star,\" says Hoa.",
+     "vi": "\"Mặt Trời là một ngôi sao,\" Hoa bảo.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We must not look at it or go near it.\"",
+     "vi": "\"Mình không được nhìn thẳng hay lại gần nó.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mercury is the planet next to the Sun.",
+     "vi": "Sao Thủy là hành tinh gần Mặt Trời nhất.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they see Venus.",
+     "vi": "Rồi hai bạn thấy Sao Kim.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Venus is the hottest planet of all.",
+     "vi": "Sao Kim là hành tinh nóng nhất.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Too hot for a dog!\" says Minh. \"Fly on, pilot!\"",
+     "vi": "\"Nóng quá, chó không chịu nổi!\" Minh nói. \"Bay tiếp đi, phi công!\"",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌍 💧 🐶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, they see a blue planet.",
+     "vi": "Tiếp theo, hai bạn thấy một hành tinh màu xanh.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Woof! Woof!\" says the dog. His tail goes round and round.",
+     "vi": "\"Gâu! Gâu!\" chú chó kêu. Đuôi chú quay tít.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is saying hello to Earth,\" says Hoa.",
+     "vi": "\"Nó đang chào Trái Đất đấy,\" Hoa nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is our home.\"",
+     "vi": "\"Đó là nhà của mình.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Earth has water. It has air.",
+     "vi": "Trái Đất có nước. Trái Đất có không khí.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It has trees, animals and people.",
+     "vi": "Ở đó có cây cối, muông thú và con người.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you see your mum?\" asks Minh.",
+     "vi": "\"Cậu có thấy mẹ cậu không?\" Minh hỏi.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" says Hoa. \"Mum is too small from here.\"",
+     "vi": "\"Không,\" Hoa đáp. \"Từ đây nhìn mẹ bé quá.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not tell her that!\" says Minh.",
+     "vi": "\"Đừng nói thế với mẹ cậu nhé!\" Minh dặn.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🔴 🔵 🚀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They fly to Mars.",
+     "vi": "Hai bạn bay tới Sao Hỏa.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mars is red. It has lots of rocks and dust.",
+     "vi": "Sao Hỏa màu đỏ. Ở đó đầy đá và bụi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It looks like a big brick,\" says Minh.",
+     "vi": "\"Trông như một cục gạch khổng lồ,\" Minh nói.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little dog wants to dig there for a bone.",
+     "vi": "Chú chó nhỏ đòi xuống đào tìm xương.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No digging!\" says Hoa. \"We are busy.\"",
+     "vi": "\"Không đào bới gì hết!\" Hoa nói. \"Mình đang bận.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now they see Jupiter.",
+     "vi": "Giờ thì hai bạn thấy Sao Mộc.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jupiter is the biggest planet of them all.",
+     "vi": "Sao Mộc là hành tinh to nhất trong tất cả.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big, bigger, biggest!\" sings Minh.",
+     "vi": "\"To, to hơn, to nhất!\" Minh hát.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big, bigger, biggest!\" sings Hoa.",
+     "vi": "\"To, to hơn, to nhất!\" Hoa hát theo.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "space",
+   "art": "💫 🔵 🥶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next is Saturn. It has big, bright rings.",
+     "vi": "Tiếp đến là Sao Thổ. Nó có vành đai to và sáng.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The rings are made of ice and rock.",
+     "vi": "Vành đai làm từ băng và đá.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they fly far, far away.",
+     "vi": "Rồi hai bạn bay xa, xa mãi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Here are Uranus and Neptune.",
+     "vi": "Đây là Sao Thiên Vương và Sao Hải Vương.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are very cold. The Sun looks small.",
+     "vi": "Chúng rất lạnh. Mặt Trời trông bé tí.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So cold, so cold!\" says Hoa.",
+     "vi": "\"Lạnh quá, lạnh quá!\" Hoa run cầm cập.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I have your coat?\"",
+     "vi": "\"Cho tớ mượn áo khoác được không?\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have no coat,\" says Minh. \"But I have a towel.\"",
+     "vi": "\"Tớ không có áo khoác,\" Minh nói. \"Nhưng tớ có cái khăn.\"",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🍲 🏠 🌍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Dinner time!\" calls Hoa's mum.",
+     "vi": "\"Ăn cơm thôi!\" mẹ Hoa gọi.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Turn the rocket!\" shouts Hoa.",
+     "vi": "\"Quay tên lửa lại!\" Hoa hét.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three, two, one, home!\"",
+     "vi": "\"Ba, hai, một, về nhà!\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! The box falls on its side.",
+     "vi": "Bịch! Cái thùng đổ kềnh.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pilot gets out first and runs to the table.",
+     "vi": "Phi công chui ra đầu tiên và phóng tới bàn ăn.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How many planets are there?\" asks Mum.",
+     "vi": "\"Có mấy hành tinh nào?\" mẹ Hoa hỏi.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Eight!\" says Minh.",
+     "vi": "\"Tám ạ!\" Minh đáp.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Which one is the best?\" asks Mum.",
+     "vi": "\"Hành tinh nào tuyệt nhất?\" mẹ Hoa hỏi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Earth,\" says Hoa. \"Earth has the best soup.\"",
+     "vi": "\"Trái Đất ạ,\" Hoa nói. \"Trái Đất có món canh ngon nhất.\"",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-solar-system-q1",
+   "type": "choice",
+   "prompt": "Which planet is the hottest?",
+   "promptVi": "Hành tinh nào nóng nhất?",
+   "img": "🔥",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Jupiter"
+    },
+    {
+     "text": "Venus"
+    },
+    {
+     "text": "Neptune"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-solar-system-q2",
+   "type": "choice",
+   "prompt": "What is the Sun?",
+   "promptVi": "Mặt Trời là gì?",
+   "img": "☀️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A star"
+    },
+    {
+     "text": "A rock"
+    },
+    {
+     "text": "A planet"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-solar-system-q3",
+   "type": "choice",
+   "prompt": "Which planet is the biggest?",
+   "promptVi": "Hành tinh nào to nhất?",
+   "img": "🔵",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Mars"
+    },
+    {
+     "text": "Jupiter"
+    },
+    {
+     "text": "Earth"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-solar-system-q4",
+   "type": "choice",
+   "prompt": "Why does Hoa want a coat?",
+   "promptVi": "Vì sao Hoa muốn có áo khoác?",
+   "img": "🥶",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The dog takes her hat."
+    },
+    {
+     "text": "It is raining in the yard."
+    },
+    {
+     "text": "It is very cold far from the Sun."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-solar-system-q5",
+   "type": "choice",
+   "prompt": "Why does Earth feel like home?",
+   "promptVi": "Vì sao Trái Đất là nhà?",
+   "img": "🌍",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It has water, air and living things."
+    },
+    {
+     "text": "It is red and full of rocks."
+    },
+    {
+     "text": "It has big rings."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

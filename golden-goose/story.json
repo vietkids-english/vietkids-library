@@ -1,0 +1,496 @@
+{
+ "id": "golden-goose",
+ "pack": "lib-golden-goose",
+ "title": "The Golden Goose",
+ "titleVi": "Con ngỗng vàng",
+ "emoji": "🦆",
+ "level": "g3",
+ "origin": "Brothers Grimm (1812)",
+ "originVi": "Truyện cổ Grimm",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you share, good things can follow you.",
+  "vi": "Khi bạn biết sẻ chia, điều tốt sẽ đi theo bạn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "share",
+   "vi": "chia sẻ",
+   "img": "🤝",
+   "audio": "audio/w-share.mp3"
+  },
+  {
+   "word": "goose",
+   "vi": "con ngỗng",
+   "img": "🦆",
+   "audio": "audio/w-goose.mp3"
+  },
+  {
+   "word": "feather",
+   "vi": "lông vũ",
+   "img": "✒️",
+   "audio": "audio/w-feather.mp3"
+  },
+  {
+   "word": "stick",
+   "vi": "dính",
+   "img": "🍯",
+   "audio": "audio/w-stick.mp3"
+  },
+  {
+   "word": "mayor",
+   "vi": "ông thị trưởng",
+   "img": "🎩",
+   "audio": "audio/w-mayor.mp3"
+  },
+  {
+   "word": "baker",
+   "vi": "thợ làm bánh",
+   "img": "🍞",
+   "audio": "audio/w-baker.mp3"
+  },
+  {
+   "word": "laugh",
+   "vi": "cười",
+   "img": "😂",
+   "audio": "audio/w-laugh.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🌲 🍰 🙅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jack has two big brothers.",
+     "vi": "Jack có hai người anh trai.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, the first brother goes to cut wood.",
+     "vi": "Một hôm, anh cả vào rừng đốn củi.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has a sweet cake in his bag.",
+     "vi": "Trong túi anh có chiếc bánh ngọt.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please share with me,\" says a little old man.",
+     "vi": "\"Cho ông xin một miếng,\" một ông lão tí hon nói.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No! My cake is my cake,\" says the brother.",
+     "vi": "\"Không! Bánh của tôi là của tôi,\" anh đáp.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he trips over a root. Bump!",
+     "vi": "Thế rồi anh vấp phải rễ cây. Bump!",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The second brother says no too. Bump again!",
+     "vi": "Anh hai cũng không cho. Lại Bump!",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Both brothers go home with big red noses.",
+     "vi": "Cả hai anh về nhà với cái mũi đỏ tấy.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🤝 🍞 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now I will go,\" says Jack.",
+     "vi": "\"Đến lượt con đi,\" Jack nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother gives him dry bread and water.",
+     "vi": "Mẹ đưa cậu bánh mì khô và nước lã.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the forest, he meets the little old man.",
+     "vi": "Trong rừng, cậu gặp ông lão tí hon.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please share with me,\" says the man.",
+     "vi": "\"Cho ông xin một miếng,\" ông nói.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is only dry bread,\" says Jack.",
+     "vi": "\"Chỉ có bánh mì khô thôi ạ,\" Jack đáp.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But half for you and half for me!\"",
+     "vi": "\"Nhưng ông một nửa, cháu một nửa!\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They take a bite. It is sweet cake now!",
+     "vi": "Họ cắn một miếng. Bánh đã hóa thành bánh ngọt!",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yum!\" says Jack. \"What good dry bread!\"",
+     "vi": "\"Ngon quá!\" Jack nói. \"Bánh khô gì mà ngon thế!\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌳 🦆 ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"You share, so you get a present,\" says the man.",
+     "vi": "\"Cháu biết chia sẻ, nên cháu có quà,\" ông nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look under that old tree.\"",
+     "vi": "\"Nhìn dưới gốc cây già kia xem.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jack looks. There sits a goose!",
+     "vi": "Jack nhìn. Có một con ngỗng đang ngồi!",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her feathers are all made of gold.",
+     "vi": "Lông nó toàn bằng vàng ròng.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The goose looks at him with round eyes.",
+     "vi": "Ngỗng tròn mắt nhìn cậu.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are very heavy,\" says Jack.",
+     "vi": "\"Mày nặng quá đấy,\" Jack nói.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The goose just sits and blinks.",
+     "vi": "Ngỗng cứ ngồi yên chớp mắt.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jack takes her in his arms and walks to town.",
+     "vi": "Jack ôm ngỗng và đi vào thành phố.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "👧 ✋ 🍯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, Jack sleeps at a small inn.",
+     "vi": "Tối đến, Jack ngủ ở một quán trọ nhỏ.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The owner has three daughters.",
+     "vi": "Ông chủ quán có ba cô con gái.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want one gold feather,\" says the first girl.",
+     "vi": "\"Em muốn một cái lông vàng,\" cô cả nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pulls, but her hand sticks!",
+     "vi": "Cô giật, nhưng tay dính chặt!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her sister pulls her, and she sticks too.",
+     "vi": "Cô hai kéo chị, và cũng dính luôn.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Help!\" shouts the third girl, and grabs them.",
+     "vi": "\"Cứu với!\" cô út kêu rồi túm lấy hai chị.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now she sticks as well. Stick, stick, stick!",
+     "vi": "Thế là cô cũng dính. Dính, dính, dính!",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They have to sleep standing up.",
+     "vi": "Cả ba phải đứng mà ngủ.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🎩 🍞 🐶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, Jack walks on with his goose.",
+     "vi": "Sáng ra, Jack ôm ngỗng đi tiếp.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The three sisters must run after him.",
+     "vi": "Ba chị em đành lật đật chạy theo.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop that!\" says the mayor, and pulls one girl.",
+     "vi": "\"Dừng lại!\" ông thị trưởng nói và kéo một cô.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Stick! Now the mayor runs too.",
+     "vi": "Dính! Giờ ông thị trưởng cũng phải chạy.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mayor, your hat!\" calls the baker, and grabs his coat.",
+     "vi": "\"Ngài rơi mũ!\" bác thợ bánh gọi và níu áo ông.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Stick! The baker's dog bites the baker's apron.",
+     "vi": "Dính! Con chó ngoạm tạp dề bác thợ bánh.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Stick! What a long, long line!",
+     "vi": "Dính! Cả một hàng dài ơi là dài!",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Left, right, left, right!\" sings Jack.",
+     "vi": "\"Trái, phải, trái, phải!\" Jack hát.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "👸 😂 🏰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the castle lives a princess who never laughs.",
+     "vi": "Trong lâu đài có nàng công chúa không bao giờ cười.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looks out and sees the funny line.",
+     "vi": "Nàng nhìn ra và thấy cái hàng ngộ nghĩnh ấy.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She smiles. Then she laughs and laughs!",
+     "vi": "Nàng mỉm cười. Rồi cười như nắc nẻ!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At once, everyone comes unstuck and falls. Bump!",
+     "vi": "Lập tức mọi người bung ra và ngã. Bump!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please stay and be my friend,\" says the princess.",
+     "vi": "\"Bạn ở lại làm bạn với ta nhé,\" công chúa nói.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jack stays at the castle with the goose.",
+     "vi": "Jack ở lại lâu đài cùng con ngỗng.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At lunch, he has one piece of dry bread.",
+     "vi": "Bữa trưa, cậu chỉ có một mẩu bánh mì khô.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Half for you and half for me!\" he tells her.",
+     "vi": "\"Bạn một nửa, mình một nửa!\" cậu bảo nàng.",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "golden-goose-q1",
+   "type": "choice",
+   "prompt": "What does the old man ask for?",
+   "promptVi": "Ông lão xin gì?",
+   "img": "🍞",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Some food"
+    },
+    {
+     "text": "A gold feather"
+    },
+    {
+     "text": "A new hat"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "golden-goose-q2",
+   "type": "choice",
+   "prompt": "What happens to Jack's dry bread?",
+   "promptVi": "Bánh khô của Jack thế nào?",
+   "img": "🍰",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The goose eats it all."
+    },
+    {
+     "text": "It turns into sweet cake."
+    },
+    {
+     "text": "It turns into gold."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "golden-goose-q3",
+   "type": "choice",
+   "prompt": "Why does Jack find the golden goose?",
+   "promptVi": "Vì sao Jack tìm được ngỗng vàng?",
+   "img": "🤝",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He shares his food."
+    },
+    {
+     "text": "He buys it at the inn."
+    },
+    {
+     "text": "He is very strong."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "golden-goose-q4",
+   "type": "choice",
+   "prompt": "What happens when someone touches the line?",
+   "promptVi": "Ai chạm vào hàng người thì sao?",
+   "img": "✋",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They stick to it."
+    },
+    {
+     "text": "They turn into gold."
+    },
+    {
+     "text": "They fall asleep."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "golden-goose-q5",
+   "type": "choice",
+   "prompt": "What makes the princess laugh?",
+   "promptVi": "Điều gì làm công chúa cười?",
+   "img": "😂",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The long funny line"
+    },
+    {
+     "text": "A joke from the mayor"
+    },
+    {
+     "text": "A sweet cake"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

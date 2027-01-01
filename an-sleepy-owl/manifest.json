@@ -1,0 +1,143 @@
+{
+  "id": "lib-an-sleepy-owl",
+  "strand": "A",
+  "level": "k",
+  "title": "Owl Is Awake!",
+  "titleVi": "Cú thức rồi!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện động vật VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/an-sleepy-owl",
+  "bytes": 411577,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 501,
+      "sha": "00c94305746a13a0"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 32109,
+      "sha": "2fa0ff38b9ffa84d"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 20493,
+      "sha": "c58dc3574b6c8c6a"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 19821,
+      "sha": "a001cbad1e9ee620"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15597,
+      "sha": "aa071f0753de0b6b"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15789,
+      "sha": "7317fbbd95d5fa6a"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 13293,
+      "sha": "4ff7a08ac8b87dad"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 37677,
+      "sha": "668e1b6f8a40b6a2"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12333,
+      "sha": "7151a3c816b0eaa8"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15597,
+      "sha": "3b21396f5366818d"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12621,
+      "sha": "3d4047bf90a7d14b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13916,
+      "sha": "d0e32c5306a730e1"
+    },
+    {
+      "path": "audio/w-awake.mp3",
+      "bytes": 10028,
+      "sha": "8e2f4fd3794175fc"
+    },
+    {
+      "path": "audio/w-day.mp3",
+      "bytes": 9740,
+      "sha": "10b8c862897b31fa"
+    },
+    {
+      "path": "audio/w-friends.mp3",
+      "bytes": 9884,
+      "sha": "421f463bfbc994ae"
+    },
+    {
+      "path": "audio/w-night.mp3",
+      "bytes": 10028,
+      "sha": "2075fef71a4478d8"
+    },
+    {
+      "path": "audio/w-owl.mp3",
+      "bytes": 9452,
+      "sha": "886b0a6d275456e1"
+    },
+    {
+      "path": "audio/w-sleep.mp3",
+      "bytes": 10748,
+      "sha": "835bd47aac3f15a4"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 26468,
+      "sha": "111500fcda662922"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 24186,
+      "sha": "09ce0b72afc00659"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 26820,
+      "sha": "371603dfc7b07daa"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26618,
+      "sha": "a2ef796604b44491"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16520,
+      "sha": "5061abcb9ef31f1c"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 17282,
+      "sha": "9ec683215b9a8380"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4056,
+      "sha": "1498a02ada4aeda4"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

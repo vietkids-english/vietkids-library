@@ -1,0 +1,526 @@
+{
+ "id": "vn-marble-mountains",
+ "pack": "lib-vn-marble-mountains",
+ "title": "The Five Marble Mountains",
+ "titleVi": "Sự tích Ngũ Hành Sơn",
+ "emoji": "⛰️",
+ "level": "g3",
+ "origin": "Vietnamese legend \"Ngu Hanh Son\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When people trust you with something, look after it with all your heart.",
+  "vi": "Khi được tin cậy giao cho điều gì, hãy chăm lo hết lòng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "dragon",
+   "vi": "con rồng",
+   "img": "🐉",
+   "audio": "audio/w-dragon.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "turtle",
+   "vi": "con rùa",
+   "img": "🐢",
+   "audio": "audio/w-turtle.mp3"
+  },
+  {
+   "word": "claw",
+   "vi": "cái móng",
+   "img": "💅",
+   "audio": "audio/w-claw.mp3"
+  },
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "🦀",
+   "audio": "audio/w-crab.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ",
+   "img": "🐚",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "mountain",
+   "vi": "ngọn núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountain.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🕳️",
+   "audio": "audio/w-cave.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "🌊 🐉 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story about the sea.",
+     "vi": "Người ta kể một chuyện xưa về biển.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old fisherman lives alone in a little hut.",
+     "vi": "Một ông lão đánh cá sống một mình trong túp lều nhỏ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has no wife and no children.",
+     "vi": "Ông không vợ, không con.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, black clouds cover the sky.",
+     "vi": "Một hôm, mây đen kéo kín trời.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The waves go up, up, up!",
+     "vi": "Sóng dâng cao, cao mãi!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A dragon comes out of the sea.",
+     "vi": "Một con rồng từ biển trườn lên.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fisherman hides. His knees shake.",
+     "vi": "Ông lão nấp đi, hai đầu gối run lập cập.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dragon leaves a big egg on the sand and goes away.",
+     "vi": "Rồng để lại trên cát một quả trứng to rồi bỏ đi.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🐢 💅 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then a golden turtle walks up the beach.",
+     "vi": "Rồi một con rùa vàng bò lên bãi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please keep this egg safe,\" says the turtle.",
+     "vi": "\"Nhờ ông giữ quả trứng này cho an toàn,\" rùa nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me? I only know about fish!\" says the old man.",
+     "vi": "\"Tôi ấy à? Tôi chỉ rành chuyện cá thôi!\" ông lão nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You have a good heart,\" says the turtle.",
+     "vi": "\"Ông có tấm lòng tốt,\" rùa bảo.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It gives him a magic claw.",
+     "vi": "Rùa trao cho ông một cái móng thần.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This claw will help you,\" it says.",
+     "vi": "\"Cái móng này sẽ giúp ông,\" rùa nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the turtle swims away.",
+     "vi": "Nói rồi rùa bơi đi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fisherman looks at the egg.",
+     "vi": "Ông lão nhìn quả trứng.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well,\" he says, \"you are my egg now.\"",
+     "vi": "\"Thôi được,\" ông bảo, \"từ giờ mày là trứng của ta.\"",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🦀 🎵 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When the wind blows, he holds it in his arms.",
+     "vi": "Gió thổi, ông vòng tay ôm lấy trứng.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A crab wants to pinch the egg.",
+     "vi": "Một con cua muốn kẹp quả trứng.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It pinches his toe! \"Ouch!\"",
+     "vi": "Nó kẹp trúng ngón chân ông! \"Ối!\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boys come to kick it like a ball.",
+     "vi": "Lũ trẻ trai kéo đến đòi đá trứng như đá bóng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is not a ball!\" he shouts, and lifts the claw.",
+     "vi": "\"Không phải bóng đâu!\" ông quát và giơ móng thần lên.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It shines, and the boys run home.",
+     "vi": "Móng thần lóe sáng, lũ trẻ chạy thẳng về nhà.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, he sings to the egg.",
+     "vi": "Đêm đến, ông hát cho trứng nghe.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His song is so bad that all the crabs run away.",
+     "vi": "Ông hát dở đến nỗi cua chạy sạch.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" says the old man. \"I will sing more!\"",
+     "vi": "\"Hay lắm,\" ông lão nói. \"Thế thì ta hát tiếp!\"",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🥚 🌈 👶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Day after day, the egg grows bigger.",
+     "vi": "Ngày qua ngày, quả trứng lớn dần.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon it is bigger than his hut!",
+     "vi": "Chẳng bao lâu, trứng to hơn cả túp lều!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The shell shines in five colours.",
+     "vi": "Vỏ trứng lấp lánh năm màu.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, the old man hears a sound.",
+     "vi": "Một sáng nọ, ông lão nghe có tiếng động.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Knock, knock! Something is inside!",
+     "vi": "Knock, knock! Có gì ở bên trong!",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The egg cracks open.",
+     "vi": "Quả trứng nứt ra.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Is it a baby dragon with sharp teeth?",
+     "vi": "Liệu có phải rồng con răng nhọn hoắt?",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No! It is a little girl, and she is laughing.",
+     "vi": "Không! Đó là một bé gái đang cười khanh khách.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, little one,\" says the old man. \"Do you like songs?\"",
+     "vi": "\"Chào cháu bé,\" ông lão nói. \"Cháu có thích nghe hát không?\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👧 🐢 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The old man takes care of the girl.",
+     "vi": "Ông lão chăm nom cô bé.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She grows up kind and clever.",
+     "vi": "Cô lớn lên, hiền hậu và sáng dạ.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She helps sick people in the village.",
+     "vi": "Cô chữa bệnh giúp dân làng.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, one day, the golden turtle comes back.",
+     "vi": "Rồi một hôm, rùa vàng trở lại.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is time to go,\" says the turtle.",
+     "vi": "\"Đến lúc phải đi rồi,\" rùa nói.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The girl hugs the old man.",
+     "vi": "Cô gái ôm lấy ông lão.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you for everything, Grandpa,\" she says.",
+     "vi": "\"Cháu cảm ơn ông vì tất cả,\" cô nói.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is very sad, but he smiles and waves.",
+     "vi": "Ông buồn lắm, nhưng vẫn mỉm cười vẫy tay.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Be happy, my child!\" he calls.",
+     "vi": "\"Con đi vui vẻ nhé!\" ông gọi với theo.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "⛰️ ⛰️ 🕳️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Five big pieces of shell stay on the sand.",
+     "vi": "Năm mảnh vỏ trứng to còn nằm lại trên cát.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They grow and grow into five stone mountains.",
+     "vi": "Chúng lớn lên mãi, thành năm ngọn núi đá.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, we call them the Marble Mountains, in Da Nang.",
+     "vi": "Ngày nay, ta gọi đó là Ngũ Hành Sơn, ở Đà Nẵng.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each mountain has the name of one thing.",
+     "vi": "Mỗi núi mang tên một thứ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are metal, wood, water, fire and earth.",
+     "vi": "Đó là kim loại, gỗ, nước, lửa và đất.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People climb up and look inside the caves.",
+     "vi": "Người ta leo lên núi, vào xem hang động.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When you go there, look at the stone.",
+     "vi": "Đến đó, bé hãy nhìn kỹ đá núi nhé.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maybe it is a piece of that egg!",
+     "vi": "Biết đâu đó là một mảnh của quả trứng ấy!",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-marble-mountains-q1",
+   "type": "choice",
+   "prompt": "Who leaves the egg on the sand?",
+   "promptVi": "Ai để quả trứng lại trên cát?",
+   "img": "🐉",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A dragon"
+    },
+    {
+     "text": "A crab"
+    },
+    {
+     "text": "A chicken"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-marble-mountains-q2",
+   "type": "choice",
+   "prompt": "What does the golden turtle give the fisherman?",
+   "promptVi": "Rùa vàng cho ông lão vật gì?",
+   "img": "🐢",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A magic claw"
+    },
+    {
+     "text": "A bag of fish"
+    },
+    {
+     "text": "A new boat"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-marble-mountains-q3",
+   "type": "choice",
+   "prompt": "Why do the crabs run away?",
+   "promptVi": "Vì sao lũ cua chạy mất?",
+   "img": "🦀",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The old man sings very badly."
+    },
+    {
+     "text": "The egg eats them."
+    },
+    {
+     "text": "The sand is too hot."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-marble-mountains-q4",
+   "type": "choice",
+   "prompt": "What comes out of the egg?",
+   "promptVi": "Cái gì chui ra từ quả trứng?",
+   "img": "🥚",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A baby dragon"
+    },
+    {
+     "text": "A small turtle"
+    },
+    {
+     "text": "A little girl"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-marble-mountains-q5",
+   "type": "choice",
+   "prompt": "What do the pieces of shell become?",
+   "promptVi": "Những mảnh vỏ trứng biến thành gì?",
+   "img": "⛰️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Five boats"
+    },
+    {
+     "text": "Five houses"
+    },
+    {
+     "text": "Five mountains"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

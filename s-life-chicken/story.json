@@ -1,0 +1,575 @@
+{
+ "id": "s-life-chicken",
+ "pack": "lib-s-life-chicken",
+ "title": "Who Says Peep?",
+ "titleVi": "Ai kêu píp píp?",
+ "emoji": "🐣",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A chicken's life goes round in a circle: egg, chick, hen, and then an egg again.",
+  "vi": "Đời gà đi một vòng tròn: trứng, gà con, gà mái, rồi lại đến trứng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hen",
+   "vi": "con gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "nest",
+   "vi": "cái ổ",
+   "img": "🌾",
+   "audio": "audio/w-nest.mp3"
+  },
+  {
+   "word": "warm",
+   "vi": "ấm áp",
+   "img": "🔥",
+   "audio": "audio/w-warm.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ trứng",
+   "img": "🥚",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "chick",
+   "vi": "con gà con",
+   "img": "🐥",
+   "audio": "audio/w-chick.mp3"
+  },
+  {
+   "word": "feather",
+   "vi": "lông vũ",
+   "img": "🦚",
+   "audio": "audio/w-feather.mp3"
+  },
+  {
+   "word": "worm",
+   "vi": "con giun",
+   "img": "🐛",
+   "audio": "audio/w-worm.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🐔 🥚 😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hoa visits Grandma in the countryside.",
+     "vi": "Hoa về quê thăm bà.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A brown hen sits on a nest of straw.",
+     "vi": "Một chị gà mái nâu ngồi trên ổ rơm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma, can I take one egg?\"",
+     "vi": "\"Bà ơi, cháu lấy một quả trứng nhé?\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa puts her hand near the nest.",
+     "vi": "Hoa đưa tay lại gần ổ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cluck! Cluck!\" The hen is very angry.",
+     "vi": "\"Cục! Cục!\" Chị gà giận lắm.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa jumps back fast.",
+     "vi": "Hoa nhảy lùi thật nhanh.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She is not sharing today,\" says Grandma.",
+     "vi": "\"Hôm nay chị ấy không cho đâu,\" bà nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These eggs have a father, Father Rooster.\"",
+     "vi": "\"Mấy quả trứng này có bố đấy, bố Gà Trống.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So chicks can grow inside them.\"",
+     "vi": "\"Nhờ thế gà con mới lớn được bên trong.\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🥚 🔦 👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The hen keeps the eggs warm every day.",
+     "vi": "Ngày nào chị gà cũng ủ trứng cho ấm.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She turns them gently with her beak.",
+     "vi": "Chị nhẹ nhàng lấy mỏ đảo trứng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, the hen goes out to eat.",
+     "vi": "Một buổi tối, chị gà ra ngoài ăn.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa shines a torch into one egg.",
+     "vi": "Hoa soi đèn pin vào một quả trứng.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The egg glows like a little lamp.",
+     "vi": "Quả trứng sáng lên như ngọn đèn nhỏ.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I see red lines, like tree roots!\"",
+     "vi": "\"Cháu thấy những đường đỏ, như rễ cây!\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And one tiny dot,\" says Hoa.",
+     "vi": "\"Với cả một chấm bé tí,\" Hoa nói.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That dot will be a chick,\" says Grandma.",
+     "vi": "\"Chấm ấy sẽ thành gà con,\" bà nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she puts the egg back quickly.",
+     "vi": "Rồi bà nhanh tay đặt trứng về ổ.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐔 🌙 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every night, the hen sleeps on her eggs.",
+     "vi": "Đêm nào chị gà cũng ngủ trên ổ trứng.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside each shell, something is growing.",
+     "vi": "Trong mỗi lớp vỏ, có gì đó đang lớn.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First there is a little heart.",
+     "vi": "Đầu tiên là một quả tim nhỏ.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then come eyes, a beak and legs.",
+     "vi": "Rồi đến mắt, mỏ và chân.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soft down covers the tiny body.",
+     "vi": "Lông tơ mềm phủ kín thân mình bé xíu.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it dark in there?\" asks Hoa.",
+     "vi": "\"Trong đó có tối không ạ?\" Hoa hỏi.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dark and warm,\" says Grandma. \"Now go to bed.\"",
+     "vi": "\"Tối và ấm,\" bà nói. \"Đi ngủ đi nào.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good night, eggs!\" whispers Hoa.",
+     "vi": "\"Ngủ ngon nhé, trứng ơi!\" Hoa thì thầm.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🥚 👂 🐣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On day twenty-one, Hoa puts her ear close.",
+     "vi": "Đến ngày thứ hai mươi mốt, Hoa ghé tai sát ổ.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Peep! Peep!\" says one egg.",
+     "vi": "\"Píp! Píp!\" một quả trứng kêu.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma! The egg is talking!\"",
+     "vi": "\"Bà ơi! Trứng biết nói!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap, tap. A crack runs across the shell.",
+     "vi": "Cốc, cốc. Một vết nứt chạy ngang vỏ trứng.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The chick has a tiny \"egg tooth\" on its beak.",
+     "vi": "Trên mỏ gà con có một \"răng trứng\" bé xíu.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It taps, rests, and taps again.",
+     "vi": "Nó mổ, nghỉ, rồi lại mổ.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let me peel it!\" says Hoa.",
+     "vi": "\"Để cháu bóc cho!\" Hoa nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, wait. It must do this itself.\"",
+     "vi": "\"Đừng, chờ đã. Nó phải tự làm lấy.\"",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐥 🌞 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, the shell breaks open.",
+     "vi": "Cuối cùng, vỏ trứng vỡ toác.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out falls a wet, sticky little thing.",
+     "vi": "Một sinh vật bé ướt nhẹp, dính dính lăn ra.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no,\" says Hoa. \"It is so ugly!\"",
+     "vi": "\"Ôi,\" Hoa nói. \"Nó xấu quá!\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It looks like a wet mop!\"",
+     "vi": "\"Trông như cái giẻ lau ướt!\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The chick lies still and rests.",
+     "vi": "Gà con nằm yên nghỉ mệt.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its down gets dry in the warm air.",
+     "vi": "Lông tơ của nó khô dần trong không khí ấm.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon it is a fluffy yellow ball.",
+     "vi": "Chẳng mấy chốc, nó thành cục bông vàng.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry,\" says Hoa. \"You are very cute!\"",
+     "vi": "\"Xin lỗi nhé,\" Hoa nói. \"Em xinh lắm!\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐔 🐥 🐛",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The chicks follow their mother everywhere.",
+     "vi": "Đàn gà con theo mẹ khắp nơi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hen scratches the soil and finds a worm.",
+     "vi": "Gà mẹ bới đất và tìm được con giun.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cluck! Lunch!\" The chicks run to her.",
+     "vi": "\"Cục! Cơm đây!\" Đàn con chạy ùa lại.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When it is cold, they hide under her wings.",
+     "vi": "Trời lạnh, chúng chui vào dưới cánh mẹ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa sees many feet, but no heads!",
+     "vi": "Hoa thấy bao nhiêu là chân mà chẳng thấy đầu!",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After a few weeks, feathers replace the down.",
+     "vi": "Vài tuần sau, lông vũ mọc thay lông tơ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the chicks look very messy.",
+     "vi": "Giờ đàn gà trông lởm chởm quá.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who gave you that haircut?\" laughs Hoa.",
+     "vi": "\"Ai cắt tóc cho em thế?\" Hoa cười.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐔 🥚 🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "About six months later, Hoa comes back.",
+     "vi": "Khoảng sáu tháng sau, Hoa lại về quê.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The messy chick is now a smart young hen.",
+     "vi": "Cô gà lởm chởm giờ đã là gà mái tơ xinh xắn.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cluck, cluck, cluck!\" she shouts.",
+     "vi": "\"Cục ta cục tác!\" cô gà kêu vang.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is wrong?\" asks Hoa.",
+     "vi": "\"Có chuyện gì thế?\" Hoa hỏi.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the straw lies her very first egg.",
+     "vi": "Trong rơm là quả trứng đầu tiên của cô.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If a father rooster helped, a chick can grow.",
+     "vi": "Nếu có một bố gà trống, gà con có thể lớn lên.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she must sit and keep it warm.",
+     "vi": "Rồi mẹ phải nằm ấp cho trứng ấm.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa puts her ear close and smiles.",
+     "vi": "Hoa ghé tai lại gần và mỉm cười.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is anybody going to say peep?\"",
+     "vi": "\"Có ai sắp kêu píp không nào?\"",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-life-chicken-q1",
+   "type": "choice",
+   "prompt": "Why is the hen angry with Hoa?",
+   "promptVi": "Vì sao chị gà giận Hoa?",
+   "img": "🐔",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "She is keeping her eggs safe."
+    },
+    {
+     "text": "She wants to play with Hoa."
+    },
+    {
+     "text": "Hoa takes her worm."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-life-chicken-q2",
+   "type": "choice",
+   "prompt": "What does Hoa use to look inside the egg?",
+   "promptVi": "Hoa dùng gì để soi trứng?",
+   "img": "🔦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A spoon"
+    },
+    {
+     "text": "A torch"
+    },
+    {
+     "text": "A leaf"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-chicken-q3",
+   "type": "choice",
+   "prompt": "What does the chick use to break the shell?",
+   "promptVi": "Gà con dùng gì để phá vỏ?",
+   "img": "🐣",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The egg tooth on its beak"
+    },
+    {
+     "text": "Its two wings"
+    },
+    {
+     "text": "Its new feathers"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-life-chicken-q4",
+   "type": "choice",
+   "prompt": "Why does Grandma tell Hoa to wait?",
+   "promptVi": "Vì sao bà bảo Hoa chờ?",
+   "img": "🥚",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The egg is too hot to touch."
+    },
+    {
+     "text": "The chick must come out by itself."
+    },
+    {
+     "text": "Grandma wants to sleep."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-chicken-q5",
+   "type": "choice",
+   "prompt": "Why can an egg without a father not become a chick?",
+   "promptVi": "Vì sao trứng không có bố thì không thành gà con?",
+   "img": "🐓",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The shell is too soft."
+    },
+    {
+     "text": "The hen does not like it."
+    },
+    {
+     "text": "A chick only grows with a father rooster's help."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

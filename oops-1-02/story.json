@@ -1,0 +1,501 @@
+{
+ "id": "oops-1-02",
+ "pack": "lib-oops-1-02",
+ "title": "The Fastest Pet",
+ "titleVi": "Thú cưng nhanh nhất",
+ "emoji": "🐌",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 2",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Slow friends can surprise us. Look carefully and be patient.",
+  "vi": "Bạn chậm cũng có thể làm ta bất ngờ. Hãy nhìn kỹ và kiên nhẫn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "snail",
+   "vi": "con ốc sên",
+   "img": "🐌",
+   "audio": "audio/w-snail.mp3"
+  },
+  {
+   "word": "fast",
+   "vi": "nhanh",
+   "img": "⚡",
+   "audio": "audio/w-fast.mp3"
+  },
+  {
+   "word": "slow",
+   "vi": "chậm",
+   "img": "🐢",
+   "audio": "audio/w-slow.mp3"
+  },
+  {
+   "word": "box",
+   "vi": "cái hộp",
+   "img": "📦",
+   "audio": "audio/w-box.mp3"
+  },
+  {
+   "word": "hair",
+   "vi": "mái tóc",
+   "img": "💇",
+   "audio": "audio/w-hair.mp3"
+  },
+  {
+   "word": "statue",
+   "vi": "bức tượng",
+   "img": "🗿",
+   "audio": "audio/w-statue.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "📦 🐌 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is Pet Day in the Oops Class.",
+     "vi": "Hôm nay là Ngày Thú Cưng ở Lớp học Ối Giời Ơi.",
+     "audio": "audio/a01.mp3",
+     "say": 2.71
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa carries a small box. The box has little holes.",
+     "vi": "Khoa mang một chiếc hộp nhỏ. Hộp có mấy cái lỗ li ti.",
+     "audio": "audio/a02.mp3",
+     "say": 3.13
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "His name is Rocket. He is very, very fast.",
+     "vi": "Tên bạn ấy là Tên Lửa. Bạn ấy nhanh lắm, nhanh cực.",
+     "audio": "audio/a03.mp3",
+     "say": 2.98
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Fast? Is he a rabbit? A tiger? A tiny horse?",
+     "vi": "Nhanh á? Là thỏ à? Hổ à? Hay ngựa tí hon?",
+     "audio": "audio/a04.mp3",
+     "say": 3.26
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa opens the box. It is a snail.",
+     "vi": "Khoa mở hộp. Đó là một con ốc sên.",
+     "audio": "audio/a05.mp3",
+     "say": 3.45
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Fast?! That is not fast!",
+     "vi": "Nhanh?! Thế mà gọi là nhanh á!",
+     "audio": "audio/a06.mp3",
+     "say": 1.91
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📦 ❓ 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss My puts the box on her desk. Everyone sits down.",
+     "vi": "Cô My đặt chiếc hộp lên bàn cô. Cả lớp ngồi xuống.",
+     "audio": "audio/a07.mp3",
+     "say": 2.99
+    },
+    {
+     "who": "narrator",
+     "en": "One minute later, the box is empty. The lid is open.",
+     "vi": "Một phút sau, chiếc hộp trống không. Nắp hộp đang mở.",
+     "audio": "audio/a08.mp3",
+     "say": 3.05
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Oh no! Rocket is gone!",
+     "vi": "Thôi chết! Tên Lửa biến mất rồi!",
+     "audio": "audio/a09.mp3",
+     "say": 2.56
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Don't worry! I can catch him. I am very fast.",
+     "vi": "Đừng lo! Tớ bắt được. Tớ nhanh lắm.",
+     "audio": "audio/a10.mp3",
+     "say": 3.07
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Minh Nam, you were late this morning.",
+     "vi": "Minh Nam, sáng nay cậu đi muộn đấy.",
+     "audio": "audio/a11.mp3",
+     "say": 2.31
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "That was a slow morning. This is a fast morning.",
+     "vi": "Đấy là buổi sáng chậm. Còn đây là buổi sáng nhanh.",
+     "audio": "audio/a12.mp3",
+     "say": 2.49
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🔍 🪑 👟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone runs. Minh Nam looks under the desks. Fast, fast, fast!",
+     "vi": "Cả lớp chạy đi tìm. Minh Nam chui tìm dưới gầm bàn. Nhanh, nhanh, nhanh!",
+     "audio": "audio/a13.mp3",
+     "say": 4.51
+    },
+    {
+     "who": "narrator",
+     "en": "Bao Ngoc looks behind the books. Cherry looks in her shoe.",
+     "vi": "Bảo Ngọc tìm sau chồng sách. Cherry tìm trong giày của mình.",
+     "audio": "audio/a14.mp3",
+     "say": 2.84
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Rocket! Come here, boy! Sit!",
+     "vi": "Tên Lửa! Lại đây nào! Ngồi xuống!",
+     "audio": "audio/a15.mp3",
+     "say": 2.04
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "He is a snail, Cherry. He is always sitting.",
+     "vi": "Nó là ốc sên, Cherry ạ. Lúc nào nó chẳng ngồi.",
+     "audio": "audio/a16.mp3",
+     "say": 4.12
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "I found him! Oh. It is a button.",
+     "vi": "Tớ tìm thấy rồi! À. Cái cúc áo.",
+     "audio": "audio/a17.mp3",
+     "say": 3.13
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎒 🍞 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Vu, open your bag.",
+     "vi": "Vũ, mở cặp ra.",
+     "audio": "audio/a18.mp3",
+     "say": 1.53
+    },
+    {
+     "who": "narrator",
+     "en": "In the bag, there is no snail. There is only old bread.",
+     "vi": "Trong cặp không có ốc sên. Chỉ có mẩu bánh mì ăn dở.",
+     "audio": "audio/a19.mp3",
+     "say": 3.78
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "I am saving it! For a sad day.",
+     "vi": "Tớ để dành đấy! Phòng hôm nào buồn.",
+     "audio": "audio/a20.mp3",
+     "say": 2.53
+    },
+    {
+     "who": "narrator",
+     "en": "And Rocket? He is going up. Very, very slowly.",
+     "vi": "Còn Tên Lửa? Bạn ấy đang bò lên. Chậm, chậm thật là chậm.",
+     "audio": "audio/a21.mp3",
+     "say": 3.66
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👩 😌 🐌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After one hour, they are all tired.",
+     "vi": "Tìm suốt một tiếng, ai cũng mệt.",
+     "audio": "audio/a22.mp3",
+     "say": 2.42
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Children, don't be scared. A snail is very small.",
+     "vi": "Các con đừng sợ. Ốc sên bé tí ấy mà.",
+     "audio": "audio/a23.mp3",
+     "say": 4.25
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "I am not scared of snails. I am not scared of spiders.",
+     "vi": "Cô không sợ ốc sên. Cô không sợ nhện.",
+     "audio": "audio/a24.mp3",
+     "say": 3.7
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "I am not scared of anything!",
+     "vi": "Cô chẳng sợ cái gì hết!",
+     "audio": "audio/a25.mp3",
+     "say": 2.53
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh looks up. Then she says, very quietly...",
+     "vi": "Hải Anh ngước lên. Rồi bạn nói rất khẽ...",
+     "audio": "audio/a26.mp3",
+     "say": 3.15
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Miss My... don't move.",
+     "vi": "Cô My ơi... cô đừng cử động.",
+     "audio": "audio/a27.mp3",
+     "say": 1.53
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🗿 🐌 📏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Rocket is on her head. In her hair!",
+     "vi": "Tên Lửa đang ở trên đầu cô. Ngay trong tóc cô!",
+     "audio": "audio/a28.mp3",
+     "say": 2.71
+    },
+    {
+     "who": "narrator",
+     "en": "Miss My does not move. She is a statue.",
+     "vi": "Cô My không nhúc nhích. Cô thành bức tượng.",
+     "audio": "audio/a29.mp3",
+     "say": 3.05
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Khoa... I am a little bit scared now.",
+     "vi": "Khoa ơi... bây giờ cô hơi sợ một chút rồi.",
+     "audio": "audio/a30.mp3",
+     "say": 2.17
+    },
+    {
+     "who": "narrator",
+     "en": "But Khoa takes out his tape.",
+     "vi": "Nhưng Khoa lại rút thước dây ra.",
+     "audio": "audio/a31.mp3",
+     "say": 2.18
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "From the box to her hair is one metre. One metre in one hour!",
+     "vi": "Từ hộp lên tóc cô là một mét. Một giờ bò được một mét!",
+     "audio": "audio/a32.mp3",
+     "say": 3.95
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "A new record!",
+     "vi": "Kỷ lục mới rồi!",
+     "audio": "audio/a33.mp3",
+     "say": 1.39
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Wonderful. Now please take your record off my head!",
+     "vi": "Tuyệt. Giờ con làm ơn gỡ kỷ lục khỏi đầu cô đi!",
+     "audio": "audio/a34.mp3",
+     "say": 3.56
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏃 🐌 🪑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Rocket sleeps at school. The next morning, Minh Nam runs into class. He is late again.",
+     "vi": "Tên Lửa ngủ lại lớp. Sáng hôm sau, Minh Nam chạy ào vào lớp. Bạn lại muộn.",
+     "audio": "audio/a35.mp3",
+     "say": 5.89
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Am I first? Please say I am first!",
+     "vi": "Tớ đến đầu tiên chứ? Nói là tớ đầu tiên đi!",
+     "audio": "audio/a36.mp3",
+     "say": 2.32
+    },
+    {
+     "who": "narrator",
+     "en": "Rocket is sitting on Minh Nam's desk.",
+     "vi": "Tên Lửa đang ngồi trên bàn của Minh Nam.",
+     "audio": "audio/a37.mp3",
+     "say": 2.35
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "No. Even the snail is here before you.",
+     "vi": "Không. Đến ốc sên còn tới trước cậu.",
+     "audio": "audio/a38.mp3",
+     "say": 2.55
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📦 ❓ 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Khoa puts Rocket back in the box. He closes the lid.",
+     "vi": "Khoa bỏ Tên Lửa lại vào hộp. Bạn đậy nắp.",
+     "audio": "audio/a39.mp3",
+     "say": 3.13
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Good boy. Now stay here.",
+     "vi": "Ngoan lắm. Giờ ở yên đây nhé.",
+     "audio": "audio/a40.mp3",
+     "say": 1.81
+    },
+    {
+     "who": "narrator",
+     "en": "Then Khoa looks again. The box is empty.",
+     "vi": "Rồi Khoa nhìn lại. Chiếc hộp trống không.",
+     "audio": "audio/a41.mp3",
+     "say": 2.46
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Khoa... is there something in my hair?",
+     "vi": "Khoa ơi... trên tóc cô có gì không?",
+     "audio": "audio/a42.mp3",
+     "say": 3.23
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a43.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-02-q1",
+   "type": "choice",
+   "prompt": "What is Khoa's pet?",
+   "promptVi": "Thú cưng của Khoa là con gì?",
+   "img": "🐌",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A rabbit"
+    },
+    {
+     "text": "A snail"
+    },
+    {
+     "text": "A spider"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-02-q2",
+   "type": "choice",
+   "prompt": "Where do they find Rocket?",
+   "promptVi": "Cả lớp tìm thấy Tên Lửa ở đâu?",
+   "img": "💇",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In Vu's bag"
+    },
+    {
+     "text": "In Cherry's shoe"
+    },
+    {
+     "text": "In Miss My's hair"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "oops-1-02-q3",
+   "type": "choice",
+   "prompt": "What is in Vu's bag?",
+   "promptVi": "Trong cặp Vũ có gì?",
+   "img": "🎒",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A snail"
+    },
+    {
+     "text": "Old bread"
+    },
+    {
+     "text": "A tape"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "oops"
+}

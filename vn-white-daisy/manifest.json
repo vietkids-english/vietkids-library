@@ -1,0 +1,158 @@
+{
+  "id": "lib-vn-white-daisy",
+  "strand": "B",
+  "level": "g2",
+  "title": "The White Daisy",
+  "titleVi": "Sự tích hoa cúc trắng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-white-daisy",
+  "bytes": 479613,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 559,
+      "sha": "c5b7fe5ac4011f5d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 37773,
+      "sha": "22f128908ef03e5d"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 29805,
+      "sha": "e823be9bcf679268"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 16749,
+      "sha": "7abf77dae69c721f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 20781,
+      "sha": "46765b7dfbdd696e"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25485,
+      "sha": "5433c28ca4b4a001"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 21933,
+      "sha": "eb83fab41f1cec30"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 18189,
+      "sha": "89f13de7a9f90be9"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 40653,
+      "sha": "64bd6182144a4de3"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 24813,
+      "sha": "554455c1f25822b7"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 17613,
+      "sha": "4a815c41b9f4fb7f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12333,
+      "sha": "f23e57540a32b0de"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14445,
+      "sha": "fe4eeff3673f4035"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13772,
+      "sha": "8ed89dbc6526c755"
+    },
+    {
+      "path": "audio/w-daisy.mp3",
+      "bytes": 11180,
+      "sha": "6f2325a7231caa05"
+    },
+    {
+      "path": "audio/w-doctor.mp3",
+      "bytes": 11180,
+      "sha": "4a2a329037004303"
+    },
+    {
+      "path": "audio/w-mother.mp3",
+      "bytes": 9596,
+      "sha": "2197e3dfe72f7ed2"
+    },
+    {
+      "path": "audio/w-petal.mp3",
+      "bytes": 9884,
+      "sha": "600b9c3346f9ff2c"
+    },
+    {
+      "path": "audio/w-sick.mp3",
+      "bytes": 9740,
+      "sha": "473060b111990b5b"
+    },
+    {
+      "path": "audio/w-year.mp3",
+      "bytes": 9308,
+      "sha": "f1a1c4d044cc3533"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 23462,
+      "sha": "ff797104dc59f652"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17378,
+      "sha": "6ff35f1f5b949ff5"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 14606,
+      "sha": "9a226bf1ff05393f"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 17534,
+      "sha": "fc418a6d0d25de77"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21040,
+      "sha": "d8d70ba24a5cc4b0"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12648,
+      "sha": "ecc8759c2ddd85e5"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 12240,
+      "sha": "4b76cb40dfc32ebe"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4914,
+      "sha": "8d29729f8b6da379"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

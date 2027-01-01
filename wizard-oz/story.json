@@ -1,0 +1,654 @@
+{
+ "id": "wizard-oz",
+ "pack": "lib-wizard-oz",
+ "title": "The Wonderful Wizard of Oz",
+ "titleVi": "Phù thủy xứ Oz",
+ "emoji": "🌪️",
+ "level": "g4",
+ "origin": "L. Frank Baum's novel (1900)",
+ "originVi": "Tiểu thuyết của L. Frank Baum (1900)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "What you are looking for may already be inside you.",
+  "vi": "Điều bạn đang tìm có khi đã ở sẵn trong bạn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cyclone",
+   "vi": "cơn lốc xoáy",
+   "img": "🌪️",
+   "audio": "audio/w-cyclone.mp3"
+  },
+  {
+   "word": "witch",
+   "vi": "phù thủy",
+   "img": "🧙",
+   "audio": "audio/w-witch.mp3"
+  },
+  {
+   "word": "silver",
+   "vi": "bằng bạc",
+   "img": "🥈",
+   "audio": "audio/w-silver.mp3"
+  },
+  {
+   "word": "scarecrow",
+   "vi": "bù nhìn",
+   "img": "🌾",
+   "audio": "audio/w-scarecrow.mp3"
+  },
+  {
+   "word": "brain",
+   "vi": "bộ óc",
+   "img": "🧠",
+   "audio": "audio/w-brain.mp3"
+  },
+  {
+   "word": "heart",
+   "vi": "trái tim",
+   "img": "❤️",
+   "audio": "audio/w-heart.mp3"
+  },
+  {
+   "word": "courage",
+   "vi": "lòng can đảm",
+   "img": "🦁",
+   "audio": "audio/w-courage.mp3"
+  },
+  {
+   "word": "balloon",
+   "vi": "khinh khí cầu",
+   "img": "🎈",
+   "audio": "audio/w-balloon.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🌪️ 🏠 🐕 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dorothy lived in Kansas with Aunt Em and Uncle Henry.",
+     "vi": "Dorothy sống ở Kansas với dì Em và chú Henry.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything there was grey: the grass, the house, even the sky.",
+     "vi": "Ở đó cái gì cũng xám: cỏ xám, nhà xám, trời cũng xám.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only her little dog, Toto, could make her laugh.",
+     "vi": "Chỉ có chú chó nhỏ Toto làm em cười được.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, the wind began to howl.",
+     "vi": "Một hôm, gió bắt đầu rít.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A cyclone!\" shouted Uncle Henry. \"Get to the cellar!\"",
+     "vi": "\"Lốc xoáy đấy!\" chú Henry hét. \"Xuống hầm mau!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Toto jumped under the bed. Dorothy ran to catch him.",
+     "vi": "Toto chui tọt xuống gầm giường. Dorothy chạy lại tóm nó.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Got you!\" she cried.",
+     "vi": "\"Bắt được rồi!\" em reo.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Too late! The house shook, turned round and went up, up, up.",
+     "vi": "Muộn mất rồi! Căn nhà rung lên, quay tít và bay vút, vút lên.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Toto,\" said Dorothy, holding him tight, \"I think we are flying.\"",
+     "vi": "\"Toto ơi,\" Dorothy ôm chặt nó, \"hình như mình đang bay.\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🧙 👠 🟨 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bump! The house landed. Outside were flowers of every colour.",
+     "vi": "Bịch! Căn nhà rơi xuống đất. Bên ngoài hoa đủ màu rực rỡ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little people in blue hats bowed to her. They were the Munchkins.",
+     "vi": "Những người tí hon đội mũ xanh cúi chào em. Họ là người Munchkin.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A small old woman in white smiled. \"I am the Witch of the North.\"",
+     "vi": "Một bà lão nhỏ nhắn áo trắng mỉm cười. \"Ta là Phù thủy phương Bắc.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am a good witch. Your house landed on a bad one, and she is gone!\"",
+     "vi": "\"Ta là phù thủy tốt. Nhà cháu vừa rơi trúng một mụ xấu, và mụ ta tiêu rồi!\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Her silver shoes are yours now.\"",
+     "vi": "\"Đôi giày bạc của mụ giờ là của cháu.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you,\" said Dorothy. \"But how can I get home?\"",
+     "vi": "\"Cháu cảm ơn bà,\" Dorothy nói. \"Nhưng làm sao cháu về nhà được ạ?\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ask the great Wizard of Oz, in the Emerald City.\"",
+     "vi": "\"Hãy hỏi Phù thủy Oz vĩ đại ở Thành phố Ngọc Lục Bảo.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Follow the yellow brick road.\"",
+     "vi": "\"Cứ đi theo con đường gạch vàng.\"",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌾 🧠 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A scarecrow in a cornfield winked at her.",
+     "vi": "Trong ruộng ngô, một anh bù nhìn nháy mắt với em.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Could you get me off this pole?\"",
+     "vi": "\"Cô gỡ tôi khỏi cái cọc này được không?\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She lifted him down, and he fell flat on his face.",
+     "vi": "Em nhấc anh xuống, và anh ngã sấp mặt.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have no brain,\" he said sadly. \"Only straw. Even the birds laugh at me.\"",
+     "vi": "\"Tôi không có óc,\" anh buồn thiu. \"Chỉ toàn rơm. Đến chim cũng cười tôi.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come to Oz with me,\" said Dorothy.",
+     "vi": "\"Anh đi đến chỗ Oz với em đi,\" Dorothy rủ.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Toto began to growl at him.",
+     "vi": "Toto quay sang gầm gừ với anh.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give him one straw,\" said the Scarecrow. \"He will play with it.\"",
+     "vi": "\"Cho nó một cọng rơm,\" Bù nhìn bảo. \"Nó sẽ mải chơi.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It worked at once. \"What a clever idea!\" said Dorothy.",
+     "vi": "Hiệu nghiệm ngay. \"Anh nghĩ hay quá!\" Dorothy nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was it?\" said the Scarecrow. \"I wish I had a brain.\"",
+     "vi": "\"Hay thật à?\" Bù nhìn nói. \"Giá mà tôi có óc.\"",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🤖 🛢️ ❤️ 🐞 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the forest stood a man made of tin. He could not move.",
+     "vi": "Trong rừng có một người bằng thiếc đứng trơ trơ, không nhúc nhích được.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oil,\" he said through his teeth. \"Oil, please!\"",
+     "vi": "\"Dầu,\" anh rít qua kẽ răng. \"Cho tôi xin dầu!\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dorothy oiled his neck, his arms and his legs. Squeak, squeak!",
+     "vi": "Dorothy tra dầu vào cổ, tay, chân anh. Két, két!",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was rusty for a year,\" said the Tin Woodman.",
+     "vi": "\"Tôi bị gỉ cứng cả năm nay,\" Người Thiếc nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What will you ask the Wizard?\"",
+     "vi": "\"Anh sẽ xin Oz điều gì?\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A heart, so I can love.\"",
+     "vi": "\"Một trái tim, để tôi biết yêu thương.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the road, he stepped on a little beetle.",
+     "vi": "Dọc đường, anh lỡ giẫm phải một con bọ nhỏ.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He cried so much that his mouth rusted shut again.",
+     "vi": "Anh khóc nhiều đến nỗi miệng lại gỉ cứng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dorothy thought, \"He has a soft heart already.\"",
+     "vi": "Dorothy nghĩ: \"Anh ấy vốn đã mềm lòng rồi.\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🦁 😭 🕳️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Roar!\" A huge lion jumped out and ran at Toto.",
+     "vi": "\"Gừ!\" Một con sư tử khổng lồ nhảy ra, lao về phía Toto.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dorothy slapped his nose. \"Shame on you!\"",
+     "vi": "Dorothy tát vào mũi nó. \"Xấu hổ chưa!\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lion began to cry.",
+     "vi": "Sư tử bỗng khóc hu hu.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am a coward,\" he said. \"I roar so that nobody sees I am afraid.\"",
+     "vi": "\"Tôi nhát lắm,\" nó nói. \"Tôi gầm để không ai biết là tôi sợ.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ask the Wizard for courage,\" said Dorothy.",
+     "vi": "\"Đi xin Oz lòng can đảm đi,\" Dorothy bảo.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon they came to a deep, dark gap.",
+     "vi": "Chẳng bao lâu, họ gặp một khe sâu hun hút.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am terribly afraid,\" said the Lion, \"but climb on my back.\"",
+     "vi": "\"Tôi sợ chết khiếp,\" Sư tử nói, \"nhưng cứ trèo lên lưng tôi.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He jumped over with each friend, one by one.",
+     "vi": "Nó cõng từng bạn nhảy qua, hết người này đến người khác.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he lay down, shaking like jelly.",
+     "vi": "Xong xuôi, nó nằm phịch xuống, run như thạch.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💚 🧙 🪣 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the Emerald City, the Wizard was a giant head on a green chair.",
+     "vi": "Ở Thành phố Ngọc Lục Bảo, Oz là một cái đầu khổng lồ trên chiếc ghế xanh.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"First, defeat the Wicked Witch of the West!\" he thundered.",
+     "vi": "\"Trước hết, hãy đánh bại mụ Phù thủy ác phương Tây!\" đầu to gầm vang.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out west, the witch caught Dorothy and made her scrub the floor.",
+     "vi": "Ở phương Tây, mụ phù thủy bắt được Dorothy và bắt em cọ sàn.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She wanted the silver shoes. One day, she tripped Dorothy and grabbed one.",
+     "vi": "Mụ thèm đôi giày bạc. Một hôm, mụ ngáng chân em rồi giật lấy một chiếc.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give it back!\" \"No! It's mine!\"",
+     "vi": "\"Trả đây!\" \"Không! Của tao!\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dorothy was so angry that she threw water over her.",
+     "vi": "Giận quá, Dorothy hắt cả xô nước vào mụ.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no!\" cried the witch. \"I'm melting!\"",
+     "vi": "\"Ối không!\" mụ rú lên. \"Tao đang tan ra!\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She melted like sugar. Only her hat and dress were left.",
+     "vi": "Mụ tan như cục đường, chỉ còn cái mũ và bộ váy.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry,\" said Dorothy, and she took her shoe back.",
+     "vi": "\"Xin lỗi,\" Dorothy nói, rồi nhặt lại chiếc giày.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐕 👴 🧠 ❤️ ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in the city, Toto knocked over a tall screen.",
+     "vi": "Trở lại kinh thành, Toto húc đổ một tấm bình phong cao.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Behind it stood a little old man. The giant head was only paper!",
+     "vi": "Đằng sau là một ông già bé nhỏ. Cái đầu khổng lồ chỉ làm bằng giấy!",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you the great Oz?\" asked Dorothy.",
+     "vi": "\"Ông là Oz vĩ đại đấy ạ?\" Dorothy hỏi.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" he said in a small voice. \"Please don't tell anyone.\"",
+     "vi": "\"Ừ,\" ông lí nhí. \"Đừng mách ai nhé.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He filled the Scarecrow's head with bran. \"Now you have brains.\"",
+     "vi": "Ông nhồi cám vào đầu Bù nhìn. \"Giờ anh có óc rồi.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gave the Tin Woodman a red silk heart.",
+     "vi": "Ông tặng Người Thiếc một trái tim bằng lụa đỏ.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Lion drank \"courage\" from a green bottle.",
+     "vi": "Sư tử uống \"can đảm\" trong một cái chai màu xanh.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All three were very happy.",
+     "vi": "Cả ba sướng rơn.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dorothy whispered, \"You had them all the time.\"",
+     "vi": "Dorothy thì thầm: \"Các bạn vốn đã có sẵn mà.\"",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🎈 👠 🏠 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The old man made a big balloon for Dorothy.",
+     "vi": "Ông già làm cho Dorothy một quả khinh khí cầu thật to.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Toto chased a cat, and the balloon flew away with only the old man.",
+     "vi": "Nhưng Toto mải đuổi mèo, thế là khinh khí cầu bay mất, chỉ chở theo ông già.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So they went south to Glinda, the Good Witch.",
+     "vi": "Họ lại đi về phương Nam tìm Glinda, một phù thủy tốt.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your silver shoes can carry you anywhere,\" said Glinda.",
+     "vi": "\"Đôi giày bạc của cháu đưa cháu đi đâu cũng được,\" Glinda nói.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You could have gone home on the first day!\"",
+     "vi": "\"Ngay hôm đầu tiên, cháu đã về được rồi!\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But then I would have no brain!\" cried the Scarecrow.",
+     "vi": "\"Thế thì tôi đâu có được bộ óc!\" Bù nhìn kêu lên.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dorothy hugged her three friends.",
+     "vi": "Dorothy ôm ba người bạn.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She knocked her heels together three times. \"Take me home to Aunt Em!\"",
+     "vi": "Em gõ hai gót giày ba lần. \"Đưa cháu về với dì Em!\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Whoosh! There was Aunt Em, running to her across the grey grass.",
+     "vi": "Vù! Dì Em đang băng qua bãi cỏ xám chạy lại đón em.",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wizard-oz-q1",
+   "type": "choice",
+   "prompt": "How did Dorothy get to the magic land?",
+   "promptVi": "Dorothy đến xứ thần tiên bằng cách nào?",
+   "img": "🌪️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A cyclone carried her house there."
+    },
+    {
+     "text": "She walked along a yellow road."
+    },
+    {
+     "text": "She flew in a balloon."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wizard-oz-q2",
+   "type": "choice",
+   "prompt": "What did the Scarecrow want?",
+   "promptVi": "Bù nhìn muốn gì?",
+   "img": "🧠",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A heart."
+    },
+    {
+     "text": "Some courage."
+    },
+    {
+     "text": "A brain."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wizard-oz-q3",
+   "type": "choice",
+   "prompt": "What happened when Dorothy threw water on the Wicked Witch?",
+   "promptVi": "Khi Dorothy hắt nước, mụ phù thủy ác ra sao?",
+   "img": "💧",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "She flew away."
+    },
+    {
+     "text": "She turned into a lion."
+    },
+    {
+     "text": "She melted."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wizard-oz-q4",
+   "type": "choice",
+   "prompt": "Who was the great Oz really?",
+   "promptVi": "Oz vĩ đại thật ra là ai?",
+   "img": "👴",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A little old man."
+    },
+    {
+     "text": "A giant head."
+    },
+    {
+     "text": "A wicked witch."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wizard-oz-q5",
+   "type": "choice",
+   "prompt": "Why did the Lion already have courage?",
+   "promptVi": "Vì sao nói Sư tử vốn đã can đảm?",
+   "img": "🦁",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He could roar very loudly."
+    },
+    {
+     "text": "He drank from a green bottle."
+    },
+    {
+     "text": "He helped his friends even when he was afraid."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

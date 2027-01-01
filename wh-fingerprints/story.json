@@ -1,0 +1,508 @@
+{
+ "id": "wh-fingerprints",
+ "pack": "lib-wh-fingerprints",
+ "title": "Why Do We Have Fingerprints?",
+ "titleVi": "Vì sao ta có vân tay?",
+ "emoji": "🖐️",
+ "level": "g3",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Nobody is just like you. You are special!",
+  "vi": "Không ai giống hệt con. Con là duy nhất!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "fingerprint",
+   "vi": "vân tay",
+   "img": "🖐️",
+   "audio": "audio/w-fingerprint.mp3"
+  },
+  {
+   "word": "detective",
+   "vi": "thám tử",
+   "img": "🔍",
+   "audio": "audio/w-detective.mp3"
+  },
+  {
+   "word": "twins",
+   "vi": "sinh đôi",
+   "img": "👬",
+   "audio": "audio/w-twins.mp3"
+  },
+  {
+   "word": "pencil",
+   "vi": "bút chì",
+   "img": "✏️",
+   "audio": "audio/w-pencil.mp3"
+  },
+  {
+   "word": "tape",
+   "vi": "băng dính",
+   "img": "📎",
+   "audio": "audio/w-tape.mp3"
+  },
+  {
+   "word": "koala",
+   "vi": "gấu túi",
+   "img": "🐨",
+   "audio": "audio/w-koala.mp3"
+  },
+  {
+   "word": "cake",
+   "vi": "bánh ngọt",
+   "img": "🍰",
+   "audio": "audio/w-cake.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🍰 ☕ 🔍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There is a big chocolate cake on the kitchen table.",
+     "vi": "Trên bàn bếp có một cái bánh sô-cô-la to.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But one big piece is gone!",
+     "vi": "Nhưng một miếng to đã biến mất!",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who ate the cake?\" asks Lan.",
+     "vi": "\"Ai ăn bánh thế nhỉ?\" Lan hỏi.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sees brown marks on a white cup.",
+     "vi": "Cô bé thấy mấy vết nâu trên chiếc cốc trắng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A chocolate fingerprint!\" says Lan.",
+     "vi": "\"Một dấu vân tay sô-cô-la!\" Lan reo.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am a detective now.\"",
+     "vi": "\"Từ giờ cháu là thám tử.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I help?\" asks Aunt Kim, very fast.",
+     "vi": "\"Dì giúp được không?\" dì Kim hỏi nhanh nhảu.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, Detective Aunt Kim!\" says Lan.",
+     "vi": "\"Được ạ, thám tử dì Kim!\" Lan đáp.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "✏️ 📎 🖐️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Look at your finger,\" says Aunt Kim.",
+     "vi": "\"Nhìn ngón tay cháu xem,\" dì Kim bảo.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan sees many thin lines.",
+     "vi": "Lan thấy rất nhiều đường vân mảnh.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some make loops. Some make swirls or little hills.",
+     "vi": "Có đường vòng, có đường xoáy, có đường như ngọn đồi nhỏ.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They make a black patch with a pencil.",
+     "vi": "Hai dì cháu dùng bút chì tô một mảng đen.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan rubs her finger on it.",
+     "vi": "Lan miết ngón tay lên đó.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she puts sticky tape on her finger.",
+     "vi": "Rồi cô bé dán băng dính lên đầu ngón.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pulls it off and sticks it on paper.",
+     "vi": "Cô bé bóc ra, dán lên giấy trắng.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My fingerprint!\" says Lan. \"It is beautiful!\"",
+     "vi": "\"Vân tay của cháu!\" Lan nói. \"Đẹp quá!\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👬 🖐️ 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam and Ben come in. They are twins.",
+     "vi": "Nam và Ben bước vào. Hai cậu là anh em sinh đôi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They have the same eyes and the same nose.",
+     "vi": "Mắt giống nhau, mũi cũng giống nhau.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We have the same fingers too!\" says Nam.",
+     "vi": "\"Ngón tay bọn tớ cũng y hệt!\" Nam nói.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's see,\" says Detective Lan.",
+     "vi": "\"Để xem đã,\" thám tử Lan nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben and Nam make their fingerprints.",
+     "vi": "Ben và Nam in vân tay.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben's print has a swirl.",
+     "vi": "Dấu của Ben có hình xoáy.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam's print has a loop.",
+     "vi": "Dấu của Nam có hình vòng.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Even twins are different,\" says Aunt Kim.",
+     "vi": "\"Sinh đôi cũng khác nhau,\" dì Kim nói.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No two people have the same fingerprints.\"",
+     "vi": "\"Chẳng có hai người nào trùng vân tay.\"",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👶 ✋ 🐨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What are these lines for?\" asks Ben.",
+     "vi": "\"Mấy đường này để làm gì ạ?\" Ben hỏi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They help you feel things,\" says Aunt Kim.",
+     "vi": "\"Chúng giúp cháu sờ và cảm nhận đồ vật,\" dì Kim nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Scientists think so.\"",
+     "vi": "\"Các nhà khoa học nghĩ vậy.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You have them before you are born.\"",
+     "vi": "\"Cháu có vân tay từ trước khi chào đời.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You keep the same ones all your life.\"",
+     "vi": "\"Suốt đời vân tay vẫn thế.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do animals have them?\" asks Lan.",
+     "vi": "\"Con vật có vân tay không ạ?\" Lan hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Koalas do!\" says Aunt Kim. \"Just like us.\"",
+     "vi": "\"Gấu túi có đấy!\" dì Kim nói. \"Giống hệt người mình.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then a koala ate the cake!\" says Nam.",
+     "vi": "\"Vậy gấu túi ăn bánh rồi!\" Nam kêu.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "☕ 🔍 ❌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There is no koala in this house.",
+     "vi": "Trong nhà này làm gì có gấu túi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looks at the print on the cup.",
+     "vi": "Lan soi dấu tay trên cốc.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It has a big swirl with a tiny cut.",
+     "vi": "Nó có một vòng xoáy to và một vết xước nhỏ.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looks at Nam's print. It is not Nam's.",
+     "vi": "Cô bé xem dấu của Nam. Không phải của Nam.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looks at Ben's swirl. No cut!",
+     "vi": "Cô bé xem vòng xoáy của Ben. Không có vết xước!",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is not Ben's.",
+     "vi": "Vậy cũng không phải của Ben.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And it is not mine,\" says Lan.",
+     "vi": "\"Cũng không phải của cháu,\" Lan nói.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Kim puts her hands behind her back.",
+     "vi": "Dì Kim giấu hai tay ra sau lưng.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Aunt Kim,\" says Lan. \"Your finger, please!\"",
+     "vi": "\"Dì Kim,\" Lan nói. \"Cho cháu xin ngón tay ạ!\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "😳 🍫 🍰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The swirl is the same. The cut is the same!",
+     "vi": "Vòng xoáy y hệt. Vết xước cũng y hệt!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Kim's face turns red.",
+     "vi": "Dì Kim đỏ cả mặt.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was hungry,\" she says in a small voice.",
+     "vi": "\"Tại dì đói,\" dì nói lí nhí.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Aunt Kim ate the cake!\" shout the twins.",
+     "vi": "\"Dì Kim ăn bánh!\" cặp sinh đôi hét lên.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good job, detective,\" says Aunt Kim.",
+     "vi": "\"Giỏi lắm, thám tử,\" dì Kim nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan cuts the rest of the cake.",
+     "vi": "Lan cắt chỗ bánh còn lại.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They all share it.",
+     "vi": "Cả nhà cùng chia nhau ăn.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon there are chocolate fingerprints on every cup!",
+     "vi": "Chẳng mấy chốc cốc nào cũng in dấu vân tay sô-cô-la!",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-fingerprints-q1",
+   "type": "choice",
+   "prompt": "What is on the white cup?",
+   "promptVi": "Trên cốc trắng có gì?",
+   "img": "☕",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A chocolate fingerprint"
+    },
+    {
+     "text": "A red flower"
+    },
+    {
+     "text": "A small fish"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-fingerprints-q2",
+   "type": "choice",
+   "prompt": "Do the twins have the same fingerprints?",
+   "promptVi": "Hai anh em sinh đôi có vân tay giống nhau không?",
+   "img": "👬",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "No, they are different."
+    },
+    {
+     "text": "They have no fingerprints."
+    },
+    {
+     "text": "Yes, all the same."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-fingerprints-q3",
+   "type": "choice",
+   "prompt": "Which animal has fingerprints like ours?",
+   "promptVi": "Con vật nào có vân tay giống người?",
+   "img": "🐨",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A fish"
+    },
+    {
+     "text": "A koala"
+    },
+    {
+     "text": "A snake"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-fingerprints-q4",
+   "type": "choice",
+   "prompt": "What can these lines help you do?",
+   "promptVi": "Các đường vân giúp ta làm gì?",
+   "img": "✋",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "See at night"
+    },
+    {
+     "text": "Hear music"
+    },
+    {
+     "text": "Feel things"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-fingerprints-q5",
+   "type": "choice",
+   "prompt": "Who ate the cake?",
+   "promptVi": "Ai ăn bánh?",
+   "img": "🍰",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A koala"
+    },
+    {
+     "text": "Aunt Kim"
+    },
+    {
+     "text": "Nam"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

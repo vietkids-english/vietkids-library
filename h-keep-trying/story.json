@@ -1,0 +1,520 @@
+{
+ "id": "h-keep-trying",
+ "pack": "lib-h-keep-trying",
+ "title": "Linh Learns to Ride",
+ "titleVi": "Linh tập xe đạp",
+ "emoji": "🚲",
+ "level": "g3",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Falling is part of learning. Get up and try again.",
+  "vi": "Ngã cũng là một phần của việc học. Đứng dậy và thử lại.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ride",
+   "vi": "đạp xe",
+   "img": "🚲",
+   "audio": "audio/w-ride.mp3"
+  },
+  {
+   "word": "helmet",
+   "vi": "mũ bảo hiểm",
+   "img": "⛑️",
+   "audio": "audio/w-helmet.mp3"
+  },
+  {
+   "word": "fall",
+   "vi": "ngã",
+   "img": "🤕",
+   "audio": "audio/w-fall.mp3"
+  },
+  {
+   "word": "straw",
+   "vi": "rơm",
+   "img": "🌾",
+   "audio": "audio/w-straw.mp3"
+  },
+  {
+   "word": "hen",
+   "vi": "gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3"
+  },
+  {
+   "word": "grandpa",
+   "vi": "ông",
+   "img": "👴",
+   "audio": "audio/w-grandpa.mp3"
+  },
+  {
+   "word": "gate",
+   "vi": "cái cổng",
+   "img": "🚧",
+   "audio": "audio/w-gate.mp3"
+  },
+  {
+   "word": "stop",
+   "vi": "dừng lại",
+   "img": "✋",
+   "audio": "audio/w-stop.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🚲 ⛑️ 🏡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Linh has an old green bike from her big sister.",
+     "vi": "Linh được chị để lại cho chiếc xe đạp cũ màu xanh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bell is broken, but Linh loves it.",
+     "vi": "Chuông đã hỏng, nhưng Linh mê nó lắm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want to ride to Grandma's house,\" she says.",
+     "vi": "\"Con muốn đạp xe sang nhà bà,\" em nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma lives at the end of the long village road.",
+     "vi": "Nhà bà ở tận cuối con đường làng dài.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you ride?\" asks Grandpa.",
+     "vi": "\"Cháu biết đi chưa?\" ông hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet, but it looks easy,\" says Linh.",
+     "vi": "\"Chưa ạ, nhưng trông dễ mà,\" Linh đáp.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She puts on her red helmet.",
+     "vi": "Em đội chiếc mũ bảo hiểm đỏ.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look out, Grandma, here I come!\"",
+     "vi": "\"Bà ơi, cháu đến đây!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌺 🤕 🚲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Monday, Linh gets on the bike.",
+     "vi": "Thứ Hai, Linh leo lên xe.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pushes with one foot, and then with two.",
+     "vi": "Em đạp một chân, rồi cả hai chân.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bike goes left, and the bike goes right.",
+     "vi": "Xe lạng sang trái, rồi lạng sang phải.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go straight, bike!\" shouts Linh.",
+     "vi": "\"Đi thẳng đi, xe ơi!\" Linh hét.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bike does not listen.",
+     "vi": "Chiếc xe chẳng thèm nghe.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! Linh is in the middle of a flower bush.",
+     "vi": "Rầm! Linh nằm gọn giữa bụi hoa.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are flowers on her helmet and leaves in her mouth.",
+     "vi": "Hoa vắt trên mũ, lá chui cả vào miệng.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She stands up and says, \"Try, try again!\"",
+     "vi": "Em đứng dậy, nói: \"Thử nào, thử lại nào!\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌾 🐔 😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Tuesday, Linh tries again.",
+     "vi": "Thứ Ba, Linh lại tập.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She goes fast, much too fast!",
+     "vi": "Em đạp nhanh, nhanh quá là nhanh!",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Move, straw! Move!\" she shouts.",
+     "vi": "\"Đống rơm ơi, tránh ra!\" em kêu.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The straw does not move.",
+     "vi": "Đống rơm chẳng chịu tránh.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! Now she has straw in her hair and in her shoes.",
+     "vi": "Bịch! Rơm dính đầy tóc, đầy giày.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a brown hen comes to look.",
+     "vi": "Một cô gà mái nâu đứng nhìn.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hen looks and looks, and then shakes her head.",
+     "vi": "Gà nhìn mãi, rồi lắc đầu.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I fall, and even the hen laughs at me,\" says Linh.",
+     "vi": "\"Mình ngã, đến gà cũng cười,\" Linh mếu.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I give up. I can't ride!\"",
+     "vi": "\"Mình chịu thôi. Mình không đi được!\"",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "👴 🏊 👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa sits down beside her.",
+     "vi": "Ông ngồi xuống bên em.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Listen,\" he says. \"A little boy wants to swim.\"",
+     "vi": "\"Nghe này,\" ông kể. \"Có một cậu bé muốn biết bơi.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"His friends swim like fish, but he sinks like a stone.\"",
+     "vi": "\"Bạn cậu bơi như cá, còn cậu chìm như đá.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He tries and tries, all summer long.\"",
+     "vi": "\"Cậu tập mãi, tập suốt cả mùa hè.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All summer?\" says Linh. \"Who is that boy?\"",
+     "vi": "\"Cả mùa hè ạ?\" Linh hỏi. \"Cậu bé ấy là ai thế ông?\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is me! I drink half of the pond too!\"",
+     "vi": "\"Là ông đấy! Ông còn uống cạn nửa cái ao!\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh laughs, and Grandpa has a tip for her.",
+     "vi": "Linh bật cười, còn ông mách cho em một mẹo.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look far ahead. Don't look at your feet.\"",
+     "vi": "\"Nhìn ra xa phía trước. Đừng nhìn xuống chân.\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "📅 🚲 🚧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Wednesday, Linh looks far ahead.",
+     "vi": "Thứ Tư, Linh nhìn thẳng ra xa.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She rides for one second!",
+     "vi": "Em đạp được một giây!",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One!\" says Grandpa. Bump!",
+     "vi": "\"Một!\" ông đếm. Rầm!",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Thursday, she rides for five seconds.",
+     "vi": "Thứ Năm, em đi được năm giây.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Five!\" says Grandpa. Bump!",
+     "vi": "\"Năm!\" ông đếm. Bịch!",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Try, try again!\" says Linh.",
+     "vi": "\"Thử nào, thử lại nào!\" Linh nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Friday, she rides all the way to the gate.",
+     "vi": "Thứ Sáu, em đạp một mạch ra tới cổng.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She does not look at her feet, not even once.",
+     "vi": "Em không nhìn xuống chân lấy một lần.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can ride! Grandpa, I can ride!\"",
+     "vi": "\"Con đi được rồi! Ông ơi, con đi được rồi!\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏡 🌾 🐔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Sunday, Linh rides to Grandma's house.",
+     "vi": "Chủ nhật, Linh đạp xe sang nhà bà.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She passes the pond, the rice fields and the old tree.",
+     "vi": "Em đi qua cái ao, cánh đồng lúa và gốc cây cổ thụ.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma! Look at me!\" she calls.",
+     "vi": "\"Bà ơi! Nhìn cháu này!\" em gọi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But there is one small problem.",
+     "vi": "Nhưng có một chuyện nho nhỏ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh does not know how to stop!",
+     "vi": "Linh chưa biết cách dừng xe!",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She goes round the yard, round and round.",
+     "vi": "Em lượn quanh sân, hết vòng này đến vòng khác.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! She stops in Grandma's straw.",
+     "vi": "Bịch! Em dừng ngay trong đống rơm nhà bà.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma's white hen looks at her and shakes her head.",
+     "vi": "Cô gà trắng nhà bà nhìn em rồi lắc đầu.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tomorrow I learn to stop,\" says Linh.",
+     "vi": "\"Mai cháu học phanh,\" Linh nói.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-keep-trying-q1",
+   "type": "choice",
+   "prompt": "Where does Linh want to ride?",
+   "promptVi": "Linh muốn đạp xe đi đâu?",
+   "img": "🏡",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "To the market."
+    },
+    {
+     "text": "To the river."
+    },
+    {
+     "text": "To Grandma's house."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-keep-trying-q2",
+   "type": "choice",
+   "prompt": "Where does Linh fall on Monday?",
+   "promptVi": "Thứ Hai Linh ngã vào đâu?",
+   "img": "🌺",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Into a hen house."
+    },
+    {
+     "text": "Into a pond."
+    },
+    {
+     "text": "Into a flower bush."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-keep-trying-q3",
+   "type": "choice",
+   "prompt": "What is Grandpa's tip?",
+   "promptVi": "Ông mách mẹo gì?",
+   "img": "👀",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Close your eyes."
+    },
+    {
+     "text": "Look at your feet."
+    },
+    {
+     "text": "Look far ahead."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-keep-trying-q4",
+   "type": "choice",
+   "prompt": "Why does Grandpa talk about swimming?",
+   "promptVi": "Sao ông kể chuyện học bơi?",
+   "img": "🏊",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He wants a new pond."
+    },
+    {
+     "text": "To show that learning takes time."
+    },
+    {
+     "text": "He wants Linh to swim to Grandma."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-keep-trying-q5",
+   "type": "choice",
+   "prompt": "What must Linh learn next?",
+   "promptVi": "Linh cần học gì tiếp?",
+   "img": "✋",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "How to swim."
+    },
+    {
+     "text": "How to feed the hen."
+    },
+    {
+     "text": "How to stop."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "values"
+}

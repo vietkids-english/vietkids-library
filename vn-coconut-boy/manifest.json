@@ -1,0 +1,193 @@
+{
+  "id": "lib-vn-coconut-boy",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Coconut Shell Boy",
+  "titleVi": "Sọ Dừa",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-coconut-boy",
+  "bytes": 683250,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 698,
+      "sha": "f9548bde32c960a8"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 21261,
+      "sha": "b4e364c504cad7d0"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13773,
+      "sha": "a23e24b1f972fc05"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 14061,
+      "sha": "1a21859695874851"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 31245,
+      "sha": "882b2f0565789935"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 20205,
+      "sha": "745156dde8c5ee1c"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 17997,
+      "sha": "1153e930773a7007"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 40557,
+      "sha": "74cfd17692f86290"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 29421,
+      "sha": "f160d369e4cc07ca"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 36717,
+      "sha": "2578faa141635c2d"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 29421,
+      "sha": "fe26c30668f40d08"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 14253,
+      "sha": "3a1d56f54f53c096"
+    },
+    {
+      "path": "audio/l12.mp3",
+      "bytes": 30669,
+      "sha": "a105ecf3b73867d8"
+    },
+    {
+      "path": "audio/l13.mp3",
+      "bytes": 40365,
+      "sha": "895813aad95164d2"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29132,
+      "sha": "df16659b8ab65e27"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14253,
+      "sha": "38004f63ab761d29"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12333,
+      "sha": "32c3799f4c5b221a"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14061,
+      "sha": "56c9fdb7c252364e"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12813,
+      "sha": "418a4ce3f8d074a0"
+    },
+    {
+      "path": "audio/w-coconut.mp3",
+      "bytes": 9308,
+      "sha": "075415bde5c11b20"
+    },
+    {
+      "path": "audio/w-egg.mp3",
+      "bytes": 9020,
+      "sha": "488ec269b7527179"
+    },
+    {
+      "path": "audio/w-flint.mp3",
+      "bytes": 10460,
+      "sha": "d99cda90ff234256"
+    },
+    {
+      "path": "audio/w-goat.mp3",
+      "bytes": 9452,
+      "sha": "f93eabe3adc4cd19"
+    },
+    {
+      "path": "audio/w-island.mp3",
+      "bytes": 10028,
+      "sha": "00665cb9fbeeb82d"
+    },
+    {
+      "path": "audio/w-kind.mp3",
+      "bytes": 10748,
+      "sha": "760f4ce8cbf384d6"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 21258,
+      "sha": "9b7cef45dd1fb5d2"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 26094,
+      "sha": "7fd30928234694a7"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 23982,
+      "sha": "2e243d61251290bb"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28450,
+      "sha": "cc9647962fcf746f"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 19710,
+      "sha": "029251ef50e12324"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 26166,
+      "sha": "9105eb1ef0e5fcec"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 20454,
+      "sha": "374c8da909f625a1"
+    },
+    {
+      "path": "img/v07.webp",
+      "bytes": 15382,
+      "sha": "239286c8e257409c"
+    },
+    {
+      "path": "img/v08.webp",
+      "bytes": 13314,
+      "sha": "7bd31f394144fc9d"
+    },
+    {
+      "path": "story.json",
+      "bytes": 6189,
+      "sha": "7cf028101f8e81cf"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

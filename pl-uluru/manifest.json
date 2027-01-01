@@ -1,0 +1,143 @@
+{
+  "id": "lib-pl-uluru",
+  "strand": "B",
+  "level": "g2",
+  "title": "Uluru, the Big Red Rock",
+  "titleVi": "Uluru, tảng đá đỏ khổng lồ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách địa danh VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pl-uluru",
+  "bytes": 449433,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 537,
+      "sha": "3ea5d6d31644164d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 28173,
+      "sha": "0d76247c1ff6c1b9"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27405,
+      "sha": "7cd9a7021f964eeb"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 28173,
+      "sha": "526c211cae5b62f1"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 34509,
+      "sha": "24c4caffcfe032c6"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25005,
+      "sha": "bd87905a4daf794a"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 46413,
+      "sha": "4961d7eee8068540"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 22989,
+      "sha": "d38b6daf208fbea3"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 20205,
+      "sha": "b8b3fe769a30ac9d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12908,
+      "sha": "9f0afc9cbdf974dc"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13677,
+      "sha": "bc8af684c65f7545"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15789,
+      "sha": "668d6a695b4dd72a"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12237,
+      "sha": "6f6e38c619d296d3"
+    },
+    {
+      "path": "audio/w-australia.mp3",
+      "bytes": 9884,
+      "sha": "6d73d7b4be74ab69"
+    },
+    {
+      "path": "audio/w-kangaroo.mp3",
+      "bytes": 11324,
+      "sha": "9a2810a0ff216d8e"
+    },
+    {
+      "path": "audio/w-red.mp3",
+      "bytes": 10028,
+      "sha": "1be805e065ca16b4"
+    },
+    {
+      "path": "audio/w-rock.mp3",
+      "bytes": 10172,
+      "sha": "0e64625ae35ed9c4"
+    },
+    {
+      "path": "audio/w-sacred.mp3",
+      "bytes": 11036,
+      "sha": "62edda5a54cc38cb"
+    },
+    {
+      "path": "audio/w-sunset.mp3",
+      "bytes": 11468,
+      "sha": "81f137b6e4fe5bc4"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 25086,
+      "sha": "9e810f1df5690966"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13822,
+      "sha": "6882520ba014c3e4"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21362,
+      "sha": "fe1102ab208f3e9a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 13450,
+      "sha": "6ba42d0386157886"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 19468,
+      "sha": "788f61443985fc16"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4313,
+      "sha": "167a302793f9152a"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

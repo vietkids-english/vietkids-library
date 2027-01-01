@@ -1,0 +1,508 @@
+{
+ "id": "vn-kitchen-gods",
+ "pack": "lib-vn-kitchen-gods",
+ "title": "The Kitchen Gods",
+ "titleVi": "Sự tích ông Công ông Táo",
+ "emoji": "🔥",
+ "level": "g3",
+ "origin": "Vietnamese folk tale \"Ong Cong ong Tao\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Be good all year, not only when you think someone is watching.",
+  "vi": "Hãy ngoan cả năm, đừng chỉ ngoan khi nghĩ có người đang nhìn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "kitchen",
+   "vi": "gian bếp",
+   "img": "🍳",
+   "audio": "audio/w-kitchen.mp3"
+  },
+  {
+   "word": "god",
+   "vi": "vị thần",
+   "img": "✨",
+   "audio": "audio/w-god.mp3"
+  },
+  {
+   "word": "carp",
+   "vi": "cá chép",
+   "img": "🐟",
+   "audio": "audio/w-carp.mp3"
+  },
+  {
+   "word": "emperor",
+   "vi": "hoàng đế",
+   "img": "🤴",
+   "audio": "audio/w-emperor.mp3"
+  },
+  {
+   "word": "sweep",
+   "vi": "quét",
+   "img": "🧹",
+   "audio": "audio/w-sweep.mp3"
+  },
+  {
+   "word": "cake",
+   "vi": "cái bánh",
+   "img": "🍰",
+   "audio": "audio/w-cake.mp3"
+  },
+  {
+   "word": "pond",
+   "vi": "cái ao",
+   "img": "💧",
+   "audio": "audio/w-pond.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "🧹 🐟 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is one week before Tet.",
+     "vi": "Còn một tuần nữa là đến Tết.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma Tu is cleaning the kitchen.",
+     "vi": "Bà Tư đang dọn bếp.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh sees a blue tub on the floor.",
+     "vi": "Linh thấy một cái chậu xanh trên sàn.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Three orange carp swim in it.",
+     "vi": "Ba con cá chép màu cam đang bơi trong đó.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma, are these fish for dinner?\" asks Linh.",
+     "vi": "\"Bà ơi, cá này để ăn tối ạ?\" Linh hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no!\" says Grandma. \"They are not food.\"",
+     "vi": "\"Ấy chết!\" bà nói. \"Cá này không phải để ăn.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then why are there three fish in our kitchen?\"",
+     "vi": "\"Thế sao bếp nhà mình lại có ba con cá ạ?\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are for the Kitchen Gods,\" says Grandma.",
+     "vi": "\"Để ông Công ông Táo dùng đấy cháu,\" bà đáp.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit down, and I will tell you.\"",
+     "vi": "\"Ngồi xuống đây bà kể cho nghe.\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "✨ 👀 🍰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"There are three Kitchen Gods, two men and one woman,\" says Grandma.",
+     "vi": "\"Táo quân có ba vị, hai ông một bà,\" bà kể.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People say they sit in the kitchen all year.\"",
+     "vi": "\"Người ta bảo ba vị ngồi trong bếp quanh năm.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They see everything in the house.\"",
+     "vi": "\"Trong nhà có chuyện gì các vị cũng thấy.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everything?\" asks Linh.",
+     "vi": "\"Chuyện gì cũng thấy ạ?\" Linh hỏi.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good things and bad things,\" says Grandma.",
+     "vi": "\"Cả chuyện ngoan lẫn chuyện hư,\" bà nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh looks up at the shelf.",
+     "vi": "Linh ngước nhìn lên giá.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, there are five sweet cakes on it.",
+     "vi": "Buổi sáng, trên đó có năm cái bánh ngọt.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now there are only four.",
+     "vi": "Bây giờ chỉ còn bốn.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh's face turns red. She knows where that cake is!",
+     "vi": "Mặt Linh đỏ bừng. Cô bé biết cái bánh kia đi đâu rồi!",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🐟 ☁️ 🤴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Every year, the three gods ride the carp,\" says Grandma.",
+     "vi": "\"Mỗi năm, ba vị cưỡi cá chép,\" bà kể.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The fish take them up to the sky.\"",
+     "vi": "\"Cá đưa các vị bay lên trời.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There they see the Jade Emperor.\"",
+     "vi": "\"Trên đó, các vị vào chầu Ngọc Hoàng.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They tell him about every family.\"",
+     "vi": "\"Các vị kể cho Ngài nghe chuyện từng nhà.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who helps at home? Who is kind?\"",
+     "vi": "\"Ai chăm làm việc nhà? Ai tốt bụng?\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who shouts? Who does not share?\"",
+     "vi": "\"Ai hay gào thét? Ai không biết chia sẻ?\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And who takes cakes?\" asks Linh in a small voice.",
+     "vi": "\"Thế ai lấy bánh thì sao ạ?\" Linh hỏi lí nhí.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe that too,\" says Grandma, and she looks at the shelf.",
+     "vi": "\"Chắc cũng kể luôn,\" bà nói rồi nhìn lên giá.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧹 🥣 🙇",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Linh jumps up. She has a lot of work to do!",
+     "vi": "Linh bật dậy. Phải làm việc gấp thôi!",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sweep, sweep, sweep! She cleans the floor.",
+     "vi": "Quét, quét, quét! Bé quét sạch sàn nhà.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Wash, wash, wash! She washes all the bowls.",
+     "vi": "Rửa, rửa, rửa! Bé rửa hết bát đũa.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She even washes one clean bowl twice.",
+     "vi": "Có cái bát sạch bé còn rửa tận hai lần.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look, Kitchen Gods!\" she says loudly. \"I am helping!\"",
+     "vi": "\"Các Táo nhìn này!\" bé nói to. \"Con đang giúp bà ạ!\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she goes to Grandma.",
+     "vi": "Rồi bé đến bên bà.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am sorry. The cake is in my tummy.\"",
+     "vi": "\"Cháu xin lỗi bà. Cái bánh đang ở trong bụng cháu.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know,\" says Grandma. \"I have eyes too.\"",
+     "vi": "\"Bà biết,\" bà nói. \"Bà cũng có mắt mà.\"",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "💧 🐟 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the afternoon, they carry the carp to a pond.",
+     "vi": "Buổi chiều, hai bà cháu mang cá chép ra ao.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma puts the tub close to the water.",
+     "vi": "Bà đặt chậu sát mặt nước.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One, two, three fish slide in. Splash!",
+     "vi": "Một, hai, ba chú cá trườn xuống. Splash!",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh sees an old plastic bag near the pond.",
+     "vi": "Linh thấy bên bờ ao có cái túi ni lông cũ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She picks it up and takes it home.",
+     "vi": "Bé nhặt lên đem về.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fish do not like plastic,\" she says.",
+     "vi": "\"Cá chẳng ưa ni lông đâu,\" bé nói.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good girl,\" says Grandma.",
+     "vi": "\"Cháu bà ngoan quá,\" bà khen.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Goodbye, fish!\" says Linh. \"Please say nice things about me!\"",
+     "vi": "\"Tạm biệt cá nhé!\" Linh nói. \"Nhớ nói tốt cho tớ đấy!\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🎆 🔥 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On New Year's Eve, the Kitchen Gods come home.",
+     "vi": "Đêm giao thừa, ông Công ông Táo trở về.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma lights a small fire in the stove.",
+     "vi": "Bà nhóm một bếp lửa nhỏ.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh sits near the stove, but not too near.",
+     "vi": "Linh ngồi gần bếp, nhưng không gần quá.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did you tell him about the cake?\" she whispers.",
+     "vi": "\"Các Táo có kể chuyện cái bánh không ạ?\" bé thì thầm.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fire says, \"Puff!\"",
+     "vi": "Bếp lửa kêu: \"Puff!\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is that yes or no?\" asks Linh.",
+     "vi": "\"Thế là có hay không ạ?\" Linh hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It means be good this year,\" says Grandma.",
+     "vi": "\"Nghĩa là năm nay nhớ ngoan đấy,\" bà nói.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she gives Linh a cake. Just one!",
+     "vi": "Rồi bà cho Linh một cái bánh. Một cái thôi!",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-kitchen-gods-q1",
+   "type": "choice",
+   "prompt": "Why are there three carp in the kitchen?",
+   "promptVi": "Vì sao trong bếp có ba con cá chép?",
+   "img": "🐟",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "They are for dinner."
+    },
+    {
+     "text": "They are for the Kitchen Gods."
+    },
+    {
+     "text": "They are Linh's new toys."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-kitchen-gods-q2",
+   "type": "choice",
+   "prompt": "Who do the gods tell about every family?",
+   "promptVi": "Các Táo kể chuyện từng nhà cho ai nghe?",
+   "img": "🤴",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The Jade Emperor"
+    },
+    {
+     "text": "Linh's teacher"
+    },
+    {
+     "text": "The village doctor"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-kitchen-gods-q3",
+   "type": "choice",
+   "prompt": "Why does Linh's face turn red?",
+   "promptVi": "Vì sao mặt Linh đỏ bừng?",
+   "img": "🍰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Her sweater is too small."
+    },
+    {
+     "text": "She has the cake in her tummy."
+    },
+    {
+     "text": "The stove is very hot."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-kitchen-gods-q4",
+   "type": "choice",
+   "prompt": "What does Linh do with the plastic bag?",
+   "promptVi": "Linh làm gì với cái túi ni lông?",
+   "img": "👧",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "She gives it to the fish."
+    },
+    {
+     "text": "She takes it home."
+    },
+    {
+     "text": "She puts it in the pond."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-kitchen-gods-q5",
+   "type": "choice",
+   "prompt": "When do the Kitchen Gods come home?",
+   "promptVi": "Các Táo trở về khi nào?",
+   "img": "🎆",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "In summer"
+    },
+    {
+     "text": "On Linh's birthday"
+    },
+    {
+     "text": "On New Year's Eve"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

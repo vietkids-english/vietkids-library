@@ -1,0 +1,138 @@
+{
+  "id": "lib-town-mouse",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Town Mouse and the Country Mouse",
+  "titleVi": "Chuột thành phố và chuột đồng quê",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện ngụ ngôn Aesop (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/town-mouse",
+  "bytes": 457385,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 504,
+      "sha": "1a233beb97445a09"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27501,
+      "sha": "f3c93bc5d186798a"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 29229,
+      "sha": "fb70103d5342590f"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24045,
+      "sha": "31077067f867a1ac"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 42957,
+      "sha": "e212f872effb295c"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 26061,
+      "sha": "8afaf8ce923fcb01"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 30381,
+      "sha": "aa981d7b9a3e9a9f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32397,
+      "sha": "04baf29726fe89d4"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13485,
+      "sha": "4dabdf3eab8f234d"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12333,
+      "sha": "08c64048b27db106"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14445,
+      "sha": "023cda79ee9813ba"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16077,
+      "sha": "ae401cf5d8451547"
+    },
+    {
+      "path": "audio/w-cheese.mp3",
+      "bytes": 10172,
+      "sha": "5d1d7d45af71a707"
+    },
+    {
+      "path": "audio/w-corn.mp3",
+      "bytes": 10316,
+      "sha": "3f5f4f3f7693b0f2"
+    },
+    {
+      "path": "audio/w-country.mp3",
+      "bytes": 11612,
+      "sha": "5c6c0e41a3e623f5"
+    },
+    {
+      "path": "audio/w-safe.mp3",
+      "bytes": 9596,
+      "sha": "38a3a0f40b47af00"
+    },
+    {
+      "path": "audio/w-scared.mp3",
+      "bytes": 9452,
+      "sha": "973cd325927d0b76"
+    },
+    {
+      "path": "audio/w-town.mp3",
+      "bytes": 10748,
+      "sha": "5a0840f0a3b252c4"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 28408,
+      "sha": "7e68af8a06dba0cc"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19726,
+      "sha": "2fdadfbfa0930916"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 32276,
+      "sha": "a24dde1e3a0cf4b4"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 16594,
+      "sha": "1bcb91d0fb11a15a"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 24962,
+      "sha": "3752b13e45083967"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4108,
+      "sha": "5e101c17b501ed71"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

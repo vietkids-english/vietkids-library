@@ -1,0 +1,143 @@
+{
+  "id": "lib-an-little-duck",
+  "strand": "A",
+  "level": "k",
+  "title": "Little Duck Learns to Swim",
+  "titleVi": "Vịt con tập bơi",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện động vật VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/an-little-duck",
+  "bytes": 352454,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 499,
+      "sha": "266551a6af4bb9d3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16557,
+      "sha": "8cd129eae148c34e"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 26445,
+      "sha": "db5505b80eefcecb"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 22701,
+      "sha": "bdff769e76642cd7"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 14541,
+      "sha": "270779ca34f0f101"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 21453,
+      "sha": "4cce1044882617f9"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26733,
+      "sha": "fd5a51e3434d79be"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 37773,
+      "sha": "d92fec1a984e2605"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13052,
+      "sha": "383f8edc0e09a1d4"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11853,
+      "sha": "5ac93bb3a64f47d2"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14637,
+      "sha": "37b5e9f95f7924da"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14637,
+      "sha": "023e86815ece0789"
+    },
+    {
+      "path": "audio/w-duck.mp3",
+      "bytes": 8444,
+      "sha": "676450159b86b250"
+    },
+    {
+      "path": "audio/w-mama.mp3",
+      "bytes": 9596,
+      "sha": "9bb0b6b1453680de"
+    },
+    {
+      "path": "audio/w-scared.mp3",
+      "bytes": 10892,
+      "sha": "f2ca91206a456d61"
+    },
+    {
+      "path": "audio/w-swim.mp3",
+      "bytes": 10892,
+      "sha": "d5a2bc268f88c1fc"
+    },
+    {
+      "path": "audio/w-try.mp3",
+      "bytes": 10892,
+      "sha": "d01cea93ea8d5b3d"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10748,
+      "sha": "19b74a0edd387502"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12208,
+      "sha": "cb9dc8e4d45cafa8"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13954,
+      "sha": "d6c2e5b23e8219b2"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 5788,
+      "sha": "b4205d70930cbaf2"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 11304,
+      "sha": "38b066e8aff3aeaf"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 12372,
+      "sha": "5b8b2f28eba97eb6"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 10528,
+      "sha": "8bf69c21af2cf782"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3955,
+      "sha": "4da9afe0761e43ae"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

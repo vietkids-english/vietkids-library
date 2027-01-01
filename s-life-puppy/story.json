@@ -1,0 +1,575 @@
+{
+ "id": "s-life-puppy",
+ "pack": "lib-s-life-puppy",
+ "title": "How Do You Find Mum?",
+ "titleVi": "Làm sao tìm được mẹ?",
+ "emoji": "🐶",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A dog's life goes round in a circle: puppy, young dog, grown dog, and then new puppies.",
+  "vi": "Đời chó đi một vòng tròn: chó con, chó choai, chó lớn, rồi lại đến đàn con mới.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "puppy",
+   "vi": "con chó con",
+   "img": "🐶",
+   "audio": "audio/w-puppy.mp3"
+  },
+  {
+   "word": "blanket",
+   "vi": "cái chăn",
+   "img": "🛏️",
+   "audio": "audio/w-blanket.mp3"
+  },
+  {
+   "word": "nose",
+   "vi": "cái mũi",
+   "img": "👃",
+   "audio": "audio/w-nose.mp3"
+  },
+  {
+   "word": "warm",
+   "vi": "ấm áp",
+   "img": "🔥",
+   "audio": "audio/w-warm.mp3"
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "🍼",
+   "audio": "audio/w-milk.mp3"
+  },
+  {
+   "word": "tooth",
+   "vi": "cái răng",
+   "img": "🦷",
+   "audio": "audio/w-tooth.mp3"
+  },
+  {
+   "word": "bowl",
+   "vi": "cái bát",
+   "img": "🥣",
+   "audio": "audio/w-bowl.mp3"
+  },
+  {
+   "word": "vet",
+   "vi": "bác sĩ thú y",
+   "img": "💉",
+   "audio": "audio/w-vet.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🐕 🐶 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam's dog has four new puppies.",
+     "vi": "Chó nhà Nam đẻ bốn chú cún con.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They lie on an old soft blanket.",
+     "vi": "Cả đàn nằm trên chiếc chăn cũ mềm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One has little white paws.",
+     "vi": "Một cô cún có bàn chân trắng muốt.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will call her Biscuit,\" says Nam.",
+     "vi": "\"Mình sẽ gọi em là Biscuit,\" Nam nói.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her eyes are closed. Her ears are closed.",
+     "vi": "Mắt cô bé nhắm. Tai cũng khép.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She cannot even walk.",
+     "vi": "Cô bé còn chưa biết đi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then how will you find Mum?\" asks Nam.",
+     "vi": "\"Thế em tìm mẹ kiểu gì?\" Nam hỏi.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Biscuit only says, \"Eee, eee.\"",
+     "vi": "Biscuit chỉ kêu, \"Ư ử, ư ử.\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👃 🍼 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam sits far away, so Mum is not worried.",
+     "vi": "Nam ngồi xa để chó mẹ yên tâm.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Biscuit is far from her mother's tummy.",
+     "vi": "Biscuit nằm xa bụng mẹ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her little nose goes sniff, sniff.",
+     "vi": "Cái mũi nhỏ hít hít, ngửi ngửi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pushes herself along on her tummy.",
+     "vi": "Cô bé trườn đi bằng cái bụng.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She goes to the warm smell.",
+     "vi": "Cô bé lần theo mùi ấm áp.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She finds Mum! Time for milk.",
+     "vi": "Tìm thấy mẹ rồi! Bú thôi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your nose is your torch!\" says Nam.",
+     "vi": "\"Cái mũi là đèn pin của em!\" Nam nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All day, the puppies only drink and sleep.",
+     "vi": "Cả ngày đàn cún chỉ bú và ngủ.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👀 👂 🤧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "About two weeks later, something happens.",
+     "vi": "Khoảng hai tuần sau, có chuyện lạ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One dark little eye opens, then the other.",
+     "vi": "Một con mắt đen mở ra, rồi con kia.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, Biscuit! Can you see me?\"",
+     "vi": "\"Chào Biscuit! Em thấy anh không?\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon after, her ears open too.",
+     "vi": "Ít lâu sau, tai cũng mở.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, Nam's nose tickles.",
+     "vi": "Đúng lúc ấy, mũi Nam ngứa ngứa.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ah... ah... CHOO!\"",
+     "vi": "\"Hắt... hắt... XÌ!\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Biscuit jumps and falls on her bottom.",
+     "vi": "Biscuit giật nảy mình, ngã phịch xuống.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is the first sneeze she ever hears!",
+     "vi": "Đó là tiếng hắt hơi đầu tiên cô bé nghe được!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry!\" whispers Nam.",
+     "vi": "\"Anh xin lỗi!\" Nam thì thầm.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐶 🦷 🤸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At about three weeks, the puppies try to walk.",
+     "vi": "Khoảng ba tuần, đàn cún tập đi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their legs shake like jelly.",
+     "vi": "Chân run run như thạch.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One step, two steps, flop!",
+     "vi": "Một bước, hai bước, oạch!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Biscuit falls on her brother.",
+     "vi": "Biscuit ngã đè lên anh trai.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her brother falls on her sister.",
+     "vi": "Anh trai lại ngã đè lên chị gái.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now there is a big puppy hill.",
+     "vi": "Thế là thành một đống cún to.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Biscuit has her first little tooth too.",
+     "vi": "Biscuit còn nhú cái răng đầu tiên.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ouch! You bit my finger!\" says Nam.",
+     "vi": "\"Ui! Em cắn ngón tay anh!\" Nam kêu.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🥣 🐾 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "From four to seven weeks, they try soft food.",
+     "vi": "Từ bốn đến bảy tuần, đàn cún tập ăn mềm.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Biscuit walks right into the bowl.",
+     "vi": "Biscuit đi thẳng vào giữa bát.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She has food on her nose and paws.",
+     "vi": "Mũi và chân cô bé dính đầy thức ăn.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You wear more than you eat!\"",
+     "vi": "\"Em bôi lên người còn nhiều hơn ăn vào bụng!\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The puppies also play and bite each other.",
+     "vi": "Đàn cún còn chơi đùa, cắn nhau.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If one bites too hard, the other cries.",
+     "vi": "Con nào cắn đau quá, con kia kêu lên.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the game stops.",
+     "vi": "Thế là trò chơi dừng lại.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So they learn to be gentle.",
+     "vi": "Nhờ vậy chúng học cách nhẹ nhàng.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "💉 🐕 ⭐",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At two months, Biscuit is strong and busy.",
+     "vi": "Hai tháng tuổi, Biscuit khỏe và hiếu động.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The vet gives her a shot to stop illness.",
+     "vi": "Bác sĩ thú y tiêm phòng bệnh cho cô bé.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She stays with Mum for at least eight weeks.",
+     "vi": "Cô bé ở với mẹ ít nhất tám tuần.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now Nam teaches her to sit.",
+     "vi": "Giờ Nam dạy cô bé ngồi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit!\" Biscuit rolls on her back.",
+     "vi": "\"Ngồi!\" Biscuit lăn ngửa ra.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit!\" Biscuit licks his nose.",
+     "vi": "\"Ngồi!\" Biscuit liếm mũi cậu.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit, please!\" At last, she sits.",
+     "vi": "\"Ngồi đi mà!\" Cuối cùng cô bé cũng ngồi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good girl!\" shouts Nam.",
+     "vi": "\"Giỏi lắm!\" Nam reo lên.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐕 🐶 🔁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Biscuit is more than one year old.",
+     "vi": "Giờ Biscuit đã hơn một tuổi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She is as big as Mum.",
+     "vi": "Cô bé to bằng mẹ rồi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A butterfly baby looks nothing like its mother.",
+     "vi": "Con của bướm chẳng giống mẹ chút nào.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Biscuit looked like a dog from day one.",
+     "vi": "Còn Biscuit giống chó ngay từ ngày đầu.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She only had to grow up.",
+     "vi": "Cô bé chỉ cần lớn lên thôi.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, Biscuit has puppies of her own.",
+     "vi": "Sau này, Biscuit cũng sinh đàn con.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their eyes are closed. Their ears are closed.",
+     "vi": "Mắt chúng nhắm. Tai chúng khép.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One little nose goes sniff, sniff.",
+     "vi": "Một cái mũi nhỏ hít hít, ngửi ngửi.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam smiles and whispers, \"How will you find Mum?\"",
+     "vi": "Nam mỉm cười thì thầm, \"Em tìm mẹ kiểu gì?\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he says, \"Oh, I know!\"",
+     "vi": "Rồi cậu bảo, \"À, anh biết rồi!\"",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-life-puppy-q1",
+   "type": "choice",
+   "prompt": "How does newborn Biscuit find her mother?",
+   "promptVi": "Mới sinh, Biscuit tìm mẹ bằng cách nào?",
+   "img": "👃",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "With her nose and the warmth"
+    },
+    {
+     "text": "With her ears"
+    },
+    {
+     "text": "With her eyes"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-life-puppy-q2",
+   "type": "choice",
+   "prompt": "What makes Biscuit jump?",
+   "promptVi": "Điều gì làm Biscuit giật mình?",
+   "img": "🤧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Nam's sneeze"
+    },
+    {
+     "text": "A loud bell"
+    },
+    {
+     "text": "A big ball"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-life-puppy-q3",
+   "type": "choice",
+   "prompt": "What happens to Biscuit and the bowl?",
+   "promptVi": "Biscuit làm gì với cái bát?",
+   "img": "🥣",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "She breaks it."
+    },
+    {
+     "text": "She walks right into it."
+    },
+    {
+     "text": "She hides under it."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-puppy-q4",
+   "type": "choice",
+   "prompt": "How is a puppy different from a baby butterfly?",
+   "promptVi": "Chó con khác con của bướm thế nào?",
+   "img": "🐶",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It comes from a green egg."
+    },
+    {
+     "text": "It already looks like its mother."
+    },
+    {
+     "text": "It never grows."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-puppy-q5",
+   "type": "choice",
+   "prompt": "Why does Nam sit far away at first?",
+   "promptVi": "Vì sao lúc đầu Nam ngồi xa?",
+   "img": "🐕",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Because he is angry"
+    },
+    {
+     "text": "Because the puppies are too loud"
+    },
+    {
+     "text": "So the mother dog feels calm"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

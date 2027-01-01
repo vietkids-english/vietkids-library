@@ -1,0 +1,133 @@
+{
+  "id": "lib-n-rain",
+  "strand": "A",
+  "level": "k",
+  "title": "Rain, Rain",
+  "titleVi": "Mưa ơi mưa",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-rain",
+  "bytes": 328575,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 478,
+      "sha": "00f5deb1fb6b4178"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 28173,
+      "sha": "05a595a4f0798f43"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 18957,
+      "sha": "2e483193d0a11e16"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 13773,
+      "sha": "d30c823e0121f935"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 18573,
+      "sha": "8ab54ffdfcd57509"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 24141,
+      "sha": "4fce53a381a29d00"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27597,
+      "sha": "6d7ac6443e84abb4"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 9453,
+      "sha": "e85e129df46738da"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9741,
+      "sha": "e27b4f1e17cec330"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13389,
+      "sha": "033af5364d3a1a87"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13196,
+      "sha": "9856ef31c8009d75"
+    },
+    {
+      "path": "audio/w-drink.mp3",
+      "bytes": 9164,
+      "sha": "be91236fe8e873c8"
+    },
+    {
+      "path": "audio/w-flower.mp3",
+      "bytes": 11180,
+      "sha": "08edd9335a76dac4"
+    },
+    {
+      "path": "audio/w-puddle.mp3",
+      "bytes": 9308,
+      "sha": "53333c610207826e"
+    },
+    {
+      "path": "audio/w-rain.mp3",
+      "bytes": 10460,
+      "sha": "117aec83999271f5"
+    },
+    {
+      "path": "audio/w-umbrella.mp3",
+      "bytes": 11180,
+      "sha": "a6b212944dc0d0d9"
+    },
+    {
+      "path": "audio/w-worm.mp3",
+      "bytes": 10748,
+      "sha": "06e5e30e43cfe906"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20032,
+      "sha": "449e7af403041399"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 26018,
+      "sha": "064a63248c466edb"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15390,
+      "sha": "a6539e46a795029e"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 11544,
+      "sha": "6a7404d0f4309579"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 12614,
+      "sha": "c04880a9b57df3f6"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3466,
+      "sha": "594fb92b8def6a8c"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

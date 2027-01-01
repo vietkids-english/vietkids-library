@@ -1,0 +1,138 @@
+{
+  "id": "lib-pl-taj-mahal",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Taj Mahal",
+  "titleVi": "Đền Taj Mahal",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách địa danh VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pl-taj-mahal",
+  "bytes": 459223,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 514,
+      "sha": "9fd8b0145eb0113f"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 29997,
+      "sha": "b7371ec8dab8aac5"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 39117,
+      "sha": "5a95cd74750808f6"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17421,
+      "sha": "b5316bb4842ea5d2"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 34989,
+      "sha": "cb100a36053b005f"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 38253,
+      "sha": "cfb00cc14b0458db"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 34989,
+      "sha": "041b2b8ca17ef050"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 21357,
+      "sha": "7ce9eb58d5acdde9"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13005,
+      "sha": "0ef64c65aec8d58c"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13389,
+      "sha": "a500dc8d067aaf3d"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 10989,
+      "sha": "ae90188c537c24ea"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14204,
+      "sha": "a7c6994299db3df7"
+    },
+    {
+      "path": "audio/w-emperor.mp3",
+      "bytes": 10172,
+      "sha": "6cd81e0c1224d131"
+    },
+    {
+      "path": "audio/w-garden.mp3",
+      "bytes": 11180,
+      "sha": "6d1bf818019e3fcb"
+    },
+    {
+      "path": "audio/w-india.mp3",
+      "bytes": 9452,
+      "sha": "d201f3e489368429"
+    },
+    {
+      "path": "audio/w-marble.mp3",
+      "bytes": 10748,
+      "sha": "8931ae93aadc7dbf"
+    },
+    {
+      "path": "audio/w-reflection.mp3",
+      "bytes": 10892,
+      "sha": "bb32e3c4a1fe930c"
+    },
+    {
+      "path": "audio/w-workers.mp3",
+      "bytes": 11756,
+      "sha": "5bb50d4172f07d5c"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 26414,
+      "sha": "2120cb0d109750b0"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 12718,
+      "sha": "f5ac35a2fb8d7faf"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 29378,
+      "sha": "fc16a8957a4138bd"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 35886,
+      "sha": "80af244cf42a923e"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 18112,
+      "sha": "bd38e5395806afe9"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4291,
+      "sha": "9af1a7e65c3d109d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

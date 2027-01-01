@@ -1,0 +1,526 @@
+{
+ "id": "an-city-cat",
+ "pack": "lib-an-city-cat",
+ "title": "Mun, the City Cat",
+ "titleVi": "Mèo Mun phố cổ",
+ "emoji": "🐱",
+ "level": "g3",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Be patient, and a new friend may come closer.",
+  "vi": "Hãy kiên nhẫn, người bạn mới rồi sẽ đến gần hơn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3"
+  },
+  {
+   "word": "motorbike",
+   "vi": "xe máy",
+   "img": "🛵",
+   "audio": "audio/w-motorbike.mp3"
+  },
+  {
+   "word": "plate",
+   "vi": "cái đĩa",
+   "img": "🍽️",
+   "audio": "audio/w-plate.mp3"
+  },
+  {
+   "word": "step",
+   "vi": "bước chân",
+   "img": "👣",
+   "audio": "audio/w-step.mp3"
+  },
+  {
+   "word": "chess",
+   "vi": "cờ",
+   "img": "♟️",
+   "audio": "audio/w-chess.mp3"
+  },
+  {
+   "word": "paw",
+   "vi": "bàn chân (mèo)",
+   "img": "🐾",
+   "audio": "audio/w-paw.mp3"
+  },
+  {
+   "word": "bandage",
+   "vi": "băng quấn",
+   "img": "🚑",
+   "audio": "audio/w-bandage.mp3"
+  },
+  {
+   "word": "home",
+   "vi": "nhà",
+   "img": "🏠",
+   "audio": "audio/w-home.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🌧️ 🛵 🐈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is raining in the Old Quarter of Ha Noi.",
+     "vi": "Trời đang mưa trên phố cổ Hà Nội.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mun is a small black cat.",
+     "vi": "Mun là một chú mèo đen nhỏ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sits under a motorbike and shakes.",
+     "vi": "Chú ngồi dưới gầm xe máy, run cầm cập.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash, his ear is wet. Splash, his tail is wet.",
+     "vi": "Tách, ướt tai. Tách, ướt đuôi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Across the street, Mr. Hai opens his door.",
+     "vi": "Bên kia đường, ông Hai mở cửa.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lives alone. His house is very quiet.",
+     "vi": "Ông sống một mình. Nhà ông vắng lặng.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, little one,\" says Mr. Hai.",
+     "vi": "\"Chào bé con,\" ông Hai nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mun looks at him. He does not move.",
+     "vi": "Mun nhìn ông. Chú không nhúc nhích.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐟 🍽️ 😾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Hai brings out a plate with some fish.",
+     "vi": "Ông Hai bưng ra một đĩa cá.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts it down near the motorbike.",
+     "vi": "Ông đặt đĩa gần chiếc xe máy.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is for you,\" he says.",
+     "vi": "\"Phần cháu đấy,\" ông bảo.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mun growls, and then he runs away.",
+     "vi": "Mun gừ một tiếng rồi chạy biến.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well! You are welcome,\" says Mr. Hai.",
+     "vi": "\"Chà! Không có gì đâu nhé,\" ông Hai nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He goes to bed.",
+     "vi": "Ông đi ngủ.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the night, small black paws come back.",
+     "vi": "Đêm ấy, mấy bàn chân đen nhỏ xíu quay lại.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, the plate is very clean.",
+     "vi": "Sáng ra, đĩa sạch bong.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You wash plates very well!\" says Mr. Hai.",
+     "vi": "\"Cháu rửa đĩa giỏi đấy!\" ông Hai khen.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👣 🏘️ 🌆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every evening, Mr. Hai puts the plate down.",
+     "vi": "Chiều nào ông Hai cũng đặt đĩa xuống.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every evening, he sits on his low stool.",
+     "vi": "Chiều nào ông cũng ngồi trên chiếc ghế đẩu.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Monday, Mun eats by the motorbike.",
+     "vi": "Thứ Hai, Mun ăn bên xe máy.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Tuesday, he comes one step closer.",
+     "vi": "Thứ Ba, chú xích lại gần một bước.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One step closer.",
+     "vi": "Gần thêm một bước.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Wednesday, one step closer again.",
+     "vi": "Thứ Tư, lại gần thêm một bước.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Hai does not look. He does not move.",
+     "vi": "Ông Hai không nhìn. Ông không cử động.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He only talks softly about the weather.",
+     "vi": "Ông chỉ nhỏ nhẹ nói chuyện nắng mưa.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Sunday, Mun sits by his sandal. One step closer!",
+     "vi": "Chủ nhật, Mun ngồi cạnh dép ông. Gần thêm một bước!",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "♟️ 🐾 🏆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One night, Mr. Hai plays chess by himself.",
+     "vi": "Một tối nọ, ông Hai ngồi đánh cờ một mình.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First he is red, and then he is black.",
+     "vi": "Ông đi quân đỏ, rồi lại đi quân đen.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! Mun lands on the table.",
+     "vi": "Phịch! Mun nhảy lên bàn.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One step closer!",
+     "vi": "Gần thêm một bước!",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mun looks at the red pieces.",
+     "vi": "Mun ngắm mấy quân đỏ.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks at the black pieces.",
+     "vi": "Chú ngó mấy quân đen.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he pushes the red general off the table.",
+     "vi": "Rồi chú gạt tướng đỏ rơi khỏi bàn.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Black wins!\" says Mr. Hai. \"You win!\"",
+     "vi": "\"Đen thắng!\" ông Hai reo. \"Cháu thắng rồi!\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He laughs for the first time in many days.",
+     "vi": "Đã lâu lắm ông mới cười như thế.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🔦 👧 🚑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next evening, Mun does not come.",
+     "vi": "Chiều hôm sau, Mun không đến.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fish stays on the plate. No Mun!",
+     "vi": "Cá vẫn còn nguyên trên đĩa. Chẳng thấy Mun đâu!",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mun! Mun!\" calls Mr. Hai.",
+     "vi": "\"Mun ơi! Mun!\" ông Hai gọi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little Lan from next door helps him look.",
+     "vi": "Bé Lan nhà bên giúp ông đi tìm.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They look under motorbikes and behind baskets.",
+     "vi": "Hai ông cháu ngó gầm xe, ngó sau thúng.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, Lan hears a tiny \"meow\".",
+     "vi": "Mãi sau, Lan nghe một tiếng \"meo\" rất khẽ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mun is behind the flower pots with a bad paw.",
+     "vi": "Mun nằm sau mấy chậu hoa, một chân bị đau.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Hai puts a bandage on it very gently.",
+     "vi": "Ông Hai nhẹ nhàng băng chân cho chú.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏠 🌧️ 🍽️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is raining again.",
+     "vi": "Trời lại mưa.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash, splash, splash, goes the rain on the motorbike.",
+     "vi": "Mưa rơi lộp độp trên yên xe máy.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Mun is not under it.",
+     "vi": "Nhưng Mun không còn ở dưới gầm xe.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has a home now, warm and dry, with Mr. Hai.",
+     "vi": "Giờ chú đã có nhà, khô ráo, ấm áp, ở cùng ông Hai.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are two plates on the table now.",
+     "vi": "Giờ trên bàn có hai cái đĩa.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One plate is for Mr. Hai.",
+     "vi": "Một đĩa của ông Hai.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One plate is for Mun.",
+     "vi": "Một đĩa của Mun.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mun looks at Mr. Hai's fish.",
+     "vi": "Mun dòm sang cá của ông.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One step closer... \"No!\" says Mr. Hai, and he laughs.",
+     "vi": "Gần thêm một bước... \"Không được!\" ông Hai bật cười.",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-city-cat-q1",
+   "type": "choice",
+   "prompt": "Where is Mun at the start?",
+   "promptVi": "Lúc đầu Mun ở đâu?",
+   "img": "🛵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In a boat"
+    },
+    {
+     "text": "On a chess table"
+    },
+    {
+     "text": "Under a motorbike"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-city-cat-q2",
+   "type": "choice",
+   "prompt": "What does Mr. Hai put on the plate?",
+   "promptVi": "Ông Hai để gì trên đĩa?",
+   "img": "🐟",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Bananas"
+    },
+    {
+     "text": "Rice cakes"
+    },
+    {
+     "text": "Fish"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-city-cat-q3",
+   "type": "choice",
+   "prompt": "How does Mun come to Mr. Hai?",
+   "promptVi": "Mun đến gần ông Hai thế nào?",
+   "img": "👣",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "In a basket"
+    },
+    {
+     "text": "A little closer each day"
+    },
+    {
+     "text": "All at once on Monday"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-city-cat-q4",
+   "type": "choice",
+   "prompt": "Why does Mun not come one evening?",
+   "promptVi": "Vì sao một chiều nọ Mun không đến?",
+   "img": "🐾",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "His paw hurts."
+    },
+    {
+     "text": "He is playing chess."
+    },
+    {
+     "text": "He does not like fish."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "an-city-cat-q5",
+   "type": "choice",
+   "prompt": "Why is Mr. Hai's house not so quiet now?",
+   "promptVi": "Vì sao giờ nhà ông Hai bớt vắng lặng?",
+   "img": "🏠",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He has two tables."
+    },
+    {
+     "text": "Mun lives with him."
+    },
+    {
+     "text": "It is raining a lot."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "animal"
+}

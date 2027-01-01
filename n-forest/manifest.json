@@ -1,0 +1,143 @@
+{
+  "id": "lib-n-forest",
+  "strand": "A",
+  "level": "k",
+  "title": "In the Forest",
+  "titleVi": "Trong khu rừng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-forest",
+  "bytes": 392998,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 507,
+      "sha": "532947c5fba805c9"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 17325,
+      "sha": "0e3e64084cde2e58"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19341,
+      "sha": "954f3dd6bfe7ecd2"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 13293,
+      "sha": "ec6c85826b05b724"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13773,
+      "sha": "fbe68a5a4254e9e1"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 14349,
+      "sha": "fd0a140877925056"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18189,
+      "sha": "4e234998df44cb60"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30189,
+      "sha": "03f4a17e1f7f86ec"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 10125,
+      "sha": "ebe2c18bf3c6b792"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12333,
+      "sha": "0b177b5bb1655083"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13197,
+      "sha": "9a0c5415f479637a"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13196,
+      "sha": "fc0dae09b1a6ac49"
+    },
+    {
+      "path": "audio/w-deer.mp3",
+      "bytes": 9740,
+      "sha": "1e8af8fb310612d1"
+    },
+    {
+      "path": "audio/w-forest.mp3",
+      "bytes": 11180,
+      "sha": "24d3b97fe583df68"
+    },
+    {
+      "path": "audio/w-mushroom.mp3",
+      "bytes": 11468,
+      "sha": "9bd3fab5d4fcceb6"
+    },
+    {
+      "path": "audio/w-owl.mp3",
+      "bytes": 9452,
+      "sha": "886b0a6d275456e1"
+    },
+    {
+      "path": "audio/w-quiet.mp3",
+      "bytes": 11036,
+      "sha": "4f9c72f4d6b4e373"
+    },
+    {
+      "path": "audio/w-squirrel.mp3",
+      "bytes": 10028,
+      "sha": "1d273bf381a753c4"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 25748,
+      "sha": "d0019f707ac2114d"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 27070,
+      "sha": "1fe7af260ee321d2"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 22528,
+      "sha": "eed8505afadd5806"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 23152,
+      "sha": "34d11076bda4a363"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 33176,
+      "sha": "8cef68585843df48"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 18862,
+      "sha": "83e093dccdffc505"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3741,
+      "sha": "d4b2b2a4d4b69ccd"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

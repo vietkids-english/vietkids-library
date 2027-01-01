@@ -1,0 +1,143 @@
+{
+  "id": "lib-n-snail",
+  "strand": "A",
+  "level": "k",
+  "title": "Slow Snail",
+  "titleVi": "Chú ốc sên chậm chạp",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-snail",
+  "bytes": 365606,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 500,
+      "sha": "b267574ea9835be1"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 19629,
+      "sha": "d8a10899584df6e6"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16845,
+      "sha": "a19cadd94245a971"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 27405,
+      "sha": "7e16ef030fa07523"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 14349,
+      "sha": "3c5794c1a59538c9"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15597,
+      "sha": "6b5a619fc929c2f6"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 21453,
+      "sha": "2286acdd14594c13"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32013,
+      "sha": "373fac2e6760ac3a"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12621,
+      "sha": "a1090f357d6a91a6"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13197,
+      "sha": "e0bd03d71b6c830d"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 10797,
+      "sha": "cb530bd76de709b4"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13340,
+      "sha": "7bf41d27a2ef51f7"
+    },
+    {
+      "path": "audio/w-home.mp3",
+      "bytes": 10172,
+      "sha": "7aeb6e2a8ae4b212"
+    },
+    {
+      "path": "audio/w-rain.mp3",
+      "bytes": 10460,
+      "sha": "66d6d589dc73fef5"
+    },
+    {
+      "path": "audio/w-shell.mp3",
+      "bytes": 9884,
+      "sha": "a66f5990c38aae01"
+    },
+    {
+      "path": "audio/w-slime.mp3",
+      "bytes": 11324,
+      "sha": "e017d3ad918c2b0a"
+    },
+    {
+      "path": "audio/w-slow.mp3",
+      "bytes": 10748,
+      "sha": "ca5f9d46e6a4d663"
+    },
+    {
+      "path": "audio/w-snail.mp3",
+      "bytes": 11036,
+      "sha": "7388e258022089a1"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 28638,
+      "sha": "fab2d9eba7883d5f"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 14522,
+      "sha": "d05591ae7a0acc41"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 26180,
+      "sha": "e03ce02b0090ed3a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 7002,
+      "sha": "e815a7bbd3ea2462"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 10494,
+      "sha": "0a9428cd67f3a679"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 13478,
+      "sha": "19c282aa068e3d0f"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3922,
+      "sha": "0e51ccd0ba600d0e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

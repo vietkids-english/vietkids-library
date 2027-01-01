@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-milk-fruit",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Milk Fruit Tree",
+  "titleVi": "Sự tích cây vú sữa",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-milk-fruit",
+  "bytes": 513472,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 528,
+      "sha": "3961862e26d773bb"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 31053,
+      "sha": "e80c445156b8f114"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27501,
+      "sha": "5a489281dcea3dec"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 44589,
+      "sha": "3c64d79ead23af22"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 26349,
+      "sha": "c60cadd5aab4ea53"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25485,
+      "sha": "9c121ab3083ea53f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 35277,
+      "sha": "259467ef398523bc"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 39789,
+      "sha": "7b2ea274cbc4578e"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30669,
+      "sha": "4c1249dbf59eb423"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13485,
+      "sha": "ecb0a1e33607c72d"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13581,
+      "sha": "d5a834f4e029bbcd"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11373,
+      "sha": "bd0fed9f6b202ff2"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9741,
+      "sha": "e8949359cadfaa59"
+    },
+    {
+      "path": "audio/w-fruit.mp3",
+      "bytes": 10460,
+      "sha": "ec24923a9e649334"
+    },
+    {
+      "path": "audio/w-home.mp3",
+      "bytes": 9164,
+      "sha": "aefa9bd97110cb6d"
+    },
+    {
+      "path": "audio/w-milk.mp3",
+      "bytes": 10316,
+      "sha": "cfa4c4c4be60e7cb"
+    },
+    {
+      "path": "audio/w-mother.mp3",
+      "bytes": 9596,
+      "sha": "2197e3dfe72f7ed2"
+    },
+    {
+      "path": "audio/w-tree.mp3",
+      "bytes": 10172,
+      "sha": "6bcaa421a5c64eda"
+    },
+    {
+      "path": "audio/w-wait.mp3",
+      "bytes": 9740,
+      "sha": "519527751317d801"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 26484,
+      "sha": "6f8a3132eeb7809c"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 12104,
+      "sha": "8e924b691f6cac6f"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 28800,
+      "sha": "4c095cc32961578f"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14072,
+      "sha": "c477cdc286430014"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 22936,
+      "sha": "2e79537e77671269"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 23500,
+      "sha": "cfc9c0f63b2929c5"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 12096,
+      "sha": "e6ca15b2f4f4eec3"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4612,
+      "sha": "54afb757465354b5"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

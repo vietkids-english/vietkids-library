@@ -1,0 +1,726 @@
+{
+ "id": "banh-chung",
+ "pack": "lib-banh-chung",
+ "title": "The Story of Banh Chung",
+ "titleVi": "Sự tích bánh chưng, bánh giầy",
+ "emoji": "🍱",
+ "level": "g4",
+ "origin": "Vietnamese legend \"Banh chung, banh giay\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The simplest food can be the best gift when we make it with love.",
+  "vi": "Món ăn giản dị nhất có thể là món quà quý nhất khi ta làm bằng cả tấm lòng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "prince",
+   "vi": "hoàng tử",
+   "img": "🤴",
+   "audio": "audio/w-prince.mp3"
+  },
+  {
+   "word": "ancestor",
+   "vi": "tổ tiên",
+   "img": "🙏",
+   "audio": "audio/w-ancestor.mp3"
+  },
+  {
+   "word": "rice",
+   "vi": "gạo, lúa",
+   "img": "🌾",
+   "audio": "audio/w-rice.mp3"
+  },
+  {
+   "word": "bean",
+   "vi": "hạt đậu",
+   "img": "🫘",
+   "audio": "audio/w-bean.mp3"
+  },
+  {
+   "word": "pork",
+   "vi": "thịt lợn",
+   "img": "🥓",
+   "audio": "audio/w-pork.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "cái lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "square",
+   "vi": "hình vuông",
+   "img": "🟩",
+   "audio": "audio/w-square.mp3"
+  },
+  {
+   "word": "round",
+   "vi": "hình tròn",
+   "img": "⚪",
+   "audio": "audio/w-round.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "👑 👴 🙏 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, King Hung had many sons.",
+     "vi": "Ngày xưa, vua Hùng có rất nhiều con trai.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, he looked in the water and saw his white hair.",
+     "vi": "Một hôm, ngài soi xuống nước và thấy tóc mình đã bạc.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His back hurt, and his steps were slow.",
+     "vi": "Lưng ngài đau, chân bước chậm chạp.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am old,\" he said. \"Who will be king after me?\"",
+     "vi": "\"Ta già rồi,\" ngài nói. \"Ai sẽ nối ngôi ta đây?\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He called every prince to the palace.",
+     "vi": "Ngài cho gọi tất cả các hoàng tử vào cung.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tet is coming,\" said the king. \"We will thank our ancestors.",
+     "vi": "\"Tết sắp đến,\" vua phán. \"Ta sẽ làm lễ tạ ơn tổ tiên.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bring me the best food for them.",
+     "vi": "Các con hãy mang đến món ngon nhất để cúng.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The one who pleases me will be the next king.\"",
+     "vi": "Ai làm ta hài lòng sẽ được truyền ngôi.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The princes jumped up and ran out.",
+     "vi": "Các hoàng tử bật dậy, chạy ùa ra ngoài.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only one prince walked out slowly.",
+     "vi": "Chỉ có một hoàng tử lủi thủi đi ra.",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "⛵ ⛰️ 🍄 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "What a busy time!",
+     "vi": "Ôi chao, bận rộn làm sao!",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The eldest prince sailed away to find a giant fish.",
+     "vi": "Hoàng tử cả giong buồm đi tìm cá khổng lồ.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He found one, but it pulled him into the sea.",
+     "vi": "Chàng tìm được một con, nhưng nó lôi chàng tõm xuống biển.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Another prince climbed a high mountain for rare mushrooms.",
+     "vi": "Một hoàng tử khác trèo núi cao tìm nấm quý.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A monkey took his hat and ate his lunch.",
+     "vi": "Một chú khỉ giật mũ rồi chén luôn bữa trưa của chàng.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A third prince asked for honey, and the bees chased him.",
+     "vi": "Hoàng tử thứ ba đi lấy mật, bị ong đuổi chạy có cờ.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My food will be the best!\" each one shouted.",
+     "vi": "\"Món của ta sẽ ngon nhất!\" ai cũng hô to.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their mothers sent servants to help them.",
+     "vi": "Mẹ của họ còn sai người hầu đến giúp.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They wanted their own sons to win.",
+     "vi": "Bà nào cũng muốn con mình thắng.",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌾 🛖 😢 ~😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But Prince Lang Lieu had no mother to help him.",
+     "vi": "Nhưng hoàng tử Lang Liêu chẳng có mẹ giúp.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She died when he was small.",
+     "vi": "Mẹ chàng mất từ khi chàng còn bé.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lived in a little house and worked in the fields.",
+     "vi": "Chàng sống trong căn nhà nhỏ, sớm hôm làm ruộng.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had no gold and no big boat.",
+     "vi": "Chàng không có vàng, cũng chẳng có thuyền lớn.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What can I give our ancestors?\" he asked the sky.",
+     "vi": "\"Ta biết lấy gì cúng tổ tiên đây?\" chàng ngửa mặt hỏi trời.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little Lan from next door sat down beside him.",
+     "vi": "Bé Lan nhà bên đến ngồi cạnh chàng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why are you sad?\" she asked.",
+     "vi": "\"Sao anh buồn thế?\" em hỏi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I only have rice,\" said Lang Lieu. \"Just rice!\"",
+     "vi": "\"Anh chỉ có gạo thôi,\" Lang Liêu đáp. \"Toàn gạo là gạo!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I like rice,\" said Lan. But he did not smile.",
+     "vi": "\"Em thích cơm mà,\" Lan nói. Nhưng chàng chẳng cười.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sun went down behind the fields.",
+     "vi": "Mặt trời lặn dần sau cánh đồng.",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌙 👴 💭 ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, Lang Lieu had a dream.",
+     "vi": "Đêm ấy, Lang Liêu nằm mơ.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old spirit with a white beard came to him.",
+     "vi": "Một cụ thần râu tóc bạc phơ hiện đến.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why do you cry, child?\" asked the spirit.",
+     "vi": "\"Sao con khóc?\" cụ thần hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lang Lieu bowed low.",
+     "vi": "Lang Liêu cúi rạp xuống.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My brothers have wonderful food. I have nothing.\"",
+     "vi": "\"Các anh con có sơn hào hải vị. Còn con chẳng có gì ạ.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The spirit held up some rice.",
+     "vi": "Cụ thần xòe tay, trong đó là mấy hạt gạo.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nothing is more precious than rice,\" he said.",
+     "vi": "\"Trên đời không gì quý bằng hạt gạo,\" cụ nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People can eat it every day and never get tired of it.",
+     "vi": "\"Người ta ăn hằng ngày mà không biết chán.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Make one cake square, like the Earth.",
+     "vi": "Con hãy làm một thứ bánh vuông, tượng Đất.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Make one cake round, like the Sky.\"",
+     "vi": "Và một thứ bánh tròn, tượng Trời.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the old spirit was gone.",
+     "vi": "Rồi cụ thần biến mất.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🍃 🫘 🥓 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lang Lieu jumped out of bed.",
+     "vi": "Lang Liêu bật dậy khỏi giường.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He washed his best sticky rice.",
+     "vi": "Chàng vo thứ gạo nếp ngon nhất.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He got green beans, pork and big green leaves.",
+     "vi": "Chàng chuẩn bị đậu xanh, thịt lợn và những tàu lá dong to.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First, he put rice on a leaf.",
+     "vi": "Đầu tiên, chàng rải gạo lên lá.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Next, beans and pork, and then more rice.",
+     "vi": "Tiếp đến là đậu và thịt, rồi thêm một lớp gạo.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tied it, but pop! The cake opened.",
+     "vi": "Chàng buộc lại, nhưng bụp! Bánh bung ra.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rice flew everywhere, even into Lan's hair.",
+     "vi": "Gạo văng tứ tung, dính cả lên tóc Lan.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It looks like a sleeping pig!\" she laughed.",
+     "vi": "\"Trông như chú lợn con nằm ngủ!\" em cười ngặt nghẽo.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tried again, slowly. This time, it was square.",
+     "vi": "Chàng làm lại, thật chậm. Lần này bánh vuông vắn.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well done!\" said Lan, and she clapped.",
+     "vi": "\"Giỏi quá!\" Lan vỗ tay.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🔥 🍲 ⚪ 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The cakes cooked in a big pot all night.",
+     "vi": "Bánh được luộc suốt đêm trong chiếc nồi to.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan added wood to the fire.",
+     "vi": "Lan tiếp củi vào bếp.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are they ready?\" she asked.",
+     "vi": "\"Bánh chín chưa anh?\" em hỏi.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet,\" said Lang Lieu.",
+     "vi": "\"Chưa đâu,\" Lang Liêu đáp.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She asked again, and again, and then she yawned.",
+     "vi": "Em hỏi lại, rồi hỏi nữa, rồi ngáp dài.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon she was sleeping beside the warm fire.",
+     "vi": "Chẳng mấy chốc, em ngủ khì bên bếp lửa ấm.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lang Lieu pounded hot, cooked sticky rice. Thump! Thump!",
+     "vi": "Lang Liêu giã xôi nóng. Thịch! Thịch!",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He made soft, white, round cakes.",
+     "vi": "Chàng nặn ra những chiếc bánh tròn, trắng và mềm.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, he opened the pot.",
+     "vi": "Sáng ra, chàng mở vung nồi.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "What a lovely smell!",
+     "vi": "Thơm ơi là thơm!",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan woke up at once. \"Now are they ready?\"",
+     "vi": "Lan choàng dậy ngay. \"Giờ chín chưa anh?\"",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏯 🍱 👑 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At Tet, the tables were full of rare food.",
+     "vi": "Ngày Tết, mâm cỗ bày đầy của ngon vật lạ.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was giant fish, rare mushrooms and golden honey.",
+     "vi": "Nào là cá khổng lồ, nấm quý, mật ong vàng.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Lang Lieu put down his two cakes.",
+     "vi": "Rồi Lang Liêu đặt hai thứ bánh của mình xuống.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Leaves and rice?\" laughed his eldest brother.",
+     "vi": "\"Lá với gạo thôi à?\" người anh cả cười.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old king tasted a little.",
+     "vi": "Vua già nếm thử một miếng.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He closed his eyes and ate some more.",
+     "vi": "Ngài nhắm mắt, rồi ăn thêm miếng nữa.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hall was very quiet.",
+     "vi": "Cả cung điện im phăng phắc.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What are these?\" he asked.",
+     "vi": "\"Đây là bánh gì vậy con?\" ngài hỏi.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The square one is banh chung. It is the Earth.",
+     "vi": "\"Thưa cha, bánh vuông là bánh chưng, tượng Đất.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The round one is banh giay. It is the Sky.",
+     "vi": "Bánh tròn là bánh giầy, tượng Trời.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They say thank you to our ancestors.\"",
+     "vi": "Hai thứ bánh để tạ ơn tổ tiên ạ.\"",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🎉 🍲 👴 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The king stood up and smiled.",
+     "vi": "Nhà vua đứng dậy, mỉm cười.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lang Lieu used his own hands,\" he said.",
+     "vi": "\"Lang Liêu làm bằng chính đôi tay mình,\" ngài nói.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He will be our next king.\"",
+     "vi": "\"Lang Liêu sẽ là vua kế vị.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Even his brothers asked for another piece.",
+     "vi": "Đến các anh cũng xin thêm miếng nữa.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan was so proud that she jumped up and down.",
+     "vi": "Lan hãnh diện quá, cứ nhảy chân sáo.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Long ago, people thought the Earth was square and the sky was round.",
+     "vi": "Người xưa tin rằng trời tròn, đất vuông.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, families still make these cakes at Tet.",
+     "vi": "Ngày nay, cứ Tết đến, nhiều nhà vẫn làm hai thứ bánh ấy.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tonight, a little girl watches the pot with Grandpa.",
+     "vi": "Đêm nay, một bé gái ngồi trông nồi bánh cùng ông.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it ready?\" she asks.",
+     "vi": "\"Chín chưa hả ông?\" bé hỏi.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet,\" says Grandpa. \"Good things take time.\"",
+     "vi": "\"Chưa đâu,\" ông đáp. \"Của ngon phải chờ chứ cháu.\"",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She moves closer to the warm fire.",
+     "vi": "Bé nhích lại gần bếp lửa ấm.",
+     "audio": "audio/l83.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "banh-chung-q1",
+   "type": "choice",
+   "prompt": "What did the king ask his sons to bring?",
+   "promptVi": "Vua bảo các con mang gì đến?",
+   "img": "👑",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The biggest bag of gold."
+    },
+    {
+     "text": "The best food for the ancestors."
+    },
+    {
+     "text": "The fastest horse."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "banh-chung-q2",
+   "type": "choice",
+   "prompt": "Why was Lang Lieu sad?",
+   "promptVi": "Vì sao Lang Liêu buồn?",
+   "img": "😢",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The bees chased him."
+    },
+    {
+     "text": "He lost his boat."
+    },
+    {
+     "text": "He only had rice."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "banh-chung-q3",
+   "type": "choice",
+   "prompt": "What shape is banh chung?",
+   "promptVi": "Bánh chưng hình gì?",
+   "img": "🟩",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Long."
+    },
+    {
+     "text": "Square."
+    },
+    {
+     "text": "Round."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "banh-chung-q4",
+   "type": "choice",
+   "prompt": "What does the round cake stand for?",
+   "promptVi": "Bánh tròn tượng cho gì?",
+   "img": "⚪",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The Sky."
+    },
+    {
+     "text": "The sea."
+    },
+    {
+     "text": "The Earth."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "banh-chung-q5",
+   "type": "choice",
+   "prompt": "Why did the king choose Lang Lieu?",
+   "promptVi": "Vì sao vua chọn Lang Liêu?",
+   "img": "🌾",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "His simple cakes were full of meaning."
+    },
+    {
+     "text": "He was the eldest son."
+    },
+    {
+     "text": "He brought the biggest fish."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

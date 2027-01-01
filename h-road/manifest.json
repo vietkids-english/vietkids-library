@@ -1,0 +1,153 @@
+{
+  "id": "lib-h-road",
+  "strand": "B",
+  "level": "g2",
+  "title": "Stop, Look, Listen",
+  "titleVi": "Dừng lại, nhìn, nghe",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/h-road",
+  "bytes": 470709,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 538,
+      "sha": "045f7064bf07227c"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 18765,
+      "sha": "edb6eebaadaf8b3c"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14157,
+      "sha": "2e99c7606f4a905c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 30765,
+      "sha": "54243f93b781ed79"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 18957,
+      "sha": "5fd8d9de548d97a0"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 36909,
+      "sha": "60d451016d1ff543"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 33453,
+      "sha": "f593d8afc8384e88"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 21165,
+      "sha": "af77149f90c786f2"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 26637,
+      "sha": "8c5696fbfe146332"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11085,
+      "sha": "e72630045e8bbaf0"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11949,
+      "sha": "02e39803e564ae23"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11661,
+      "sha": "bb8eb0eb5a385a1b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14636,
+      "sha": "f064286a55e2f76e"
+    },
+    {
+      "path": "audio/w-helmet.mp3",
+      "bytes": 10604,
+      "sha": "c22c1348cabcf5bf"
+    },
+    {
+      "path": "audio/w-listen.mp3",
+      "bytes": 10028,
+      "sha": "2c048406715c6b14"
+    },
+    {
+      "path": "audio/w-look.mp3",
+      "bytes": 8732,
+      "sha": "24bcd83f403e589f"
+    },
+    {
+      "path": "audio/w-road.mp3",
+      "bytes": 10316,
+      "sha": "6e08e1731a64cb7b"
+    },
+    {
+      "path": "audio/w-stop.mp3",
+      "bytes": 10028,
+      "sha": "7281fc011a12ede3"
+    },
+    {
+      "path": "audio/w-traffic-light.mp3",
+      "bytes": 13196,
+      "sha": "4e8c07d859dff04a"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 16294,
+      "sha": "e12af0cbdfc87310"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 27446,
+      "sha": "d05453db9eac9c8c"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 26986,
+      "sha": "47212e8d8becdad5"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 21818,
+      "sha": "21b2293458415a8d"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 14776,
+      "sha": "f842d435e6061f39"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 23752,
+      "sha": "9e6f5bd0dadaf22e"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 21742,
+      "sha": "9ee6ca1498905a40"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4314,
+      "sha": "0fbd5aa42ae538c6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

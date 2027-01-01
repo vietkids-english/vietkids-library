@@ -1,0 +1,173 @@
+{
+  "id": "lib-hansel-gretel",
+  "strand": "B",
+  "level": "g2",
+  "title": "Hansel and Gretel",
+  "titleVi": "Hansel và Gretel",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ Grimm (1812) (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/hansel-gretel",
+  "bytes": 639431,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 645,
+      "sha": "f6812adf9eb29d79"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 28845,
+      "sha": "1e39b32eae23a879"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 18765,
+      "sha": "b96904d8ee054706"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18285,
+      "sha": "fcef8a0e375cb2a6"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25677,
+      "sha": "57f40dd1759de3d6"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25485,
+      "sha": "b95e77898d19cd18"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24621,
+      "sha": "f3efd853cc030673"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 36237,
+      "sha": "fc057a6d8a578ee0"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 13677,
+      "sha": "b6d6117bcefb0feb"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 38733,
+      "sha": "a2e16d4bf2e204ad"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 27693,
+      "sha": "4ed4a31dc94d6ec7"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 17421,
+      "sha": "9e687add5f00ec9f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 31053,
+      "sha": "03e40242f62939ad"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12429,
+      "sha": "0e32679fa244f6d9"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11565,
+      "sha": "a8487649f0285580"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15117,
+      "sha": "a52cfd7e86a23328"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16220,
+      "sha": "03ac9269199b7ce6"
+    },
+    {
+      "path": "audio/w-bread.mp3",
+      "bytes": 10460,
+      "sha": "e1b4bfd0e675c16e"
+    },
+    {
+      "path": "audio/w-brother.mp3",
+      "bytes": 10028,
+      "sha": "ed68858ef74cadd0"
+    },
+    {
+      "path": "audio/w-candy.mp3",
+      "bytes": 11180,
+      "sha": "22c3edc864d7e22a"
+    },
+    {
+      "path": "audio/w-oven.mp3",
+      "bytes": 8300,
+      "sha": "66bd25f2e69f9664"
+    },
+    {
+      "path": "audio/w-sister.mp3",
+      "bytes": 10604,
+      "sha": "974db0c5d20d756b"
+    },
+    {
+      "path": "audio/w-witch.mp3",
+      "bytes": 9596,
+      "sha": "0d141f292b0d616d"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 29372,
+      "sha": "95180767f949f6fd"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 33478,
+      "sha": "4fd4d61057fe8dcd"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 37402,
+      "sha": "e78e2c834069faa2"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 30790,
+      "sha": "68c9222056c06640"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 20374,
+      "sha": "a7f92d2c5759a722"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 30742,
+      "sha": "bb21ffc9a8302d36"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 29308,
+      "sha": "07bad34b84f2a056"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5329,
+      "sha": "31e8394fd42fb1d8"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

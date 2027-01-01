@@ -1,0 +1,735 @@
+{
+ "id": "vn-my-chau",
+ "pack": "lib-vn-my-chau",
+ "title": "My Chau and the Magic Crossbow",
+ "titleVi": "Mỵ Châu – Trọng Thủy",
+ "emoji": "🏹",
+ "level": "g5",
+ "origin": "Vietnamese legend \"My Chau Trong Thuy\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Trust is precious, but we must also stay careful with what keeps others safe.",
+  "vi": "Lòng tin rất quý, nhưng với những gì giữ bình yên cho mọi người thì phải cẩn trọng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "citadel",
+   "vi": "tòa thành",
+   "img": "🏯",
+   "audio": "audio/w-citadel.mp3"
+  },
+  {
+   "word": "turtle",
+   "vi": "con rùa",
+   "img": "🐢",
+   "audio": "audio/w-turtle.mp3"
+  },
+  {
+   "word": "claw",
+   "vi": "cái móng",
+   "img": "🐾",
+   "audio": "audio/w-claw.mp3"
+  },
+  {
+   "word": "crossbow",
+   "vi": "cái nỏ",
+   "img": "🏹",
+   "audio": "audio/w-crossbow.mp3"
+  },
+  {
+   "word": "arrow",
+   "vi": "mũi tên",
+   "img": "➶",
+   "audio": "audio/w-arrow.mp3"
+  },
+  {
+   "word": "trust",
+   "vi": "tin tưởng",
+   "img": "🤝",
+   "audio": "audio/w-trust.mp3"
+  },
+  {
+   "word": "feather",
+   "vi": "cái lông chim",
+   "img": "🪶",
+   "audio": "audio/w-feather.mp3"
+  },
+  {
+   "word": "pearl",
+   "vi": "viên ngọc trai",
+   "img": "🦪",
+   "audio": "audio/w-pearl.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "🏯 🌙 🐢 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "More than two thousand years ago, King An Duong Vuong wanted to build a great citadel at Co Loa.",
+     "vi": "Hơn hai nghìn năm trước, vua An Dương Vương muốn xây một tòa thành lớn ở Cổ Loa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its walls went round and round, like the shell of a snail.",
+     "vi": "Tường thành uốn vòng quanh, vòng quanh như vỏ ốc.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But every night, the new walls fell down with a terrible crash.",
+     "vi": "Nhưng đêm nào tường mới xây cũng đổ ầm ầm.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Again?\" cried the king. \"My people have worked so hard!\"",
+     "vi": "\"Lại đổ nữa sao?\" vua kêu lên. \"Dân ta đã vất vả biết bao!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, a huge Golden Turtle climbed out of the river.",
+     "vi": "Một buổi chiều, một con Rùa Vàng khổng lồ từ dưới sông bò lên.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"An unkind spirit lives in the hill,\" said the turtle. \"I will help you send it away.\"",
+     "vi": "\"Có một con yêu tinh ở trong núi,\" Rùa nói. \"Ta sẽ giúp nhà vua đuổi nó đi.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the walls stood strong and tall.",
+     "vi": "Chẳng bao lâu, thành đã đứng vững, cao sừng sững.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🐢 🐾 🏹 ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After three years, the turtle said goodbye.",
+     "vi": "Sau ba năm, Rùa Vàng từ biệt.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king held its front foot. \"The walls can stop men,\" he said. \"But what if the enemy is very strong?\"",
+     "vi": "Vua nắm chân Rùa. \"Thành ngăn được người,\" vua nói. \"Nhưng nếu giặc quá mạnh thì sao?\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The turtle gave him one of its own claws. It shone like a little moon.",
+     "vi": "Rùa tháo một chiếc móng của mình trao cho vua. Móng sáng như vầng trăng nhỏ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Make it the trigger of your crossbow,\" said the turtle.",
+     "vi": "\"Hãy lấy nó làm lẫy nỏ,\" Rùa dặn.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shoot once, and a thousand arrows will fly. But guard it well.\"",
+     "vi": "\"Bắn một phát, nghìn mũi tên sẽ bay ra. Nhưng phải giữ gìn cẩn thận.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A clever craftsman made the magic crossbow.",
+     "vi": "Một người thợ giỏi đã làm nên chiếc nỏ thần.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king hung it beside his bed, where only a few people could see it.",
+     "vi": "Vua treo nỏ cạnh giường, nơi chỉ vài người được thấy.",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏹 ➶ 🏃 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the north, there lived a king called Trieu Da. He wanted this rich land.",
+     "vi": "Ở phương Bắc có một ông vua tên là Triệu Đà. Ông ta thèm muốn mảnh đất trù phú này.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One autumn, he came with a big army. Their drums shook the rice fields.",
+     "vi": "Một mùa thu, ông ta kéo đại quân sang. Trống trận rung chuyển cả đồng lúa.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "King An Duong Vuong walked calmly to the top of the wall.",
+     "vi": "An Dương Vương bình thản bước lên mặt thành.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you not afraid, Father?\" asked his daughter, My Chau.",
+     "vi": "\"Cha không sợ sao?\" con gái vua là Mỵ Châu hỏi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Watch,\" said the king, and he pulled the trigger.",
+     "vi": "\"Con xem đây,\" vua nói rồi bóp lẫy.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Whoosh! Arrows filled the sky like summer rain.",
+     "vi": "Vút! Tên bay kín trời như mưa mùa hạ.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trieu Da's soldiers dropped their shields and ran all the way home.",
+     "vi": "Quân Triệu Đà vứt khiên, chạy một mạch về nước.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who can fight a bow like that?\" Trieu Da asked himself.",
+     "vi": "\"Nỏ như thế thì ai địch nổi?\" Triệu Đà tự hỏi.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🎁 🤝 👨 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trieu Da could not win by fighting, so he tried something else.",
+     "vi": "Đánh không thắng, Triệu Đà bèn tìm cách khác.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sent gifts, soft words and his son, Trong Thuy.",
+     "vi": "Ông ta gửi lễ vật, lời ngon ngọt và cả con trai là Trọng Thủy.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let us be one family,\" said the letter. \"May my son marry your daughter?\"",
+     "vi": "\"Xin hai nhà kết làm thông gia,\" thư viết. \"Cho con trai tôi được cưới công chúa nhé?\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old minister shook his head.",
+     "vi": "Một vị lão thần lắc đầu.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My king, yesterday they were our enemy. Why do they love us today?\"",
+     "vi": "\"Tâu bệ hạ, hôm qua họ còn là giặc. Sao hôm nay lại thương ta?\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the king was tired of war.",
+     "vi": "Nhưng vua đã chán cảnh binh đao.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A wedding is better than a battle,\" he said happily.",
+     "vi": "\"Đám cưới vẫn hơn trận mạc,\" vua vui vẻ đáp.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the young prince came to live in Co Loa, and the wedding drums began.",
+     "vi": "Thế là chàng hoàng tử trẻ đến ở Cổ Loa, và trống cưới rộn vang.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌸 👫 🏹 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trong Thuy was gentle and funny. He picked fruit for My Chau and mended her fan.",
+     "vi": "Trọng Thủy hiền lành và vui tính. Chàng hái quả cho Mỵ Châu, sửa quạt cho nàng.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon they loved each other very much.",
+     "vi": "Chẳng bao lâu, hai người yêu nhau tha thiết.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, he asked, \"How does your father always win?\"",
+     "vi": "Một tối, chàng hỏi: \"Sao cha nàng lần nào cũng thắng vậy?\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "My Chau looked around. \"It is a secret,\" she whispered.",
+     "vi": "Mỵ Châu nhìn quanh. \"Chuyện ấy là bí mật,\" nàng thì thầm.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Am I not your husband?\" he said with a sad smile. \"Do you not trust me?\"",
+     "vi": "\"Ta chẳng phải chồng nàng sao?\" chàng buồn bã cười. \"Nàng không tin ta ư?\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Of course I trust you,\" said My Chau.",
+     "vi": "\"Thiếp tin chàng chứ,\" Mỵ Châu đáp.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She took his hand and led him to her father's room. There hung the magic crossbow.",
+     "vi": "Nàng cầm tay chàng dẫn vào phòng cha. Chiếc nỏ thần treo ở đó.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌙 🐾 🏹 ~😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trong Thuy's father had given him a secret task.",
+     "vi": "Cha của Trọng Thủy đã giao cho chàng một việc bí mật.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One night, while everyone slept, he stood before the crossbow.",
+     "vi": "Một đêm, khi mọi người đã ngủ, chàng đứng trước chiếc nỏ.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His hands shook. \"If I take it, I will hurt her,\" he thought.",
+     "vi": "Tay chàng run. \"Nếu lấy đi, ta sẽ làm nàng đau lòng,\" chàng nghĩ.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If I leave it, I will fail my father.\"",
+     "vi": "\"Nếu không lấy, ta lại phụ lòng cha.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He waited a long time. Then he took out the golden claw and put a false one in its place.",
+     "vi": "Chàng chần chừ rất lâu. Rồi chàng tháo móng vàng, lắp vào một chiếc móng giả.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next morning, he could not look into My Chau's eyes.",
+     "vi": "Sáng hôm sau, chàng không dám nhìn vào mắt Mỵ Châu.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I miss my father,\" he said. \"I must visit him for a while.\"",
+     "vi": "\"Ta nhớ cha,\" chàng nói. \"Ta phải về thăm người ít lâu.\"",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🪶 🐎 😢 ~💔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the gate, Trong Thuy held her hands and did not want to let go.",
+     "vi": "Ở cổng thành, Trọng Thủy nắm tay nàng, chẳng muốn rời.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If war comes while I am away, how will I find you?\"",
+     "vi": "\"Nếu ta đi vắng mà chiến tranh nổ ra, ta làm sao tìm được nàng?\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "My Chau thought for a moment. Then she touched her white cloak.",
+     "vi": "Mỵ Châu nghĩ một lát. Rồi nàng chạm vào chiếc áo trắng.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have this cloak of goose feathers,\" she said.",
+     "vi": "\"Thiếp có chiếc áo lông ngỗng này,\" nàng nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If I must run, I will drop a feather at every turn of the road.\"",
+     "vi": "\"Nếu phải chạy, đến mỗi ngã rẽ thiếp sẽ rắc một chiếc lông.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Follow the white feathers, and you will find me.\"",
+     "vi": "\"Chàng cứ theo lông trắng mà đi là tìm thấy thiếp.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trong Thuy nodded, but he felt cold inside. He climbed on his horse and rode north.",
+     "vi": "Trọng Thủy gật đầu, nhưng lòng lạnh buốt. Chàng lên ngựa đi về phương Bắc.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "♟️ 🥁 🏹 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Not long after, war drums sounded from the north again.",
+     "vi": "Chẳng bao lâu, trống trận từ phương Bắc lại vang lên.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A soldier ran into the hall. \"My king! Trieu Da is coming!\"",
+     "vi": "Một người lính chạy vào điện. \"Tâu bệ hạ! Triệu Đà đang kéo đến!\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king was playing a game of chess. He did not even stand up.",
+     "vi": "Vua đang đánh cờ. Ngài chẳng buồn đứng dậy.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Have they forgotten my bow?\" he laughed, and he moved a chess piece.",
+     "vi": "\"Chúng quên cái nỏ của ta rồi sao?\" vua cười và đi một nước cờ.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the enemy was right under the walls.",
+     "vi": "Chẳng mấy chốc, giặc đã đến sát chân thành.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last the king lifted the crossbow and pulled the trigger.",
+     "vi": "Đến lúc ấy vua mới nâng nỏ lên, bóp lẫy.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Click. Only one arrow flew, and it fell into the grass.",
+     "vi": "Tách. Chỉ một mũi tên bay ra, rồi rơi xuống bãi cỏ.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tried again. Click. Nothing. The king's face turned white.",
+     "vi": "Ngài bắn lại. Tách. Chẳng có gì. Mặt vua trắng bệch.",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🐎 🪶 🌫️ ~😰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Run!\" shouted the guards. \"The gates are breaking!\"",
+     "vi": "\"Chạy mau!\" lính canh hét. \"Cổng thành vỡ rồi!\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king pulled My Chau up behind him on his horse. They rode out through the back gate.",
+     "vi": "Vua kéo Mỵ Châu lên ngồi sau lưng ngựa. Hai cha con phóng ra cổng sau.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The night was dark, and the wind was cold.",
+     "vi": "Đêm tối đen, gió lạnh thổi.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At every turn, My Chau pulled a feather from her cloak and let it fall.",
+     "vi": "Đến mỗi ngã rẽ, Mỵ Châu lại rút một chiếc lông trên áo thả xuống.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He will find us,\" she thought. \"He will help us.\"",
+     "vi": "\"Chàng sẽ tìm thấy cha con ta,\" nàng nghĩ. \"Chàng sẽ giúp.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the white feathers lay bright on the road, one after another.",
+     "vi": "Nhưng lông trắng cứ sáng trên đường, hết chiếc này đến chiếc khác.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The soldiers behind them never lost the way.",
+     "vi": "Quân giặc đuổi theo chẳng bao giờ lạc lối.",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌊 🐢 😭 ~💔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, they reached the sea. There was no more road.",
+     "vi": "Cuối cùng, họ đến bờ biển. Không còn đường nào nữa.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Golden Turtle!\" cried the king. \"Help me!\" The waves opened.",
+     "vi": "\"Rùa Vàng ơi!\" vua gọi. \"Cứu ta với!\" Sóng rẽ ra.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The enemy is behind you, on your own horse,\" said the turtle.",
+     "vi": "\"Giặc ở ngay sau lưng nhà vua, trên chính lưng ngựa đó,\" Rùa nói.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "My Chau saw her cloak, almost empty of feathers, and she understood.",
+     "vi": "Mỵ Châu nhìn chiếc áo đã gần trụi lông, và nàng hiểu ra.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Father, I was fooled,\" she said. \"I trusted too much, but I never wanted to harm you. I am so sorry.\"",
+     "vi": "\"Cha ơi, con bị lừa,\" nàng nói. \"Con quá tin người, chứ không hề muốn hại cha. Con xin lỗi cha.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With a broken heart, the king lifted his sword.",
+     "vi": "Lòng tan nát, vua nâng gươm lên.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A great wave came. When it went back, My Chau lay still on the sand.",
+     "vi": "Một con sóng lớn ập đến. Khi sóng rút, Mỵ Châu đã nằm yên trên cát.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king followed the turtle into the deep sea.",
+     "vi": "Vua đi theo Rùa Vàng xuống biển sâu.",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🦪 ✨ 🪣 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trong Thuy followed the feathers to the sea, but he came too late.",
+     "vi": "Trọng Thủy lần theo lông ngỗng ra tới biển, nhưng đã quá muộn.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He carried My Chau back to Co Loa and cried for many days.",
+     "vi": "Chàng đưa Mỵ Châu về Cổ Loa và khóc ròng nhiều ngày.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You trusted me,\" he said. \"And I did this to you.\"",
+     "vi": "\"Nàng đã tin ta,\" chàng nói. \"Vậy mà ta lại làm nàng ra nông nỗi này.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was never happy again. He often sat alone beside a well in the citadel.",
+     "vi": "Chàng chẳng bao giờ vui được nữa. Chàng thường ngồi một mình bên cái giếng trong thành.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The legend says that oysters in the sea drank drops of My Chau's blood and made pearls.",
+     "vi": "Truyền thuyết kể rằng loài trai biển uống phải máu Mỵ Châu mà sinh ra ngọc.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say that a pearl washed in that well shines more brightly.",
+     "vi": "Người ta bảo ngọc trai đem rửa bằng nước giếng ấy thì sáng đẹp hơn.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And parents still tell their children: love and trust, but stay wise.",
+     "vi": "Và cha mẹ vẫn dặn con: hãy yêu thương, tin cậy, nhưng đừng quên tỉnh táo.",
+     "audio": "audio/l81.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-my-chau-q1",
+   "type": "choice",
+   "prompt": "What made the crossbow magic?",
+   "promptVi": "Điều gì làm chiếc nỏ thành nỏ thần?",
+   "img": "🐾",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A pearl from the sea."
+    },
+    {
+     "text": "A claw from the Golden Turtle."
+    },
+    {
+     "text": "A feather from a goose."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-my-chau-q2",
+   "type": "choice",
+   "prompt": "Why did Trieu Da send his son to Co Loa?",
+   "promptVi": "Vì sao Triệu Đà cho con trai sang Cổ Loa?",
+   "img": "🤝",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "His son wanted to build walls."
+    },
+    {
+     "text": "He wanted to learn chess."
+    },
+    {
+     "text": "He could not win by fighting."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-my-chau-q3",
+   "type": "choice",
+   "prompt": "What did Trong Thuy do one night?",
+   "promptVi": "Một đêm, Trọng Thủy đã làm gì?",
+   "img": "🏹",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He broke the city walls."
+    },
+    {
+     "text": "He told the king his secret."
+    },
+    {
+     "text": "He changed the claw for a false one."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-my-chau-q4",
+   "type": "choice",
+   "prompt": "How did the enemy find the king and his daughter?",
+   "promptVi": "Giặc lần ra hai cha con bằng cách nào?",
+   "img": "🪶",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They asked the farmers."
+    },
+    {
+     "text": "They followed the turtle."
+    },
+    {
+     "text": "They followed the white feathers."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-my-chau-q5",
+   "type": "choice",
+   "prompt": "Why was the king not worried when the enemy came again?",
+   "promptVi": "Vì sao giặc đến mà vua vẫn không lo?",
+   "img": "♟️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He had a bigger army now."
+    },
+    {
+     "text": "He thought his bow still worked."
+    },
+    {
+     "text": "The new enemy army was very small."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

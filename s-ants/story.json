@@ -1,0 +1,538 @@
+{
+ "id": "s-ants",
+ "pack": "lib-s-ants",
+ "title": "Ant City",
+ "titleVi": "Thành phố của loài kiến",
+ "emoji": "🐜",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Ants follow smells, share the work and help each other. Together, small friends can do big things.",
+  "vi": "Kiến lần theo mùi, chia việc và giúp nhau. Cùng nhau, những người bạn nhỏ làm được việc lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3"
+  },
+  {
+   "word": "crumb",
+   "vi": "mẩu vụn",
+   "img": "🍞",
+   "audio": "audio/w-crumb.mp3"
+  },
+  {
+   "word": "smell",
+   "vi": "mùi",
+   "img": "👃",
+   "audio": "audio/w-smell.mp3"
+  },
+  {
+   "word": "line",
+   "vi": "hàng, đường kẻ",
+   "img": "➖",
+   "audio": "audio/w-line.mp3"
+  },
+  {
+   "word": "strong",
+   "vi": "khỏe",
+   "img": "💪",
+   "audio": "audio/w-strong.mp3"
+  },
+  {
+   "word": "queen",
+   "vi": "kiến chúa",
+   "img": "👑",
+   "audio": "audio/w-queen.mp3"
+  },
+  {
+   "word": "worker",
+   "vi": "kiến thợ",
+   "img": "👷",
+   "audio": "audio/w-worker.mp3"
+  },
+  {
+   "word": "nest",
+   "vi": "tổ",
+   "img": "🏠",
+   "audio": "audio/w-nest.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🍰 🐜 👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Linh and Grandma have a picnic.",
+     "vi": "Linh và bà đi dã ngoại.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh takes a big bite of cake.",
+     "vi": "Linh cắn một miếng bánh thật to.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yum!\" she says.",
+     "vi": "\"Ngon quá!\" bạn nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One crumb falls on the grass.",
+     "vi": "Một mẩu vụn rơi xuống cỏ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon a little black ant finds it.",
+     "vi": "Chẳng mấy chốc, một chú kiến đen tìm thấy.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ant pulls and pushes the crumb.",
+     "vi": "Kiến kéo rồi lại đẩy mẩu bánh.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is my cake!\" says Linh.",
+     "vi": "\"Bánh của cháu đấy!\" Linh nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not any more,\" laughs Grandma. \"Now it is her dinner.\"",
+     "vi": "\"Hết là của cháu rồi,\" bà cười. \"Giờ là bữa tối của cô kiến.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ant runs away to get help.",
+     "vi": "Kiến chạy đi gọi người giúp.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "👃 🐜 🐜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, Linh sees a long line of ants.",
+     "vi": "Lát sau, Linh thấy cả một hàng kiến dài.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "March, march, march, to the cake!",
+     "vi": "Đi, đi, đi, đến chỗ bánh!",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each ant follows the ant in front.",
+     "vi": "Con sau theo con trước.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who tells them the way?\" asks Linh.",
+     "vi": "\"Ai chỉ đường cho chúng hả bà?\" Linh hỏi.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The first ant does,\" says Grandma.",
+     "vi": "\"Con kiến đầu tiên đấy,\" bà nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"On the way home, she leaves a smell.\"",
+     "vi": "\"Trên đường về, nó để lại mùi.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Her friends follow the smell with their feelers.\"",
+     "vi": "\"Bạn bè dùng râu lần theo mùi ấy.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh sniffs the grass very hard.",
+     "vi": "Linh hít ngửi đám cỏ thật mạnh.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I only smell grass!\" she says.",
+     "vi": "\"Cháu chỉ ngửi thấy mùi cỏ thôi!\" bạn nói.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "☝️ ❓ 🐜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The line goes over some bare ground.",
+     "vi": "Hàng kiến đi ngang một khoảng đất trống.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh draws across it with her finger.",
+     "vi": "Linh lấy ngón tay vạch ngang qua.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first ant stops.",
+     "vi": "Con kiến đi đầu dừng lại.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Left? Right? Where is the smell?",
+     "vi": "Sang trái? Sang phải? Mùi đâu rồi?",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is my cake?\" says Linh in an ant voice.",
+     "vi": "\"Bánh của tôi đâu?\" Linh giả giọng kiến.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ants go round and round.",
+     "vi": "Đàn kiến cứ loanh quanh.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no! I broke their road,\" says Linh.",
+     "vi": "\"Ôi! Cháu làm đứt đường của chúng rồi,\" Linh nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One brave ant walks over the gap.",
+     "vi": "Một chú kiến gan dạ bò qua chỗ đứt.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the line is back. March, march, march!",
+     "vi": "Chẳng mấy chốc hàng kiến nối lại. Đi, đi, đi!",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "💪 🍞 👵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now one ant lifts a big crumb.",
+     "vi": "Giờ một chú kiến nhấc cả mẩu bánh to.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is much bigger than the ant!",
+     "vi": "Mẩu bánh to hơn kiến nhiều!",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ants are very strong,\" says Grandma.",
+     "vi": "\"Kiến khỏe lắm,\" bà nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"An ant can carry many times its own weight.\"",
+     "vi": "\"Kiến vác được vật nặng gấp nhiều lần mình.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am strong too!\" says Linh.",
+     "vi": "\"Cháu cũng khỏe!\" Linh nói.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She tries to carry Grandma.",
+     "vi": "Bạn thử vác bà.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pulls and puffs, and her face turns red.",
+     "vi": "Bạn kéo, bạn thở, mặt đỏ bừng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma does not move at all.",
+     "vi": "Bà chẳng nhúc nhích tí nào.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You need more ants,\" says Grandma.",
+     "vi": "\"Cháu cần thêm kiến đấy,\" bà bảo.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "🕳️ 🥚 👑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The ants go down a little hole.",
+     "vi": "Đàn kiến chui xuống một cái lỗ nhỏ.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is down there?\" asks Linh.",
+     "vi": "\"Dưới đó có gì hả bà?\" Linh hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A nest like a busy town,\" says Grandma.",
+     "vi": "\"Một cái tổ như thị trấn đông vui,\" bà nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There are rooms for eggs and rooms for food.\"",
+     "vi": "\"Có phòng để trứng, có phòng để thức ăn.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A queen lays the eggs.\"",
+     "vi": "\"Kiến chúa đẻ trứng.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She is the mother of the nest.\"",
+     "vi": "\"Kiến chúa là mẹ của cả tổ.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Every worker has a job.\"",
+     "vi": "\"Kiến thợ con nào cũng có việc.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some find food, and some take care of babies.\"",
+     "vi": "\"Con đi kiếm ăn, con chăm kiến con.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Does anyone just eat cake?\" asks Linh.",
+     "vi": "\"Thế có ai chỉ ăn bánh thôi không ạ?\" Linh hỏi.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "🌧️ 🏃 👑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Plop! A big raindrop falls.",
+     "vi": "Tõm! Một giọt mưa to rơi xuống.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! Plop! More rain comes.",
+     "vi": "Tõm! Tõm! Mưa rơi nhiều hơn.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ants run home with the last crumbs.",
+     "vi": "Đàn kiến tha mấy mẩu bánh cuối cùng chạy về tổ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Run!\" says Grandma. \"Carry the mat!\"",
+     "vi": "\"Chạy thôi!\" bà gọi. \"Cháu mang chiếu nhé!\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh and Grandma run home too.",
+     "vi": "Linh và bà cũng chạy về nhà.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "March, march, march, to the door!",
+     "vi": "Đi, đi, đi, đến cửa nhà!",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Our house has a queen too,\" says Linh.",
+     "vi": "\"Nhà mình cũng có kiến chúa,\" Linh nói.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who?\" asks Grandma. \"You!\" says Linh.",
+     "vi": "\"Ai cơ?\" bà hỏi. \"Bà ạ!\" Linh đáp.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then bring me cake, little worker,\" says Grandma.",
+     "vi": "\"Vậy thì lấy bánh cho bà đi, kiến thợ bé,\" bà bảo.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-ants-q1",
+   "type": "choice",
+   "prompt": "How do ants find the food?",
+   "promptVi": "Đàn kiến tìm đến bánh bằng cách nào?",
+   "img": "👃",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "They read a sign."
+    },
+    {
+     "text": "Grandma takes them there."
+    },
+    {
+     "text": "They follow a smell."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-ants-q2",
+   "type": "choice",
+   "prompt": "Why do the ants go round and round?",
+   "promptVi": "Vì sao đàn kiến đi loanh quanh?",
+   "img": "☝️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Linh's finger breaks the smell road."
+    },
+    {
+     "text": "They want to dance."
+    },
+    {
+     "text": "The cake is too sweet."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-ants-q3",
+   "type": "choice",
+   "prompt": "Who lays the eggs?",
+   "promptVi": "Ai đẻ trứng?",
+   "img": "👑",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Every worker"
+    },
+    {
+     "text": "The queen"
+    },
+    {
+     "text": "The first ant"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-ants-q4",
+   "type": "choice",
+   "prompt": "What can one ant carry?",
+   "promptVi": "Một con kiến vác được gì?",
+   "img": "💪",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Grandma"
+    },
+    {
+     "text": "Something much heavier than itself"
+    },
+    {
+     "text": "Only a drop of rain"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-ants-q5",
+   "type": "choice",
+   "prompt": "Who is the queen in Linh's house?",
+   "promptVi": "Ai là kiến chúa ở nhà Linh?",
+   "img": "👵",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Linh"
+    },
+    {
+     "text": "Grandma"
+    },
+    {
+     "text": "The black ant"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "lib-pp-van-gogh",
+  "strand": "A",
+  "level": "k",
+  "title": "Vincent's Bright Colors",
+  "titleVi": "Những gam màu rực rỡ của Vincent",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-van-gogh",
+  "bytes": 363297,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 479,
+      "sha": "bc4cd047713fe26a"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 28365,
+      "sha": "c9e0feb72970ab5d"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 15981,
+      "sha": "1ad1883b4859d5f5"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18765,
+      "sha": "4a4b3e1d0f8f8e5e"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 28749,
+      "sha": "bd7046ce7fb5d984"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 30957,
+      "sha": "363087bb84d3aa77"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 19149,
+      "sha": "3d8b93b0f26a7d4f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15117,
+      "sha": "6f0ef1bf85b2e1d3"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13485,
+      "sha": "b7c437fbfc1b35eb"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 10797,
+      "sha": "baffec227d08c621"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 17084,
+      "sha": "98ab5ea69ddc31c7"
+    },
+    {
+      "path": "audio/w-artist.mp3",
+      "bytes": 11324,
+      "sha": "4f8c063526565c5e"
+    },
+    {
+      "path": "audio/w-blue.mp3",
+      "bytes": 10460,
+      "sha": "dcd06a4a8bca0efc"
+    },
+    {
+      "path": "audio/w-paint.mp3",
+      "bytes": 9596,
+      "sha": "4d132dc8364652e7"
+    },
+    {
+      "path": "audio/w-star.mp3",
+      "bytes": 10892,
+      "sha": "ca3ddca0acbcfb2b"
+    },
+    {
+      "path": "audio/w-sunflower.mp3",
+      "bytes": 12620,
+      "sha": "998b04930c8c29ce"
+    },
+    {
+      "path": "audio/w-yellow.mp3",
+      "bytes": 10460,
+      "sha": "7029223f06f58040"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12194,
+      "sha": "48212189478bbeb3"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 25500,
+      "sha": "e11362f98f8497db"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 23176,
+      "sha": "db8fe4bc0069be0a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 17586,
+      "sha": "6ed977e91c0cfcd6"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16756,
+      "sha": "5a8d533bbaacf81a"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3805,
+      "sha": "860a15262714dbb1"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

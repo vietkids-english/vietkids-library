@@ -1,0 +1,690 @@
+{
+ "id": "s-earth-spin",
+ "pack": "lib-s-earth-spin",
+ "title": "Why Do We Have Day and Night?",
+ "titleVi": "Vì sao có ngày và đêm?",
+ "emoji": "🌍",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The Earth spins all the time. That is why we have day and night.",
+  "vi": "Trái Đất luôn tự quay. Vì thế ta có ngày và đêm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "spin",
+   "vi": "quay tròn",
+   "img": "🔄",
+   "audio": "audio/w-spin.mp3"
+  },
+  {
+   "word": "Earth",
+   "vi": "Trái Đất",
+   "img": "🌍",
+   "audio": "audio/w-earth.mp3"
+  },
+  {
+   "word": "Sun",
+   "vi": "Mặt Trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "globe",
+   "vi": "quả địa cầu",
+   "img": "🌐",
+   "audio": "audio/w-globe.mp3"
+  },
+  {
+   "word": "shadow",
+   "vi": "cái bóng",
+   "img": "👤",
+   "audio": "audio/w-shadow.mp3"
+  },
+  {
+   "word": "side",
+   "vi": "phía, mặt",
+   "img": "↔️",
+   "audio": "audio/w-side.mp3"
+  },
+  {
+   "word": "dizzy",
+   "vi": "chóng mặt",
+   "img": "😵",
+   "audio": "audio/w-dizzy.mp3"
+  },
+  {
+   "word": "sunrise",
+   "vi": "bình minh",
+   "img": "🌅",
+   "audio": "audio/w-sunrise.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "space",
+   "art": "📱 🎂 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One November evening at seven, Leo finished his first cake.",
+     "vi": "Một tối tháng Mười một, đúng bảy giờ, Leo làm xong chiếc bánh đầu tiên.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a little flat and very brown, but he was proud.",
+     "vi": "Bánh hơi xẹp và nâu quá, nhưng cậu vẫn hãnh diện lắm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He video-called Uncle Bin in New York to show it.",
+     "vi": "Cậu gọi video khoe với chú Bin ở New York.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Uncle Bin answered in his pyjamas, with his hair standing up.",
+     "vi": "Chú Bin bắt máy, mặc đồ ngủ, tóc dựng đứng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good morning, Leo!\" he said, with a huge yawn.",
+     "vi": "\"Chào buổi sáng, Leo!\" chú nói, kèm một cái ngáp thật to.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo laughed. \"You are joking, Uncle! It is dinner time!\"",
+     "vi": "Leo cười. \"Chú đùa cháu! Giờ là giờ ăn tối mà!\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not here,\" said Uncle Bin. \"I have just woken up.\"",
+     "vi": "\"Ở đây thì không,\" chú Bin đáp. \"Chú vừa mới ngủ dậy.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He showed Leo the morning outside.",
+     "vi": "Chú cho Leo xem buổi sáng bên ngoài.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at his own window. It was completely black.",
+     "vi": "Leo nhìn ra cửa sổ nhà mình. Bên ngoài tối đen như mực.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "space",
+   "art": "☀️ 🛏️ 🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo could not stop thinking about it.",
+     "vi": "Leo cứ nghĩ mãi chuyện đó.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If it is night here, where is our Sun?\" he asked.",
+     "vi": "\"Nếu ở đây là ban đêm thì Mặt Trời của mình đâu rồi?\" cậu hỏi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His little brother Ben knew the answer at once.",
+     "vi": "Em trai Ben biết ngay câu trả lời.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It goes under the bed,\" said Ben.",
+     "vi": "\"Nó chui xuống dưới gầm giường,\" Ben nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Under the bed?\" asked Leo.",
+     "vi": "\"Dưới gầm giường á?\" Leo hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. My sock is there too.\"",
+     "vi": "\"Ừ. Tất của em cũng ở đó.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked under the bed, just to be sure.",
+     "vi": "Leo cúi xuống nhìn gầm giường cho chắc.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He found a sock and an old biscuit.",
+     "vi": "Cậu tìm thấy chiếc tất và một cái bánh quy cũ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was no Sun.",
+     "vi": "Chẳng có Mặt Trời nào cả.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe it moved,\" said Ben, and grabbed the biscuit.",
+     "vi": "\"Chắc nó dọn đi rồi,\" Ben nói, rồi chộp lấy cái bánh.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo took it away.",
+     "vi": "Leo giằng lại ngay.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌐 🔦 🌍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dad came in with a globe and a torch.",
+     "vi": "Bố bước vào, tay cầm quả địa cầu và đèn pin.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This ball is the Earth,\" he said. \"And this torch is the Sun.\"",
+     "vi": "\"Quả bóng này là Trái Đất,\" bố nói. \"Còn đèn pin này là Mặt Trời.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben held the torch first, and shone it up his own nose.",
+     "vi": "Ben giành cầm đèn trước, và soi ngược vào lỗ mũi mình.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Dad turned off all the lights.",
+     "vi": "Rồi bố tắt hết đèn.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't see!\" said Ben. \"Where is my nose?\"",
+     "vi": "\"Em chẳng thấy gì!\" Ben kêu. \"Mũi em đâu rồi?\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad shone the torch at the globe.",
+     "vi": "Bố chiếu đèn vào quả địa cầu.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only one half was bright.",
+     "vi": "Chỉ một nửa sáng lên.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The bright side has day. The dark side has night.\"",
+     "vi": "\"Phía sáng là ban ngày. Phía tối là ban đêm.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the Sun is not under the bed,\" said Leo slowly.",
+     "vi": "\"Vậy là Mặt Trời đâu có chui gầm giường,\" Leo nói chậm rãi.",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🔄 🌏 🌎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"But I see day and night,\" said Leo. \"What moves?\"",
+     "vi": "\"Nhưng con thấy cả ngày lẫn đêm,\" Leo nói. \"Thế cái gì chuyển động ạ?\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You do,\" said Dad.",
+     "vi": "\"Chính con đấy,\" bố đáp.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stuck a small red sticker on Viet Nam. \"That is us.\"",
+     "vi": "Bố dán một chấm đỏ nhỏ lên Viet Nam. \"Nhà mình đây.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo began to spin the globe very slowly.",
+     "vi": "Leo bắt đầu quay quả địa cầu thật chậm.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The red sticker left the light and moved into the dark.",
+     "vi": "Chấm đỏ rời chỗ sáng và đi vào bóng tối.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "America came out into the light.",
+     "vi": "Nước Mỹ ló ra chỗ sáng.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Uncle Bin's morning!\" shouted Leo.",
+     "vi": "\"Buổi sáng của chú Bin!\" Leo reo lên.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. The Earth spins day and night.\"",
+     "vi": "\"Đúng. Trái Đất tự quay cả ngày lẫn đêm.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One full turn takes twenty-four hours. That is one day.\"",
+     "vi": "\"Quay đủ một vòng mất hai mươi bốn giờ. Đó là một ngày.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Ben spun it so fast it fell off.",
+     "vi": "Rồi Ben quay tít đến nỗi nó rơi xuống đất.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That was a very short day,\" said Dad.",
+     "vi": "\"Ngày hôm đó ngắn quá,\" bố nói.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌤️ 👤 ⏰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Saturday, they tried something in the yard.",
+     "vi": "Thứ Bảy, ba bố con thử một trò ngoài sân.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad stood a stick in a pot.",
+     "vi": "Bố cắm một cái que vào chậu.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The stick had a long, thin shadow.",
+     "vi": "Cái que đổ một cái bóng dài và mảnh.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo put a small stone at the end of the shadow.",
+     "vi": "Leo đặt một viên sỏi ở đầu cái bóng.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One hour later, the shadow had moved away from the stone.",
+     "vi": "Một giờ sau, cái bóng đã rời khỏi viên sỏi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every hour, Leo added another stone.",
+     "vi": "Cứ mỗi giờ, Leo lại đặt thêm một viên.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The shadow is walking!\" said Leo.",
+     "vi": "\"Cái bóng biết đi!\" Leo nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It moves because we are turning,\" said Dad.",
+     "vi": "\"Nó dịch đi vì chúng ta đang quay,\" bố bảo.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, Ben ran across the yard after a butterfly.",
+     "vi": "Đúng lúc ấy, Ben chạy ngang sân đuổi theo con bướm.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Stones flew everywhere. Leo groaned.",
+     "vi": "Sỏi văng tung tóe. Leo rên rỉ.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🚗 😵 🌍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That afternoon, they went to Grandma's house by car.",
+     "vi": "Chiều hôm đó, cả nhà đi ô tô sang bà.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dad, if we are spinning, why am I not dizzy?\"",
+     "vi": "\"Bố ơi, nếu mình đang quay, sao con không chóng mặt?\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Earth is very fast,\" said Dad. \"Faster than a plane!\"",
+     "vi": "\"Trái Đất quay nhanh lắm,\" bố nói. \"Còn nhanh hơn máy bay đấy!\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at your cup of water,\" said Dad.",
+     "vi": "\"Con nhìn cốc nước của con xem,\" bố bảo.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The road was smooth. The water hardly moved.",
+     "vi": "Đường rất êm. Nước trong cốc gần như không lay động.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When a ride is very smooth, you almost forget you are moving.\"",
+     "vi": "\"Xe chạy thật êm thì con gần như quên là mình đang đi.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Earth turns smoothly. We, the trees and the air all turn together.\"",
+     "vi": "\"Trái Đất quay rất đều. Người, cây và không khí đều quay cùng nhau.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben was asleep. He did not look dizzy at all.",
+     "vi": "Ben ngủ khì. Trông nó chẳng chóng mặt chút nào.",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌅 🐓 🧡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Sunday, Leo woke up very early.",
+     "vi": "Sáng Chủ nhật, Leo dậy thật sớm.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He and Dad climbed up to the roof with a blanket.",
+     "vi": "Cậu cùng bố ôm chăn leo lên sân thượng.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dark sky turned pink. It was almost sunrise.",
+     "vi": "Trời đang tối chuyển sang hồng. Mặt Trời sắp mọc.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, a bright orange edge appeared behind the houses.",
+     "vi": "Cuối cùng, một viền cam rực ló lên sau những mái nhà.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Sun is coming up!\" whispered Leo.",
+     "vi": "\"Mặt Trời đang lên kìa!\" Leo thì thầm.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It looks so,\" said Dad. \"But what really happens?\"",
+     "vi": "\"Trông thì thế,\" bố nói. \"Nhưng thật ra chuyện gì đang xảy ra?\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo closed his eyes and thought about the red sticker.",
+     "vi": "Leo nhắm mắt, nghĩ đến chấm đỏ trên quả địa cầu.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are turning towards it,\" he said.",
+     "vi": "\"Mình đang quay về phía nó,\" cậu nói.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad squeezed his shoulder and said nothing.",
+     "vi": "Bố bóp nhẹ vai cậu, không nói gì.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The warm light reached Leo's toes, and he felt very small and happy.",
+     "vi": "Nắng ấm chạm tới ngón chân Leo, cậu thấy mình bé xíu mà vui lạ.",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🥣 📱 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At nine o'clock, Leo called New York while he ate his noodles.",
+     "vi": "Chín giờ sáng, Leo vừa ăn phở vừa gọi sang New York.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Uncle Bin was in his pyjamas again. This time his hair was flat.",
+     "vi": "Chú Bin lại đang mặc đồ ngủ. Lần này tóc chú nằm bẹp.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good night, Uncle!\" said Leo. \"Sleep well!\"",
+     "vi": "\"Chúc chú ngủ ngon!\" Leo nói. \"Chú ngủ say nhé!\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How did you know?\" asked Uncle Bin.",
+     "vi": "\"Sao cháu biết hay thế?\" chú Bin hỏi.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Earth turned,\" said Leo. \"Now your side is dark.\"",
+     "vi": "\"Trái Đất quay rồi mà,\" Leo đáp. \"Giờ phía của chú đang tối.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And my side has breakfast!\"",
+     "vi": "\"Còn phía cháu đang ăn sáng!\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben came in, carrying the globe in both arms.",
+     "vi": "Ben bước vào, hai tay ôm quả địa cầu.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put a tiny towel over America.",
+     "vi": "Nó đắp chiếc khăn bé xíu lên nước Mỹ.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good night, world,\" said Ben softly. \"Don't go under the bed.\"",
+     "vi": "\"Chúc thế giới ngủ ngon,\" Ben khẽ nói. \"Đừng chui xuống gầm giường nhé.\"",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-earth-spin-q1",
+   "type": "choice",
+   "prompt": "What did Uncle Bin say at seven in the evening in Viet Nam?",
+   "promptVi": "Lúc bảy giờ tối ở Việt Nam, chú Bin nói gì?",
+   "img": "📱",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Happy birthday."
+    },
+    {
+     "text": "Good morning."
+    },
+    {
+     "text": "Good night."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-earth-spin-q2",
+   "type": "choice",
+   "prompt": "Why does one side of the Earth have night?",
+   "promptVi": "Vì sao một phía Trái Đất là ban đêm?",
+   "img": "🌍",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It is turned away from the Sun."
+    },
+    {
+     "text": "Clouds cover half the world."
+    },
+    {
+     "text": "The Sun goes under a bed."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-earth-spin-q3",
+   "type": "choice",
+   "prompt": "How long does one full turn take?",
+   "promptVi": "Quay một vòng mất bao lâu?",
+   "img": "🔄",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Twenty-four hours."
+    },
+    {
+     "text": "One year."
+    },
+    {
+     "text": "One week."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-earth-spin-q4",
+   "type": "choice",
+   "prompt": "Why did Leo not feel dizzy?",
+   "promptVi": "Vì sao Leo không thấy chóng mặt?",
+   "img": "😵",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The Earth stops when we sit down."
+    },
+    {
+     "text": "He drank a cup of water."
+    },
+    {
+     "text": "The Earth turns smoothly, and we turn with it."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-earth-spin-q5",
+   "type": "choice",
+   "prompt": "When Leo eats breakfast, what will Uncle Bin probably do soon?",
+   "promptVi": "Khi Leo ăn sáng, chú Bin chắc sắp làm gì?",
+   "img": "🌙",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Go to bed."
+    },
+    {
+     "text": "Eat lunch."
+    },
+    {
+     "text": "Go to work."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

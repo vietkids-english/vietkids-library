@@ -1,0 +1,532 @@
+{
+ "id": "vn-ba-be",
+ "pack": "lib-vn-ba-be",
+ "title": "The Legend of Ba Be Lake",
+ "titleVi": "Sự tích hồ Ba Bể",
+ "emoji": "🏞️",
+ "level": "g3",
+ "origin": "Vietnamese folk tale \"Su tich ho Ba Be\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Be kind to people who need help. There is always room for kindness.",
+  "vi": "Hãy tử tế với người cần giúp. Lòng tốt lúc nào cũng có chỗ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "festival",
+   "vi": "lễ hội",
+   "img": "🎉",
+   "audio": "audio/w-festival.mp3"
+  },
+  {
+   "word": "rice",
+   "vi": "cơm",
+   "img": "🍚",
+   "audio": "audio/w-rice.mp3"
+  },
+  {
+   "word": "dragon",
+   "vi": "con rồng",
+   "img": "🐉",
+   "audio": "audio/w-dragon.mp3"
+  },
+  {
+   "word": "ash",
+   "vi": "tro",
+   "img": "⚫",
+   "audio": "audio/w-ash.mp3"
+  },
+  {
+   "word": "boat",
+   "vi": "con thuyền",
+   "img": "🛶",
+   "audio": "audio/w-boat.mp3"
+  },
+  {
+   "word": "lake",
+   "vi": "cái hồ",
+   "img": "🏞️",
+   "audio": "audio/w-lake.mp3"
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🏝️",
+   "audio": "audio/w-island.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🎉 👵 😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story about a village.",
+     "vi": "Người ta kể một chuyện xưa về một ngôi làng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is festival day. Drums go Boom, Boom!",
+     "vi": "Hôm ấy làng mở hội. Trống đánh Boom, Boom!",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is meat, cake and rice everywhere.",
+     "vi": "Thịt, bánh, cơm nhiều ê hề.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old woman comes, thin and dirty.",
+     "vi": "Một bà cụ tìm đến, gầy gò, lấm lem.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please, I am hungry,\" she says.",
+     "vi": "\"Cho già xin miếng ăn,\" bà nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go away! You smell!\" says a man.",
+     "vi": "\"Đi đi! Hôi quá!\" một người đàn ông quát.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not today!\" says a woman with a big cake.",
+     "vi": "\"Hôm nay không được!\" một bà ôm bánh to nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone sends her away.",
+     "vi": "Ai cũng xua bà đi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old woman walks on with her stick.",
+     "vi": "Bà cụ chống gậy lủi thủi đi tiếp.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏠 🍚 🤗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the end of the village lives a poor mother.",
+     "vi": "Cuối làng có một người mẹ nghèo.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She lives there with her little son.",
+     "vi": "Người mẹ sống ở đó với cậu con trai nhỏ.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come in, Granny!\" says the boy.",
+     "vi": "\"Bà vào nhà đi ạ!\" cậu bé nói.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We do not have much,\" says the mother.",
+     "vi": "\"Nhà cháu chẳng có gì nhiều,\" người mẹ nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But there is always room in our house.\"",
+     "vi": "\"Nhưng nhà cháu lúc nào cũng có chỗ.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They give her warm rice.",
+     "vi": "Họ mời bà ăn cơm nóng.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She eats one bowl, two bowls, three bowls!",
+     "vi": "Bà ăn một bát, hai bát, ba bát!",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy looks at the empty pot.",
+     "vi": "Cậu bé nhìn cái nồi trống trơn.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he gives her his sweet potato too.",
+     "vi": "Rồi cậu đưa bà nốt củ khoai của mình.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌙 🐉 😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, they give Granny their only bed.",
+     "vi": "Tối đến, hai mẹ con nhường bà cụ chiếc giường duy nhất.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a bright light wakes the boy.",
+     "vi": "Bỗng ánh sáng chói làm cậu bé tỉnh giấc.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum, look!\" he says.",
+     "vi": "\"Mẹ ơi, nhìn kìa!\" cậu gọi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A huge dragon is on the bed!",
+     "vi": "Trên giường là một con rồng khổng lồ!",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its tail is as long as the house.",
+     "vi": "Đuôi nó dài bằng cả căn nhà.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mother and son hide under the blanket.",
+     "vi": "Hai mẹ con trùm chăn kín mít.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They shake and shake until morning.",
+     "vi": "Họ run cầm cập đến tận sáng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they peek out.",
+     "vi": "Rồi họ hé chăn ra nhìn.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is only the old woman again, yawning.",
+     "vi": "Chỉ thấy lại bà cụ đang ngáp.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "⚫ 🌾 🎁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"You are good people,\" says Granny.",
+     "vi": "\"Mẹ con con là người tốt,\" bà cụ nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A big flood is coming to this village.\"",
+     "vi": "\"Sắp có lũ lớn đổ xuống làng này.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gives them a bag of ash.",
+     "vi": "Bà đưa cho họ một gói tro.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Put the ash around your house,\" she says.",
+     "vi": "\"Hãy rắc tro quanh nhà,\" bà dặn.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she gives them two rice husks.",
+     "vi": "Rồi bà cho thêm hai mảnh vỏ trấu.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Two husks?\" says the boy. \"So small!\"",
+     "vi": "\"Hai mảnh trấu ạ?\" cậu bé hỏi. \"Bé tí!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Granny smiles, and then she is gone.",
+     "vi": "Bà cụ mỉm cười, rồi biến mất.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mother tells everyone about the water.",
+     "vi": "Người mẹ đi báo cho cả làng.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The people only laugh and go back to the festival.",
+     "vi": "Người làng chỉ cười rồi lại kéo nhau đi hội.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌊 🛶 💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, water shoots up from the ground.",
+     "vi": "Chiều hôm ấy, nước từ dưới đất phun lên.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It goes higher and higher.",
+     "vi": "Nước dâng cao, cao mãi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Help! Help!\" people shout.",
+     "vi": "\"Cứu với! Cứu với!\" người ta kêu.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy drops the husks into the water.",
+     "vi": "Cậu bé thả hai mảnh trấu xuống nước.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puff! The husks turn into two boats!",
+     "vi": "Puff! Vỏ trấu hóa thành hai con thuyền!",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mother and son row and row.",
+     "vi": "Hai mẹ con chèo lấy chèo để.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They see the man who said, \"You smell!\"",
+     "vi": "Họ gặp đúng cái ông đã chê bà cụ hôi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They pull him into the boat too.",
+     "vi": "Họ vẫn kéo ông lên thuyền.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There is always room in our boat,\" says Mum.",
+     "vi": "\"Thuyền nhà tôi lúc nào cũng có chỗ,\" người mẹ nói.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏞️ 🏝️ 💚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When morning comes, the village is gone.",
+     "vi": "Sáng ra, ngôi làng không còn nữa.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is a big, quiet lake.",
+     "vi": "Chỉ thấy một cái hồ rộng, phẳng lặng.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The poor house is still dry.",
+     "vi": "Căn nhà nghèo vẫn khô ráo.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now it stands on a little island.",
+     "vi": "Giờ nó nằm trên một hòn đảo nhỏ.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mother cooks rice for all the people.",
+     "vi": "Người mẹ thổi cơm cho tất cả mọi người.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come in,\" says the boy.",
+     "vi": "\"Mời vào nhà,\" cậu bé nói.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There is always room in our house.\"",
+     "vi": "\"Nhà cháu lúc nào cũng có chỗ.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, we call it Ba Be Lake.",
+     "vi": "Ngày nay, ta gọi đó là hồ Ba Bể.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a beautiful lake in the north of Viet Nam.",
+     "vi": "Đó là một hồ đẹp ở miền Bắc Việt Nam.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-ba-be-q1",
+   "type": "choice",
+   "prompt": "Who does the old woman ask for food?",
+   "promptVi": "Lúc đầu bà cụ xin ăn ai?",
+   "img": "🎉",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Fish in a lake"
+    },
+    {
+     "text": "A king in a palace"
+    },
+    {
+     "text": "People at a festival"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-ba-be-q2",
+   "type": "choice",
+   "prompt": "What do the boy and his mother give her?",
+   "promptVi": "Hai mẹ con cho bà gì?",
+   "img": "🍚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A gold ring"
+    },
+    {
+     "text": "Rice and a place to sleep"
+    },
+    {
+     "text": "A new boat"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-ba-be-q3",
+   "type": "choice",
+   "prompt": "What do the boy and his mother see at night?",
+   "promptVi": "Đêm đó hai mẹ con thấy gì?",
+   "img": "🐉",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A huge dragon"
+    },
+    {
+     "text": "A white horse"
+    },
+    {
+     "text": "A small cat"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-ba-be-q4",
+   "type": "choice",
+   "prompt": "What do the two husks turn into?",
+   "promptVi": "Hai mảnh trấu hóa thành gì?",
+   "img": "🛶",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Two beds"
+    },
+    {
+     "text": "Two boats"
+    },
+    {
+     "text": "Two birds"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-ba-be-q5",
+   "type": "choice",
+   "prompt": "What does the village turn into?",
+   "promptVi": "Ngôi làng biến thành gì?",
+   "img": "🏞️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A lake"
+    },
+    {
+     "text": "A tall tower"
+    },
+    {
+     "text": "A desert"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

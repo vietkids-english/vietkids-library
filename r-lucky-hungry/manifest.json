@@ -1,0 +1,153 @@
+{
+  "id": "lib-r-lucky-hungry",
+  "strand": "B",
+  "level": "g1",
+  "title": "Bo Is Hungry",
+  "titleVi": "Bo đói bụng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/r-lucky-hungry",
+  "bytes": 382785,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 525,
+      "sha": "0bfbc35a5addf7bb"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 13772,
+      "sha": "5f702b4373a4c907"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19149,
+      "sha": "1b6dd2c470fe24ed"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24237,
+      "sha": "a958814c890fcf17"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 19533,
+      "sha": "fae241c3570f231a"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 24141,
+      "sha": "2f9d644a27a452bd"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 11661,
+      "sha": "4c338473ac3a8e6a"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 29517,
+      "sha": "15ffe2a553988455"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 15885,
+      "sha": "3e884d7b9622ec12"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12621,
+      "sha": "fc256c470c2fa77c"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9453,
+      "sha": "3ed8e32a74fe7103"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 10701,
+      "sha": "cab6ac289d9d4e50"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13916,
+      "sha": "d46a365cde3fca32"
+    },
+    {
+      "path": "audio/w-eat.mp3",
+      "bytes": 9164,
+      "sha": "a0d648c4fbec3da8"
+    },
+    {
+      "path": "audio/w-egg.mp3",
+      "bytes": 9164,
+      "sha": "c345943c47183651"
+    },
+    {
+      "path": "audio/w-full.mp3",
+      "bytes": 10316,
+      "sha": "267363051ce200a0"
+    },
+    {
+      "path": "audio/w-hungry.mp3",
+      "bytes": 10460,
+      "sha": "f36bd431ac8a2f1b"
+    },
+    {
+      "path": "audio/w-milk.mp3",
+      "bytes": 10460,
+      "sha": "a3b53b608384cfc7"
+    },
+    {
+      "path": "audio/w-rice.mp3",
+      "bytes": 10604,
+      "sha": "50e3a084dd3d74a2"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 15320,
+      "sha": "da7b1ad4a18aa6a7"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19710,
+      "sha": "5d70b272ea798d01"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 13070,
+      "sha": "b9376af21e6471e1"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 19438,
+      "sha": "56e7b4ef3434e5f0"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 23894,
+      "sha": "c1a0452855b8da8d"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 13296,
+      "sha": "602f650dd11cb005"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 8864,
+      "sha": "16da1a9902f6b721"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3914,
+      "sha": "b760a887a42cd9d9"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

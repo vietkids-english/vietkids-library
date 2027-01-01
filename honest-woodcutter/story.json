@@ -1,0 +1,594 @@
+{
+ "id": "honest-woodcutter",
+ "pack": "lib-honest-woodcutter",
+ "title": "The Honest Woodcutter",
+ "titleVi": "Bác tiều phu thật thà",
+ "emoji": "🌳",
+ "level": "g4",
+ "origin": "Aesop's fable \"The Woodman and the Axe\"",
+ "originVi": "Ngụ ngôn Aesop (Hy Lạp)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "An honest heart is worth more than gold.",
+  "vi": "Tấm lòng thật thà quý hơn vàng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "woodcutter",
+   "vi": "người tiều phu",
+   "img": "🌲",
+   "audio": "audio/w-woodcutter.mp3"
+  },
+  {
+   "word": "axe",
+   "vi": "cái rìu",
+   "img": "⚒️",
+   "audio": "audio/w-axe.mp3"
+  },
+  {
+   "word": "river",
+   "vi": "con sông",
+   "img": "🏞️",
+   "audio": "audio/w-river.mp3"
+  },
+  {
+   "word": "gold",
+   "vi": "vàng",
+   "img": "🥇",
+   "audio": "audio/w-gold.mp3"
+  },
+  {
+   "word": "silver",
+   "vi": "bạc",
+   "img": "🥈",
+   "audio": "audio/w-silver.mp3"
+  },
+  {
+   "word": "iron",
+   "vi": "sắt",
+   "img": "⚙️",
+   "audio": "audio/w-iron.mp3"
+  },
+  {
+   "word": "shiny",
+   "vi": "sáng bóng",
+   "img": "✨",
+   "audio": "audio/w-shiny.mp3"
+  },
+  {
+   "word": "neighbour",
+   "vi": "hàng xóm",
+   "img": "🏘️",
+   "audio": "audio/w-neighbour.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🏠 ⚒️ 👧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago in Greece, there lived a poor woodcutter named Leon.",
+     "vi": "Ngày xưa ở Hy Lạp có một bác tiều phu nghèo tên là Leon.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lived in a tiny house with his wife and daughter, Mia.",
+     "vi": "Bác sống trong căn nhà bé xíu với vợ và con gái tên Mia.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leon had one old iron axe. It was his grandfather's axe.",
+     "vi": "Bác có một chiếc rìu sắt cũ. Đó là rìu của ông nội.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wooden handle was smooth and thin. It fitted his hand well.",
+     "vi": "Cán gỗ đã mòn nhẵn, cầm vào vừa khít tay.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why don't you buy a new one?\" asked Mia.",
+     "vi": "\"Sao bố không mua rìu mới ạ?\" Mia hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This old friend and I are a good team,\" said Leon. \"It gives us our bread.\"",
+     "vi": "\"Bố với ông bạn già này làm ăn ăn ý lắm,\" bác nói. \"Nhờ nó mà nhà ta có bánh mì.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia laughed and tied a red ribbon on the handle.",
+     "vi": "Mia cười và buộc một dải ruy băng đỏ vào cán rìu.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌳 ⚒️ 💦 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One hot morning, Leon cut wood beside a deep river.",
+     "vi": "Một sáng nóng nực, bác Leon đốn củi bên khúc sông sâu.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chop! Chop! His hands were wet, and the axe slipped and flew away.",
+     "vi": "Chát! Chát! Tay bác ướt mồ hôi, chiếc rìu tuột khỏi tay, văng đi mất.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! It went down into the dark water.",
+     "vi": "Tõm! Nó chìm xuống làn nước tối om.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No! Come back!\" he shouted. But axes cannot swim.",
+     "vi": "\"Ôi không! Quay lại đây!\" bác hét. Nhưng rìu đâu có biết bơi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leon could not swim either. He sat down on a rock and cried.",
+     "vi": "Bác Leon cũng chẳng biết bơi. Bác ngồi xuống tảng đá mà khóc.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No axe means no wood,\" he said. \"No wood means no bread.\"",
+     "vi": "\"Mất rìu thì hết củi,\" bác than. \"Hết củi thì hết bánh mì.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What will Mia eat tonight?\"",
+     "vi": "\"Tối nay bé Mia ăn gì đây?\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only little round waves moved on the water.",
+     "vi": "Trên mặt nước chỉ còn những vòng sóng tròn nho nhỏ.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "💦 🧑 🥇 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Suddenly the water began to turn round and round.",
+     "vi": "Bỗng mặt nước xoáy tròn.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Up came a young god with little wings on his hat.",
+     "vi": "Một vị thần trẻ nhô lên, trên mũ có đôi cánh nhỏ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am Hermes,\" he said. \"Why are you crying?\" Leon told him everything.",
+     "vi": "\"Ta là thần Hermes,\" chàng nói. \"Sao bác khóc?\" Bác Leon kể hết đầu đuôi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hermes dived down. He came up with an axe of bright gold.",
+     "vi": "Thần lặn xuống. Lúc trồi lên, tay thần cầm một chiếc rìu vàng chói lọi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is this your axe?\"",
+     "vi": "\"Đây có phải rìu của bác không?\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leon stared. That gold could buy a new roof and bread for years.",
+     "vi": "Bác Leon nhìn sững. Chỗ vàng ấy đủ lợp mái mới và mua bánh ăn mấy năm.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He swallowed hard. \"No,\" he said. \"It is not mine.\"",
+     "vi": "Bác nuốt nước bọt đánh ực. \"Không,\" bác đáp. \"Cái ấy không phải của tôi.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hermes raised one eyebrow and put the gold axe down.",
+     "vi": "Thần nhướng một bên mày rồi đặt chiếc rìu vàng xuống.",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "💦 🥈 🙅 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hermes dived again. Splash!",
+     "vi": "Thần lại lặn xuống. Ùm!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time he brought up a silver axe. It shone like the moon.",
+     "vi": "Lần này thần đem lên một chiếc rìu bạc, sáng như trăng rằm.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This one, then?\" asked Hermes.",
+     "vi": "\"Thế thì cái này nhé?\" thần Hermes hỏi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leon thought about the hole in his roof. Rain always fell on his bed.",
+     "vi": "Bác Leon nghĩ đến lỗ thủng trên mái nhà. Trời mưa là giường ướt sũng.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, sir,\" he said. \"That is not mine.\"",
+     "vi": "\"Thưa không,\" bác nói. \"Cái đó cũng không phải của tôi.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hermes scratched his head. \"Are you sure? It is very shiny.\"",
+     "vi": "Thần gãi đầu. \"Bác chắc chưa? Nó bóng lắm đấy.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You could see your face in it,\" the god added.",
+     "vi": "\"Soi mặt vào được luôn đấy,\" thần nói thêm.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very sure,\" said Leon. \"My axe was never shiny in its life!\"",
+     "vi": "\"Chắc như đinh đóng cột,\" bác Leon đáp. \"Rìu của tôi cả đời chưa bóng bao giờ!\"",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "⚒️ 😄 🎁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hermes dived for the third time.",
+     "vi": "Thần lặn xuống lần thứ ba.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He came up with water on his nose and an old iron axe.",
+     "vi": "Thần trồi lên, mũi nhỏ nước tong tong, tay cầm chiếc rìu sắt cũ.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wet red ribbon was still on the handle.",
+     "vi": "Dải ruy băng đỏ ướt sũng vẫn còn buộc trên cán.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's it!\" Leon jumped up. \"Look, there is the little broken corner!\"",
+     "vi": "\"Đúng nó rồi!\" Bác Leon bật dậy. \"Ngài xem, chỗ sứt bé tí đây này!\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandfather hit a stone there. Oh, thank you, thank you!\"",
+     "vi": "\"Ông nội tôi chém phải đá nên mẻ đấy. Ôi, đội ơn ngài, đội ơn ngài!\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He hugged the axe like an old friend. Hermes smiled.",
+     "vi": "Bác ôm chiếc rìu như gặp lại bạn cũ. Thần Hermes mỉm cười.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You told the truth when it was hard,\" he said.",
+     "vi": "\"Bác nói thật ngay cả khi điều đó rất khó,\" thần nói.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So take all three axes home.\"",
+     "vi": "\"Vậy bác hãy mang cả ba chiếc rìu về đi.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leon ran all the way home. Mia saw the gold and dropped her spoon.",
+     "vi": "Bác Leon chạy một mạch về nhà. Mia thấy vàng thì đánh rơi cả thìa.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌳 💦 😢 ~😏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon the whole village knew. Their neighbour Gordo heard it too.",
+     "vi": "Chẳng mấy chốc cả làng đều biết. Ông hàng xóm Gordo cũng nghe chuyện.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gordo had never cut wood in his life. His hands were as soft as butter.",
+     "vi": "Gordo cả đời chưa đốn một cây củi. Tay ông ta mềm như bơ.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A gold axe for a few tears? Easy!\" he said.",
+     "vi": "\"Khóc vài giọt mà được rìu vàng? Dễ ợt!\" ông nói.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He bought a cheap axe and ran to the river. He threw it in.",
+     "vi": "Ông mua một chiếc rìu rẻ tiền, chạy ra sông rồi ném tõm xuống.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Goodbye, axe,\" he said happily. \"Come back as gold!\"",
+     "vi": "\"Tạm biệt rìu nhé,\" ông hí hửng. \"Lúc về nhớ hoá vàng đấy!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But no tears came. So he rubbed an onion on his eyes.",
+     "vi": "Nhưng nước mắt chẳng chịu chảy. Thế là ông chà củ hành lên mắt.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ow! Oh! My poor axe!\" he cried. This time the tears were real.",
+     "vi": "\"Ái! Ối! Chiếc rìu tội nghiệp của tôi!\" ông khóc. Lần này thì nước mắt thật.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🥇 🤲 💦 ~😭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hermes came up and sniffed. \"Do I smell onion?\" he asked.",
+     "vi": "Thần Hermes nổi lên, khịt mũi hỏi: \"Sao có mùi hành thế nhỉ?\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he dived and brought up the gold axe. \"Is this yours?\"",
+     "vi": "Rồi thần lặn xuống, đem lên chiếc rìu vàng. \"Của ông đấy à?\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mine! Mine!\" shouted Gordo, and he reached with both hands.",
+     "vi": "\"Của tôi! Của tôi!\" Gordo gào lên, chìa cả hai tay ra.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hermes laughed. \"This gold is not yours, and you know it.\"",
+     "vi": "Thần bật cười. \"Vàng này không phải của ông, ông biết thừa mà.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Down he went, and the water closed over him.",
+     "vi": "Thần lặn xuống, mặt nước khép lại.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait! What about my own axe?\" called Gordo.",
+     "vi": "\"Khoan đã! Còn rìu của tôi thì sao?\" Gordo gọi với theo.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was no answer. A frog looked at him and jumped away.",
+     "vi": "Chẳng ai trả lời. Một chú ếch nhìn ông rồi nhảy đi mất.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌙 ⚒️ 🤝 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening Gordo sat on his step. His eyes still hurt.",
+     "vi": "Tối ấy, Gordo ngồi trên bậc cửa. Mắt vẫn còn cay.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have no axe and no wood,\" he said sadly.",
+     "vi": "\"Tôi chẳng còn rìu, cũng chẳng có củi,\" ông buồn bã nói.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leon sat down beside him. Then he held out his old iron axe.",
+     "vi": "Bác Leon ngồi xuống bên cạnh, rồi chìa cho ông chiếc rìu sắt cũ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take it. But you must bring it back. It was my grandfather's.\"",
+     "vi": "\"Ông cầm lấy. Nhưng nhớ trả nhé. Rìu của ông nội tôi đấy.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next day the two neighbours cut wood together.",
+     "vi": "Hôm sau, hai người hàng xóm cùng đi đốn củi.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gordo got big blisters. He complained all day long.",
+     "vi": "Tay Gordo phồng rộp. Ông ta kêu ca suốt cả ngày.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But at sunset he brought the axe back, clean and dry.",
+     "vi": "Nhưng lúc mặt trời lặn, ông mang rìu đến trả, lau sạch và khô ráo.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "honest-woodcutter-q1",
+   "type": "choice",
+   "prompt": "What did Leon's axe fall into?",
+   "promptVi": "Rìu của bác Leon rơi vào đâu?",
+   "img": "🏞️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A deep river."
+    },
+    {
+     "text": "A tall tree."
+    },
+    {
+     "text": "A dark cave."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "honest-woodcutter-q2",
+   "type": "choice",
+   "prompt": "Which axe did Hermes bring up first?",
+   "promptVi": "Thần đem chiếc rìu nào lên trước?",
+   "img": "🥇",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The iron one."
+    },
+    {
+     "text": "The silver one."
+    },
+    {
+     "text": "The gold one."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "honest-woodcutter-q3",
+   "type": "choice",
+   "prompt": "How did Gordo make tears?",
+   "promptVi": "Gordo làm cách nào để chảy nước mắt?",
+   "img": "😭",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "With river water."
+    },
+    {
+     "text": "With smoke."
+    },
+    {
+     "text": "With an onion."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "honest-woodcutter-q4",
+   "type": "choice",
+   "prompt": "Why did Leon get all three axes?",
+   "promptVi": "Vì sao bác Leon được cả ba rìu?",
+   "img": "🎁",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He paid Hermes."
+    },
+    {
+     "text": "He told the truth."
+    },
+    {
+     "text": "He could swim well."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "honest-woodcutter-q5",
+   "type": "choice",
+   "prompt": "Why did Leon lend Gordo the axe?",
+   "promptVi": "Vì sao bác Leon cho Gordo mượn rìu?",
+   "img": "🤝",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He did not like the axe."
+    },
+    {
+     "text": "He was kind to his neighbour."
+    },
+    {
+     "text": "Gordo paid with gold."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "fable"
+}

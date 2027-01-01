@@ -1,0 +1,600 @@
+{
+ "id": "gulliver",
+ "pack": "lib-gulliver",
+ "title": "Gulliver in Lilliput",
+ "titleVi": "Gu-li-vơ ở xứ Tí Hon",
+ "emoji": "🧍",
+ "level": "g4",
+ "origin": "Jonathan Swift's novel (1726)",
+ "originVi": "Tiểu thuyết của Jonathan Swift (1726)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Real strength is kind. Never use it to hurt or control others.",
+  "vi": "Sức mạnh thật sự đi cùng lòng tốt. Đừng bao giờ dùng nó để làm hại hay bắt nạt người khác.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "storm",
+   "vi": "cơn bão",
+   "img": "⛈️",
+   "audio": "audio/w-storm.mp3"
+  },
+  {
+   "word": "giant",
+   "vi": "người khổng lồ",
+   "img": "🧍",
+   "audio": "audio/w-giant.mp3"
+  },
+  {
+   "word": "rope",
+   "vi": "dây thừng",
+   "img": "🪢",
+   "audio": "audio/w-rope.mp3"
+  },
+  {
+   "word": "ladder",
+   "vi": "cái thang",
+   "img": "🪜",
+   "audio": "audio/w-ladder.mp3"
+  },
+  {
+   "word": "emperor",
+   "vi": "hoàng đế",
+   "img": "👑",
+   "audio": "audio/w-emperor.mp3"
+  },
+  {
+   "word": "pocket",
+   "vi": "túi áo",
+   "img": "👖",
+   "audio": "audio/w-pocket.mp3"
+  },
+  {
+   "word": "fleet",
+   "vi": "hạm đội",
+   "img": "⛵",
+   "audio": "audio/w-fleet.mp3"
+  },
+  {
+   "word": "promise",
+   "vi": "lời hứa",
+   "img": "🤝",
+   "audio": "audio/w-promise.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "⛈️ 🌊 🏖️ 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Gulliver was a ship's doctor. He loved the sea more than his soft bed.",
+     "vi": "Gu-li-vơ là bác sĩ trên tàu biển. Anh mê biển hơn cả cái giường êm ở nhà.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One night, a great storm hit his ship. The waves were as high as houses.",
+     "vi": "Một đêm nọ, cơn bão lớn đổ ập xuống con tàu. Sóng cao bằng nóc nhà.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hold on!\" shouted the captain. Then the ship broke on a rock.",
+     "vi": "\"Bám chắc vào!\" thuyền trưởng hét. Rồi con tàu đâm vỡ vào đá.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gulliver swam and swam. His arms felt as heavy as stones.",
+     "vi": "Gu-li-vơ bơi mãi, bơi mãi. Hai tay anh nặng như đeo đá.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, his feet touched sand. He could not see one house.",
+     "vi": "Cuối cùng, chân anh chạm cát. Chẳng thấy bóng một ngôi nhà nào.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is anybody here?\" he called. Only the wind answered.",
+     "vi": "\"Có ai ở đây không?\" anh gọi. Chỉ có gió đáp lời.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lay down on the soft grass and fell fast asleep.",
+     "vi": "Anh nằm xuống bãi cỏ mềm và ngủ thiếp đi.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🪢 🧍 🧔 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun was high when he woke. He tried to sit up, but he could not.",
+     "vi": "Mặt trời lên cao anh mới tỉnh. Anh định ngồi dậy mà không sao nhúc nhích được.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hundreds of thin ropes held his arms, his legs and even his long hair.",
+     "vi": "Hàng trăm sợi dây mảnh giữ chặt tay, chân, cả mái tóc dài của anh.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Something small was tickling his chest.",
+     "vi": "Có cái gì nhỏ xíu đang làm ngực anh nhồn nhột.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a man, no taller than his middle finger, with a tiny bow.",
+     "vi": "Đó là một người, cao chỉ bằng ngón tay giữa, tay cầm cây cung bé tẹo.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Am I still dreaming?\" said Gulliver loudly. The little man fell over.",
+     "vi": "\"Mình còn đang mơ à?\" Gu-li-vơ nói to. Người tí hon ngã lăn quay.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then tiny arrows flew at his hand, like sharp little needles.",
+     "vi": "Rồi những mũi tên tí xíu bay vào tay anh, nhói như kim châm.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All right, all right!\" he said. \"I will lie still. I promise!\"",
+     "vi": "\"Được rồi, được rồi!\" anh nói. \"Tôi nằm yên đây. Tôi hứa mà!\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🍞 🪜 🍗 🛢️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Gulliver had not eaten for two days. His stomach made a noise like thunder.",
+     "vi": "Gu-li-vơ đã hai ngày chưa ăn gì. Bụng anh sôi ùng ục như sấm.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little people ran away in fear. Then he pointed to his mouth.",
+     "vi": "Người tí hon sợ quá chạy tán loạn. Anh bèn chỉ tay vào miệng mình.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon they put a long ladder against his side.",
+     "vi": "Chẳng mấy chốc, họ bắc một chiếc thang dài vào sườn anh.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Men climbed up with baskets. Each loaf was as small as a pea.",
+     "vi": "Người ta leo lên, mang theo những cái giỏ. Mỗi ổ bánh mì bé như hạt đậu.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He ate three loaves in one bite. The crowd said, \"Oh!\"",
+     "vi": "Anh cắn một miếng hết ba ổ. Đám đông ồ lên.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They rolled up barrels of water. Each barrel was only one small sip.",
+     "vi": "Họ lăn lên những thùng nước. Mỗi thùng chỉ đủ một ngụm con con.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"More, please,\" he said politely. The cooks looked at each other.",
+     "vi": "\"Cho tôi thêm nữa ạ,\" anh lịch sự nói. Các đầu bếp đưa mắt nhìn nhau.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That lunch was as big as a whole market.",
+     "vi": "Bữa trưa ấy nhiều bằng cả một phiên chợ.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👑 ⌚ ⏰ 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The emperor climbed a tower to see the giant.",
+     "vi": "Hoàng đế trèo lên tháp để xem người khổng lồ.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Search his pockets!\" he ordered, and two brave men climbed inside.",
+     "vi": "\"Khám túi áo hắn!\" ngài ra lệnh, và hai người gan dạ chui tọt vào trong.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They found a comb. \"It is a fence,\" said one, \"with very long sticks!\"",
+     "vi": "Họ tìm thấy cái lược. \"Đây là hàng rào,\" một người nói, \"cọc dài ơi là dài!\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they found his watch. It said, \"Tick, tick, tick.\"",
+     "vi": "Rồi họ lôi ra chiếc đồng hồ. Nó kêu: \"Tích tắc, tích tắc.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A noisy animal,\" said the other. \"Maybe it is his god. He often looks at it.\"",
+     "vi": "\"Một con vật ồn ào,\" người kia nói. \"Chắc là thần của hắn. Hắn cứ nhìn nó mãi.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor thought for a long time. \"You may go free,\" he said.",
+     "vi": "Hoàng đế nghĩ rất lâu. \"Ngươi được tự do,\" ngài phán.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But promise never to step on my people or my houses.\"",
+     "vi": "\"Nhưng phải hứa không bao giờ giẫm lên dân ta và nhà cửa của ta.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I promise,\" said Gulliver, and he meant it.",
+     "vi": "\"Tôi xin hứa,\" Gu-li-vơ nói, và anh nói thật lòng.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🥚 🥚 ⚔️ ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A young man called Reldresal became Gulliver's friend.",
+     "vi": "Một chàng trai tên là Reldresal trở thành bạn của Gu-li-vơ.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, he sat on Gulliver's knee and looked very serious.",
+     "vi": "Một buổi chiều, anh ta ngồi trên đầu gối Gu-li-vơ, mặt rất nghiêm trọng.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are at war with Blefuscu,\" he said, \"the island over the water.\"",
+     "vi": "\"Chúng tôi đang đánh nhau với Blefuscu,\" anh ta nói, \"hòn đảo bên kia biển.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why?\" asked Gulliver. \"Did they take your land?\"",
+     "vi": "\"Vì sao thế?\" Gu-li-vơ hỏi. \"Họ cướp đất của các anh à?\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Worse,\" said Reldresal. \"They break their eggs at the big end!\"",
+     "vi": "\"Còn tệ hơn,\" Reldresal đáp. \"Bọn họ đập trứng ở đầu to!\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Our emperor says all eggs must be broken at the small end.\"",
+     "vi": "\"Hoàng đế chúng tôi bảo trứng nào cũng phải đập đầu nhỏ.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gulliver coughed, bit his lip and looked at the sky.",
+     "vi": "Gu-li-vơ ho khan, cắn môi rồi ngước nhìn trời.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he laughed so much that Reldresal nearly fell off his knee.",
+     "vi": "Rồi anh cười rung cả người, suýt hất Reldresal rơi khỏi đầu gối.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "⛵ 👓 🪢 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Still, the fleet of Blefuscu was ready to attack.",
+     "vi": "Dẫu vậy, hạm đội Blefuscu đã sẵn sàng tấn công.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will stop the ships,\" said Gulliver, \"but I will hurt no one.\"",
+     "vi": "\"Tôi sẽ chặn đoàn tàu,\" Gu-li-vơ nói, \"nhưng tôi không làm ai bị thương.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tied strong ropes to small hooks and walked into the sea.",
+     "vi": "Anh buộc dây thừng chắc vào những cái móc nhỏ rồi lội xuống biển.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water only came to his knees.",
+     "vi": "Nước chỉ ngập đến đầu gối anh.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sailors shot thousands of arrows, so he put on his glasses.",
+     "vi": "Thủy thủ bắn hàng ngàn mũi tên, nên anh đeo kính vào che mắt.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One by one, he hooked the ships and pulled them away.",
+     "vi": "Anh móc từng chiếc tàu một rồi kéo đi.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sailors jumped into small boats and rowed home, very surprised.",
+     "vi": "Thủy thủ nhảy xuống thuyền con chèo về, ngơ ngác hết sức.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The people of Lilliput cheered and threw their little hats in the air.",
+     "vi": "Dân xứ Tí Hon reo hò, tung những chiếc mũ bé xíu lên trời.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👑 😠 🤝 ~😐",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The emperor wanted more.",
+     "vi": "Hoàng đế còn muốn hơn nữa.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now bring me the other ships,\" he said, \"and their people too.\"",
+     "vi": "\"Giờ kéo nốt số tàu còn lại về đây,\" ngài nói, \"cả dân của chúng nữa.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They will all be my slaves, and they will break eggs correctly!\"",
+     "vi": "\"Tất cả sẽ làm nô lệ của ta, và sẽ đập trứng cho đúng phép!\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gulliver knelt down, so that their eyes could meet.",
+     "vi": "Gu-li-vơ quỳ xuống để hai người nhìn được vào mắt nhau.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, sir,\" he said. \"I will not help you make free people slaves.\"",
+     "vi": "\"Thưa ngài, không,\" anh nói. \"Tôi không giúp ngài biến người tự do thành nô lệ.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor's face went as red as his robe.",
+     "vi": "Mặt hoàng đế đỏ như chiếc áo choàng của ngài.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I kept my promise,\" said Gulliver. \"I never stepped on anyone.\"",
+     "vi": "\"Tôi đã giữ lời hứa,\" Gu-li-vơ nói. \"Tôi chưa giẫm lên ai bao giờ.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the emperor turned his back and would not listen.",
+     "vi": "Nhưng hoàng đế quay lưng đi, chẳng thèm nghe.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🚣 🐄 🏠 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, Reldresal whispered, \"The emperor is very angry. Go now!\"",
+     "vi": "Đêm ấy, Reldresal thì thầm: \"Hoàng đế giận lắm. Anh đi ngay đi!\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gulliver waded to Blefuscu. On the shore, he found a real boat, his size.",
+     "vi": "Gu-li-vơ lội sang Blefuscu. Trên bờ, anh gặp một chiếc thuyền thật, vừa cỡ anh.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The people there helped him fix it, and he sailed home.",
+     "vi": "Người ở đó giúp anh sửa thuyền, và anh giong buồm về nhà.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In his pocket, he carried a few tiny cows.",
+     "vi": "Trong túi áo, anh mang theo mấy con bò tí hon.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are they toys?\" asked his daughter. Then one of them said, \"Moo!\"",
+     "vi": "\"Đồ chơi hả bố?\" con gái anh hỏi. Một con bèn kêu: \"Ụm bò!\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At breakfast, she held her egg and asked, \"Which end, Father?\"",
+     "vi": "Đến bữa sáng, cô bé cầm quả trứng hỏi: \"Đập đầu nào hả bố?\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gulliver smiled and kissed her head.",
+     "vi": "Gu-li-vơ mỉm cười, hôn lên tóc con.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Whichever end you like, my dear,\" he said.",
+     "vi": "\"Đầu nào con thích, con yêu ạ,\" anh nói.",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "gulliver-q1",
+   "type": "choice",
+   "prompt": "What did Gulliver find when he woke up?",
+   "promptVi": "Tỉnh dậy, Gu-li-vơ thấy điều gì?",
+   "img": "🪢",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He was in a big bed."
+    },
+    {
+     "text": "His ship was fixed."
+    },
+    {
+     "text": "He was tied with many ropes."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "gulliver-q2",
+   "type": "choice",
+   "prompt": "What did the little men think the watch was?",
+   "promptVi": "Người tí hon tưởng chiếc đồng hồ là gì?",
+   "img": "⌚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A barrel of water."
+    },
+    {
+     "text": "An animal or his god."
+    },
+    {
+     "text": "A comb."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "gulliver-q3",
+   "type": "choice",
+   "prompt": "Why were the two islands at war?",
+   "promptVi": "Vì sao hai đảo đánh nhau?",
+   "img": "🥚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Because of a lost boat."
+    },
+    {
+     "text": "Because of which end of an egg to break."
+    },
+    {
+     "text": "Because of a big fish."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "gulliver-q4",
+   "type": "choice",
+   "prompt": "What did Gulliver refuse to do?",
+   "promptVi": "Gu-li-vơ từ chối làm điều gì?",
+   "img": "🤝",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Pull away the ships."
+    },
+    {
+     "text": "Eat the bread."
+    },
+    {
+     "text": "Make free people slaves."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "gulliver-q5",
+   "type": "choice",
+   "prompt": "Why did Gulliver leave Lilliput?",
+   "promptVi": "Vì sao Gu-li-vơ rời xứ Tí Hon?",
+   "img": "🚣",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He had no food left."
+    },
+    {
+     "text": "The emperor was angry with him."
+    },
+    {
+     "text": "Reldresal did not like him."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

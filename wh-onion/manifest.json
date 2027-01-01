@@ -1,0 +1,168 @@
+{
+  "id": "lib-wh-onion",
+  "strand": "B",
+  "level": "g2",
+  "title": "Why Do Onions Make Us Cry?",
+  "titleVi": "Vì sao cắt hành bị cay mắt?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-onion",
+  "bytes": 549437,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 616,
+      "sha": "1df5d5ff39a89660"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 42477,
+      "sha": "3348835705e402a0"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 20397,
+      "sha": "8e310c5777b764a9"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 35181,
+      "sha": "8715ff1bdebca44a"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 18381,
+      "sha": "197b5ec20ca09c14"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 26253,
+      "sha": "79169e3d0cebd91d"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 35661,
+      "sha": "1f2442479000262d"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 16557,
+      "sha": "79263d9bddbf0619"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 27309,
+      "sha": "73c5623b633af674"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 16653,
+      "sha": "ad83344795d6e38f"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 21549,
+      "sha": "3d90b40672abfc88"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30093,
+      "sha": "39a9c84c35f254b5"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13101,
+      "sha": "fff61ac4c420a6aa"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14061,
+      "sha": "dcf08e8304735800"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12717,
+      "sha": "3e86f506031ed220"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14445,
+      "sha": "43706ba491fd2391"
+    },
+    {
+      "path": "audio/w-fridge.mp3",
+      "bytes": 10604,
+      "sha": "1b7111daa45b8089"
+    },
+    {
+      "path": "audio/w-gas.mp3",
+      "bytes": 10460,
+      "sha": "fdd5739e6e7eed7d"
+    },
+    {
+      "path": "audio/w-onion.mp3",
+      "bytes": 8444,
+      "sha": "3094cab5afd083ff"
+    },
+    {
+      "path": "audio/w-popcorn.mp3",
+      "bytes": 10172,
+      "sha": "8f055f2be953a6d1"
+    },
+    {
+      "path": "audio/w-steam.mp3",
+      "bytes": 10604,
+      "sha": "79518e2202cecae6"
+    },
+    {
+      "path": "audio/w-tears.mp3",
+      "bytes": 9020,
+      "sha": "3a6927f62d0985fd"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 27674,
+      "sha": "5b57522573b26615"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20262,
+      "sha": "f55952bfd33196bf"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17130,
+      "sha": "c43116e09461cba7"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 25142,
+      "sha": "1084a8e19172091f"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 24790,
+      "sha": "3b26cb98df7dbb3b"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 11594,
+      "sha": "0820556fd0f82524"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 12772,
+      "sha": "b4f3633733acae2f"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5318,
+      "sha": "8a7f1b0e88ae02f9"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,711 @@
+{
+ "id": "n-endangered",
+ "pack": "lib-n-endangered",
+ "title": "Save the Saola",
+ "titleVi": "Cứu lấy sao la",
+ "emoji": "🦌",
+ "level": "g5",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When an animal is gone, it is gone forever. Everyone can help protect wildlife.",
+  "vi": "Khi một loài biến mất, nó mất đi mãi mãi. Ai cũng có thể góp phần bảo vệ động vật hoang dã.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "saola",
+   "vi": "sao la",
+   "img": "🦌",
+   "audio": "audio/w-saola.mp3"
+  },
+  {
+   "word": "ranger",
+   "vi": "kiểm lâm",
+   "img": "👮",
+   "audio": "audio/w-ranger.mp3"
+  },
+  {
+   "word": "snare",
+   "vi": "bẫy dây",
+   "img": "➰",
+   "audio": "audio/w-snare.mp3"
+  },
+  {
+   "word": "rare",
+   "vi": "hiếm",
+   "img": "💎",
+   "audio": "audio/w-rare.mp3"
+  },
+  {
+   "word": "horn",
+   "vi": "cái sừng",
+   "img": "🐂",
+   "audio": "audio/w-horn.mp3"
+  },
+  {
+   "word": "camera trap",
+   "vi": "bẫy ảnh",
+   "img": "📷",
+   "audio": "audio/w-camera-trap.mp3"
+  },
+  {
+   "word": "leech",
+   "vi": "con vắt",
+   "img": "🐛",
+   "audio": "audio/w-leech.mp3"
+  },
+  {
+   "word": "extinct",
+   "vi": "tuyệt chủng",
+   "img": "❌",
+   "audio": "audio/w-extinct.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🏕️ 👧 🐛 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In summer, Hoa went to stay at a ranger camp in the Truong Son Mountains with Dad.",
+     "vi": "Nghỉ hè, Hoa theo bố lên ở một trại kiểm lâm trên dãy Trường Sơn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She expected tigers, waterfalls and adventure. First, she met a leech.",
+     "vi": "Cô bé mong được gặp hổ, thác nước và phiêu lưu. Thứ đầu tiên cô gặp lại là một con vắt.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dad! Something is drinking me!\" she screamed, hopping on one leg.",
+     "vi": "\"Bố ơi! Có con gì đang uống con này!\" cô hét, nhảy lò cò một chân.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad looked at her ankle. \"It's only a little leech. It's having breakfast.\"",
+     "vi": "Bố xem cổ chân cô. \"Có con vắt bé thôi. Nó đang ăn sáng.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am not breakfast!\"",
+     "vi": "\"Con không phải bữa sáng!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gently took it off and put a plaster on the spot. Hoa pulled her socks up to her knees.",
+     "vi": "Bố nhẹ nhàng gỡ nó ra và dán miếng băng vào chỗ ấy. Hoa kéo tất lên tận đầu gối.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Forest one, Hoa zero,\" said Dad.",
+     "vi": "\"Rừng một, Hoa không,\" bố nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🏠 🦌 🔍 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, Dad told a true story by the fire.",
+     "vi": "Tối đó, bên bếp lửa, bố kể một câu chuyện có thật.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 1992, scientists from Viet Nam and the World Wildlife Fund came to study the Vu Quang forest in Ha Tinh.\"",
+     "vi": "\"Năm 1992, các nhà khoa học Việt Nam và Quỹ Quốc tế Bảo vệ Thiên nhiên đến nghiên cứu rừng Vũ Quang ở Hà Tĩnh.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad poked the fire. \"In a hunter's home, they saw a skull with two long, thin, straight horns.\"",
+     "vi": "Bố khều bếp lửa. \"Trong nhà một người thợ săn, họ thấy một cái đầu lâu có hai sừng dài, mảnh và thẳng.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was it a goat?\" asked Hoa.",
+     "vi": "\"Sừng dê ạ?\" Hoa hỏi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It was not a goat, a cow or a deer. It was like nothing in their books.\"",
+     "vi": "\"Không phải dê, không phải bò, cũng chẳng phải nai. Chẳng giống con nào trong sách của họ.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa forgot about her ankle. \"A new animal? In our country?\"",
+     "vi": "Hoa quên luôn cái cổ chân. \"Một loài mới ạ? Ở nước mình á?\"",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🦌 🌿 ✨ ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Yes. People in the villages knew it, but it was new to science,\" said Dad.",
+     "vi": "\"Đúng. Dân bản biết nó, nhưng khoa học thì mới biết lần đầu,\" bố nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The name saola comes from a Tai language,\" he said. \"The horns look like the posts of a spinning wheel.\"",
+     "vi": "\"Cái tên sao la bắt nguồn từ một thứ tiếng Thái,\" bố nói. \"Sừng nó giống hai cái cọc của xa quay sợi.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He described a brown coat and white marks on its face, as if someone had painted them.",
+     "vi": "Bố tả bộ lông nâu và những vệt trắng trên mặt, như có ai lấy sơn vẽ lên.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's so rare that people call it the Asian unicorn,\" he said.",
+     "vi": "\"Nó hiếm đến mức người ta gọi là kỳ lân châu Á,\" bố nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But a unicorn has one horn,\" said Hoa. \"This one has two!\"",
+     "vi": "\"Nhưng kỳ lân có một sừng,\" Hoa cãi. \"Con này có hai sừng cơ mà!\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then write a letter to the unicorns and tell them,\" said Dad.",
+     "vi": "\"Thế con viết thư báo cho mấy con kỳ lân đi,\" bố nói.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa giggled. \"Have you ever seen one, Dad?\" Dad shook his head.",
+     "vi": "Hoa khúc khích. \"Bố thấy con nào chưa ạ?\" Bố lắc đầu.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "📷 🌳 🌙 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Never?\" said Hoa. \"But you walk here every week!\"",
+     "vi": "\"Chưa bao giờ ạ?\" Hoa hỏi. \"Nhưng tuần nào bố chả đi rừng!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hardly any scientist has seen a wild saola,\" said Dad. \"So we ask cameras to watch for us.\"",
+     "vi": "\"Hầu như chưa nhà khoa học nào tận mắt thấy sao la hoang dã,\" bố nói. \"Nên mình nhờ máy ảnh canh hộ.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Next morning, he tied a camera trap to a tree. It took a photo when something moved in front of it.",
+     "vi": "Sáng hôm sau, bố buộc một cái bẫy ảnh vào thân cây. Có gì động đậy phía trước là nó tự chụp.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa jumped in front of it at once and pulled a monkey face.",
+     "vi": "Hoa lập tức nhảy ra trước máy, nhăn mặt làm khỉ.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wonderful,\" said Dad. \"A very rare animal.\"",
+     "vi": "\"Tuyệt quá,\" bố nói. \"Một con vật quý hiếm đây.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did a camera ever catch a saola?\" asked Hoa.",
+     "vi": "\"Thế máy ảnh đã chụp được sao la bao giờ chưa ạ?\" Hoa hỏi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 2013, one did, in central Viet Nam. As far as we know, that was the last photo of a wild saola.\"",
+     "vi": "\"Năm 2013 có chụp được một con ở miền Trung Việt Nam. Theo những gì ta biết, đó là tấm ảnh cuối cùng về sao la hoang dã.\"",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "➰ ⚠️ 🌿 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Friday, the team set out early. Mr. Lam walked in front, watching the ground.",
+     "vi": "Thứ Sáu, cả đội lên đường sớm. Ông Lâm đi đầu, mắt dán xuống đất.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly he put out his arm. \"Stop. Don't move your feet.\"",
+     "vi": "Bỗng ông giơ tay chặn lại. \"Đứng yên. Đừng nhúc nhích chân.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Under some dry leaves lay a thin loop of wire, tied to a bent young tree.",
+     "vi": "Dưới đám lá khô là một vòng dây thép mảnh, buộc vào một cái cây non uốn cong.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's a snare,\" said Dad. \"If a foot steps inside, the tree springs up and the wire pulls tight.\"",
+     "vi": "\"Đó là bẫy dây,\" bố nói. \"Chân mà giẫm vào, cái cây bật lên và dây thít lại.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it for saolas?\" asked Hoa.",
+     "vi": "\"Bẫy này để bắt sao la ạ?\" Hoa hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's for wild pigs or deer,\" said Dad. \"But a snare can't choose. It catches anything, even a saola.\"",
+     "vi": "\"Để bắt lợn rừng hay hươu nai,\" bố nói. \"Nhưng cái bẫy đâu biết chọn. Con gì nó cũng bắt, kể cả sao la.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa looked around. The forest suddenly felt full of hidden traps.",
+     "vi": "Hoa nhìn quanh. Cánh rừng bỗng như đầy những cái bẫy giấu kín.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "✂️ 🦌 💨 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "All morning, they cut wires. Hoa stayed behind Dad and counted each snare in a loud whisper.",
+     "vi": "Suốt buổi sáng, họ cắt dây bẫy. Hoa đi sau bố, thì thào thật to đếm từng cái.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Twenty-one, twenty-two...\" Then she heard a sharp, frightened bark.",
+     "vi": "\"Hai mươi mốt, hai mươi hai...\" Rồi cô nghe một tiếng kêu hoảng hốt, gắt như chó sủa.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A dog?\" she asked.",
+     "vi": "\"Chó ạ?\" cô hỏi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A barking deer,\" said Mr. Lam. A young one was caught by one leg, kicking hard.",
+     "vi": "\"Con mang đấy,\" ông Lâm nói. Một chú mang non bị mắc một chân, đang đạp loạn xạ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad covered its eyes with his jacket to calm it. Mr. Lam carefully cut the wire.",
+     "vi": "Bố lấy áo khoác che mắt nó cho nó bớt sợ. Ông Lâm cẩn thận cắt dây.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For a second, the little deer did not move. Then it jumped up and ran into the ferns.",
+     "vi": "Chú mang nằm im một giây. Rồi nó bật dậy, phóng vào đám dương xỉ.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You're welcome!\" Hoa called. It didn't even look back.",
+     "vi": "\"Không có gì đâu nhé!\" Hoa gọi với theo. Nó chẳng thèm ngoái lại.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌧️ ⛺ ❓ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, rain drummed on the tent. Hoa could not sleep.",
+     "vi": "Đêm ấy, mưa gõ lộp bộp trên nóc lều. Hoa không ngủ được.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dad,\" she whispered, \"what if there are no saolas left?\"",
+     "vi": "\"Bố ơi,\" cô thì thầm, \"nhỡ không còn con sao la nào nữa thì sao?\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad did not answer quickly. \"Nobody knows how many there are,\" he said. \"There may be very few.\"",
+     "vi": "Bố không trả lời ngay. \"Không ai biết còn bao nhiêu con,\" bố nói. \"Có thể còn rất ít.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will they become extinct? Gone forever?\" she asked.",
+     "vi": "\"Chúng sẽ tuyệt chủng ạ? Mất hẳn luôn ạ?\" cô hỏi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They could,\" said Dad. \"I won't tell you a sweet story that I don't know is true.\"",
+     "vi": "\"Có thể lắm,\" bố nói. \"Bố không kể cho con chuyện dễ nghe mà bố không biết có đúng không.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa pulled the blanket up. \"Then why do we keep looking?\"",
+     "vi": "Hoa kéo chăn lên. \"Thế sao mình vẫn đi tìm ạ?\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Because 'very few' is not 'none',\" said Dad. \"And every snare we cut makes the forest safer.\"",
+     "vi": "\"Vì 'còn rất ít' không phải là 'không còn',\" bố đáp. \"Mỗi cái bẫy mình cắt đi là rừng an toàn thêm một chút.\"",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐛 🧪 💧 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, Dad took out some little tubes. \"Now we need leeches.\"",
+     "vi": "Sáng ra, bố lấy mấy cái ống nhỏ. \"Giờ mình cần vắt.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Need them? On purpose?\" asked Hoa.",
+     "vi": "\"Cần vắt á? Cố tình bắt luôn ạ?\" Hoa hỏi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A leech drinks an animal's blood,\" said Dad. \"Some of it stays inside for a while, and it carries DNA.\"",
+     "vi": "\"Con vắt hút máu thú,\" bố nói. \"Máu ấy còn lại trong bụng nó một thời gian, mà trong máu có ADN.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He held up a tube. \"In a laboratory, DNA can tell scientists which animals live near here. They test water too.\"",
+     "vi": "Bố giơ một cái ống lên. \"Trong phòng thí nghiệm, ADN cho các nhà khoa học biết quanh đây có những con gì. Họ xét nghiệm cả nước suối nữa.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa looked at her ankle. \"So my breakfast leech was a scientist's helper?\"",
+     "vi": "Hoa nhìn cổ chân. \"Thế con vắt ăn sáng hôm nọ là trợ lý của nhà khoa học ạ?\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It could have been,\" said Dad, \"but you screamed, and I threw it away.\"",
+     "vi": "\"Đáng lẽ là thế,\" bố nói, \"nhưng con hét toáng lên nên bố vứt nó đi mất.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon Hoa was the best leech collector on the team.",
+     "vi": "Chẳng bao lâu, Hoa thành tay bắt vắt giỏi nhất đội.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🧔 🌳 🤝 ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At lunch, Hoa asked Mr. Lam how he found snares so fast.",
+     "vi": "Giờ cơm trưa, Hoa hỏi ông Lâm sao ông tìm bẫy nhanh thế.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He chewed slowly. \"Because I used to set them,\" he said.",
+     "vi": "Ông nhai chậm rãi. \"Vì ngày xưa ông chính là người đặt bẫy,\" ông nói.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa nearly dropped her rice. \"You were a hunter?\"",
+     "vi": "Hoa suýt đánh rơi cơm. \"Ông từng đi săn ạ?\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. My children needed food and school books. One day I found an animal that had waited in my trap too long.\"",
+     "vi": "\"Ừ. Các con ông cần cơm ăn, sách học. Một hôm ông thấy một con vật nằm chờ trong bẫy của ông quá lâu.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at his hands. \"After that, I couldn't sleep well. Now the rangers pay me to guide them.\"",
+     "vi": "Ông nhìn đôi bàn tay mình. \"Từ đó ông ngủ không yên. Giờ kiểm lâm trả lương cho ông đi dẫn đường.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You know all the hiding places,\" said Hoa.",
+     "vi": "\"Ông biết hết các chỗ giấu bẫy,\" Hoa nói.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Lam smiled. \"My old job taught me my new one.\"",
+     "vi": "Ông Lâm cười. \"Nhờ nghề cũ mà ông làm được nghề mới.\"",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🍲 👧 🗣️ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back at school, Hoa showed her friends the plaster on her ankle and told them everything.",
+     "vi": "Về trường, Hoa khoe với các bạn vết băng ở cổ chân và kể hết mọi chuyện.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her friend Nam said, \"My family has a restaurant. Sometimes people ask for wild meat.\"",
+     "vi": "Bạn Nam bảo: \"Nhà tớ có quán ăn. Thỉnh thoảng khách hỏi thịt thú rừng.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The class made a promise: \"We won't eat wild meat, and we'll tell our families why.\"",
+     "vi": "Cả lớp cùng hứa: \"Chúng mình không ăn thịt thú rừng, và sẽ nói cho người nhà biết vì sao.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After school, Hoa visited Nam's mother. She didn't give a speech. She just told her about the barking deer.",
+     "vi": "Tan học, Hoa sang gặp mẹ Nam. Hoa không diễn thuyết gì, chỉ kể chuyện chú mang.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam's mother listened while her soup bubbled. \"One leg in the wire?\" she asked.",
+     "vi": "Mẹ Nam vừa nghe vừa để nồi canh sôi lục bục. \"Mắc một chân vào dây à?\" bác hỏi.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next week, she told a customer, \"Sorry, no wild meat here. Try my chicken.\"",
+     "vi": "Tuần sau, bác bảo một vị khách: \"Xin lỗi, quán tôi không có thịt thú rừng. Anh thử món gà nhé.\"",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "📷 🌙 ✨ ~🤞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Far away in the mountains, night came again. The camera trap waited on its tree.",
+     "vi": "Tít trên núi, đêm lại xuống. Chiếc bẫy ảnh vẫn chờ trên thân cây.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Frogs sang. Water dripped from the leaves. A leech looked for its dinner.",
+     "vi": "Ếch nhái kêu ran. Nước nhỏ tong tong từ lá. Một con vắt đi kiếm bữa tối.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then something stepped on a twig. Snap!",
+     "vi": "Rồi có con gì giẫm lên một cành khô. Rắc!",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A white flash lit the ferns. Something dark moved away, very quietly.",
+     "vi": "Ánh đèn trắng lóe lên giữa đám dương xỉ. Một bóng đen lặng lẽ bỏ đi.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A week later, Dad called. \"The camera has a picture, but I haven't opened it yet.\"",
+     "vi": "Một tuần sau, bố gọi điện. \"Máy ảnh chụp được một tấm, nhưng bố chưa mở ra xem.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa held her breath. \"Is it a saola?\"",
+     "vi": "Hoa nín thở. \"Sao la không bố?\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It could be a wild pig,\" said Dad. \"It could be Mr. Lam's hat.\"",
+     "vi": "\"Có thể là lợn rừng,\" bố nói. \"Cũng có thể là cái mũ của ông Lâm.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But could it be a saola?\" she asked.",
+     "vi": "\"Nhưng có thể là sao la không ạ?\" cô hỏi.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad was quiet for a moment. Then he said, \"Maybe.\"",
+     "vi": "Bố im một lúc. Rồi bố đáp: \"Có thể.\"",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-endangered-q1",
+   "type": "choice",
+   "prompt": "Where did scientists first see the saola's horns in 1992?",
+   "promptVi": "Năm 1992 các nhà khoa học thấy sừng sao la lần đầu ở đâu?",
+   "img": "🐂",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In a city zoo."
+    },
+    {
+     "text": "In a hunter's home."
+    },
+    {
+     "text": "In an old book."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-endangered-q2",
+   "type": "choice",
+   "prompt": "Why are snares dangerous for the saola?",
+   "promptVi": "Vì sao bẫy dây nguy hiểm cho sao la?",
+   "img": "➰",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "They catch any animal that steps in them."
+    },
+    {
+     "text": "They only look for saolas."
+    },
+    {
+     "text": "They frighten saolas with loud noises."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-endangered-q3",
+   "type": "choice",
+   "prompt": "How can a leech help scientists?",
+   "promptVi": "Con vắt giúp nhà khoa học thế nào?",
+   "img": "🐛",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It takes photos of animals at night."
+    },
+    {
+     "text": "It can smell snares under leaves."
+    },
+    {
+     "text": "The blood inside it can show which animals live nearby."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-endangered-q4",
+   "type": "choice",
+   "prompt": "Why could Mr. Lam find snares so fast?",
+   "promptVi": "Vì sao ông Lâm tìm bẫy rất nhanh?",
+   "img": "🧔",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He studied leeches at school."
+    },
+    {
+     "text": "He had a special camera."
+    },
+    {
+     "text": "He used to be a hunter."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-endangered-q5",
+   "type": "choice",
+   "prompt": "Why did Hoa keep hoping at the end?",
+   "promptVi": "Vì sao cuối truyện Hoa vẫn hy vọng?",
+   "img": "🤞",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Dad had already seen a saola in the picture."
+    },
+    {
+     "text": "Nobody knows that the saolas are all gone."
+    },
+    {
+     "text": "The camera always takes photos of saolas."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

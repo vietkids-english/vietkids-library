@@ -1,0 +1,674 @@
+{
+ "id": "eighty-days-5",
+ "pack": "lib-eighty-days-5",
+ "title": "Eighty Days 5: The Storm",
+ "titleVi": "80 ngày vòng quanh thế giới 5: Cơn bão",
+ "emoji": "⛈️",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1872)",
+ "originVi": "Tiểu thuyết của Jules Verne (1872) · Chương 5",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A true friend cannot be bought with money.",
+  "vi": "Không thể dùng tiền mua được một người bạn chân thành.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cousin",
+   "vi": "anh chị em họ",
+   "img": "👪",
+   "audio": "audio/w-cousin.mp3"
+  },
+  {
+   "word": "spy",
+   "vi": "gián điệp",
+   "img": "🕵️",
+   "audio": "audio/w-spy.mp3"
+  },
+  {
+   "word": "inn",
+   "vi": "quán trọ",
+   "img": "🏮",
+   "audio": "audio/w-inn.mp3"
+  },
+  {
+   "word": "medicine",
+   "vi": "thuốc",
+   "img": "💊",
+   "audio": "audio/w-medicine.mp3"
+  },
+  {
+   "word": "sailor",
+   "vi": "thủy thủ",
+   "img": "🧔",
+   "audio": "audio/w-sailor.mp3"
+  },
+  {
+   "word": "storm",
+   "vi": "cơn bão",
+   "img": "⛈️",
+   "audio": "audio/w-storm.mp3"
+  },
+  {
+   "word": "flag",
+   "vi": "lá cờ",
+   "img": "🚩",
+   "audio": "audio/w-flag.mp3"
+  },
+  {
+   "word": "cannon",
+   "vi": "súng thần công",
+   "img": "💣",
+   "audio": "audio/w-cannon.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "ocean",
+   "art": "🚢 🌊 🕵️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "With Aouda safe and the shoes in his hand, Passepartout sailed from Calcutta on the Rangoon.",
+     "vi": "Cứu được Aouda, tay cầm đôi giày, Passepartout rời Calcutta trên con tàu Rangoon.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon he saw a small thin man by the rail. \"Mr. Fix! You again!\"",
+     "vi": "Chẳng bao lâu, anh thấy một người đàn ông nhỏ thó bên lan can. \"Ông Fix! Lại là ông!\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a surprise!\" said Fix, who was not surprised at all.",
+     "vi": "\"Thật bất ngờ!\" Fix nói, dù ông ta chẳng bất ngờ chút nào.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, Passepartout lay in his bed and thought hard. Suez, Bombay, Calcutta, and now this ship!",
+     "vi": "Đêm ấy, Passepartout nằm trên giường nghĩ mãi. Suez, Bombay, Calcutta, giờ lại con tàu này!",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I understand!\" He sat up so fast that he hit his head. \"He is a spy!",
+     "vi": "\"Mình hiểu rồi!\" Anh ngồi bật dậy nhanh đến cộc cả đầu. \"Ông ta là gián điệp!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The gentlemen at the club sent him to watch us. They want to know if we cheat.\"",
+     "vi": "Các ông ở câu lạc bộ sai ông ta theo dõi mình. Họ muốn biết mình có gian lận không.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He decided not to tell his master. It would only make him sad.",
+     "vi": "Anh quyết định không kể với ông chủ. Kể ra chỉ làm ông buồn.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🏙️ 👩 ✉️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the sixth of November, they reached Hong Kong. Fix was worried. It was the last British land on the journey.",
+     "vi": "Ngày mùng sáu tháng Mười Một, họ đến Hồng Kông. Fix lo lắm. Đây là vùng đất cuối cùng của Anh trên chặng đường.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If the warrant did not come in time, Mr. Fogg would slip away.",
+     "vi": "Nếu lệnh bắt không đến kịp, ông Fogg sẽ vuột mất.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg went to look for Aouda's cousin. He came back an hour later.",
+     "vi": "Ông Fogg đi tìm người anh họ của Aouda. Một tiếng sau ông quay về.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your cousin does not live here now,\" he said. \"He moved to Holland two years ago.\"",
+     "vi": "\"Anh họ cô không còn sống ở đây,\" ông nói. \"Ông ấy chuyển sang Hà Lan hai năm rồi.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aouda was silent for a moment. \"What can I do?\" she asked quietly.",
+     "vi": "Aouda lặng đi một lúc. \"Tôi biết làm gì đây?\" cô khẽ hỏi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is very simple,\" said Mr. Fogg. \"Come to Europe.\"",
+     "vi": "\"Đơn giản thôi,\" ông Fogg nói. \"Cô đến châu Âu.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But I will make your journey difficult,\" said Aouda.",
+     "vi": "\"Nhưng tôi sẽ làm ông vất vả thêm,\" Aouda nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You will not,\" said Mr. Fogg. \"Passepartout, please take three cabins on the Carnatic.\"",
+     "vi": "\"Không đâu,\" ông Fogg nói. \"Passepartout, anh đi đặt ba phòng trên tàu Carnatic.\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🎫 ⚓ 🏮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the harbour, Passepartout bought the tickets. Then the man at the window told him something important.",
+     "vi": "Ở bến cảng, Passepartout mua vé. Rồi người bán vé báo cho anh một tin quan trọng.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The repairs are finished. The Carnatic will leave this evening, not tomorrow morning.\"",
+     "vi": "\"Tàu sửa xong rồi. Tàu Carnatic sẽ chạy ngay tối nay, chứ không phải sáng mai.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good news!\" said Passepartout. \"I must tell my master at once.\"",
+     "vi": "\"Tin mừng!\" Passepartout nói. \"Tôi phải báo ông chủ ngay.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix was standing behind him. He heard it too. If Mr. Fogg missed this ship, he would have to wait many days.",
+     "vi": "Fix đứng ngay sau lưng anh. Ông ta cũng nghe thấy. Nếu lỡ chuyến này, ông Fogg phải chờ nhiều ngày.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait, my friend!\" said Fix. \"You have plenty of time. Come into this inn and have a drink.\"",
+     "vi": "\"Khoan đã, anh bạn!\" Fix nói. \"Còn khối thời gian. Vào quán trọ này uống chút gì đã.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout was hot and thirsty. \"Only for five minutes,\" he said.",
+     "vi": "Passepartout đang nóng và khát. \"Năm phút thôi đấy,\" anh nói.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🏮 💰 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Fix looked left and right. Then he spoke in a very low voice.",
+     "vi": "Fix ngó trái ngó phải. Rồi ông ta hạ giọng thật thấp.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am not just a traveller,\" he said. \"I am a police detective. Your master is the bank thief.\"",
+     "vi": "\"Tôi không phải khách đi đường bình thường,\" ông ta nói. \"Tôi là thám tử cảnh sát. Ông chủ anh là tên trộm ngân hàng.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout stared at him. Then he laughed loudly. Fix did not laugh.",
+     "vi": "Passepartout trố mắt nhìn. Rồi anh cười ầm lên. Fix không cười.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Help me keep him here until my warrant arrives,\" said Fix.",
+     "vi": "\"Giúp tôi giữ chân ông ta đến khi lệnh bắt tới,\" Fix nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put a bag of coins on the table. \"This money is for you.\"",
+     "vi": "Ông ta đặt một túi tiền lên bàn. \"Tiền này là của anh.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout stood up so quickly that his chair fell over.",
+     "vi": "Passepartout đứng phắt dậy, ghế đổ lăn kềnh.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No!\" he cried. \"My master is an honest man!",
+     "vi": "\"Không!\" anh kêu lên. \"Ông chủ tôi là người lương thiện!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "I saw him give money to a poor woman. I saw him save a lady!\"",
+     "vi": "Tôi đã thấy ông cho tiền người phụ nữ nghèo. Tôi đã thấy ông cứu một cô gái!\"",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "💊 🥤 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Fix saw that money could not change this man. So he tried something else.",
+     "vi": "Fix hiểu rằng tiền không lay chuyển được con người này. Ông ta bèn dùng cách khác.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are right,\" he said sweetly. \"I am sorry. Let us drink to your good master.\"",
+     "vi": "\"Anh nói đúng,\" ông ta ngọt ngào. \"Tôi xin lỗi. Ta nâng cốc chúc ông chủ tốt bụng của anh nào.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "While Passepartout was picking up his chair, Fix dropped a little sleeping medicine into the cup.",
+     "vi": "Trong lúc Passepartout dựng ghế lên, Fix bỏ một ít thuốc ngủ vào cốc.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"To my master!\" said Passepartout, and he drank it all.",
+     "vi": "\"Chúc ông chủ!\" Passepartout nói rồi uống cạn.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now I must go and tell him about the ship,\" he said. He stood up. The room began to turn.",
+     "vi": "\"Giờ tôi phải đi báo ông chủ chuyện con tàu,\" anh nói. Anh đứng lên. Căn phòng bắt đầu quay tít.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ship... this evening... tell my...\" His head fell softly onto the table.",
+     "vi": "\"Con tàu... tối nay... báo cho...\" Đầu anh từ từ gục xuống bàn.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "⚓ 🎩 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Mr. Fogg and Aouda came to the harbour. There was no Carnatic. There was no Passepartout.",
+     "vi": "Sáng hôm sau, ông Fogg và Aouda ra bến cảng. Không thấy tàu Carnatic. Cũng không thấy Passepartout.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ship left last evening,\" said a sailor.",
+     "vi": "\"Tàu đi từ tối qua rồi,\" một thủy thủ nói.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is Passepartout?\" asked Aouda. \"Something has happened to him!\"",
+     "vi": "\"Passepartout đâu rồi?\" Aouda hỏi. \"Chắc anh ấy gặp chuyện gì rồi!\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg gave money to the police to look for him. Then he began to walk along the harbour.",
+     "vi": "Ông Fogg gửi tiền nhờ cảnh sát tìm anh. Rồi ông bắt đầu đi dọc bến cảng.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He asked one boat, then another, then ten more. Fix walked behind him, very pleased.",
+     "vi": "Ông hỏi một chiếc thuyền, rồi chiếc nữa, rồi mười chiếc nữa. Fix lẽo đẽo theo sau, khoái chí lắm.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No ship, Mr. Fogg,\" Fix said to himself. \"Now you must stay!\"",
+     "vi": "\"Hết tàu rồi, ông Fogg,\" Fix nghĩ thầm. \"Giờ thì ông phải ở lại!\"",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "⛵ 🧔 💷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then a sailor called John Bunsby showed them his little boat, the Tankadere.",
+     "vi": "Thế rồi một thủy thủ tên John Bunsby chỉ cho họ con thuyền nhỏ của mình, thuyền Tankadere.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you take us to Japan?\" asked Mr. Fogg.",
+     "vi": "\"Anh đưa chúng tôi sang Nhật được không?\" ông Fogg hỏi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Japan is too far for my boat, sir,\" said Bunsby. \"But I can take you to Shanghai.",
+     "vi": "\"Thưa ông, Nhật thì xa quá với thuyền của tôi,\" Bunsby nói. \"Nhưng tôi đưa ông đến Thượng Hải được.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is eight hundred miles. The American ship to Japan stops there.\"",
+     "vi": "Đường dài tám trăm dặm. Tàu Mỹ sang Nhật có ghé đó.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A hundred pounds a day,\" said Mr. Fogg, \"and two hundred more if we are in time.\"",
+     "vi": "\"Mỗi ngày một trăm bảng,\" ông Fogg nói, \"và thêm hai trăm nữa nếu kịp.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bunsby looked at the sky. He looked at the money. \"We sail in one hour!\" he said.",
+     "vi": "Bunsby nhìn trời. Rồi nhìn tiền. \"Một tiếng nữa nhổ neo!\" anh nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg turned to Fix. \"You seem to need a ship too, sir. Please come with us.\"",
+     "vi": "Ông Fogg quay sang Fix. \"Hình như ông cũng đang cần tàu. Mời ông đi cùng.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix turned red. \"How very kind,\" he said.",
+     "vi": "Fix đỏ mặt. \"Ông tử tế quá,\" ông ta nói.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "⛈️ 🌊 ⛵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "For two days, the little boat flew over the water. Then the sky turned black.",
+     "vi": "Suốt hai ngày, con thuyền nhỏ lướt như bay. Rồi trời tối sầm lại.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A big storm is coming,\" said Bunsby. \"Shall we go back to land?\"",
+     "vi": "\"Sắp có bão lớn,\" Bunsby nói. \"Ta quay vào bờ chứ?\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go on,\" said Mr. Fogg. \"Go north.\"",
+     "vi": "\"Đi tiếp,\" ông Fogg nói. \"Đi về phía bắc.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Waves as high as houses crashed over the deck. The boat went up to the clouds and down again.",
+     "vi": "Những con sóng cao như nhà đổ ập xuống boong. Thuyền chồm lên tận mây rồi lại lao xuống.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix was as green as a frog. \"I want to arrest the sea!\" he moaned.",
+     "vi": "Mặt Fix xanh như nhái. \"Tôi muốn bắt giam cả cái biển này!\" ông ta rên rỉ.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aouda did not cry. She tied the bags down, helped the sailors and brought hot tea to everyone.",
+     "vi": "Aouda không khóc. Cô buộc chặt các túi đồ, giúp thủy thủ và mang trà nóng cho mọi người.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are very brave,\" said Mr. Fogg.",
+     "vi": "\"Cô dũng cảm lắm,\" ông Fogg nói.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You taught me,\" she said.",
+     "vi": "\"Tôi học từ ông đấy,\" cô đáp.",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🚢 💨 🔭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the eleventh of November, the storm was over. But now there was almost no wind.",
+     "vi": "Ngày mười một tháng Mười Một, bão tan. Nhưng giờ lại gần như chẳng còn gió.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Shanghai was still three miles away. Bunsby suddenly pointed.",
+     "vi": "Còn cách Thượng Hải ba dặm. Bỗng Bunsby chỉ tay.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A long black ship with a tall chimney was coming out of the river.",
+     "vi": "Một con tàu đen dài, ống khói cao đang từ cửa sông đi ra.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was the American ship, and it was leaving for Japan!",
+     "vi": "Chính là tàu Mỹ, và nó đang lên đường sang Nhật!",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No!\" cried Aouda. \"We are too late!\"",
+     "vi": "\"Không!\" Aouda kêu lên. \"Ta muộn mất rồi!\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All that storm for nothing,\" said Bunsby, and he threw down his cap.",
+     "vi": "\"Chịu bão chịu gió cho cố rồi công cốc,\" Bunsby nói, ném mũ xuống sàn.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg watched the ship through a telescope. His face did not change at all.",
+     "vi": "Ông Fogg nhìn con tàu qua ống nhòm. Nét mặt ông không đổi chút nào.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Captain,\" he said, \"do you have a flag? And does your little cannon work?\"",
+     "vi": "\"Thuyền trưởng,\" ông nói, \"anh có cờ không? Và khẩu thần công bé tí kia còn bắn được chứ?\"",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🚩 💥 🚢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bunsby's eyes grew bright. A flag high on the mast and a cannon shot mean, \"Help! Please stop for us!\"",
+     "vi": "Mắt Bunsby sáng lên. Cờ kéo cao trên cột cộng thêm một phát súng nghĩa là: \"Cứu với! Xin dừng lại đón chúng tôi!\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pulled the flag up to the top. Then he filled the little cannon with powder.",
+     "vi": "Anh kéo cờ lên tận đỉnh. Rồi anh nhồi thuốc súng vào khẩu thần công bé xíu.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big ship was moving away. Its black smoke grew thinner and thinner.",
+     "vi": "Con tàu lớn đang xa dần. Vệt khói đen cứ mỏng dần, mỏng dần.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet,\" said Mr. Fogg, with his watch in his hand. \"Not yet... Now!\"",
+     "vi": "\"Chưa,\" ông Fogg nói, tay cầm đồng hồ. \"Chưa... Bắn!\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom!",
+     "vi": "Đùng!",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little boat shook. Fix fell on his back. Everyone held their breath and looked across the water.",
+     "vi": "Con thuyền nhỏ rung bần bật. Fix ngã ngửa. Ai nấy nín thở nhìn ra mặt biển.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, very slowly, the big ship began to turn.",
+     "vi": "Chầm chậm, thật chầm chậm, con tàu lớn bắt đầu quay đầu.",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "eighty-days-5-q1",
+   "type": "choice",
+   "prompt": "What did Passepartout first think Fix was?",
+   "promptVi": "Lúc đầu Passepartout nghĩ Fix là ai?",
+   "img": "🕵️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A spy from the club."
+    },
+    {
+     "text": "A sailor from Japan."
+    },
+    {
+     "text": "Aouda's cousin."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-5-q2",
+   "type": "choice",
+   "prompt": "Why did Aouda go on to Europe?",
+   "promptVi": "Vì sao Aouda đi tiếp đến châu Âu?",
+   "img": "👪",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Fix asked her to go."
+    },
+    {
+     "text": "Her cousin did not live in Hong Kong any more."
+    },
+    {
+     "text": "She wanted to win the bet."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-5-q3",
+   "type": "choice",
+   "prompt": "What did Passepartout do when Fix offered him money?",
+   "promptVi": "Passepartout làm gì khi Fix đưa tiền?",
+   "img": "💰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He took it and ran."
+    },
+    {
+     "text": "He gave it to a poor woman."
+    },
+    {
+     "text": "He refused it angrily."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-5-q4",
+   "type": "choice",
+   "prompt": "Why could Passepartout not tell his master about the ship?",
+   "promptVi": "Vì sao Passepartout không báo được cho ông chủ về con tàu?",
+   "img": "😴",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He lost the tickets."
+    },
+    {
+     "text": "He forgot because of the storm."
+    },
+    {
+     "text": "Fix put sleeping medicine in his drink."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-5-q5",
+   "type": "choice",
+   "prompt": "Why did Bunsby fire the little cannon?",
+   "promptVi": "Vì sao Bunsby bắn khẩu thần công nhỏ?",
+   "img": "💥",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "To start a fight with the ship."
+    },
+    {
+     "text": "To say goodbye to Shanghai."
+    },
+    {
+     "text": "To ask the big ship to stop for them."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

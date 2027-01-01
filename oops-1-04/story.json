@@ -1,0 +1,522 @@
+{
+ "id": "oops-1-04",
+ "pack": "lib-oops-1-04",
+ "title": "The Salty Soup",
+ "titleVi": "Nồi canh mặn chát",
+ "emoji": "🍲",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 4",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Say the truth, and fix the problem together.",
+  "vi": "Hãy nói thật và cùng nhau sửa sai.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "soup",
+   "vi": "canh",
+   "img": "🍲",
+   "audio": "audio/w-soup.mp3"
+  },
+  {
+   "word": "salt",
+   "vi": "muối",
+   "img": "🧂",
+   "audio": "audio/w-salt.mp3"
+  },
+  {
+   "word": "spoon",
+   "vi": "cái thìa",
+   "img": "🥄",
+   "audio": "audio/w-spoon.mp3"
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "💧",
+   "audio": "audio/w-water.mp3"
+  },
+  {
+   "word": "sugar",
+   "vi": "đường",
+   "img": "🍬",
+   "audio": "audio/w-sugar.mp3"
+  },
+  {
+   "word": "pot",
+   "vi": "cái nồi",
+   "img": "🫕",
+   "audio": "audio/w-pot.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "🍅 🍲 🧂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today the Oops Class is cooking tomato soup.",
+     "vi": "Hôm nay Lớp học Ối Giời Ơi nấu canh cà chua.",
+     "audio": "audio/a01.mp3",
+     "say": 3.72
+    },
+    {
+     "who": "narrator",
+     "en": "The pot is big. The soup is red. It smells good.",
+     "vi": "Nồi to. Canh đỏ. Mùi thơm phức.",
+     "audio": "audio/a02.mp3",
+     "say": 3.83
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Listen. Only one spoon of salt. Only one!",
+     "vi": "Nghe cô này. Một thìa muối thôi. Chỉ một thôi!",
+     "audio": "audio/a03.mp3",
+     "say": 3.09
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Easy! One is my favourite number.",
+     "vi": "Dễ ợt! Một là số tớ thích nhất.",
+     "audio": "audio/a04.mp3",
+     "say": 1.99
+    },
+    {
+     "who": "narrator",
+     "en": "Then Miss My goes out for one minute.",
+     "vi": "Rồi cô My ra ngoài một phút.",
+     "audio": "audio/a05.mp3",
+     "say": 1.85
+    },
+    {
+     "who": "narrator",
+     "en": "One minute is very long in the Oops Class.",
+     "vi": "Ở Lớp học Ối Giời Ơi, một phút dài lắm.",
+     "audio": "audio/a06.mp3",
+     "say": 3.09
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧂 🥄 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh Nam comes to the pot. Nobody is looking.",
+     "vi": "Minh Nam đến bên nồi. Không ai nhìn cả.",
+     "audio": "audio/a07.mp3",
+     "say": 3.06
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "No salt yet? I can help.",
+     "vi": "Chưa ai cho muối à? Để tớ giúp.",
+     "audio": "audio/a08.mp3",
+     "say": 1.45
+    },
+    {
+     "who": "narrator",
+     "en": "One spoon goes in.",
+     "vi": "Một thìa đổ vào.",
+     "audio": "audio/a09.mp3",
+     "say": 0.99
+    },
+    {
+     "who": "narrator",
+     "en": "Then Bao Ngoc comes. She is very careful.",
+     "vi": "Rồi Bảo Ngọc đến. Bạn rất cẩn thận.",
+     "audio": "audio/a10.mp3",
+     "say": 3.27
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "No salt yet? Minh Nam always forgets.",
+     "vi": "Chưa có muối à? Minh Nam lúc nào cũng quên.",
+     "audio": "audio/a11.mp3",
+     "say": 2.52
+    },
+    {
+     "who": "narrator",
+     "en": "One spoon goes in.",
+     "vi": "Một thìa đổ vào.",
+     "audio": "audio/a12.mp3",
+     "say": 1.9
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🥄 🥄 🥄",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "No salt yet? I will measure it. One spoon.",
+     "vi": "Chưa có muối à? Để tớ đong. Một thìa.",
+     "audio": "audio/a13.mp3",
+     "say": 3.39
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "No salt yet? Good soup needs love. And salt.",
+     "vi": "Chưa có muối à? Canh ngon cần tình yêu. Và muối.",
+     "audio": "audio/a14.mp3",
+     "say": 3.3
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "No salt yet? In Canada, I am a great chef!",
+     "vi": "Chưa có muối à? Ở Canada, tớ là đầu bếp giỏi lắm!",
+     "audio": "audio/a15.mp3",
+     "say": 4.0
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "No salt... I think.",
+     "vi": "Chưa có muối... chắc vậy.",
+     "audio": "audio/a16.mp3",
+     "say": 1.1
+    },
+    {
+     "who": "narrator",
+     "en": "One spoon, one spoon, one spoon. Miss My said only one.",
+     "vi": "Một thìa, một thìa, một thìa. Cô My dặn một thìa thôi.",
+     "audio": "audio/a17.mp3",
+     "say": 4.33
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone listened. Everyone put in one.",
+     "vi": "Bạn nào cũng nghe lời. Bạn nào cũng cho một thìa.",
+     "audio": "audio/a18.mp3",
+     "say": 2.1
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "👨 😳 🍲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss My comes back with Mr Hung. He is very serious.",
+     "vi": "Cô My quay lại cùng thầy Hùng. Thầy nghiêm lắm.",
+     "audio": "audio/a19.mp3",
+     "say": 3.61
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "Mmm. Soup. May I try?",
+     "vi": "Ừm. Canh à. Thầy nếm thử được không?",
+     "audio": "audio/a20.mp3",
+     "say": 2.34
+    },
+    {
+     "who": "narrator",
+     "en": "He takes one big spoon. His face freezes. His eyes are wet.",
+     "vi": "Thầy múc một thìa to. Mặt thầy đứng hình. Mắt rưng rưng.",
+     "audio": "audio/a21.mp3",
+     "say": 3.92
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Is it good, Mr Hung?",
+     "vi": "Ngon không thầy Hùng?",
+     "audio": "audio/a22.mp3",
+     "say": 1.6
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "It is... very... interesting.",
+     "vi": "Nó... rất là... thú vị.",
+     "audio": "audio/a23.mp3",
+     "say": 2.38
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "💧 👨 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then he drinks six glasses of water.",
+     "vi": "Rồi thầy uống liền sáu cốc nước.",
+     "audio": "audio/a24.mp3",
+     "say": 2.01
+    },
+    {
+     "who": "narrator",
+     "en": "One, two, three, four, five, six.",
+     "vi": "Một, hai, ba, bốn, năm, sáu.",
+     "audio": "audio/a25.mp3",
+     "say": 3.31
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Mr Hung! Are you OK?",
+     "vi": "Thầy Hùng ơi! Thầy có sao không?",
+     "audio": "audio/a26.mp3",
+     "say": 2.02
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "I am fine. I am only a little bit thirsty.",
+     "vi": "Thầy ổn. Thầy chỉ hơi khát một tí thôi.",
+     "audio": "audio/a27.mp3",
+     "say": 2.86
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🙋 🧂 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Children... who put salt in the soup?",
+     "vi": "Các con... ai cho muối vào canh?",
+     "audio": "audio/a28.mp3",
+     "say": 3.04
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "It was me.",
+     "vi": "Là con ạ.",
+     "audio": "audio/a29.mp3",
+     "say": 0.72
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "It was me.",
+     "vi": "Là con ạ.",
+     "audio": "audio/a30.mp3",
+     "say": 0.83
+    },
+    {
+     "who": "narrator",
+     "en": "Vu, Cherry, Khoa and Hai Anh say it too. It was me.",
+     "vi": "Vũ, Cherry, Khoa và Hải Anh cũng nói thế. Là con ạ.",
+     "audio": "audio/a31.mp3",
+     "say": 4.1
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Six spoons! That is not soup. That is the sea!",
+     "vi": "Sáu thìa! Thế này không phải canh nữa. Đây là biển!",
+     "audio": "audio/a32.mp3",
+     "say": 4.11
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Thank you for telling me. Now, let's fix it.",
+     "vi": "Cảm ơn các con đã nói thật. Giờ mình sửa nào.",
+     "audio": "audio/a33.mp3",
+     "say": 3.28
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🍅 🥚 🍚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They add water. They add tomatoes. They add eggs and rice.",
+     "vi": "Cả lớp thêm nước. Thêm cà chua. Thêm trứng và cơm.",
+     "audio": "audio/a34.mp3",
+     "say": 3.4
+    },
+    {
+     "who": "narrator",
+     "en": "They need a bigger pot. And a bigger one. And a bigger one!",
+     "vi": "Phải đổi nồi to hơn. Rồi to hơn. Rồi to hơn nữa!",
+     "audio": "audio/a35.mp3",
+     "say": 4.1
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Is this lunch for us or for a dinosaur?",
+     "vi": "Đây là bữa trưa cho tụi mình hay cho khủng long?",
+     "audio": "audio/a36.mp3",
+     "say": 2.19
+    },
+    {
+     "who": "narrator",
+     "en": "Now there is soup for the whole school.",
+     "vi": "Giờ thì đủ canh cho cả trường ăn.",
+     "audio": "audio/a37.mp3",
+     "say": 2.55
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "Now this is very good soup. Well done!",
+     "vi": "Bây giờ thì canh ngon thật đấy. Giỏi lắm!",
+     "audio": "audio/a38.mp3",
+     "say": 2.72
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Hooray!",
+     "vi": "Hoan hô!",
+     "audio": "audio/a39.mp3",
+     "say": 1.79
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "☕ 🍬 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After lunch, Minh Nam brings Mr Hung some tea.",
+     "vi": "Ăn trưa xong, Minh Nam bưng trà mời thầy Hùng.",
+     "audio": "audio/a40.mp3",
+     "say": 3.37
+    },
+    {
+     "who": "narrator",
+     "en": "He puts something white in it.",
+     "vi": "Bạn cho vào trà một thứ trắng trắng.",
+     "audio": "audio/a41.mp3",
+     "say": 1.44
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "I put in the sugar for you. Three spoons!",
+     "vi": "Con cho đường vào rồi ạ. Ba thìa luôn!",
+     "audio": "audio/a42.mp3",
+     "say": 2.67
+    },
+    {
+     "who": "narrator",
+     "en": "Mr Hung drinks. His face freezes again.",
+     "vi": "Thầy Hùng uống. Mặt thầy lại đứng hình.",
+     "audio": "audio/a43.mp3",
+     "say": 2.97
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "Very... interesting... sugar.",
+     "vi": "Đường này... thú vị... thật.",
+     "audio": "audio/a44.mp3",
+     "say": 2.18
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Minh Nam! That is not sugar!",
+     "vi": "Minh Nam! Đấy đâu phải đường!",
+     "audio": "audio/a45.mp3",
+     "say": 1.88
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a46.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-04-q1",
+   "type": "choice",
+   "prompt": "How many spoons of salt does Miss My want?",
+   "promptVi": "Cô My dặn cho mấy thìa muối?",
+   "img": "🧂",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Six"
+    },
+    {
+     "text": "One"
+    },
+    {
+     "text": "Three"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-04-q2",
+   "type": "choice",
+   "prompt": "What does Mr Hung drink after the soup?",
+   "promptVi": "Nếm canh xong thầy Hùng uống gì?",
+   "img": "💧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Water"
+    },
+    {
+     "text": "Juice"
+    },
+    {
+     "text": "Milk"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "oops-1-04-q3",
+   "type": "choice",
+   "prompt": "What do they need for all the soup?",
+   "promptVi": "Cả lớp cần gì để đựng hết canh?",
+   "img": "🍲",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A new cup"
+    },
+    {
+     "text": "A bigger pot"
+    },
+    {
+     "text": "A bigger spoon"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "oops"
+}

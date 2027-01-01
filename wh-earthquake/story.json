@@ -1,0 +1,732 @@
+{
+ "id": "wh-earthquake",
+ "pack": "lib-wh-earthquake",
+ "title": "Why Does the Ground Shake?",
+ "titleVi": "Vì sao có động đất?",
+ "emoji": "🌏",
+ "level": "g4",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "We cannot stop an earthquake, but we can be ready. Learn what to do, and share it.",
+  "vi": "Ta không ngăn được động đất, nhưng có thể chuẩn bị sẵn. Hãy học cách ứng phó và chỉ cho người khác.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "earthquake",
+   "vi": "trận động đất",
+   "img": "🌏",
+   "audio": "audio/w-earthquake.mp3"
+  },
+  {
+   "word": "shake",
+   "vi": "rung lắc",
+   "img": "📳",
+   "audio": "audio/w-shake.mp3"
+  },
+  {
+   "word": "plate",
+   "vi": "mảng kiến tạo",
+   "img": "🧩",
+   "audio": "audio/w-plate.mp3"
+  },
+  {
+   "word": "catfish",
+   "vi": "cá trê",
+   "img": "🐟",
+   "audio": "audio/w-catfish.mp3"
+  },
+  {
+   "word": "machine",
+   "vi": "máy móc",
+   "img": "📟",
+   "audio": "audio/w-machine.mp3"
+  },
+  {
+   "word": "tower",
+   "vi": "tòa tháp",
+   "img": "🗼",
+   "audio": "audio/w-tower.mp3"
+  },
+  {
+   "word": "safe",
+   "vi": "an toàn",
+   "img": "🛡️",
+   "audio": "audio/w-safe.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "con sóng",
+   "img": "🌊",
+   "audio": "audio/w-wave.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🌙 🏮 🥣 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh was visiting his friend Mia in Japan.",
+     "vi": "Minh sang Nhật thăm bạn Mia.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, a strange noise woke him up.",
+     "vi": "Đêm ấy, một tiếng lạ làm cậu thức giấc.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Clink, clink, clink! The bowls were talking.",
+     "vi": "Lách cách, lách cách! Mấy cái bát đang nói chuyện.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lamp was swinging from side to side.",
+     "vi": "Cái đèn đung đưa qua lại.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mia? Is someone pushing your house?\"",
+     "vi": "\"Mia ơi? Có ai đang đẩy nhà cậu à?\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the floor began to shake too.",
+     "vi": "Rồi cả sàn nhà cũng rung lên.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh wanted to run outside. Mia caught his arm.",
+     "vi": "Minh định chạy ra ngoài. Mia tóm lấy tay cậu.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No! Drop, cover, hold on!\" she said.",
+     "vi": "\"Đừng! Cúi xuống, che đầu, bám chặt!\" cô bé nói.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They dropped to their knees and got under the table.",
+     "vi": "Hai đứa quỳ xuống rồi chui vào gầm bàn.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They held a table leg tightly.",
+     "vi": "Cả hai ôm chặt chân bàn.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A spoon fell. Ping!",
+     "vi": "Một cái thìa rơi. Keng!",
+     "audio": "audio/l11.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🦖 🐟 🪨 ~😅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, everything was still.",
+     "vi": "Cuối cùng mọi thứ cũng đứng yên.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia's father came to check on them.",
+     "vi": "Bố Mia chạy vào xem hai đứa.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you hurt? No? Good. That was a small earthquake.\"",
+     "vi": "\"Các con có đau đâu không? Không à? Tốt. Động đất nhỏ thôi.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh's knees were still shaking.",
+     "vi": "Đầu gối Minh vẫn còn run lập cập.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know why. There is a dinosaur under your house.",
+     "vi": "\"Cháu biết vì sao rồi. Có con khủng long dưới nhà bác.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has a cold, and he sneezed.\"",
+     "vi": "Nó bị cảm và vừa hắt xì.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Sato laughed. He worked at an earthquake station.",
+     "vi": "Bác Sato bật cười. Bác làm ở trạm đo động đất.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, some people in Japan told a story like that.",
+     "vi": "\"Ngày xưa, người Nhật cũng có chuyện kể na ná thế.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A giant catfish called Namazu lived under the ground.",
+     "vi": "Có con cá trê khổng lồ tên Namazu sống dưới đất.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When it moved its tail, the land shook.\"",
+     "vi": "Hễ nó quẫy đuôi là đất rung.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So I picked the wrong animal!\"",
+     "vi": "\"Vậy là cháu chỉ đoán nhầm con thôi!\"",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🥚 🌍 💅 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nobody could sleep, so they went to the kitchen.",
+     "vi": "Chẳng ai ngủ lại được, thế là cả ba xuống bếp.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Sato took a boiled egg and tapped it.",
+     "vi": "Bác Sato lấy quả trứng luộc gõ khẽ.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lines ran all over the shell.",
+     "vi": "Vỏ trứng nứt ngang dọc.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Earth's outer part is broken too,\" he said.",
+     "vi": "\"Lớp ngoài của Trái Đất cũng bị nứt,\" bác nói.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is made of huge rock pieces called plates.\"",
+     "vi": "\"Nó gồm những mảng đá khổng lồ gọi là mảng kiến tạo.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are we on one?\" asked Minh.",
+     "vi": "\"Mình đang đứng trên một mảng ạ?\" Minh hỏi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are. And the plates are moving right now.\"",
+     "vi": "\"Đúng thế. Và các mảng đang di chuyển ngay lúc này.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh grabbed the table again.",
+     "vi": "Minh lại chộp lấy cái bàn.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia giggled. \"Look at your fingernails.\"",
+     "vi": "Mia khúc khích. \"Cậu nhìn móng tay đi.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Plates move about as fast as your nails grow,\" said her father.",
+     "vi": "\"Mảng kiến tạo trôi nhanh cỡ móng tay cậu mọc thôi,\" bố cô nói.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can't feel it, and you can't see it.\"",
+     "vi": "\"Cháu không cảm thấy, cũng không nhìn thấy được.\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🧽 💥 〰️ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"That is very slow,\" said Minh. \"So why did we shake so fast?\"",
+     "vi": "\"Chậm thế cơ mà,\" Minh nói. \"Sao nhà mình lại rung nhanh vậy ạ?\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Sato gave each child a rough sponge.",
+     "vi": "Bác Sato đưa mỗi đứa một miếng mút ráp.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Press them together. Now slide them past each other. Gently!\"",
+     "vi": "\"Ép hai miếng vào nhau. Giờ đẩy cho trượt qua nhau. Nhẹ thôi!\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh pushed one way. Mia pushed the other way.",
+     "vi": "Minh đẩy một chiều. Mia đẩy chiều ngược lại.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sponges stuck. They bent and bent.",
+     "vi": "Hai miếng mút kẹt cứng. Chúng cong dần, cong dần.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, they jumped! Minh's sponge flew into the rice pot.",
+     "vi": "Bỗng chúng bật phắt! Miếng của Minh bay tọt vào nồi cơm.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is an earthquake,\" said Mr. Sato calmly, fishing it out.",
+     "vi": "\"Động đất đấy,\" bác Sato vừa vớt vừa thản nhiên nói.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rocks get stuck while the plates keep pushing.",
+     "vi": "\"Đá bị kẹt trong khi các mảng vẫn đẩy.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the rocks slip, the ground shakes.\"",
+     "vi": "Đến lúc đá trượt đi thì mặt đất rung lên.\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📟 〰️ ❓ ~🤓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, they visited Mr. Sato's station.",
+     "vi": "Sáng ra, hai đứa đến trạm của bác Sato.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A machine there could feel very tiny movements.",
+     "vi": "Ở đó có cái máy cảm được cả những rung động rất nhỏ.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It showed last night's shake as wild wavy lines.",
+     "vi": "Trận rung đêm qua hiện lên thành những đường sóng ngoằn ngoèo.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh jumped, and a small wave appeared.",
+     "vi": "Minh nhảy một cái, một gợn sóng nhỏ hiện ra.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm an earthquake!\" he said.",
+     "vi": "\"Cháu là động đất đây!\" cậu nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A very noisy one,\" said Mr. Sato.",
+     "vi": "\"Một trận động đất ồn ào lắm,\" bác Sato bảo.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Every year, there are hundreds of thousands of real ones.",
+     "vi": "\"Mỗi năm có hàng trăm nghìn trận động đất thật.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Most are so small that nobody feels them.\"",
+     "vi": "Phần lớn nhỏ đến mức chẳng ai cảm thấy.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can this machine tell us the next big one?\"",
+     "vi": "\"Máy này có báo trước được trận lớn sắp tới không ạ?\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He shook his head. \"No one can tell the day and time yet.",
+     "vi": "Bác lắc đầu. \"Chưa ai đoán trước được đúng ngày giờ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So we get ready every day.\"",
+     "vi": "Vì thế ngày nào mình cũng phải sẵn sàng.\"",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🍝 🍡 🗼 ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Mia took out dry spaghetti and marshmallows.",
+     "vi": "Về nhà, Mia lấy mì ống khô và kẹo dẻo ra.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's build a tower,\" she said.",
+     "vi": "\"Mình xây tháp đi,\" cô bé nói.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh built his tall and thin.",
+     "vi": "Minh xây tháp của mình cao và gầy.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia made a wide bottom and many triangles.",
+     "vi": "Mia làm đế rộng và ghép nhiều hình tam giác.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they shook the table.",
+     "vi": "Rồi hai đứa lắc bàn.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh's tower danced, bowed and fell flat.",
+     "vi": "Tháp của Minh nhảy múa, cúi chào rồi đổ rạp.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia's tower swayed, but it stayed up.",
+     "vi": "Tháp của Mia lắc lư nhưng vẫn đứng.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good buildings can move a little without breaking,\" said Mr. Sato.",
+     "vi": "\"Nhà xây tốt biết đung đưa một chút mà không gãy,\" bác Sato nói.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many buildings in Japan are designed like that.\"",
+     "vi": "\"Ở Nhật nhiều tòa nhà được thiết kế như vậy.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh ate one marshmallow from his fallen tower.",
+     "vi": "Minh nhón một viên kẹo từ cái tháp đổ bỏ vào mồm.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"At least mine tastes good,\" he said.",
+     "vi": "\"Ít ra tháp của tớ ăn cũng ngon,\" cậu nói.",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌊 🏃 ⛰️ ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"One more lesson,\" said Mr. Sato. \"It is about the sea.\"",
+     "vi": "\"Còn một bài nữa,\" bác Sato nói. \"Về biển.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"An earthquake under the sea can push up giant waves.\"",
+     "vi": "\"Động đất dưới đáy biển có thể tạo ra những con sóng khổng lồ.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 2004, Tilly Smith was ten. She was on holiday in Thailand.",
+     "vi": "\"Năm 2004, Tilly Smith mười tuổi. Bạn ấy đang đi nghỉ ở Thái Lan.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She saw the sea go strangely back and bubble.",
+     "vi": "Bạn ấy thấy biển rút ra một cách kỳ lạ và sủi bọt.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She remembered a lesson from school and told her parents.",
+     "vi": "Nhớ lại bài học ở trường, bạn ấy báo ngay cho bố mẹ.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People left the beach in time, before the wave came.\"",
+     "vi": "Mọi người kịp rời bãi biển trước khi sóng ập vào.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh sat very still. \"A child did that?\"",
+     "vi": "Minh ngồi im phăng phắc. \"Một bạn nhỏ làm được thế ạ?\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. If the sea goes far back, run to high ground.",
+     "vi": "\"Đúng. Thấy biển rút xa thì phải chạy lên chỗ cao.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After a strong shake near the coast, don't wait to look.\"",
+     "vi": "Ở gần biển mà rung mạnh thì đi ngay, đừng nán lại ngó.\"",
+     "audio": "audio/l73.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🇻🇳 👴 🐶 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in Vietnam, Minh called a family meeting.",
+     "vi": "Về Việt Nam, Minh triệu tập cả nhà họp.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We have earthquakes too,\" he said.",
+     "vi": "\"Nước mình cũng có động đất,\" cậu nói.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Most are small, and many are in the northwest.\"",
+     "vi": "\"Phần lớn là trận nhỏ, và hay có ở vùng Tây Bắc.\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he shouted, \"Drop, cover, hold on!\"",
+     "vi": "Rồi cậu hô to: \"Cúi xuống, che đầu, bám chặt!\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mum dropped. Dad dropped.",
+     "vi": "Mẹ cúi xuống. Bố cúi xuống.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa looked at his tea. \"My knees are seventy years old.\"",
+     "vi": "Ông nội nhìn chén trà. \"Đầu gối ông bảy mươi tuổi rồi.\"",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Knees first, Grandpa. It keeps your head safe.\"",
+     "vi": "\"Ông quỳ gối xuống trước đi ạ. Để giữ cái đầu cho an toàn.\"",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, Grandpa crawled under the table.",
+     "vi": "Ông từ từ bò vào gầm bàn.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dog crawled in too and licked his ear.",
+     "vi": "Con chó cũng chui vào theo và liếm tai ông.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hold on!\" said Minh.",
+     "vi": "\"Bám chặt!\" Minh hô.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa held the table leg. \"Tell the dog to hold on, not to lick!\"",
+     "vi": "Ông ôm chân bàn. \"Bảo con chó bám chặt đi, đừng liếm nữa!\"",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-earthquake-q1",
+   "type": "choice",
+   "prompt": "What did Mia and Minh do when the floor shook?",
+   "promptVi": "Khi sàn rung, Mia và Minh làm gì?",
+   "img": "🛡️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "They got under the table and held on."
+    },
+    {
+     "text": "They stood next to the shelf."
+    },
+    {
+     "text": "They ran out into the street."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-earthquake-q2",
+   "type": "choice",
+   "prompt": "What are the big pieces of the Earth's outer part called?",
+   "promptVi": "Các mảng lớn ở lớp ngoài Trái Đất gọi là gì?",
+   "img": "🧩",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Sponges."
+    },
+    {
+     "text": "Plates."
+    },
+    {
+     "text": "Waves."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-earthquake-q3",
+   "type": "choice",
+   "prompt": "Why did the sponges suddenly jump?",
+   "promptVi": "Vì sao hai miếng mút bỗng bật đi?",
+   "img": "🧽",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They were stuck while being pushed, then slipped."
+    },
+    {
+     "text": "They were wet from the rice."
+    },
+    {
+     "text": "Mr. Sato blew on them."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-earthquake-q4",
+   "type": "choice",
+   "prompt": "Why did Mia's tower stay up better than Minh's?",
+   "promptVi": "Vì sao tháp của Mia trụ tốt hơn tháp của Minh?",
+   "img": "🗼",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It was much taller and thinner."
+    },
+    {
+     "text": "It had a wide bottom and many triangles."
+    },
+    {
+     "text": "It had no marshmallows."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-earthquake-q5",
+   "type": "choice",
+   "prompt": "What should you do if the sea goes far back?",
+   "promptVi": "Thấy biển rút xa bất thường thì nên làm gì?",
+   "img": "🌊",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Walk out to collect shells."
+    },
+    {
+     "text": "Wait and watch the water."
+    },
+    {
+     "text": "Run to high ground."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

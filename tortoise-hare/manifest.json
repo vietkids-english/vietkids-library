@@ -1,0 +1,158 @@
+{
+  "id": "lib-tortoise-hare",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Tortoise and the Hare",
+  "titleVi": "Rùa và Thỏ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Ngụ ngôn Aesop (Hy Lạp) (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/tortoise-hare",
+  "bytes": 399818,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 605,
+      "sha": "4e2570cfc061c4af"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 18573,
+      "sha": "8f165cee9f77e33c"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19149,
+      "sha": "2afe7a1b6874c80c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 16077,
+      "sha": "8d776745d1ed4a41"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15788,
+      "sha": "271fbeea9ac1f65c"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16365,
+      "sha": "3864dd28778699ce"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 19053,
+      "sha": "4396acc64bc7faff"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 23757,
+      "sha": "51d0251deed676b2"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 10989,
+      "sha": "8fe65fa3f293bf35"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 20589,
+      "sha": "85dd54f8e136daf4"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 23373,
+      "sha": "4e6927eaf3b9e8e4"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 27021,
+      "sha": "070f7b6aff623825"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 13581,
+      "sha": "34d2bbefdd91be8e"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13052,
+      "sha": "cf2205bfa062db33"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13965,
+      "sha": "b78ed3ee57fd169e"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12045,
+      "sha": "fe1876da5ac124d9"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12333,
+      "sha": "1b1a68acafd0e829"
+    },
+    {
+      "path": "audio/w-fast.mp3",
+      "bytes": 9740,
+      "sha": "efb87f487972e0e5"
+    },
+    {
+      "path": "audio/w-race.mp3",
+      "bytes": 10604,
+      "sha": "4552749666b0ecb8"
+    },
+    {
+      "path": "audio/w-slow.mp3",
+      "bytes": 10748,
+      "sha": "8de4773e03c0b847"
+    },
+    {
+      "path": "audio/w-tree.mp3",
+      "bytes": 9884,
+      "sha": "152c8270b4fcd1dd"
+    },
+    {
+      "path": "audio/w-win.mp3",
+      "bytes": 9740,
+      "sha": "65a9b290fe9a1224"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 14148,
+      "sha": "4fde65f3a2821472"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 14414,
+      "sha": "b07f10f580bb7db8"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17972,
+      "sha": "5c513cf947c25cd7"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12390,
+      "sha": "7b46194dde265282"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 9674,
+      "sha": "523de3cb898b33d7"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4189,
+      "sha": "2676f9169d614967"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

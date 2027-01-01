@@ -1,0 +1,163 @@
+{
+  "id": "lib-wh-fish-breathe",
+  "strand": "B",
+  "level": "g2",
+  "title": "How Do Fish Breathe?",
+  "titleVi": "Cá thở như thế nào?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-fish-breathe",
+  "bytes": 532447,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 589,
+      "sha": "2e38514fcdfaa0e0"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 29901,
+      "sha": "d0e03ef27c2df83c"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 39597,
+      "sha": "6910bd3ced14409a"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 36621,
+      "sha": "5d19000d59560825"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 31149,
+      "sha": "b40589bc82594e79"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27885,
+      "sha": "6d1e57ca8a7b0f0f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 23085,
+      "sha": "6ec263903ab0c39a"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 27789,
+      "sha": "c6fed06f801f2511"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 16749,
+      "sha": "4959baea0a93fac2"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 36429,
+      "sha": "8b8394d7eda39cf9"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 37389,
+      "sha": "ffc8b9bf3bf4c59c"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12333,
+      "sha": "8ae332d4162aca32"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12429,
+      "sha": "2c6f06e1f2fd82e0"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15213,
+      "sha": "e66e21ac7bf5a4ed"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12333,
+      "sha": "6a394f80d8eafbf7"
+    },
+    {
+      "path": "audio/w-breathe.mp3",
+      "bytes": 10604,
+      "sha": "a6490158246cb0ca"
+    },
+    {
+      "path": "audio/w-fish.mp3",
+      "bytes": 9884,
+      "sha": "1b3fcd9dd52afbd6"
+    },
+    {
+      "path": "audio/w-gills.mp3",
+      "bytes": 9596,
+      "sha": "3d4cd15db073bad7"
+    },
+    {
+      "path": "audio/w-lungs.mp3",
+      "bytes": 10172,
+      "sha": "7df51a2c3d3459f1"
+    },
+    {
+      "path": "audio/w-oxygen.mp3",
+      "bytes": 12044,
+      "sha": "5c016a40c5c99873"
+    },
+    {
+      "path": "audio/w-whale.mp3",
+      "bytes": 10172,
+      "sha": "56948d02d7f9b3b6"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 13548,
+      "sha": "29719f58d94218d5"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17400,
+      "sha": "8cbb12be107fad88"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 6754,
+      "sha": "0f5eda6a53e24471"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12652,
+      "sha": "89652648f788fc00"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 23354,
+      "sha": "7e91377da13098df"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 11376,
+      "sha": "75eca014b3b35065"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 20162,
+      "sha": "faa30825530b3207"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5238,
+      "sha": "a99c9b2d65a257ea"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

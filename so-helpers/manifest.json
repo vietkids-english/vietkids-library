@@ -1,0 +1,143 @@
+{
+  "id": "lib-so-helpers",
+  "strand": "A",
+  "level": "k",
+  "title": "People Who Help Us",
+  "titleVi": "Những người giúp đỡ chúng ta",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-helpers",
+  "bytes": 393213,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 521,
+      "sha": "ef861ed3446f2c48"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 15981,
+      "sha": "77efea439d76e41a"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 15501,
+      "sha": "2dd564250f8fa53b"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15693,
+      "sha": "3d22e98abe3ddbf0"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15021,
+      "sha": "6bb49a5ace3f9ef5"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 13581,
+      "sha": "d2b16fa5af44dbd2"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 13101,
+      "sha": "89a72b1e6daa798b"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 28749,
+      "sha": "767fa87e16df34e3"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12717,
+      "sha": "962b880142b15c1f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14157,
+      "sha": "6058aeca8b327a39"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14636,
+      "sha": "b92b35b45f5d5c6c"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9549,
+      "sha": "c647424e13b3a17d"
+    },
+    {
+      "path": "audio/w-cook.mp3",
+      "bytes": 9596,
+      "sha": "bf795ffc71765951"
+    },
+    {
+      "path": "audio/w-doctor.mp3",
+      "bytes": 10604,
+      "sha": "334e60ce62f3622c"
+    },
+    {
+      "path": "audio/w-farmer.mp3",
+      "bytes": 10892,
+      "sha": "528fb71938db3957"
+    },
+    {
+      "path": "audio/w-firefighter.mp3",
+      "bytes": 12620,
+      "sha": "b15858e84e6c7661"
+    },
+    {
+      "path": "audio/w-police-officer.mp3",
+      "bytes": 14492,
+      "sha": "a98e414414b9f807"
+    },
+    {
+      "path": "audio/w-teacher.mp3",
+      "bytes": 10316,
+      "sha": "66365f7642022e10"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20300,
+      "sha": "d7386a5bf1230a41"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15000,
+      "sha": "499666a0e14520f7"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 34470,
+      "sha": "89e19fb94df45e8c"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26812,
+      "sha": "36fa6826a899d8ab"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 28858,
+      "sha": "f88f9b0d2af37098"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 26154,
+      "sha": "b4ebef846ca1da40"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3892,
+      "sha": "7a2aabfd8a03c0c9"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

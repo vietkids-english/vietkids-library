@@ -1,0 +1,747 @@
+{
+ "id": "so-heritage",
+ "pack": "lib-so-heritage",
+ "title": "Treasures of Viet Nam",
+ "titleVi": "Báu vật của Việt Nam",
+ "emoji": "🏯",
+ "level": "g5",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Old treasures stay with us because people take care of them. You can be one of those people.",
+  "vi": "Báu vật xưa còn đến hôm nay là nhờ có người gìn giữ. Con cũng có thể là một người như thế.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "heritage",
+   "vi": "di sản",
+   "img": "🏯",
+   "audio": "audio/w-heritage.mp3"
+  },
+  {
+   "word": "museum",
+   "vi": "bảo tàng",
+   "img": "🏛️",
+   "audio": "audio/w-museum.mp3"
+  },
+  {
+   "word": "lantern",
+   "vi": "đèn lồng",
+   "img": "🏮",
+   "audio": "audio/w-lantern.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🔦",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🏝️",
+   "audio": "audio/w-island.mp3"
+  },
+  {
+   "word": "temple",
+   "vi": "đền tháp",
+   "img": "⛩️",
+   "audio": "audio/w-temple.mp3"
+  },
+  {
+   "word": "wall",
+   "vi": "bức tường",
+   "img": "🧱",
+   "audio": "audio/w-wall.mp3"
+  },
+  {
+   "word": "protect",
+   "vi": "bảo vệ",
+   "img": "🛡️",
+   "audio": "audio/w-protect.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sea",
+   "art": "🏛️ 🏮 💥 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"On Friday, our classroom will be a museum for one day,\" said Miss Hoa.",
+     "vi": "\"Thứ Sáu này, lớp mình sẽ thành bảo tàng một ngày,\" cô Hoa nói.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some of you will tell us about World Heritage Sites in Viet Nam.\"",
+     "vi": "\"Một số em sẽ kể cho cả lớp nghe về các Di sản Thế giới ở Việt Nam.\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Those places are so special that the world wants to protect them.",
+     "vi": "Đó là những nơi đặc biệt đến mức cả thế giới muốn cùng bảo vệ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo got Hoi An. There was one problem. He had never been there.",
+     "vi": "Leo nhận phần Hội An. Kẹt một nỗi: cậu chưa đến đó bao giờ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hoi An has lanterns,\" he said. \"I'll make a giant one. Easy!\"",
+     "vi": "\"Hội An có đèn lồng,\" cậu nói. \"Tớ sẽ làm một cái khổng lồ. Dễ ợt!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He worked two evenings with bamboo, paper and lots of glue.",
+     "vi": "Cậu hì hục hai buổi tối với tre, giấy và rất nhiều keo.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Wednesday, he put it proudly on his desk. It leaned left. It leaned right.",
+     "vi": "Thứ Tư, cậu hãnh diện đặt nó lên bàn. Nó nghiêng trái. Nó ngả phải.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then it folded down like a tired old man.",
+     "vi": "Rồi nó sụm xuống như một ông cụ mỏi chân.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🏝️ 🐉 🚢 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Friday came, and Leo had no lantern. He sat low in his chair while Mia began.",
+     "vi": "Thứ Sáu đến mà Leo vẫn chưa có đèn. Cậu ngồi thu lu trong ghế khi Mia mở màn.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She had a tray of water with grey clay islands in it.",
+     "vi": "Bạn bưng một khay nước, trong có những hòn đảo nặn bằng đất sét xám.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is Ha Long Bay,\" she said. \"The old story says dragons dropped jewels into the sea.\"",
+     "vi": "\"Đây là vịnh Hạ Long,\" bạn nói. \"Chuyện xưa kể rằng đàn rồng nhả ngọc xuống biển.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the story, the jewels became islands and stopped enemy ships.",
+     "vi": "Trong truyện, ngọc hóa thành đảo, chặn đứng thuyền giặc.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But scientists say the islands are limestone,\" Mia added. \"Rain and sea slowly shaped them.\"",
+     "vi": "\"Còn các nhà khoa học bảo đảo là đá vôi,\" Mia nói thêm. \"Mưa và biển gọt giũa chúng dần dần.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I keep both,\" said Mia. \"One in my head, one in my heart.\"",
+     "vi": "\"Tớ giữ cả hai,\" Mia nói. \"Một trong đầu, một trong tim.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she made a big dragon sound, and water splashed all over the floor.",
+     "vi": "Rồi bạn gầm một tiếng rồng thật to, nước văng tung tóe khắp sàn.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🚣 🦶 ⛰️ ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan was next. She sat on a stool and took off her shoes.",
+     "vi": "Đến lượt Lan. Bạn ngồi lên ghế đẩu rồi cởi giày.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she held two brooms with her feet and began to row!",
+     "vi": "Rồi bạn dùng chân kẹp hai cái chổi và bắt đầu chèo!",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In Trang An, many rowers use their feet when their hands get tired,\" she said.",
+     "vi": "\"Ở Tràng An, nhiều người lái đò mỏi tay thì chèo bằng chân,\" bạn kể.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My boat went through dark caves, under very low rock. I had to bend down to my knees.\"",
+     "vi": "\"Đò của tớ chui qua những hang tối, trần đá rất thấp. Tớ phải cúi rạp xuống tận đầu gối.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then we came out into green water with tall mountains all around. Nobody said a word.\"",
+     "vi": "\"Rồi đò ra đến vùng nước xanh, núi cao vây quanh. Chẳng ai nói câu nào.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's left broom flew across the room and hit the bin.",
+     "vi": "Cái chổi bên trái của Lan bay vèo qua phòng, trúng cái sọt rác.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The real rowers are much better than me,\" she said.",
+     "vi": "\"Người lái đò ngoài đời giỏi hơn tớ nhiều,\" bạn nói.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "⛏️ 🧱 👑 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh carried in a deep box of sand and gave Leo a small brush. \"Dig,\" he said.",
+     "vi": "Minh khệ nệ bê vào một thùng cát sâu rồi đưa Leo cái chổi nhỏ. \"Đào đi,\" cậu nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo found a toy car, then a button, and under them a brick.",
+     "vi": "Leo thấy một chiếc ô tô đồ chơi, rồi cái cúc áo, bên dưới là viên gạch.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is the Imperial Citadel of Thang Long, in Ha Noi,\" said Minh.",
+     "vi": "\"Đây là Hoàng thành Thăng Long ở Hà Nội,\" Minh nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Kings lived and worked there for hundreds of years, Minh explained.",
+     "vi": "Minh giải thích rằng vua chúa sống và làm việc ở đó hàng trăm năm.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, people built new things on top of the old ones.",
+     "vi": "Về sau, người ta xây công trình mới đè lên công trình cũ.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "About twenty years ago, diggers found layer under layer there.",
+     "vi": "Khoảng hai mươi năm trước, người ta đào lên và thấy hết lớp này đến lớp khác.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Floors, wells, roof tiles, bowls!\" said Minh. \"The older things are usually deeper.\"",
+     "vi": "\"Nền nhà, giếng nước, ngói, bát đĩa!\" Minh nói. \"Đồ càng xưa thường nằm càng sâu.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the ground is like a history book,\" said Leo.",
+     "vi": "\"Vậy lòng đất giống cuốn sách sử nhỉ,\" Leo nói.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🧱 💪 💪 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam built a gate with big cardboard blocks. He asked Leo to move one without lifting it.",
+     "vi": "Nam dựng một cái cổng bằng những khối bìa lớn. Cậu đố Leo chuyển một khối mà không được nhấc.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was full of books, and Leo pushed until his face turned red.",
+     "vi": "Khối ấy đầy sách, Leo đẩy đến đỏ cả mặt.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Nam put round sticks under it, and it rolled easily.",
+     "vi": "Rồi Nam luồn mấy thanh gỗ tròn xuống dưới, khối bìa lăn đi nhẹ tênh.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is the Citadel of the Ho Dynasty, in Thanh Hoa,\" said Nam.",
+     "vi": "\"Đây là Thành nhà Hồ ở Thanh Hóa,\" Nam nói.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some real stone blocks there are heavier than several cars, and there were no trucks!",
+     "vi": "Ở đó có khối đá thật nặng hơn mấy chiếc ô tô, mà hồi ấy làm gì có xe tải!",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Old books say the main walls took only about three months, in 1397,\" said Nam.",
+     "vi": "\"Sử cũ chép tường thành chính xây chỉ mất khoảng ba tháng, năm 1397,\" Nam nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three months!\" said Leo. \"My lantern took two evenings, and it still fell down.\"",
+     "vi": "\"Ba tháng!\" Leo thốt lên. \"Cái đèn của tớ làm hai tối mà còn đổ.\"",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🔦 🌫️ 🌳 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Linh turned off the lights and led Leo into a cave made of old boxes.",
+     "vi": "Linh tắt đèn rồi dắt Leo vào cái hang ghép bằng thùng cũ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Welcome to Phong Nha-Ke Bang,\" she whispered. \"It has hundreds of caves.\"",
+     "vi": "\"Chào mừng đến Phong Nha - Kẻ Bàng,\" bạn thì thầm. \"Ở đây có hàng trăm hang động.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A local man called Ho Khanh once found a big cave in the forest, with mist coming out.\"",
+     "vi": "\"Một người dân địa phương tên Hồ Khanh từng thấy một cửa hang lớn giữa rừng, hơi sương bay ra.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For many years after that, he couldn't find it again.",
+     "vi": "Sau đó, suốt nhiều năm ông không tìm lại được nó.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last he did, and he took cave explorers there.",
+     "vi": "Cuối cùng ông tìm ra và dẫn các nhà thám hiểm hang động đến.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It was Son Doong,\" said Linh, \"one of the biggest caves in the world. Trees grow inside!\"",
+     "vi": "\"Đó là Sơn Đoòng,\" Linh nói, \"một trong những hang lớn nhất thế giới. Trong hang có cả cây mọc!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Something soft touched Leo's neck. \"A cave monster!\" he yelled.",
+     "vi": "Có gì mềm mềm chạm vào gáy Leo. \"Quái vật hang!\" cậu la lên.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Linh's sock, hanging from the roof.",
+     "vi": "Hóa ra là chiếc tất của Linh treo lủng lẳng trên trần.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "👑 🚪 🌸 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ben stood beside a cardboard gate with doors. Leo tried to walk through the middle one.",
+     "vi": "Ben đứng cạnh một cái cổng bìa có mấy cửa. Leo định đi qua cửa giữa.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop!\" said Ben. \"Are you the king?\"",
+     "vi": "\"Dừng lại!\" Ben hô. \"Cậu có phải vua không?\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No.\"",
+     "vi": "\"Không.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then use a side door. This is the Noon Gate in Hue. The middle door was for the king.\"",
+     "vi": "\"Thế thì đi cửa bên. Đây là Ngọ Môn ở Huế. Cửa giữa là lối của vua.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hue was the capital of the Nguyen kings. It has palaces, temples and royal tombs.",
+     "vi": "Huế là kinh đô của các vua nhà Nguyễn. Ở đó có cung điện, đền miếu và lăng tẩm.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My mum says the palaces were badly damaged in war,\" said Ben.",
+     "vi": "\"Mẹ tớ bảo cung điện từng bị chiến tranh tàn phá nặng,\" Ben nói.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, people are still repairing them, roof by roof and tile by tile.",
+     "vi": "Ngày nay người ta vẫn đang tu sửa, từng mái nhà, từng viên ngói.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo bowed and went politely through the side door.",
+     "vi": "Leo cúi chào rồi ngoan ngoãn đi cửa bên.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🧱 ⛩️ ❓ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss Hoa showed the last place herself. On her desk stood a small tower of red bricks.",
+     "vi": "Nơi cuối cùng do chính cô Hoa giới thiệu. Trên bàn cô là một ngọn tháp nhỏ bằng gạch đỏ.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is My Son,\" she said. \"The Cham people built temples there.\"",
+     "vi": "\"Đây là Mỹ Sơn,\" cô nói. \"Người Chăm đã dựng đền tháp ở đó.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They built from about the fourth century to the thirteenth century.\"",
+     "vi": "\"Họ xây từ khoảng thế kỷ thứ tư đến thế kỷ mười ba.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I read that you can hardly see any glue between the real bricks,\" said Mia.",
+     "vi": "\"Con đọc thấy gạch thật ở đó gần như không lộ chút vữa nào,\" Mia nói.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How do they stay together?\" she asked.",
+     "vi": "\"Sao gạch dính được với nhau ạ?\" bạn hỏi.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People are still studying that,\" said Miss Hoa. \"Cham builders were clever.\"",
+     "vi": "\"Người ta vẫn đang nghiên cứu,\" cô Hoa nói. \"Thợ Chăm rất tài.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She added that Cham people still live in Viet Nam, with their own language and festivals.",
+     "vi": "Cô kể thêm người Chăm vẫn sống ở Việt Nam, có tiếng nói và lễ hội riêng.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she looked at Leo. It was time.",
+     "vi": "Rồi cô nhìn Leo. Đến lượt rồi.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "👵 🏮 🌊 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I don't have a lantern,\" said Leo. \"But I brought someone who has.\"",
+     "vi": "\"Con không có đèn lồng,\" Leo nói. \"Nhưng con mời được một người có.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In came Grandma Tu, his neighbour from Hoi An. Leo had asked for her help.",
+     "vi": "Bà Tư hàng xóm, người Hội An, bước vào. Leo đã sang nhờ bà giúp.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, ships came to our town from China, Japan and Europe,\" she said.",
+     "vi": "\"Ngày xưa, tàu từ Trung Quốc, Nhật Bản, châu Âu cập bến phố bà,\" bà kể.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When floods came,\" she went on, \"my mother saved our things, and I saved this.\"",
+     "vi": "\"Mùa lũ,\" bà kể tiếp, \"mẹ bà lo cứu đồ đạc, còn bà ôm cái này.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She opened a small silk lantern, faded and patched.",
+     "vi": "Bà xòe ra một chiếc đèn lồng lụa nhỏ, đã bạc màu và vá víu.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she taught Leo to tie its broken string. His fingers were slow, and hers were patient.",
+     "vi": "Rồi bà dạy Leo buộc lại sợi dây đứt. Tay cậu lóng ngóng, tay bà kiên nhẫn.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the light came on inside, the whole class said, \"Oh!\"",
+     "vi": "Khi đèn sáng lên, cả lớp đồng thanh: \"Ồ!\"",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "👨‍👩‍👧 👀 🤝 ~😅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the afternoon, parents came to visit. Every table had a keeper.",
+     "vi": "Buổi chiều, phụ huynh đến tham quan. Bàn nào cũng có người trông giữ.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia's dad reached out to touch an island. \"Please look with your eyes,\" said Mia.",
+     "vi": "Bố Mia thò tay định sờ một hòn đảo. \"Bố ngắm bằng mắt thôi ạ,\" Mia nhắc.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But I'm your father!\" he said, very surprised.",
+     "vi": "\"Bố là bố con cơ mà!\" bố nói, ngạc nhiên lắm.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Today you're a tourist, Dad,\" said Mia firmly.",
+     "vi": "\"Hôm nay bố là khách du lịch,\" Mia đáp chắc nịch.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan told the visitors to take all their rubbish home with them.",
+     "vi": "Lan dặn khách nhớ mang hết rác của mình về.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh asked them not to write on old walls, and not to take stones away.",
+     "vi": "Minh đề nghị mọi người đừng viết lên tường cổ, đừng nhặt đá mang đi.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A wall can stand for six hundred years,\" said Nam. \"One careless person can still hurt it.\"",
+     "vi": "\"Bức tường đứng được sáu trăm năm,\" Nam nói. \"Một người vô ý vẫn làm nó hỏng được.\"",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🏠 🗝️ 💛",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A small boy from Class One was visiting the museum. He pulled at Miss Hoa's skirt.",
+     "vi": "Một cậu bé lớp Một sang thăm bảo tàng. Cậu níu váy cô Hoa.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My grandma has an old rice pot. Is it heritage?\"",
+     "vi": "\"Bà con có cái nồi cơm cũ. Nó có phải di sản không ạ?\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Miss Hoa knelt down.",
+     "vi": "Cô Hoa quỳ xuống bên cậu.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It isn't on the world list,\" she said. \"But it may be your family's treasure. Does it have a story?\"",
+     "vi": "\"Nó không nằm trong danh sách thế giới,\" cô nói. \"Nhưng có thể là báu vật của nhà con. Nó có câu chuyện nào không?\"",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy nodded. \"She cooked for eight children in it.\"",
+     "vi": "Cậu bé gật đầu. \"Bà nấu cơm cho tám người con bằng nồi đó ạ.\"",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ask her to tell you more,\" she said, \"and help her take care of it.\"",
+     "vi": "\"Con nhờ bà kể thêm,\" cô dặn, \"và giúp bà giữ gìn nó nhé.\"",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big places need that too,\" said Leo. \"Without keepers, the stories get lost.\"",
+     "vi": "\"Những nơi lớn cũng cần thế,\" Leo nói. \"Không ai giữ thì chuyện xưa mất hết.\"",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, he visited Grandma Tu again. He had more questions.",
+     "vi": "Tối đó, cậu lại sang nhà bà Tư. Cậu còn nhiều điều muốn hỏi.",
+     "audio": "audio/l83.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-heritage-q1",
+   "type": "choice",
+   "prompt": "What happened to Leo's giant lantern?",
+   "promptVi": "Chiếc đèn lồng khổng lồ của Leo bị sao?",
+   "img": "🏮",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It flew away."
+    },
+    {
+     "text": "It caught fire."
+    },
+    {
+     "text": "It fell down."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-heritage-q2",
+   "type": "choice",
+   "prompt": "How can many rowers in Trang An row their boats?",
+   "promptVi": "Nhiều người lái đò ở Tràng An chèo thế nào?",
+   "img": "🚣",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "With their feet."
+    },
+    {
+     "text": "With long ropes."
+    },
+    {
+     "text": "With their heads."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-heritage-q3",
+   "type": "choice",
+   "prompt": "What did people find under the ground at Thang Long?",
+   "promptVi": "Người ta tìm thấy gì dưới đất ở Thăng Long?",
+   "img": "⛏️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "An old pirate ship."
+    },
+    {
+     "text": "Many layers from different times."
+    },
+    {
+     "text": "A huge cave with trees."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-heritage-q4",
+   "type": "choice",
+   "prompt": "Who helped Leo tell about Hoi An?",
+   "promptVi": "Ai giúp Leo kể về Hội An?",
+   "img": "👵",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The boy from Class One."
+    },
+    {
+     "text": "Grandma Tu, who came from there."
+    },
+    {
+     "text": "A tourist from Japan."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-heritage-q5",
+   "type": "choice",
+   "prompt": "Why did Leo visit Grandma Tu again?",
+   "promptVi": "Vì sao Leo lại sang nhà bà Tư?",
+   "img": "💛",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He had lost his homework there."
+    },
+    {
+     "text": "He wanted to hear more of her stories."
+    },
+    {
+     "text": "He wanted to sell her lantern."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "social"
+}

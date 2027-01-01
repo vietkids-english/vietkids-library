@@ -1,0 +1,496 @@
+{
+ "id": "princess-pea",
+ "pack": "lib-princess-pea",
+ "title": "The Princess and the Pea",
+ "titleVi": "Nàng công chúa và hạt đậu",
+ "emoji": "👸",
+ "level": "g3",
+ "origin": "Fairy tale by Hans Christian Andersen (1835)",
+ "originVi": "Truyện cổ Andersen",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Sometimes a very small thing can tell us a lot.",
+  "vi": "Đôi khi một thứ rất nhỏ lại cho ta biết rất nhiều.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "prince",
+   "vi": "hoàng tử",
+   "img": "🤴",
+   "audio": "audio/w-prince.mp3"
+  },
+  {
+   "word": "storm",
+   "vi": "cơn bão",
+   "img": "⛈️",
+   "audio": "audio/w-storm.mp3"
+  },
+  {
+   "word": "pea",
+   "vi": "hạt đậu",
+   "img": "🌱",
+   "audio": "audio/w-pea.mp3"
+  },
+  {
+   "word": "mattress",
+   "vi": "tấm nệm",
+   "img": "🛏️",
+   "audio": "audio/w-mattress.mp3"
+  },
+  {
+   "word": "ladder",
+   "vi": "cái thang",
+   "img": "🔝",
+   "audio": "audio/w-ladder.mp3"
+  },
+  {
+   "word": "rock",
+   "vi": "hòn đá",
+   "img": "⛰️",
+   "audio": "audio/w-rock.mp3"
+  },
+  {
+   "word": "museum",
+   "vi": "bảo tàng",
+   "img": "🏛️",
+   "audio": "audio/w-museum.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "🤴 📣 🍲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A prince wants to marry a real princess.",
+     "vi": "Có chàng hoàng tử muốn cưới một nàng công chúa thật.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A real one!\" says the queen. \"Not a nearly-real one!\"",
+     "vi": "\"Phải là thật!\" hoàng hậu nói. \"Không được gần giống!\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first girl talks very, very loudly.",
+     "vi": "Cô gái thứ nhất nói to ơi là to.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello!\" she shouts, and a window shakes.",
+     "vi": "\"Xin chào!\" cô hét, cửa sổ rung bần bật.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The second girl is very sleepy.",
+     "vi": "Cô gái thứ hai thì buồn ngủ lắm.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sleeps at dinner with her nose in the soup.",
+     "vi": "Cô ngủ ngay bữa tối, mũi cắm vào bát súp.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is she a real princess?\" asks the prince.",
+     "vi": "\"Cô ấy có phải công chúa thật không?\" hoàng tử hỏi.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not a real one, not a real one!\" says the queen.",
+     "vi": "\"Không phải thật, không phải thật!\" hoàng hậu đáp.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "😞 ⛈️ 🏰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The prince comes home very sad.",
+     "vi": "Hoàng tử buồn bã trở về nhà.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There are no real princesses,\" he says.",
+     "vi": "\"Chẳng có công chúa thật nào cả,\" chàng nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks out of the window and sighs.",
+     "vi": "Chàng nhìn ra cửa sổ và thở dài.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Eat some cake,\" says the queen.",
+     "vi": "\"Con ăn chút bánh đi,\" hoàng hậu bảo.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am too sad for cake,\" says the prince.",
+     "vi": "\"Con buồn quá, không ăn nổi bánh,\" hoàng tử nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he eats three pieces.",
+     "vi": "Thế rồi chàng ăn liền ba miếng.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, a big storm comes.",
+     "vi": "Đêm ấy, một cơn bão lớn kéo tới.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom! The wind bangs the doors and the trees bend.",
+     "vi": "Boom! Gió đập cửa rầm rầm, cây cối ngả nghiêng.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🚪 💧 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Knock, knock, knock! Someone is at the door.",
+     "vi": "Cốc, cốc, cốc! Có người gõ cửa.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The queen opens it and holds up a candle.",
+     "vi": "Hoàng hậu mở cửa, giơ cao cây nến.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There stands a girl, wet from head to toe.",
+     "vi": "Trước cửa là một cô gái ướt từ đầu tới chân.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Water runs from her hair and her nose.",
+     "vi": "Nước chảy ròng ròng từ tóc và mũi cô.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Water runs out of her shoes. Splash!",
+     "vi": "Nước ộc ra từ đôi giày. Splash!",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good evening,\" she says. \"I am a real princess.\"",
+     "vi": "\"Cháu chào bà,\" cô nói. \"Cháu là công chúa thật ạ.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You look like a real fish,\" says the prince.",
+     "vi": "\"Trông cô giống cá thật hơn,\" hoàng tử nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hmm,\" says the queen. \"We will see.\"",
+     "vi": "\"Hừm,\" hoàng hậu nói. \"Để rồi xem.\"",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌱 🛏️ 🔝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The queen goes to the bedroom with one green pea.",
+     "vi": "Hoàng hậu vào phòng ngủ, cầm một hạt đậu xanh.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She puts the pea on the bed.",
+     "vi": "Bà đặt hạt đậu lên giường.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she puts mattresses on top.",
+     "vi": "Rồi bà chồng nệm lên trên.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One, two, three,\" counts the prince.",
+     "vi": "\"Một, hai, ba,\" hoàng tử đếm.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Four, five, six... My arms are tired!\"",
+     "vi": "\"Bốn, năm, sáu... Con mỏi tay quá!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"More!\" says the queen. \"Twenty mattresses!\"",
+     "vi": "\"Thêm nữa!\" hoàng hậu nói. \"Hai mươi tấm!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the bed is as tall as a tree.",
+     "vi": "Giờ cái giường cao như cái cây.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The girl needs a long ladder to get up.",
+     "vi": "Cô gái phải bắc thang dài mới leo lên được.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌙 ☀️ ⛰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "All night, the girl turns left and right.",
+     "vi": "Suốt đêm, cô gái trở mình sang trái rồi sang phải.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sleeps on her tummy. It is no good.",
+     "vi": "Cô nằm sấp. Vẫn không được.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sleeps with her feet on the pillow. No good!",
+     "vi": "Cô nằm gác chân lên gối. Cũng chẳng xong!",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, her hair looks like a bird's nest.",
+     "vi": "Sáng ra, tóc cô rối như tổ chim.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How did you sleep?\" asks the queen.",
+     "vi": "\"Cháu ngủ có ngon không?\" hoàng hậu hỏi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very badly!\" says the girl. \"I can feel a rock!\"",
+     "vi": "\"Tệ lắm ạ!\" cô nói. \"Cháu thấy có hòn đá!\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My back is black and blue,\" she says.",
+     "vi": "\"Lưng cháu bầm tím cả rồi,\" cô than.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A real one!\" shouts the queen. \"A real princess!\"",
+     "vi": "\"Thật rồi!\" hoàng hậu reo. \"Công chúa thật rồi!\"",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "💍 🏛️ 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The prince is very happy now.",
+     "vi": "Hoàng tử giờ vui lắm.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon he and the princess get married.",
+     "vi": "Chẳng bao lâu, chàng và công chúa làm đám cưới.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little pea goes to a museum.",
+     "vi": "Hạt đậu bé xíu được đưa vào bảo tàng.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People stand in a long line to see it.",
+     "vi": "Người ta xếp hàng dài để xem nó.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is it? I cannot see it!\" they say.",
+     "vi": "\"Đâu rồi? Chẳng thấy gì cả!\" họ nói.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, the prince shows her a soft new bed.",
+     "vi": "Tối đến, hoàng tử dẫn nàng xem chiếc giường mới êm ái.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, thank you,\" says the princess. \"I like the floor.\"",
+     "vi": "\"Thôi ạ,\" công chúa nói. \"Em thích ngủ dưới sàn.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A real one,\" says the queen, \"but a funny one!\"",
+     "vi": "\"Công chúa thật,\" hoàng hậu nói, \"mà buồn cười thật!\"",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "princess-pea-q1",
+   "type": "choice",
+   "prompt": "What does the prince want?",
+   "promptVi": "Hoàng tử muốn gì?",
+   "img": "🤴",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "To marry a real princess"
+    },
+    {
+     "text": "To buy a tall bed"
+    },
+    {
+     "text": "To grow green peas"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "princess-pea-q2",
+   "type": "choice",
+   "prompt": "What is the second girl like?",
+   "promptVi": "Cô gái thứ hai thế nào?",
+   "img": "🍲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Very loud"
+    },
+    {
+     "text": "Very sleepy"
+    },
+    {
+     "text": "Very wet"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "princess-pea-q3",
+   "type": "choice",
+   "prompt": "What does the queen put under the mattresses?",
+   "promptVi": "Hoàng hậu đặt gì dưới nệm?",
+   "img": "🌱",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A pea"
+    },
+    {
+     "text": "A shoe"
+    },
+    {
+     "text": "A rock"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "princess-pea-q4",
+   "type": "choice",
+   "prompt": "Why does the queen think she is a real princess?",
+   "promptVi": "Vì sao hoàng hậu tin cô là công chúa thật?",
+   "img": "🛏️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "She is very wet."
+    },
+    {
+     "text": "She can climb a ladder."
+    },
+    {
+     "text": "She can feel a tiny pea."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "princess-pea-q5",
+   "type": "choice",
+   "prompt": "Where does the pea go in the end?",
+   "promptVi": "Cuối cùng hạt đậu đi đâu?",
+   "img": "🏛️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "To a museum"
+    },
+    {
+     "text": "Into the garden"
+    },
+    {
+     "text": "Into the soup"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

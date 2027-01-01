@@ -1,0 +1,552 @@
+{
+ "id": "ugly-duckling",
+ "pack": "lib-ugly-duckling",
+ "title": "The Ugly Duckling",
+ "titleVi": "Vịt con xấu xí",
+ "emoji": "🦢",
+ "level": "g4",
+ "origin": "Fairy tale by Hans Christian Andersen (1843)",
+ "originVi": "Truyện cổ Andersen (Đan Mạch, 1843)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Be kind. Someone who looks different may already be very special.",
+  "vi": "Hãy tử tế. Người trông khác mình có thể vốn đã rất đáng quý.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "duckling",
+   "vi": "vịt con",
+   "img": "🐥",
+   "audio": "audio/w-duckling.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "turkey",
+   "vi": "gà tây",
+   "img": "🦃",
+   "audio": "audio/w-turkey.mp3"
+  },
+  {
+   "word": "ugly",
+   "vi": "xấu xí",
+   "img": "😖",
+   "audio": "audio/w-ugly.mp3"
+  },
+  {
+   "word": "lonely",
+   "vi": "cô đơn",
+   "img": "😔",
+   "audio": "audio/w-lonely.mp3"
+  },
+  {
+   "word": "ice",
+   "vi": "băng",
+   "img": "🧊",
+   "audio": "audio/w-ice.mp3"
+  },
+  {
+   "word": "spring",
+   "vi": "mùa xuân",
+   "img": "🌸",
+   "audio": "audio/w-spring.mp3"
+  },
+  {
+   "word": "swan",
+   "vi": "thiên nga",
+   "img": "🦢",
+   "audio": "audio/w-swan.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "🦆 🥚 🐣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was summer. Mother Duck sat on her eggs by a lake.",
+     "vi": "Mùa hè đến. Vịt mẹ ngồi ấp trứng bên hồ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Crack! Crack! Little yellow ducklings popped out.",
+     "vi": "Tách! Tách! Những chú vịt con vàng ươm chui ra.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Peep!\" they said. \"The world is so big!\"",
+     "vi": "\"Chíp!\" chúng nói. \"Thế giới to quá!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the biggest egg did nothing at all.",
+     "vi": "Nhưng quả trứng to nhất vẫn im thin thít.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old duck came to look. She tapped it with her beak.",
+     "vi": "Một bà vịt già đến xem. Bà gõ mỏ lên vỏ trứng.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's a turkey egg!\" she said. \"Leave it. Turkeys can't swim. They only say gobble!\"",
+     "vi": "\"Trứng gà tây đấy!\" bà nói. \"Bỏ đi. Gà tây không biết bơi. Chúng chỉ kêu gô gô thôi!\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have sat for a long time,\" said Mother Duck. \"I can sit a little more.\"",
+     "vi": "\"Tôi ngồi lâu thế rồi,\" vịt mẹ đáp. \"Ngồi thêm chút nữa cũng được.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐥 💦 🦆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last the big egg broke. Out came a big grey duckling.",
+     "vi": "Cuối cùng quả trứng to cũng vỡ. Một chú vịt con to xám chui ra.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He fell over his own feet. Bump!",
+     "vi": "Chú vấp ngay vào chân mình. Phịch!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he sat in the water bowl by mistake.",
+     "vi": "Rồi chú lại ngồi nhầm vào bát nước.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is he a turkey?\" asked Mother Duck. \"Let's see!\"",
+     "vi": "\"Nó có phải gà tây không nhỉ?\" vịt mẹ tự hỏi. \"Thử xem nào!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She jumped into the lake. All her children jumped in after her.",
+     "vi": "Mẹ nhảy xuống hồ. Cả đàn con nhảy theo.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The grey duckling did not sink. He swam better than all the others!",
+     "vi": "Vịt xám không chìm. Chú bơi giỏi hơn tất cả!",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is no turkey,\" said his mother proudly. \"That is my child. He is gentle, and look how he swims!\"",
+     "vi": "\"Gà tây gì chứ,\" mẹ tự hào nói. \"Nó là con tôi. Nó hiền, lại bơi giỏi chưa kìa!\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐔 🦆 🌙 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But the farmyard was not kind.",
+     "vi": "Nhưng sân trại chẳng tử tế chút nào.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hens pecked him. The geese laughed, \"Honk! Honk! What big feet!\"",
+     "vi": "Gà mái mổ chú. Ngỗng cười: \"Khà khà! Chân to chưa kìa!\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Even his brothers and sisters joined in.",
+     "vi": "Đến cả anh chị em cũng hùa theo.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are ugly!\" they said. \"We don't want you in our line.\"",
+     "vi": "\"Cậu xấu quá!\" chúng nói. \"Bọn tớ không cho cậu đi cùng hàng đâu.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mother Duck shouted, \"Leave him alone!\" But she could not watch him all day.",
+     "vi": "Vịt mẹ quát: \"Để nó yên!\" Nhưng mẹ không thể canh chú cả ngày.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, the duckling looked at his sleeping family.",
+     "vi": "Đêm ấy, vịt con nhìn cả nhà đang ngủ.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Goodbye,\" he said very softly. Then he went under the gate and ran.",
+     "vi": "\"Tạm biệt,\" chú nói thật khẽ. Rồi chú chui dưới cổng và chạy đi.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🏚️ 👵 🐈 🐔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He came to a small house. An old woman lived there with a cat and a hen.",
+     "vi": "Chú đến một căn nhà nhỏ. Một bà cụ sống ở đó với một con mèo và một cô gà mái.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her eyes were weak. \"What a nice fat duck!\" she said. \"Now I will have duck eggs.\"",
+     "vi": "Mắt bà kém. \"Con vịt béo quá!\" bà nói. \"Từ nay ta có trứng vịt rồi.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat and the hen thought they were half of the world. The better half!",
+     "vi": "Mèo và gà tin rằng hai đứa mình là một nửa thế giới. Lại là nửa giỏi hơn!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you lay eggs?\" asked the hen. \"No.\" \"Can you purr?\" asked the cat. \"No.\"",
+     "vi": "\"Cậu biết đẻ trứng không?\" gà hỏi. \"Không.\" \"Cậu biết kêu gừ gừ không?\" mèo hỏi. \"Không.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then please do not have ideas!\" they said together.",
+     "vi": "\"Thế thì đừng có ý kiến!\" hai đứa đồng thanh.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the duckling missed the water. \"I must go and swim,\" he said, and he left.",
+     "vi": "Nhưng vịt con nhớ nước. \"Mình phải đi bơi đây,\" chú nói, rồi ra đi.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🍂 🦢 🦢 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Autumn came. The leaves turned red and brown.",
+     "vi": "Thu sang. Lá chuyển sang đỏ, sang nâu.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, the duckling heard a strange, loud call.",
+     "vi": "Một chiều, vịt con nghe một tiếng gọi lạ và vang.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Big white birds with long necks flew over the lake.",
+     "vi": "Những con chim trắng to, cổ dài, bay qua mặt hồ.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were flying south, to warm places.",
+     "vi": "Chúng đang bay về phương nam ấm áp.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His heart beat very fast. He turned round and round in the water.",
+     "vi": "Tim chú đập thình thịch. Chú quay tít trong nước.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he made a loud cry. It surprised even him!",
+     "vi": "Rồi chú bật kêu một tiếng thật to. Chính chú cũng giật mình!",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not know their name. He did not know why he felt this way.",
+     "vi": "Chú không biết chúng tên gì. Chú cũng không hiểu sao lòng mình lạ thế.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I wish I could see them again,\" he said.",
+     "vi": "\"Ước gì mình được gặp lại họ,\" chú nói.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "❄️ 🧊 👨‍🌾 🥛",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Winter was long and cold. The lake began to freeze.",
+     "vi": "Mùa đông dài và rét. Mặt hồ bắt đầu đóng băng.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, ice held the duckling's feet. He could not move.",
+     "vi": "Một sáng nọ, băng giữ chặt chân vịt con. Chú không nhúc nhích được.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A farmer saw him, broke the ice, and carried him home.",
+     "vi": "Một bác nông dân trông thấy, đập băng và bế chú về nhà.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The farmer's children wanted to play. But the duckling was afraid of them.",
+     "vi": "Các con của bác muốn chơi cùng. Nhưng vịt con sợ lắm.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He jumped into the milk pail. Splash! Milk flew everywhere.",
+     "vi": "Chú nhảy vào thùng sữa. Ào! Sữa văng tung tóe.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he landed in the butter. Then he landed in the flour!",
+     "vi": "Rồi chú đáp vào thau bơ. Rồi đáp luôn vào thùng bột!",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A white, sticky duckling ran out and hid in the tall reeds.",
+     "vi": "Một chú vịt trắng bệch, dính nhèm chạy ra trốn trong đám lau sậy.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌸 🦢 🦢 🦢 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, spring came. The sun felt warm on his back.",
+     "vi": "Cuối cùng xuân cũng về. Nắng sưởi ấm lưng chú.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He opened his wings. They were big and strong. Up he went!",
+     "vi": "Chú dang cánh. Đôi cánh to và khỏe. Chú bay vút lên!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Below him, he saw three white birds on a lake. He flew down to them.",
+     "vi": "Phía dưới, chú thấy ba con chim trắng trên hồ. Chú đáp xuống bên họ.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe they will chase me away,\" he thought. He bowed his head and waited.",
+     "vi": "\"Chắc họ sẽ đuổi mình,\" chú nghĩ. Chú cúi đầu chờ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he saw a face in the water. It had a long white neck.",
+     "vi": "Rồi chú thấy một gương mặt dưới nước, có cái cổ trắng thật dài.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is that me?\" he said. It was. He was a swan!",
+     "vi": "\"Mình đấy ư?\" chú thốt lên. Đúng là chú. Chú là thiên nga!",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🍞 🧒 🦢 🤝 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"You are one of us,\" said the swans. \"Welcome, brother.\"",
+     "vi": "\"Cậu là người nhà mình,\" đàn thiên nga nói. \"Chào mừng người anh em.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children ran to the lake with bread. \"There's a new one!\" they shouted.",
+     "vi": "Bọn trẻ cầm bánh mì chạy ra hồ. \"Có bạn mới kìa!\" chúng reo.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The young swan was very happy. But then he heard a sad little peep.",
+     "vi": "Chàng thiên nga trẻ vui lắm. Nhưng rồi chú nghe một tiếng chíp buồn thiu.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A tiny duckling sat alone at the edge. The others did not want him.",
+     "vi": "Một chú vịt con bé xíu ngồi một mình ở mép hồ. Các bạn không chơi với nó.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My feet are too small,\" he said. \"I feel so lonely.\"",
+     "vi": "\"Chân em bé quá,\" nó nói. \"Em cô đơn lắm.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The swan swam to his side. \"I like your feet,\" he said. \"Come and swim with me.\"",
+     "vi": "Thiên nga bơi đến bên. \"Anh thích chân em,\" chú nói. \"Lại đây bơi với anh.\"",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ugly-duckling-q1",
+   "type": "choice",
+   "prompt": "What did the old duck think was in the big egg?",
+   "promptVi": "Bà vịt già tưởng trong quả trứng to là gì?",
+   "img": "🥚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A goose."
+    },
+    {
+     "text": "A swan."
+    },
+    {
+     "text": "A turkey."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ugly-duckling-q2",
+   "type": "choice",
+   "prompt": "What could the grey duckling do very well?",
+   "promptVi": "Vịt xám làm gì rất giỏi?",
+   "img": "💦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Swim."
+    },
+    {
+     "text": "Purr."
+    },
+    {
+     "text": "Lay eggs."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ugly-duckling-q3",
+   "type": "choice",
+   "prompt": "Why did he leave the farmyard?",
+   "promptVi": "Vì sao chú bỏ sân trại?",
+   "img": "🌙",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "His mother sent him away."
+    },
+    {
+     "text": "The others were unkind to him."
+    },
+    {
+     "text": "He wanted some bread."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ugly-duckling-q4",
+   "type": "choice",
+   "prompt": "What did he see in the water in spring?",
+   "promptVi": "Mùa xuân chú thấy gì dưới nước?",
+   "img": "🌸",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A swan."
+    },
+    {
+     "text": "A big fish."
+    },
+    {
+     "text": "A turkey."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ugly-duckling-q5",
+   "type": "choice",
+   "prompt": "Why did he swim to the tiny duckling?",
+   "promptVi": "Vì sao chú bơi đến bên vịt con bé xíu?",
+   "img": "🤝",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He wanted its bread."
+    },
+    {
+     "text": "It was his mother."
+    },
+    {
+     "text": "He knew how it felt to be alone."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

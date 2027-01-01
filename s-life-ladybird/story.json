@@ -1,0 +1,575 @@
+{
+ "id": "s-life-ladybird",
+ "pack": "lib-s-life-ladybird",
+ "title": "The Little Monster",
+ "titleVi": "Con quái vật tí hon",
+ "emoji": "🐞",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A ladybird's life goes round in a circle: egg, baby, pupa, ladybird, and then eggs again.",
+  "vi": "Đời bọ rùa đi một vòng tròn: trứng, ấu trùng, nhộng, bọ rùa, rồi lại đến trứng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rose",
+   "vi": "hoa hồng",
+   "img": "🌹",
+   "audio": "audio/w-rose.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "monster",
+   "vi": "quái vật",
+   "img": "👾",
+   "audio": "audio/w-monster.mp3"
+  },
+  {
+   "word": "aphid",
+   "vi": "con rệp",
+   "img": "🐛",
+   "audio": "audio/w-aphid.mp3"
+  },
+  {
+   "word": "skin",
+   "vi": "lớp da",
+   "img": "🐍",
+   "audio": "audio/w-skin.mp3"
+  },
+  {
+   "word": "spot",
+   "vi": "đốm, chấm",
+   "img": "⚫",
+   "audio": "audio/w-spot.mp3"
+  },
+  {
+   "word": "wing",
+   "vi": "cánh",
+   "img": "🦋",
+   "audio": "audio/w-wing.mp3"
+  },
+  {
+   "word": "ladybird",
+   "vi": "con bọ rùa",
+   "img": "🐞",
+   "audio": "audio/w-ladybird.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🌹 🥚 🔍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa has a rose bush in the garden.",
+     "vi": "Ông có một khóm hồng ngoài vườn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Small green bugs sit on the new leaves.",
+     "vi": "Những con bọ xanh nhỏ bám trên lá non.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are aphids, and they drink plant juice.",
+     "vi": "Đó là rệp, chúng hút nhựa cây.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The poor roses look tired.",
+     "vi": "Mấy bông hồng tội nghiệp trông ủ rũ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Lan looks under a leaf.",
+     "vi": "Một hôm, Lan lật xem dưới một chiếc lá.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sees tiny yellow things standing in a group.",
+     "vi": "Bạn thấy mấy vật vàng tí xíu đứng thành cụm.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are these seeds?\" she asks.",
+     "vi": "\"Hạt giống à?\" bạn hỏi.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why do seeds grow under a leaf?\"",
+     "vi": "\"Sao hạt lại mọc dưới lá nhỉ?\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐜 🍃 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After some days, the yellow things open.",
+     "vi": "Vài ngày sau, mấy vật vàng nứt ra.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tiny black creatures crawl out.",
+     "vi": "Những sinh vật đen bé xíu bò ra.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each one has six little legs.",
+     "vi": "Con nào cũng có sáu cái chân nhỏ.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They do not look like flowers or seeds.",
+     "vi": "Chúng chẳng giống hoa, cũng chẳng giống hạt.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They walk fast along the stem.",
+     "vi": "Chúng bò thoăn thoắt dọc cành cây.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where are you going?\" asks Lan.",
+     "vi": "\"Các cậu đi đâu đấy?\" Lan hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One goes straight to a fat green aphid.",
+     "vi": "Một con đi thẳng tới chỗ chú rệp xanh mập.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Munch! The aphid is gone.",
+     "vi": "Nhồm! Chú rệp biến mất.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👾 🌹 😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The black creatures grow and grow.",
+     "vi": "Lũ sinh vật đen lớn nhanh như thổi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now they have spikes and orange spots.",
+     "vi": "Giờ chúng đầy gai và có đốm cam.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They look like tiny crocodiles.",
+     "vi": "Trông như cá sấu tí hon.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa! Monsters are on your roses!\"",
+     "vi": "\"Ông ơi! Quái vật trên cây hồng của ông!\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan takes a stick to push them off.",
+     "vi": "Lan cầm que định gạt chúng đi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop!\" says Grandpa. \"Do not chase them away.\"",
+     "vi": "\"Dừng lại!\" ông bảo. \"Đừng đuổi chúng.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They eat lots and lots of aphids.\"",
+     "vi": "\"Chúng ăn rất nhiều rệp đấy.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These little monsters are saving my roses!\"",
+     "vi": "\"Mấy con quái vật này đang cứu hồng của ông!\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So they are good monsters?\" asks Lan.",
+     "vi": "\"Thế là quái vật tốt ạ?\" Lan hỏi.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🍊 🍃 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One monster gets very fat. Lan calls it Spike.",
+     "vi": "Một con béo tròn. Lan đặt tên là Gai.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike has changed its skin several times.",
+     "vi": "Gai đã thay da mấy lần rồi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today it sticks its tail to a leaf.",
+     "vi": "Hôm nay nó dính đuôi vào một chiếc lá.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It curls up and stops moving.",
+     "vi": "Nó co mình lại rồi nằm im.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon it is orange with black dots.",
+     "vi": "Chẳng bao lâu, nó màu cam lốm đốm đen.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Spike, wake up!\" says Lan.",
+     "vi": "\"Gai ơi, dậy đi!\" Lan gọi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No answer. Not even one leg moves.",
+     "vi": "Chẳng ai đáp. Một cái chân cũng không động.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a pupa now,\" says Grandpa.",
+     "vi": "\"Giờ nó là con nhộng,\" ông nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Inside, it is making a new body.\"",
+     "vi": "\"Bên trong, nó đang làm một cơ thể mới.\"",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "💛 🍃 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "About a week later, the skin splits.",
+     "vi": "Khoảng một tuần sau, lớp vỏ nứt ra.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A head comes out, then six legs.",
+     "vi": "Cái đầu thò ra, rồi đến sáu cái chân.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is round like a little button.",
+     "vi": "Nó tròn như cái cúc áo.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A ladybird!\" shouts Lan.",
+     "vi": "\"Bọ rùa!\" Lan reo lên.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she stops and looks again.",
+     "vi": "Rồi bạn khựng lại, nhìn kỹ.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is pale yellow and very soft.",
+     "vi": "Nó vàng nhạt và mềm ơi là mềm.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It does not have a single spot!",
+     "vi": "Nó chẳng có lấy một đốm nào!",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did somebody forget to paint you?\"",
+     "vi": "\"Ai quên sơn màu cho cậu à?\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐞 ☀️ ⚫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Wait a little,\" says Grandpa.",
+     "vi": "\"Đợi một chút,\" ông bảo.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After a few hours, its wings get hard.",
+     "vi": "Vài giờ sau, cánh nó cứng lại.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The colour slowly gets darker.",
+     "vi": "Màu sắc từ từ đậm lên.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Black spots appear, one here, one there.",
+     "vi": "Đốm đen hiện ra, chỗ này một, chỗ kia một.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan counts them. \"Seven spots!\"",
+     "vi": "Lan đếm. \"Bảy chấm ạ!\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bright red colour comes little by little.",
+     "vi": "Màu đỏ tươi đến dần dần.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two thin wings hide under the hard ones.",
+     "vi": "Hai cánh mỏng giấu dưới đôi cánh cứng.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now you look dressed!\" says Lan.",
+     "vi": "\"Giờ cậu mặc đồ đẹp rồi đấy!\" Lan nói.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐞 🌹 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The ladybird walks to the top of a rose.",
+     "vi": "Bọ rùa bò lên đỉnh một bông hồng.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It opens its red wing covers.",
+     "vi": "Nó mở đôi cánh đỏ cứng.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out come the thin wings. Off it flies!",
+     "vi": "Đôi cánh mỏng bung ra. Nó bay đi!",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Goodbye, Spike!\" calls Lan. \"Thank you!\"",
+     "vi": "\"Tạm biệt Gai!\" Lan gọi. \"Cảm ơn nhé!\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The roses are green and happy again.",
+     "vi": "Khóm hồng lại xanh tươi.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, Lan looks under a leaf.",
+     "vi": "Ít lâu sau, Lan lật một chiếc lá.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are tiny yellow eggs in a group.",
+     "vi": "Có một cụm trứng vàng bé xíu.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa!\" she says. \"New monsters are coming!\"",
+     "vi": "\"Ông ơi!\" bạn gọi. \"Quái vật mới sắp tới!\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, she puts no stick near them.",
+     "vi": "Lần này, bạn chẳng đưa que nào lại gần.",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-life-ladybird-q1",
+   "type": "choice",
+   "prompt": "What are the tiny yellow things under the leaf?",
+   "promptVi": "Mấy vật vàng bé xíu dưới lá là gì?",
+   "img": "🥚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Rose seeds"
+    },
+    {
+     "text": "Ladybird eggs"
+    },
+    {
+     "text": "Drops of juice"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-ladybird-q2",
+   "type": "choice",
+   "prompt": "What do the little monsters eat?",
+   "promptVi": "Lũ quái vật tí hon ăn gì?",
+   "img": "🐛",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Aphids"
+    },
+    {
+     "text": "Roses"
+    },
+    {
+     "text": "Stones"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-life-ladybird-q3",
+   "type": "choice",
+   "prompt": "What does the ladybird look like when it first comes out?",
+   "promptVi": "Lúc mới chui ra, bọ rùa trông thế nào?",
+   "img": "💛",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Red with seven spots"
+    },
+    {
+     "text": "Black with orange spikes"
+    },
+    {
+     "text": "Pale yellow with no spots"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-life-ladybird-q4",
+   "type": "choice",
+   "prompt": "How many spots does Lan count?",
+   "promptVi": "Lan đếm được mấy chấm?",
+   "img": "⚫",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Two"
+    },
+    {
+     "text": "Six"
+    },
+    {
+     "text": "Seven"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-life-ladybird-q5",
+   "type": "choice",
+   "prompt": "Why are the monsters good for Grandpa's roses?",
+   "promptVi": "Vì sao lũ quái vật có ích cho cây hồng của ông?",
+   "img": "🌹",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They make the roses red."
+    },
+    {
+     "text": "They water the roses."
+    },
+    {
+     "text": "They eat the bugs that hurt the roses."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

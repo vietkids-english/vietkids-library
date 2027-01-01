@@ -1,0 +1,138 @@
+{
+  "id": "lib-s-five-senses",
+  "strand": "A",
+  "level": "k",
+  "title": "My Five Senses",
+  "titleVi": "Năm giác quan",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-five-senses",
+  "bytes": 399458,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 468,
+      "sha": "2225def3cfd58895"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25005,
+      "sha": "9f3f879f4b3dd1f5"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 24429,
+      "sha": "49b0a58b88ce62d7"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 25581,
+      "sha": "6a2b64424852d880"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25389,
+      "sha": "c17a20ebcea631fc"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25293,
+      "sha": "2995da764a58cb98"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24813,
+      "sha": "628f2dd3e8d1b266"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 20397,
+      "sha": "f125ad6d856f6d3d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11181,
+      "sha": "9f4380f0b4c1b3b8"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11469,
+      "sha": "5fcdb0481ee16759"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11757,
+      "sha": "b6b0644f80dc61b7"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15644,
+      "sha": "b67b3f15d36cc3f6"
+    },
+    {
+      "path": "audio/w-hear.mp3",
+      "bytes": 10028,
+      "sha": "4d92f7037999f997"
+    },
+    {
+      "path": "audio/w-see.mp3",
+      "bytes": 9740,
+      "sha": "5e9b92a57ffbc968"
+    },
+    {
+      "path": "audio/w-smell.mp3",
+      "bytes": 10748,
+      "sha": "ca758d435da8aa88"
+    },
+    {
+      "path": "audio/w-taste.mp3",
+      "bytes": 9884,
+      "sha": "e764911baa53ece6"
+    },
+    {
+      "path": "audio/w-touch.mp3",
+      "bytes": 9308,
+      "sha": "ed73b977b561811f"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 23504,
+      "sha": "13b9179c174a98bd"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18796,
+      "sha": "7fd485b50471dda3"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 23614,
+      "sha": "075ac2306df1a0ef"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15616,
+      "sha": "d5ddeb4ffac74496"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 19916,
+      "sha": "f08474b6faeb25d2"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 23176,
+      "sha": "f58b4f8027f10b83"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3702,
+      "sha": "6e6525f3122669b9"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

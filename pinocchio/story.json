@@ -1,0 +1,612 @@
+{
+ "id": "pinocchio",
+ "pack": "lib-pinocchio",
+ "title": "Pinocchio",
+ "titleVi": "Pinocchio, chú bé người gỗ",
+ "emoji": "🤥",
+ "level": "g4",
+ "origin": "Carlo Collodi's novel (1883)",
+ "originVi": "Tiểu thuyết của Carlo Collodi",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Telling the truth and caring for your family make you a real person.",
+  "vi": "Nói thật và biết thương yêu gia đình làm ta thành người thật sự.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "wood",
+   "vi": "gỗ",
+   "img": "🪵",
+   "audio": "audio/w-wood.mp3"
+  },
+  {
+   "word": "nose",
+   "vi": "cái mũi",
+   "img": "👃",
+   "audio": "audio/w-nose.mp3"
+  },
+  {
+   "word": "puppet",
+   "vi": "con rối",
+   "img": "🎎",
+   "audio": "audio/w-puppet.mp3"
+  },
+  {
+   "word": "coin",
+   "vi": "đồng xu",
+   "img": "🪙",
+   "audio": "audio/w-coin.mp3"
+  },
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3"
+  },
+  {
+   "word": "donkey",
+   "vi": "con lừa",
+   "img": "🐴",
+   "audio": "audio/w-donkey.mp3"
+  },
+  {
+   "word": "lie",
+   "vi": "lời nói dối",
+   "img": "🤥",
+   "audio": "audio/w-lie.mp3"
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🪵 👴 👃 🏃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Geppetto was a poor old woodcarver. He wished he had a son.",
+     "vi": "Ông Geppetto là một thợ gỗ già nghèo. Ông ước có một mụn con.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, he began to carve a piece of wood.",
+     "vi": "Một hôm, ông bắt đầu đẽo một khúc gỗ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ouch!\" said the wood. \"You are hurting me!\"",
+     "vi": "\"Úi da!\" khúc gỗ kêu lên. \"Ông làm cháu đau!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Geppetto rubbed his ears, but he went on carving.",
+     "vi": "Ông Geppetto xoa xoa tai, nhưng vẫn đẽo tiếp.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he made the nose, it grew and grew.",
+     "vi": "Khi ông gọt cái mũi, mũi cứ dài ra mãi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he made the mouth, the puppet laughed at him.",
+     "vi": "Khi ông khắc cái miệng, chú rối cười nhạo ông.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will call you Pinocchio,\" said the old man, very pleased.",
+     "vi": "\"Ta sẽ đặt tên con là Pinocchio,\" ông già sung sướng nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But as soon as he had legs, Pinocchio ran out of the door!",
+     "vi": "Nhưng vừa có chân, Pinocchio đã chạy tót ra cửa!",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "❄️ 🧥 📚 👴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Geppetto caught him at last. At home, they were cold and hungry.",
+     "vi": "Mãi ông Geppetto mới tóm được chú. Về nhà, hai cha con vừa rét vừa đói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A Talking Cricket sat on the wall. \"Obey your father,\" it said.",
+     "vi": "Một chú Dế Biết Nói đậu trên tường. \"Phải vâng lời cha,\" dế nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go away!\" said Pinocchio. He did not want to listen.",
+     "vi": "\"Đi chỗ khác đi!\" Pinocchio nói. Chú chẳng muốn nghe.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next day, Geppetto walked out into the snow.",
+     "vi": "Hôm sau, ông Geppetto đi ra ngoài trời tuyết.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He came back without his only coat, but with a new school book.",
+     "vi": "Ông trở về, chiếc áo khoác duy nhất đã mất, trên tay là quyển sách mới.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Father, where is your coat?\" asked Pinocchio.",
+     "vi": "\"Cha ơi, áo khoác của cha đâu?\" Pinocchio hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I sold it,\" said Geppetto. \"I was feeling too warm.\"",
+     "vi": "\"Cha bán rồi,\" ông đáp. \"Cha thấy nóng quá.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Pinocchio's wooden heart felt strange. He hugged the old man.",
+     "vi": "Trái tim gỗ của Pinocchio bỗng là lạ. Chú ôm chầm lấy ông.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will go to school and study hard,\" he promised.",
+     "vi": "\"Con sẽ đi học và học thật chăm,\" chú hứa.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎪 🎎 🪙 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way to school, he heard drums and flutes.",
+     "vi": "Trên đường đến trường, chú nghe tiếng trống, tiếng sáo.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a puppet show! But he had no money for a ticket.",
+     "vi": "Có gánh múa rối! Nhưng chú không có tiền mua vé.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just one look,\" he said, and he sold his new book.",
+     "vi": "\"Xem một tí thôi,\" chú nói, rồi bán luôn quyển sách mới.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside, the puppets saw him. \"Brother! Come and dance!\" they shouted.",
+     "vi": "Bên trong, các con rối trông thấy chú liền reo: \"Anh em ơi! Lên nhảy đi!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The show stopped. The showman was huge, with a long black beard.",
+     "vi": "Buổi diễn đứt ngang. Ông chủ gánh to kềnh, râu đen dài thượt.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He roared like a lion, but then he heard about poor Geppetto.",
+     "vi": "Ông gầm lên như sư tử, nhưng rồi nghe chuyện ông Geppetto nghèo khổ.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sneezed three times. He always sneezed when he felt sorry.",
+     "vi": "Ông hắt xì ba cái. Cứ thương ai là ông lại hắt xì.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take these five gold coins to your father,\" he said.",
+     "vi": "\"Cầm năm đồng vàng này về cho cha cháu,\" ông nói.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🦊 🐱 🌳 🪙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pinocchio hurried home, holding the coins tight.",
+     "vi": "Pinocchio vội vã về nhà, nắm chặt mấy đồng vàng.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the road, he met a lame Fox and a blind Cat.",
+     "vi": "Dọc đường, chú gặp một gã Cáo què và một lão Mèo mù.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Five coins?\" said the Fox. \"Would you like five thousand?\"",
+     "vi": "\"Năm đồng thôi à?\" Cáo nói. \"Cậu có muốn năm nghìn đồng không?\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bury them in our magic field, and a money tree will grow.\"",
+     "vi": "\"Đem chôn ở cánh đồng thần của chúng tôi, cây tiền sẽ mọc lên.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Talking Cricket whispered, \"Do not trust them. Go home!\"",
+     "vi": "Dế Biết Nói thì thầm: \"Đừng tin họ. Về nhà đi!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Pinocchio did not listen. He buried the coins and waited.",
+     "vi": "Nhưng Pinocchio bỏ ngoài tai. Chú chôn tiền rồi ngồi đợi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he came back, there was no tree and no coins.",
+     "vi": "Lúc chú quay lại, chẳng có cây, chẳng còn đồng nào.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Fox and the Cat ran far away. They were not lame or blind!",
+     "vi": "Cáo và Mèo đã chạy đi xa. Chúng chẳng què cũng chẳng mù!",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🧚 👃 🐦 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, a Fairy with blue hair found him, cold and sad.",
+     "vi": "Đêm ấy, một cô Tiên tóc xanh gặp chú đang lạnh và buồn thiu.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where are your gold coins?\" she asked him gently.",
+     "vi": "\"Mấy đồng vàng của cháu đâu?\" cô dịu dàng hỏi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A giant took them,\" said Pinocchio. That was a lie. His nose grew.",
+     "vi": "\"Một ông khổng lồ cướp mất ạ,\" Pinocchio nói. Đó là lời nói dối. Mũi chú dài ra.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where?\" asked the Fairy. \"In the forest,\" he said. It grew more.",
+     "vi": "\"Ở đâu cơ?\" cô Tiên hỏi. \"Trong rừng ạ,\" chú đáp. Mũi lại dài thêm.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There were ten giants!\" he cried. Now the nose touched the wall.",
+     "vi": "\"Những mười ông khổng lồ cơ!\" chú kêu lên. Giờ thì mũi chạm cả vào tường.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He could not turn round. He bumped the lamp and the window.",
+     "vi": "Chú không xoay người được. Mũi đụng cả đèn, cả cửa sổ.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Fairy laughed. \"Lies are easy to see,\" she said.",
+     "vi": "Cô Tiên bật cười. \"Nói dối là lộ ngay,\" cô bảo.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She called some woodpeckers. Peck, peck! The nose became short again.",
+     "vi": "Cô gọi lũ chim gõ kiến đến. Cốc, cốc! Mũi chú lại ngắn như cũ.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎢 🐴 👂 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He tried to be good, but then came his friend Candlewick.",
+     "vi": "Chú cố ngoan, nhưng rồi cậu bạn Candlewick tới rủ.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come to Toyland!\" said Candlewick. \"No school, only games!\"",
+     "vi": "\"Đi xứ Đồ Chơi đi!\" Candlewick nói. \"Không phải học, chỉ chơi thôi!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For five months, they played all day and never opened a book.",
+     "vi": "Suốt năm tháng, hai đứa chơi cả ngày, chẳng mở sách lần nào.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, Pinocchio touched his head and screamed.",
+     "vi": "Một sáng nọ, Pinocchio sờ lên đầu rồi hét toáng.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had long, furry donkey ears, and so did Candlewick!",
+     "vi": "Chú đã mọc đôi tai lừa dài đầy lông, Candlewick cũng vậy!",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hee-haw!\" said his friend sadly, trying to talk.",
+     "vi": "\"Hí hí ho!\" cậu bạn buồn thiu kêu lên khi định nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Pinocchio ran away as fast as he could and jumped into the sea.",
+     "vi": "Pinocchio ba chân bốn cẳng chạy trốn rồi nhảy ùm xuống biển.",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐟 🕯️ 👴 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the water, the ears fell off. Then something huge swam up.",
+     "vi": "Xuống nước, đôi tai lừa rụng mất. Rồi một con gì khổng lồ lao tới.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a giant fish, and it swallowed him in one gulp!",
+     "vi": "Đó là một con cá khổng lồ, nó nuốt chửng chú một cái ực!",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside, it was dark and wet. Far away, a little candle shone.",
+     "vi": "Trong bụng cá tối om, ẩm ướt. Phía xa le lói một ngọn nến.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old man sat beside it at a table made of old boxes.",
+     "vi": "Một ông già ngồi bên nến, trước cái bàn ghép từ mấy thùng cũ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Father!\" cried Pinocchio. \"Oh, my own dear father!\"",
+     "vi": "\"Cha!\" Pinocchio kêu lên. \"Ôi, cha yêu của con!\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I went to sea to look for you,\" said Geppetto, crying.",
+     "vi": "\"Cha đã ra biển tìm con đấy,\" ông Geppetto vừa khóc vừa nói.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's swim out,\" said Pinocchio. \"I cannot,\" said Geppetto. \"I am too old.\"",
+     "vi": "\"Mình bơi ra ngoài đi cha,\" Pinocchio nói. \"Cha không bơi được,\" ông bảo. \"Cha già quá rồi.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Climb on my back,\" said Pinocchio. \"Wood floats, Father!\"",
+     "vi": "\"Cha trèo lên lưng con đi,\" Pinocchio nói. \"Gỗ thì nổi mà, cha!\"",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "💧 🥛 👦 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They got out of the fish's mouth. Pinocchio swam all night to the shore.",
+     "vi": "Hai cha con thoát ra khỏi miệng cá. Pinocchio bơi suốt đêm mới vào được bờ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Geppetto was weak and ill. Now Pinocchio had to look after him.",
+     "vi": "Ông Geppetto yếu và ốm. Giờ đến lượt Pinocchio chăm cha.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every morning, he pulled up water for a farmer to earn milk for Geppetto.",
+     "vi": "Sáng nào chú cũng kéo nước thuê cho bác nông dân để đổi lấy sữa cho cha.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His arms were tired, but he never complained.",
+     "vi": "Tay mỏi rã rời, nhưng chú không hề kêu ca.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, he made baskets and learned his letters.",
+     "vi": "Tối đến, chú đan giỏ và học chữ.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, he woke up and looked in the mirror.",
+     "vi": "Một buổi sáng, chú thức dậy và soi gương.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was a real boy, with soft hair and pink cheeks!",
+     "vi": "Chú đã thành một cậu bé thật, tóc mềm, má hồng!",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the chair sat an old wooden puppet. \"How silly I was!\" he laughed.",
+     "vi": "Trên ghế còn một con rối gỗ cũ. \"Hồi ấy mình ngốc thật!\" cậu cười.",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pinocchio-q1",
+   "type": "choice",
+   "prompt": "What happened when Geppetto made the nose?",
+   "promptVi": "Khi ông Geppetto gọt mũi thì sao?",
+   "img": "👃",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It fell off."
+    },
+    {
+     "text": "It grew and grew."
+    },
+    {
+     "text": "It turned red."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pinocchio-q2",
+   "type": "choice",
+   "prompt": "Why did Geppetto sell his coat?",
+   "promptVi": "Vì sao ông Geppetto bán áo khoác?",
+   "img": "📚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To buy a puppet ticket."
+    },
+    {
+     "text": "He did not like it."
+    },
+    {
+     "text": "To buy a school book."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pinocchio-q3",
+   "type": "choice",
+   "prompt": "What did the Fox and the Cat tell Pinocchio?",
+   "promptVi": "Cáo và Mèo bảo Pinocchio điều gì?",
+   "img": "🪙",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "School was closed."
+    },
+    {
+     "text": "A money tree would grow."
+    },
+    {
+     "text": "His father was at sea."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pinocchio-q4",
+   "type": "choice",
+   "prompt": "Where did Pinocchio find his father?",
+   "promptVi": "Pinocchio tìm thấy cha ở đâu?",
+   "img": "🐟",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Inside a giant fish."
+    },
+    {
+     "text": "In Toyland."
+    },
+    {
+     "text": "In the puppet theatre."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pinocchio-q5",
+   "type": "choice",
+   "prompt": "Why did Pinocchio become a real boy?",
+   "promptVi": "Vì sao Pinocchio thành cậu bé thật?",
+   "img": "💛",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He worked hard and cared for his father."
+    },
+    {
+     "text": "His nose became short."
+    },
+    {
+     "text": "He ate a magic cake."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

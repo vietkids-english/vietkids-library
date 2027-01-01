@@ -1,0 +1,153 @@
+{
+  "id": "lib-wh-birds-fly",
+  "strand": "B",
+  "level": "g1",
+  "title": "How Do Birds Fly?",
+  "titleVi": "Chim bay như thế nào?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-birds-fly",
+  "bytes": 469984,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 531,
+      "sha": "5fdbfc31f540e57b"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 28269,
+      "sha": "e33d13481cbf8792"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 25869,
+      "sha": "32f6cd420bbdc7ae"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 39117,
+      "sha": "c61e0aeaced38b77"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 28941,
+      "sha": "6dbdb8fa1652801a"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 35277,
+      "sha": "de05494d20177262"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 27309,
+      "sha": "f02b515b2f784664"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 34605,
+      "sha": "c7f0ac4dd5b02e21"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 45933,
+      "sha": "3fcd5d8807408107"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15117,
+      "sha": "85bdc382af8cbce3"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13869,
+      "sha": "9160e5b9712f0387"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 16365,
+      "sha": "cabc483056cfcf76"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12717,
+      "sha": "0c1c7fb3b40759d4"
+    },
+    {
+      "path": "audio/w-bird.mp3",
+      "bytes": 10460,
+      "sha": "df9162b4213ac271"
+    },
+    {
+      "path": "audio/w-bone.mp3",
+      "bytes": 9884,
+      "sha": "ca6889976eb7bbb5"
+    },
+    {
+      "path": "audio/w-feather.mp3",
+      "bytes": 10028,
+      "sha": "32efbbd3d4f35161"
+    },
+    {
+      "path": "audio/w-flap.mp3",
+      "bytes": 9884,
+      "sha": "669c02c156725b5a"
+    },
+    {
+      "path": "audio/w-penguin.mp3",
+      "bytes": 10748,
+      "sha": "6a1cba30501ddb81"
+    },
+    {
+      "path": "audio/w-wing.mp3",
+      "bytes": 9884,
+      "sha": "7f15d8f833c3cb1d"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 15248,
+      "sha": "fa34f3f6ddfca0f7"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15632,
+      "sha": "1557683fa4d0ac85"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 8250,
+      "sha": "547ba3fb544bd070"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 3966,
+      "sha": "134c62f078665fd8"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11420,
+      "sha": "cd2025fae1aad3e8"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 13724,
+      "sha": "ea3dadc85e99efd0"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 12218,
+      "sha": "677f0ab1854180d8"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4719,
+      "sha": "7e48c4da9d1391ab"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

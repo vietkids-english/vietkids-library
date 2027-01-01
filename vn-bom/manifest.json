@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-bom",
+  "strand": "A",
+  "level": "k",
+  "title": "Little Bom and the Fan",
+  "titleVi": "Thằng Bờm có cái quạt mo",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Đồng dao Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-bom",
+  "bytes": 467919,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 528,
+      "sha": "a4d50984bab38429"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16748,
+      "sha": "a34491111a06bf28"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27693,
+      "sha": "ff4204cacbca27e6"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24333,
+      "sha": "abd545bba7db46ce"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27117,
+      "sha": "8bf6ab67f10bb5b1"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 28077,
+      "sha": "2b4b3d171b9c7657"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 30669,
+      "sha": "49cf4cf652011a60"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 27693,
+      "sha": "1bb9e9d92d0acfb6"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27405,
+      "sha": "de49de36bb0b73bd"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11757,
+      "sha": "d596d0499fee0951"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13485,
+      "sha": "bd24c90d13bf0cc3"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13389,
+      "sha": "d07dfa4f19c2fde6"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 10701,
+      "sha": "4310439f8e55aee3"
+    },
+    {
+      "path": "audio/w-boat.mp3",
+      "bytes": 9596,
+      "sha": "5414647fc0478276"
+    },
+    {
+      "path": "audio/w-buffalo.mp3",
+      "bytes": 10172,
+      "sha": "d19e05d47fb6d4a6"
+    },
+    {
+      "path": "audio/w-fan.mp3",
+      "bytes": 9884,
+      "sha": "ccd22b65ff5cec9f"
+    },
+    {
+      "path": "audio/w-rice.mp3",
+      "bytes": 10604,
+      "sha": "31ebe03614d240a7"
+    },
+    {
+      "path": "audio/w-rich.mp3",
+      "bytes": 10460,
+      "sha": "1f068ea622fb6dd3"
+    },
+    {
+      "path": "audio/w-trade.mp3",
+      "bytes": 11324,
+      "sha": "b604f61de2d76172"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 33996,
+      "sha": "897ab9816a620968"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 28578,
+      "sha": "3e31636c4e735915"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 13394,
+      "sha": "c0a68c139201ed49"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 19864,
+      "sha": "e139336544406609"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 12718,
+      "sha": "5bdc031a273e7af0"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 15930,
+      "sha": "2f76d0b704c08bfa"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 17486,
+      "sha": "8dc3ee3787e16be2"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4318,
+      "sha": "854face86555c6ee"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

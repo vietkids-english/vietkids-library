@@ -1,0 +1,684 @@
+{
+ "id": "vn-one-pillar",
+ "pack": "lib-vn-one-pillar",
+ "title": "The One Pillar Pagoda",
+ "titleVi": "Sự tích chùa Một Cột",
+ "emoji": "🌸",
+ "level": "g4",
+ "origin": "Vietnamese legend \"Chua Mot Cot\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Old places keep the dreams of people long ago. We can help to take care of them.",
+  "vi": "Nơi xưa cũ giữ giấc mơ của người ngày trước. Chúng ta có thể góp phần gìn giữ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "pagoda",
+   "vi": "ngôi chùa",
+   "img": "🏯",
+   "audio": "audio/w-pagoda.mp3"
+  },
+  {
+   "word": "pillar",
+   "vi": "cây cột",
+   "img": "🏛️",
+   "audio": "audio/w-pillar.mp3"
+  },
+  {
+   "word": "lotus",
+   "vi": "hoa sen",
+   "img": "🌸",
+   "audio": "audio/w-lotus.mp3"
+  },
+  {
+   "word": "dream",
+   "vi": "giấc mơ",
+   "img": "💭",
+   "audio": "audio/w-dream.mp3"
+  },
+  {
+   "word": "pond",
+   "vi": "cái hồ, ao",
+   "img": "💧",
+   "audio": "audio/w-pond.mp3"
+  },
+  {
+   "word": "king",
+   "vi": "nhà vua",
+   "img": "👑",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "monk",
+   "vi": "nhà sư",
+   "img": "🙏",
+   "audio": "audio/w-monk.mp3"
+  },
+  {
+   "word": "carpenter",
+   "vi": "thợ mộc",
+   "img": "🔨",
+   "audio": "audio/w-carpenter.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "👑 😟 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Almost a thousand years ago, a king lived in Thang Long, now Ha Noi.",
+     "vi": "Gần một nghìn năm trước, có một ông vua sống ở Thang Long, nay là Ha Noi.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king was Ly Thai Tong.",
+     "vi": "Nhà vua là Ly Thai Tong.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was not young any more. His beard was turning grey.",
+     "vi": "Vua không còn trẻ. Râu đã điểm bạc.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A king has many things to worry about.",
+     "vi": "Làm vua thì lắm chuyện phải lo.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Would the rain come? Would there be enough rice?",
+     "vi": "Trời có mưa không? Lúa gạo có đủ không?",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Would there be war? Would his people be safe?",
+     "vi": "Có giặc giã không? Dân có được yên không?",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, the palace was quiet, but his head was noisy.",
+     "vi": "Đêm xuống, cung điện lặng im, mà đầu vua thì ồn ào.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sleep, my lord,\" said his old servant.",
+     "vi": "\"Bệ hạ nghỉ đi ạ,\" người hầu già thưa.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My worries are not sleepy,\" said the king.",
+     "vi": "\"Mấy nỗi lo của ta chưa buồn ngủ,\" vua nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, he closed his eyes.",
+     "vi": "Mãi rồi vua cũng nhắm mắt.",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "💭 🌸 ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, the king had a wonderful dream.",
+     "vi": "Đêm ấy, vua mơ một giấc mơ kỳ diệu.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He saw a square pond with very still water.",
+     "vi": "Vua thấy một hồ vuông, nước lặng như tờ.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Above it, there was a huge lotus flower.",
+     "vi": "Trên mặt hồ là một đóa sen khổng lồ.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the flower sat Quan Am, the goddess of mercy.",
+     "vi": "Trên đóa sen là Phật Bà Quan Âm, vị Bồ Tát từ bi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She smiled kindly at him.",
+     "vi": "Phật Bà mỉm cười hiền từ.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People tell this story in two ways.",
+     "vi": "Người ta kể đoạn này theo hai cách.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old history book says she led him up to sit on the lotus.",
+     "vi": "Một bộ sử xưa chép rằng Phật Bà dắt vua lên ngồi trên đài sen.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Another old tale says she gave him a baby boy.",
+     "vi": "Một truyện xưa khác kể Phật Bà trao cho vua một bé trai.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a rooster crowed, and he woke up.",
+     "vi": "Rồi gà gáy, vua tỉnh giấc.",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🙏 🗣️ 👑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, the king told his dream to his officials.",
+     "vi": "Sáng ra, vua kể giấc mơ cho các quan nghe.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some of them looked worried.",
+     "vi": "Vài vị tỏ vẻ lo lắng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe it is a bad sign,\" said one.",
+     "vi": "\"E rằng đó là điềm chẳng lành,\" một vị tâu.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe the king ate too much,\" thought another, silently.",
+     "vi": "\"Chắc tối qua bệ hạ ăn no quá,\" một vị khác thầm nghĩ.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a monk called Thien Tue stepped forward.",
+     "vi": "Lúc ấy, nhà sư Thien Tue bước ra.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not be afraid of the dream,\" he said.",
+     "vi": "\"Bệ hạ chớ sợ giấc mơ,\" sư nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Build a pagoda like the one you saw.\"",
+     "vi": "\"Xin dựng một ngôi chùa giống như cảnh bệ hạ đã thấy.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Put a stone pillar in a pond. Put a lotus house on top.\"",
+     "vi": "\"Dựng một cột đá giữa hồ. Trên cột đặt một ngôi nhà hoa sen.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king's eyes shone. \"Call the best carpenters!\"",
+     "vi": "Mắt vua sáng lên. \"Gọi những thợ mộc giỏi nhất đến đây!\"",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🔨 🌳 🌂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The carpenters came. They listened. Then they scratched their heads.",
+     "vi": "Thợ mộc đến. Họ nghe. Rồi họ gãi đầu.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A whole house on one leg?\" said the head carpenter.",
+     "vi": "\"Cả ngôi nhà đứng trên một chân ư?\" ông thợ cả hỏi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Even a chicken needs two legs when it walks!\"",
+     "vi": "\"Đến con gà muốn đi cũng phải hai chân!\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "We do not know how they really did it.",
+     "vi": "Ta không biết ngày ấy họ thật sự làm thế nào.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So let us imagine a boy called Nam.",
+     "vi": "Vậy ta hãy tưởng tượng có một cậu bé tên Nam.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam swept the floor for the carpenters.",
+     "vi": "Nam quét xưởng cho các bác thợ mộc.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One rainy day, he held a big lotus leaf over his head.",
+     "vi": "Một hôm trời mưa, cậu che đầu bằng một lá sen to.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One stem held the whole leaf. Many lines spread out from the middle.",
+     "vi": "Một cuống đỡ cả chiếc lá. Nhiều đường gân tỏa ra từ giữa.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Master!\" he cried. \"Wooden arms can spread out like these lines!\"",
+     "vi": "\"Thưa thầy!\" cậu reo. \"Ta cho các thanh gỗ xòe ra như mấy đường gân này!\"",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🏛️ 😮 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Workers dug a square pond.",
+     "vi": "Thợ đào một cái hồ vuông.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the middle, they raised a tall stone pillar.",
+     "vi": "Ở giữa, họ dựng một cột đá cao.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they fixed wooden arms around it, going up and out.",
+     "vi": "Rồi họ lắp các thanh gỗ quanh cột, vươn lên và xòe ra.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The arms opened like the petals of a lotus.",
+     "vi": "Các thanh đỡ nở ra như cánh sen.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On top, they began to build the little house.",
+     "vi": "Bên trên, họ bắt đầu dựng ngôi nhà nhỏ.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king came to watch the last heavy beam go up.",
+     "vi": "Vua đến xem đặt cây xà nặng cuối cùng.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Creeeak! Nobody moved.",
+     "vi": "Cọt... kẹt! Không ai dám nhúc nhích.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They waited and waited. The house did not fall.",
+     "vi": "Họ chờ, chờ mãi. Ngôi nhà không đổ.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it safe?\" asked the king.",
+     "vi": "\"Chắc chưa?\" vua hỏi.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It was only saying hello,\" said Nam.",
+     "vi": "\"Bẩm, nó chào đấy ạ,\" Nam thưa.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⛩️ 🌸 😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, the pagoda was ready.",
+     "vi": "Cuối cùng, ngôi chùa đã xong.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In our story, it was small, with a curved tile roof.",
+     "vi": "Trong chuyện của chúng ta, chùa nhỏ xinh, mái ngói cong cong.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It stood above the water on its one pillar.",
+     "vi": "Chùa đứng trên mặt nước với một cây cột duy nhất.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Pink lotus flowers opened all around it.",
+     "vi": "Quanh chùa, sen hồng nở rộ.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king looked down into the pond.",
+     "vi": "Vua nhìn xuống hồ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the water, the pagoda looked like one more lotus.",
+     "vi": "Bóng chùa dưới nước như thêm một đóa sen nữa.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is my dream,\" he said quietly.",
+     "vi": "\"Đúng giấc mơ của ta,\" vua khẽ nói.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The monks came to pray there for the king's long life.",
+     "vi": "Các nhà sư đến đó tụng kinh cầu cho vua sống lâu.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king gave the carpenters rice and cloth.",
+     "vi": "Vua ban cho thợ mộc gạo và vải.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In our story, Nam got a whole basket of sweet cakes.",
+     "vi": "Trong chuyện của chúng ta, Nam được cả một rổ bánh ngọt.",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⏳ 🔨 🏗️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Kings came and kings went. Hundreds of years passed.",
+     "vi": "Vua này đến, vua kia đi. Mấy trăm năm trôi qua.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rain, sun and storms were hard on the old wood.",
+     "vi": "Mưa, nắng và bão làm gỗ cũ hao mòn.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People repaired the pagoda many times.",
+     "vi": "Người ta đã sửa chùa nhiều lần.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then came a sad day in 1954.",
+     "vi": "Rồi đến một ngày buồn năm 1954.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the end of a war, the pagoda was blown up.",
+     "vi": "Lúc chiến tranh vừa kết thúc, chùa bị đánh sập.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only the pillar and some broken pieces were left.",
+     "vi": "Chỉ còn cây cột và ít mảnh vỡ.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But they did not give up.",
+     "vi": "Nhưng họ không bỏ cuộc.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1955, workers built it again, following the old shape.",
+     "vi": "Năm 1955, thợ dựng lại chùa theo dáng cũ.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lotus opened on the water once more.",
+     "vi": "Đóa sen lại nở trên mặt nước.",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "river",
+   "art": "☔ 👵 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, Mia visited the pagoda with Grandma.",
+     "vi": "Hôm nay, Mia cùng bà đến thăm chùa.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was raining softly.",
+     "vi": "Trời mưa lất phất.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is so small!\" said Mia. \"I thought it was a giant.\"",
+     "vi": "\"Chùa bé thế ạ!\" Mia nói. \"Cháu tưởng to khổng lồ.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A dream does not need to be big,\" said Grandma.",
+     "vi": "\"Giấc mơ đâu cần phải to,\" bà đáp.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked at the pillar for a long time.",
+     "vi": "Mia nhìn cây cột rất lâu.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why does it not fall down?\" she asked.",
+     "vi": "\"Sao nó không đổ hả bà?\" cô bé hỏi.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma showed her the wooden arms under the floor.",
+     "vi": "Bà chỉ cho cháu những thanh đỡ dưới sàn.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked up inside her umbrella. One stick, and many little arms!",
+     "vi": "Mia ngó vào trong ô. Một cán, bao nhiêu là nan!",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma, look!\" she shouted. \"My umbrella has one pillar too!\"",
+     "vi": "\"Bà ơi, xem này!\" cô bé reo. \"Ô của cháu cũng một cột!\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma laughed and stood under Mia's little pagoda.",
+     "vi": "Bà cười và đứng nép vào ngôi chùa nhỏ của Mia.",
+     "audio": "audio/l76.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-one-pillar-q1",
+   "type": "choice",
+   "prompt": "What did the king see in his dream?",
+   "promptVi": "Vua mơ thấy gì?",
+   "img": "💭",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Quan Am on a lotus flower."
+    },
+    {
+     "text": "A tiger in a forest."
+    },
+    {
+     "text": "A dragon in a river."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-one-pillar-q2",
+   "type": "choice",
+   "prompt": "Who told the king to build the pagoda?",
+   "promptVi": "Ai khuyên vua dựng chùa?",
+   "img": "🙏",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The monk Thien Tue."
+    },
+    {
+     "text": "His old servant."
+    },
+    {
+     "text": "A fisherman."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-one-pillar-q3",
+   "type": "choice",
+   "prompt": "What gave Nam his idea in our story?",
+   "promptVi": "Trong chuyện, điều gì gợi ý cho Nam?",
+   "img": "🍃",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A lotus leaf."
+    },
+    {
+     "text": "A chicken."
+    },
+    {
+     "text": "A boat."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-one-pillar-q4",
+   "type": "choice",
+   "prompt": "What happened in 1955?",
+   "promptVi": "Năm 1955 có chuyện gì?",
+   "img": "🔨",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The pond was filled with sand."
+    },
+    {
+     "text": "The king had a dream."
+    },
+    {
+     "text": "The pagoda was built again."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-one-pillar-q5",
+   "type": "choice",
+   "prompt": "Why did Mia say her umbrella had one pillar?",
+   "promptVi": "Vì sao Mia nói ô của mình cũng một cột?",
+   "img": "☔",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "One stick holds it up, like the pagoda."
+    },
+    {
+     "text": "It was made of stone."
+    },
+    {
+     "text": "It had a lotus picture."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

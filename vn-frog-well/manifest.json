@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-frog-well",
+  "strand": "A",
+  "level": "k",
+  "title": "The Frog in the Well",
+  "titleVi": "Ếch ngồi đáy giếng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện ngụ ngôn Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-frog-well",
+  "bytes": 430188,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 527,
+      "sha": "22d58353173db7de"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16557,
+      "sha": "4663a5afc8c34214"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 25197,
+      "sha": "31de8587d9bf061c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 21741,
+      "sha": "94478b6a6fce8032"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 30381,
+      "sha": "705801945a27a299"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16845,
+      "sha": "e932fffca2eacde6"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25485,
+      "sha": "43c090fff563ddec"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 34317,
+      "sha": "0ce1565e68c9936a"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30477,
+      "sha": "50af7bf037b25e9d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12909,
+      "sha": "c3937e7b6f242961"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15213,
+      "sha": "949004ec7d5db4c4"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12429,
+      "sha": "dfd9c2408cb5865c"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9645,
+      "sha": "d784abb5cb4352d2"
+    },
+    {
+      "path": "audio/w-big.mp3",
+      "bytes": 9596,
+      "sha": "ebdc3474789a520d"
+    },
+    {
+      "path": "audio/w-buffalo.mp3",
+      "bytes": 10172,
+      "sha": "d19e05d47fb6d4a6"
+    },
+    {
+      "path": "audio/w-frog.mp3",
+      "bytes": 11036,
+      "sha": "52a7f8c809006a5b"
+    },
+    {
+      "path": "audio/w-sky.mp3",
+      "bytes": 10604,
+      "sha": "2d754b9535df268f"
+    },
+    {
+      "path": "audio/w-small.mp3",
+      "bytes": 10604,
+      "sha": "3cb2a28541de0368"
+    },
+    {
+      "path": "audio/w-well.mp3",
+      "bytes": 9452,
+      "sha": "db41b2403742ad5c"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20054,
+      "sha": "6d18cd7a2da5081a"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19220,
+      "sha": "4a9e59a1cadd5699"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 18096,
+      "sha": "a8bf67d00058fc67"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 11768,
+      "sha": "c45f8a518436a5f8"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 9662,
+      "sha": "3cb99f050d272be3"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 16658,
+      "sha": "4d49bd61e61d5c98"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 17248,
+      "sha": "7e2546023f7304ee"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4295,
+      "sha": "afa932b17ea01cf1"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

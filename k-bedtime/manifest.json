@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-bedtime",
+  "strand": "A",
+  "level": "k",
+  "title": "Time for Bed",
+  "titleVi": "Đến giờ đi ngủ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-bedtime",
+  "bytes": 354914,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 505,
+      "sha": "4dd4fae87ec27925"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 29517,
+      "sha": "8694c277928d9ab8"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13965,
+      "sha": "e94db26c0809db5d"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 20109,
+      "sha": "dd3f5682c6fc8fa7"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 14349,
+      "sha": "cf2bd28f07d5d38c"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 19245,
+      "sha": "03eecb601475f67c"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18093,
+      "sha": "a5b907d42c71696b"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 25101,
+      "sha": "5a305e954da961be"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11469,
+      "sha": "644d8277a747d7e4"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13965,
+      "sha": "23ff82f95a8c04a0"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12813,
+      "sha": "0ded7b958dd545c7"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13340,
+      "sha": "8f8a04e6a734ae4c"
+    },
+    {
+      "path": "audio/w-bedtime.mp3",
+      "bytes": 12620,
+      "sha": "20cd8ca41856cba9"
+    },
+    {
+      "path": "audio/w-brush.mp3",
+      "bytes": 10604,
+      "sha": "7bfe039969b3aa99"
+    },
+    {
+      "path": "audio/w-hug.mp3",
+      "bytes": 9164,
+      "sha": "f43bcb8a13512a74"
+    },
+    {
+      "path": "audio/w-light.mp3",
+      "bytes": 9884,
+      "sha": "7ce6007020132a91"
+    },
+    {
+      "path": "audio/w-pajamas.mp3",
+      "bytes": 11756,
+      "sha": "f6a418357461b698"
+    },
+    {
+      "path": "audio/w-story.mp3",
+      "bytes": 11180,
+      "sha": "bedb455e93ff4e37"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 22668,
+      "sha": "bfb5ded70ebbd7e1"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13660,
+      "sha": "9f709f3591ac472b"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 12724,
+      "sha": "fe408cb28994d9eb"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 20912,
+      "sha": "427b7312ed44aab5"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 13230,
+      "sha": "7cf8753c4f42b931"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 10154,
+      "sha": "fd0e076bf1ab8ded"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3887,
+      "sha": "1d33e86d91a1afd2"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

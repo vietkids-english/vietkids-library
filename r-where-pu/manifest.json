@@ -1,0 +1,153 @@
+{
+  "id": "lib-r-where-pu",
+  "strand": "A",
+  "level": "k",
+  "title": "Where Is Pu?",
+  "titleVi": "Pu đâu rồi?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/r-where-pu",
+  "bytes": 345813,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 523,
+      "sha": "33421b9e61208e65"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 12764,
+      "sha": "79c12b23c80f2097"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16653,
+      "sha": "de5e5b7a3dc44d8b"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 21357,
+      "sha": "19bfb66c22ad53cd"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 16845,
+      "sha": "5f17c66ae5c65774"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22509,
+      "sha": "8e673308fe5d8c8b"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 13293,
+      "sha": "70ae8326dbb64b76"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 17709,
+      "sha": "539db341e3f31448"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 13581,
+      "sha": "a6a2974448de8cba"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13484,
+      "sha": "2f0fd3005015fcec"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11900,
+      "sha": "31c6fd6bb859fa36"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11949,
+      "sha": "e03c6e89dee298dc"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13340,
+      "sha": "271c652956d85588"
+    },
+    {
+      "path": "audio/w-bed.mp3",
+      "bytes": 9884,
+      "sha": "6fd456f8d4d1ea8f"
+    },
+    {
+      "path": "audio/w-box.mp3",
+      "bytes": 10028,
+      "sha": "f69ea2a99d62f563"
+    },
+    {
+      "path": "audio/w-chair.mp3",
+      "bytes": 10172,
+      "sha": "291f890b6006331f"
+    },
+    {
+      "path": "audio/w-door.mp3",
+      "bytes": 9740,
+      "sha": "24d4cccf923f821e"
+    },
+    {
+      "path": "audio/w-in.mp3",
+      "bytes": 8876,
+      "sha": "f8d2b1b44df52857"
+    },
+    {
+      "path": "audio/w-under.mp3",
+      "bytes": 10028,
+      "sha": "e76a5ebf9fae495d"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 18184,
+      "sha": "d0e0c635eeb5f53e"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18394,
+      "sha": "772c9a3a03d416ce"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15106,
+      "sha": "c4f171539c596955"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 9882,
+      "sha": "fd7c99a6bc8f3a54"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11764,
+      "sha": "827d3e6080dbfcf8"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12916,
+      "sha": "31940facfd9b1aa3"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 11256,
+      "sha": "4d948b2e2364e0e4"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3676,
+      "sha": "b554e9a131f024b3"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "lib-s-day-night",
+  "strand": "A",
+  "level": "k",
+  "title": "Day and Night",
+  "titleVi": "Ngày và đêm",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-day-night",
+  "bytes": 307721,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 465,
+      "sha": "330e818c9f0f452c"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16845,
+      "sha": "b55363bd82a735de"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 10125,
+      "sha": "5eef52321af465c1"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 13581,
+      "sha": "faea9a310867112e"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 20205,
+      "sha": "8e6f5b57d539b02f"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 12141,
+      "sha": "924f4fee099ea45e"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 14780,
+      "sha": "0673ae535702a9d9"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 28557,
+      "sha": "a444d8480e314d24"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12237,
+      "sha": "e21a05aadc6a344f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11757,
+      "sha": "bdb9c7ecaad7606f"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11949,
+      "sha": "12aabeb67d340fac"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13052,
+      "sha": "2dcf765c2f8139f5"
+    },
+    {
+      "path": "audio/w-day.mp3",
+      "bytes": 9740,
+      "sha": "10b8c862897b31fa"
+    },
+    {
+      "path": "audio/w-moon.mp3",
+      "bytes": 10028,
+      "sha": "7ce96ee4f90cbbbc"
+    },
+    {
+      "path": "audio/w-night.mp3",
+      "bytes": 10028,
+      "sha": "e8f2dbf9b3e04a40"
+    },
+    {
+      "path": "audio/w-star.mp3",
+      "bytes": 10892,
+      "sha": "220601cf7c94d967"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9452,
+      "sha": "793c9fc75c5398ca"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 9334,
+      "sha": "a12c91e16268bdae"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18214,
+      "sha": "6e0ca79d491f6f0e"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15412,
+      "sha": "bb2c3a388fce3020"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15366,
+      "sha": "8ac137d6e7b03f29"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11236,
+      "sha": "8c9e292adef38a95"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 18716,
+      "sha": "eb4d01001434925c"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3609,
+      "sha": "93229bd79d5c2071"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

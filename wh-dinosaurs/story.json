@@ -1,0 +1,514 @@
+{
+ "id": "wh-dinosaurs",
+ "pack": "lib-wh-dinosaurs",
+ "title": "What Happened to the Dinosaurs?",
+ "titleVi": "Khủng long đã đi đâu?",
+ "emoji": "🦕",
+ "level": "g3",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Good detectives look for clues before they say who did it.",
+  "vi": "Thám tử giỏi phải tìm manh mối trước rồi mới nói ai là thủ phạm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "detective",
+   "vi": "thám tử",
+   "img": "🕵️",
+   "audio": "audio/w-detective.mp3"
+  },
+  {
+   "word": "skeleton",
+   "vi": "bộ xương",
+   "img": "🦴",
+   "audio": "audio/w-skeleton.mp3"
+  },
+  {
+   "word": "clue",
+   "vi": "manh mối",
+   "img": "🔍",
+   "audio": "audio/w-clue.mp3"
+  },
+  {
+   "word": "fossil",
+   "vi": "hóa thạch",
+   "img": "🐚",
+   "audio": "audio/w-fossil.mp3"
+  },
+  {
+   "word": "rock",
+   "vi": "tảng đá",
+   "img": "🌑",
+   "audio": "audio/w-rock.mp3"
+  },
+  {
+   "word": "dust",
+   "vi": "bụi",
+   "img": "🌫️",
+   "audio": "audio/w-dust.mp3"
+  },
+  {
+   "word": "hen",
+   "vi": "gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🏛️ 🦴 🐈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia and Minh are at the museum.",
+     "vi": "Mia và Minh đang ở bảo tàng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A huge skeleton stands over their heads.",
+     "vi": "Một bộ xương khổng lồ sừng sững trên đầu hai bạn.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where are all the dinosaurs now?\" asks Mia.",
+     "vi": "\"Giờ khủng long đâu hết rồi nhỉ?\" Mia hỏi.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Somebody took them!\" says Minh. \"Let's be detectives.\"",
+     "vi": "\"Có kẻ bắt đi rồi!\" Minh nói. \"Mình làm thám tử đi.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who took the dinosaurs?\" says Mia.",
+     "vi": "\"Ai lấy mất khủng long?\" Mia nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh sees the museum cat. It has a bone toy.",
+     "vi": "Minh thấy con mèo của bảo tàng. Nó ôm một khúc xương đồ chơi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is the cat!\" says Minh. \"Look at that face!\"",
+     "vi": "\"Con mèo chứ ai!\" Minh nói. \"Nhìn cái mặt kìa!\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat yawns.",
+     "vi": "Con mèo ngáp một cái rõ to.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🔍 🐚 ⏳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A detective needs clues,\" says Mia.",
+     "vi": "\"Thám tử phải có manh mối,\" Mia nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Clue one is a fossil.",
+     "vi": "Manh mối số một là một hóa thạch.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fossil is a very old bone or shape in rock.",
+     "vi": "Hóa thạch là xương hay dấu vết rất cổ nằm trong đá.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A museum guide tells them about it.",
+     "vi": "Cô hướng dẫn viên bảo tàng giảng cho hai bạn.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dinosaurs lived long, long before people,\" she says.",
+     "vi": "\"Khủng long sống trước loài người lâu, lâu lắm,\" cô nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So no one can meet a living T. rex.\"",
+     "vi": "\"Vì thế chẳng ai gặp được bạo chúa còn sống.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And this cat?\" asks Mia.",
+     "vi": "\"Thế còn con mèo này ạ?\" Mia hỏi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This cat is three years old,\" says the guide.",
+     "vi": "\"Con mèo này mới ba tuổi,\" cô đáp.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh says, \"Sorry, cat.\"",
+     "vi": "Minh lí nhí: \"Xin lỗi mèo nhé.\"",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌑 🌍 💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Clue two is in the ground.",
+     "vi": "Manh mối số hai nằm trong lòng đất.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Scientists find a strange thin line in old rocks.",
+     "vi": "Các nhà khoa học thấy một vạch đất lạ trong các lớp đá cổ.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It has a metal that many space rocks have.",
+     "vi": "Trong đó có thứ kim loại mà nhiều thiên thạch có.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Close your eyes,\" says the guide. \"Make a movie in your head.\"",
+     "vi": "\"Nhắm mắt lại,\" cô nói. \"Tự làm một bộ phim trong đầu nhé.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is about sixty-six million years ago.",
+     "vi": "Phim chiếu cảnh khoảng sáu mươi sáu triệu năm trước.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A giant rock comes from space.",
+     "vi": "Một tảng đá khổng lồ từ vũ trụ lao tới.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is as big as a city. Boom!",
+     "vi": "Nó to bằng cả một thành phố. Boom!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It hits the Earth! Today, that place is in Mexico.",
+     "vi": "Nó đâm vào Trái Đất! Chỗ ấy ngày nay thuộc nước Mexico.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌫️ 🌿 🦖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Is that the end?\" asks Minh.",
+     "vi": "\"Hết phim rồi ạ?\" Minh hỏi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet. Dust and smoke fill the sky,\" says the guide.",
+     "vi": "\"Chưa đâu. Bụi và khói phủ kín trời,\" cô nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dust hides the sun for a long time.",
+     "vi": "Bụi che mất mặt trời rất lâu.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is dark and cold.",
+     "vi": "Trời tối và lạnh.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Without sun, many plants die.",
+     "vi": "Thiếu nắng, nhiều cây cối chết đi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The plant eaters are hungry.",
+     "vi": "Khủng long ăn cây bị đói.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the meat eaters are hungry too.",
+     "vi": "Rồi khủng long ăn thịt cũng đói theo.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the rock is the thief!\" says Mia.",
+     "vi": "\"Vậy thủ phạm là tảng đá!\" Mia nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Most scientists say it is the main reason,\" says the guide.",
+     "vi": "\"Đa số các nhà khoa học cho đó là nguyên nhân chính,\" cô đáp.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐦 🦖 ❗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Poor dinosaurs. All of them are gone,\" says Minh.",
+     "vi": "\"Tội khủng long quá. Mất sạch cả rồi,\" Minh nói.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not all of them!\" says the guide.",
+     "vi": "\"Không mất sạch đâu!\" cô nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some small dinosaurs have feathers.\"",
+     "vi": "\"Một số khủng long nhỏ có lông vũ.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Their family still lives today.\"",
+     "vi": "\"Dòng họ của chúng đến nay vẫn còn.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Today we call their great, great grandchildren birds.\"",
+     "vi": "\"Ngày nay ta gọi con cháu xa của chúng là chim.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Birds?\" says Mia. \"Like ducks and hens?\"",
+     "vi": "\"Chim ạ?\" Mia hỏi. \"Như vịt với gà ấy ạ?\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, like ducks and hens!\"",
+     "vi": "\"Đúng, như vịt với gà đấy!\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh stops. \"My grandma has a hen,\" he says.",
+     "vi": "Minh khựng lại. \"Bà tớ có một con gà mái,\" bạn nói.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐔 👡 🏃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They run to Grandma's yard.",
+     "vi": "Hai bạn chạy đến sân nhà bà.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hen looks at them with one eye.",
+     "vi": "Cô gà mái nghiêng đầu nhìn bằng một mắt.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh bows. \"Hello, Miss Dinosaur!\"",
+     "vi": "Minh cúi chào: \"Cháu chào cô Khủng Long ạ!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hen looks at his sandal.",
+     "vi": "Cô gà nhìn chiếc dép của bạn.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Peck! She pecks it.",
+     "vi": "Cô mổ một phát.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Help!\" shouts Minh, and he runs.",
+     "vi": "\"Cứu tớ!\" Minh hét rồi co giò chạy.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hen runs after him on two strong legs.",
+     "vi": "Cô gà đuổi theo bằng đôi chân khỏe.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Case closed,\" says Mia.",
+     "vi": "\"Phá án xong,\" Mia nói.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The dinosaurs are not all gone. One is chasing you!\"",
+     "vi": "\"Khủng long chưa mất hết. Có một con đang đuổi cậu kìa!\"",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-dinosaurs-q1",
+   "type": "choice",
+   "prompt": "Who does Minh think took the dinosaurs?",
+   "promptVi": "Lúc đầu Minh nghĩ ai lấy mất khủng long?",
+   "img": "🐈",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The guide"
+    },
+    {
+     "text": "The museum cat"
+    },
+    {
+     "text": "Grandma"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-dinosaurs-q2",
+   "type": "choice",
+   "prompt": "What comes from space?",
+   "promptVi": "Cái gì từ vũ trụ lao tới?",
+   "img": "🌑",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A giant hen"
+    },
+    {
+     "text": "A big sandal"
+    },
+    {
+     "text": "A giant rock"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-dinosaurs-q3",
+   "type": "choice",
+   "prompt": "Why do many plants die?",
+   "promptVi": "Vì sao nhiều cây cối chết?",
+   "img": "🌫️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "People cut them all."
+    },
+    {
+     "text": "Dust hides the sun."
+    },
+    {
+     "text": "The cat eats them."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-dinosaurs-q4",
+   "type": "choice",
+   "prompt": "Which animals come from small dinosaurs?",
+   "promptVi": "Loài nào là con cháu của khủng long nhỏ?",
+   "img": "🐦",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Cats"
+    },
+    {
+     "text": "Birds"
+    },
+    {
+     "text": "Frogs"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-dinosaurs-q5",
+   "type": "choice",
+   "prompt": "What does the hen peck?",
+   "promptVi": "Cô gà mổ cái gì?",
+   "img": "🐔",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Minh's sandal"
+    },
+    {
+     "text": "A fossil bone"
+    },
+    {
+     "text": "Mia's braid"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

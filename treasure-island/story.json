@@ -1,0 +1,742 @@
+{
+ "id": "treasure-island",
+ "pack": "lib-treasure-island",
+ "title": "Treasure Island 1: The Old Sea Chest",
+ "titleVi": "Đảo giấu vàng 1: Chiếc rương của ông thuyền trưởng già",
+ "emoji": "🏴‍☠️",
+ "level": "g5",
+ "origin": "Robert Louis Stevenson's novel (1883)",
+ "originVi": "Tiểu thuyết của Robert Louis Stevenson (1883) · Chương 1",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Take only what is yours, even when nobody is watching.",
+  "vi": "Chỉ lấy những gì là của mình, kể cả khi không có ai nhìn thấy.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "inn",
+   "vi": "quán trọ",
+   "img": "🏨",
+   "audio": "audio/w-inn.mp3"
+  },
+  {
+   "word": "sailor",
+   "vi": "thủy thủ",
+   "img": "🧑‍✈️",
+   "audio": "audio/w-sailor.mp3"
+  },
+  {
+   "word": "sea chest",
+   "vi": "rương đi biển",
+   "img": "🧰",
+   "audio": "audio/w-sea-chest.mp3"
+  },
+  {
+   "word": "telescope",
+   "vi": "ống nhòm",
+   "img": "🔭",
+   "audio": "audio/w-telescope.mp3"
+  },
+  {
+   "word": "scar",
+   "vi": "vết sẹo",
+   "img": "🩹",
+   "audio": "audio/w-scar.mp3"
+  },
+  {
+   "word": "packet",
+   "vi": "cái gói",
+   "img": "📦",
+   "audio": "audio/w-packet.mp3"
+  },
+  {
+   "word": "squire",
+   "vi": "điền chủ",
+   "img": "🎩",
+   "audio": "audio/w-squire.mp3"
+  },
+  {
+   "word": "crutch",
+   "vi": "cái nạng",
+   "img": "🦯",
+   "audio": "audio/w-crutch.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🏠 👦 🧓 🧰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "More than two hundred years ago, a boy called Jim Hawkins lived by the sea in England.",
+     "vi": "Hơn hai trăm năm trước, ở nước Anh, có một cậu bé tên là Jim Hawkins sống bên bờ biển.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother had a small inn called the Admiral Benbow.",
+     "vi": "Mẹ cậu có một quán trọ nhỏ tên là Đô đốc Benbow.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One cold morning, an old sailor walked up the road. A man pushed his heavy sea chest behind him on a cart.",
+     "vi": "Một buổi sáng lạnh giá, có một ông thủy thủ già đi lên con đường. Phía sau ông, một người đẩy chiếc rương đi biển nặng trịch trên xe.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old sailor was big and brown, with a pale scar on his cheek.",
+     "vi": "Ông thủy thủ già to lớn, da sạm nắng, trên má có một vết sẹo trắng nhợt.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at the sea, then at the inn. \"This is a good place for me,\" he said.",
+     "vi": "Ông nhìn ra biển, rồi nhìn quán trọ. \"Chỗ này hợp với ta đấy,\" ông nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He threw some gold coins on the table. \"Call me Captain,\" he said.",
+     "vi": "Ông ném mấy đồng tiền vàng lên bàn. \"Cứ gọi ta là Thuyền trưởng,\" ông nói.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🔭 🧓 👦 🪙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "All day, the captain sat by the window with a long brass telescope. He watched the sea and the road.",
+     "vi": "Suốt ngày, ông thuyền trưởng ngồi bên cửa sổ với chiếc ống nhòm dài bằng đồng. Ông canh chừng cả biển lẫn con đường.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the evening, he told terrible stories about storms and pirates. The guests were afraid, but they listened to every word.",
+     "vi": "Buổi tối, ông kể những chuyện rùng rợn về bão tố và cướp biển. Khách sợ lắm, nhưng vẫn nghe không sót một lời.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, he took Jim aside. \"Do you want to earn a silver coin every month?\"",
+     "vi": "Một hôm, ông kéo Jim ra một góc. \"Cháu có muốn mỗi tháng kiếm được một đồng bạc không?\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, sir!\" said Jim.",
+     "vi": "\"Có ạ!\" Jim đáp.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then keep your eyes open for a sailor with one leg. If you see him, tell me at once.\"",
+     "vi": "\"Vậy thì để mắt tìm một gã thủy thủ có một chân. Hễ thấy hắn thì báo ngay cho ta.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, Jim dreamed about that man. In his dreams, the one-legged sailor chased him over the hills.",
+     "vi": "Đêm đêm, Jim mơ thấy người đàn ông ấy. Trong mơ, gã thủy thủ một chân đuổi theo cậu khắp các ngọn đồi.",
+     "audio": "audio/l12.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👨‍⚕️ 🧓 ~😠 ☕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One evening, Doctor Livesey came to the inn. He was a kind, clever man, and he was also a judge.",
+     "vi": "Một buổi tối, bác sĩ Livesey ghé quán trọ. Ông là người tốt bụng, thông minh, lại còn làm quan tòa.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The captain banged his fist on the table. \"Silence!\" he shouted. Everyone stopped talking, except the doctor.",
+     "vi": "Ông thuyền trưởng đập tay xuống bàn. \"Im lặng!\" ông quát. Mọi người đều im bặt, trừ bác sĩ.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Were you speaking to me, sir?\" asked Doctor Livesey calmly.",
+     "vi": "\"Ông đang nói với tôi đấy à?\" bác sĩ Livesey bình tĩnh hỏi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, I was,\" said the captain.",
+     "vi": "\"Phải, chính thế,\" ông thuyền trưởng đáp.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then listen to me. You eat badly, you shout too much and you never rest.",
+     "vi": "\"Vậy thì nghe tôi đây. Ông ăn uống thất thường, quát tháo quá nhiều và chẳng bao giờ nghỉ ngơi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If you go on like this, you will be very ill.\"",
+     "vi": "Cứ thế này, ông sẽ ốm nặng đấy.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The captain opened his mouth. Then he closed it again and sat down.",
+     "vi": "Ông thuyền trưởng há miệng định cãi. Rồi ông lại ngậm miệng và ngồi xuống.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim nearly laughed. Nobody ever spoke to the captain like that!",
+     "vi": "Jim suýt bật cười. Chưa ai dám nói với ông thuyền trưởng như thế!",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐕 🧓 ~😨 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One frosty morning in January, a stranger came in. He was pale and thin, and two fingers were missing from his hand.",
+     "vi": "Một buổi sáng tháng Giêng giá rét, một người lạ bước vào. Hắn xanh xao, gầy gò, bàn tay mất hai ngón.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is my old friend Bill here?\" he asked with a nasty smile.",
+     "vi": "\"Ông bạn già Bill của tôi có ở đây không?\" hắn hỏi, nhếch mép cười khó chịu.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the captain saw him, his brown face went grey. \"Black Dog!\" he said.",
+     "vi": "Vừa thấy hắn, khuôn mặt sạm nắng của ông thuyền trưởng tái mét. \"Chó Đen!\" ông thốt lên.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The two men sat down, and they sent Jim away. Soon there were loud, angry voices, then a terrible crash.",
+     "vi": "Hai người ngồi xuống và đuổi Jim ra ngoài. Chẳng mấy chốc có tiếng cãi nhau giận dữ, rồi một tiếng đổ vỡ khủng khiếp.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Black Dog ran out of the door and down the road as fast as a hare.",
+     "vi": "Chó Đen lao ra cửa, chạy biến xuống đường nhanh như thỏ.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The captain stood there, shaking. Then he fell down on the floor.",
+     "vi": "Ông thuyền trưởng đứng đó, run lẩy bẩy. Rồi ông ngã gục xuống sàn.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🛏️ 🧓 👦 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Doctor Livesey helped the captain into bed. \"He must stay in bed for a week,\" he told Jim.",
+     "vi": "Bác sĩ Livesey đỡ ông thuyền trưởng lên giường. \"Ông ấy phải nằm nghỉ một tuần,\" ông dặn Jim.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That afternoon, the captain called Jim to his room. His voice was weak.",
+     "vi": "Chiều hôm đó, ông thuyền trưởng gọi Jim vào phòng. Giọng ông yếu ớt.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Jim, I sailed with Captain Flint, the worst pirate on the sea. Before he died, he gave me something.\"",
+     "vi": "\"Jim này, ta từng đi biển với thuyền trưởng Flint, tên cướp biển tồi tệ nhất trên biển cả. Trước khi chết, hắn đã đưa cho ta một thứ.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"His old crew want it. That is why Black Dog came. They want my sea chest.\"",
+     "vi": "\"Đám thủy thủ cũ của hắn muốn có nó. Vì thế mà Chó Đen tìm đến. Chúng muốn chiếc rương của ta.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If they send me the black spot, run to Doctor Livesey. Tell him everything.\"",
+     "vi": "\"Nếu chúng gửi cho ta dấu đen, cháu hãy chạy ngay đến chỗ bác sĩ Livesey. Kể hết cho ông ấy.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is the black spot?\" asked Jim.",
+     "vi": "\"Dấu đen là gì ạ?\" Jim hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a message from pirates. It means, 'We are coming for you.'\"",
+     "vi": "\"Đó là lời nhắn của bọn cướp biển. Nó có nghĩa là: 'Bọn ta sắp đến tìm mày.'\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "⚫ 🧓 ~😱 🚪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, a ragged stranger in a big hood came to the door.",
+     "vi": "Ngày hôm sau, một người lạ rách rưới trùm mũ to đến trước cửa.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gave the captain a small round piece of paper.",
+     "vi": "Hắn đưa cho ông thuyền trưởng một mẩu giấy tròn nhỏ.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One side was black. On the other side, someone had written, \"Ten o'clock tonight.\"",
+     "vi": "Một mặt bị tô đen. Mặt kia có người viết: \"Mười giờ tối nay.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ten o'clock!\" cried the captain. \"We still have six hours. I can get away!\"",
+     "vi": "\"Mười giờ!\" ông thuyền trưởng kêu lên. \"Còn sáu tiếng nữa. Ta vẫn trốn kịp!\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tried to stand up, but he was too old and too ill.",
+     "vi": "Ông cố đứng dậy, nhưng ông đã quá già và quá yếu.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, the old captain died quietly in his chair.",
+     "vi": "Tối hôm đó, ông thuyền trưởng già lặng lẽ qua đời trên ghế.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim felt sad. The captain was rough and loud, but he was kind to Jim in his own way.",
+     "vi": "Jim thấy buồn. Ông thuyền trưởng tuy thô lỗ, ồn ào, nhưng theo cách riêng của mình, ông vẫn tốt với Jim.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But there was no time to cry. The pirates were coming at ten!",
+     "vi": "Nhưng không có thời gian để khóc. Mười giờ bọn cướp biển sẽ đến!",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🧰 👩 👦 🪙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim and his mother opened the sea chest. Inside, there were old clothes, two shells and a bag of coins.",
+     "vi": "Jim và mẹ mở chiếc rương đi biển. Bên trong có quần áo cũ, hai vỏ ốc và một túi tiền.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the bottom, Jim found a small packet wrapped in oilcloth. He put it in his pocket.",
+     "vi": "Dưới đáy rương, Jim tìm thấy một gói nhỏ bọc vải dầu. Cậu bỏ nó vào túi áo.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The captain owed us money for his room,\" said his mother. \"I will take what is ours. Not one coin more.\"",
+     "vi": "\"Ông thuyền trưởng còn nợ nhà mình tiền phòng,\" mẹ cậu nói. \"Mẹ sẽ lấy đúng phần của mình. Không thêm một đồng nào.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She began to count the coins slowly. There were coins from many different countries!",
+     "vi": "Bà bắt đầu đếm tiền thật chậm. Có cả tiền của bao nhiêu nước khác nhau!",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, they heard a whistle on the dark road. Then they heard running feet.",
+     "vi": "Bỗng họ nghe tiếng huýt sáo trên con đường tối. Rồi tiếng chân chạy rầm rập.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mother, come on!\" whispered Jim. \"There is no time!\"",
+     "vi": "\"Mẹ ơi, đi thôi!\" Jim thì thầm. \"Không còn thời gian nữa!\"",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🌉 👦 👩 🏮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim and his mother ran out into the night. They hid under a small bridge near the inn.",
+     "vi": "Jim và mẹ chạy ra ngoài trời đêm. Họ nấp dưới một cây cầu nhỏ gần quán trọ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Seven or eight men with lanterns ran into the Admiral Benbow. Jim heard them throw things around.",
+     "vi": "Bảy, tám gã đàn ông cầm đèn lồng xông vào quán Đô đốc Benbow. Jim nghe tiếng chúng quăng quật đồ đạc.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Someone has been here before us!\" shouted one man. \"The packet is gone!\"",
+     "vi": "\"Có đứa đến đây trước chúng ta rồi!\" một gã hét lên. \"Cái gói mất rồi!\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Find the boy! Find him!\"",
+     "vi": "\"Tìm thằng nhóc! Tìm nó ngay!\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother held his hand very tightly.",
+     "vi": "Mẹ nắm chặt lấy tay cậu.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, from far away, came the sound of horses. Some riders with lights were coming fast.",
+     "vi": "Rồi từ xa vọng lại tiếng vó ngựa. Mấy người cưỡi ngựa cầm đèn đang phi nhanh tới.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pirates were afraid. They ran away into the dark, and they did not come back.",
+     "vi": "Bọn cướp biển hoảng sợ. Chúng chạy biến vào bóng tối và không quay lại nữa.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "home",
+   "art": "📜 👨‍⚕️ 🎩 ~😃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim took the packet to Doctor Livesey. The doctor was at the big house of his friend, Squire Trelawney.",
+     "vi": "Jim mang cái gói đến chỗ bác sĩ Livesey. Bác sĩ đang ở ngôi nhà lớn của bạn ông, ngài điền chủ Trelawney.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The squire was a big, cheerful man with a loud voice.",
+     "vi": "Ngài điền chủ là một người to lớn, vui tính, giọng oang oang.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The doctor opened the packet carefully. Inside, there was an old map of an island.",
+     "vi": "Bác sĩ cẩn thận mở cái gói. Bên trong có một tấm bản đồ cũ vẽ một hòn đảo.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Three red crosses were on the map. Next to one, someone had written, \"Most of the treasure is here.\"",
+     "vi": "Trên bản đồ có ba dấu thập đỏ. Cạnh một dấu, có người đã viết: \"Phần lớn kho báu ở đây.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Flint's treasure!\" cried the squire. He jumped up and danced around the room.",
+     "vi": "\"Kho báu của Flint!\" ngài điền chủ reo lên. Ông bật dậy, nhảy múa khắp phòng.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will buy a ship in Bristol! Livesey, you will be our doctor, and Jim will be our cabin boy!\"",
+     "vi": "\"Tôi sẽ mua một con tàu ở Bristol! Livesey, anh sẽ làm bác sĩ trên tàu, còn Jim sẽ làm chú bé giúp việc!\"",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🤫 👨‍⚕️ 🎩 ✉️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The doctor looked worried. \"Squire, I am afraid of only one man.\"",
+     "vi": "Bác sĩ có vẻ lo lắng. \"Ngài điền chủ, tôi chỉ sợ đúng một người thôi.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is it? Tell me his name!\"",
+     "vi": "\"Ai thế? Nói tên hắn ra!\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You,\" said the doctor. \"You talk too much. Please, tell nobody about this map.\"",
+     "vi": "\"Chính ngài,\" bác sĩ đáp. \"Ngài nói nhiều quá. Làm ơn đừng kể với ai về tấm bản đồ này.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The squire promised. Then he went to Bristol, and he told everybody.",
+     "vi": "Ngài điền chủ hứa. Rồi ông đến Bristol, và kể cho tất cả mọi người.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Weeks later, a letter came. The squire had a ship, the Hispaniola, and a crew of sailors too.",
+     "vi": "Vài tuần sau, có thư gửi về. Ngài điền chủ đã có tàu, tên là Hispaniola, và có cả thủy thủ đoàn.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A friendly old sailor helped me find good men,\" he wrote. \"His name is Long John Silver. He will be our cook.\"",
+     "vi": "\"Một ông thủy thủ già thân thiện đã giúp tôi tìm được những người giỏi,\" ông viết. \"Tên ông ấy là Long John Silver. Ông ấy sẽ làm đầu bếp cho chúng ta.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He has only one leg, but he is as strong as a horse!\"",
+     "vi": "\"Ông ấy chỉ có một chân, nhưng khỏe như voi!\"",
+     "audio": "audio/l67.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🦜 🦯 👦 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim said goodbye to his mother and went to Bristol. The city was full of ships, sailors and seabirds.",
+     "vi": "Jim chào tạm biệt mẹ rồi lên đường đến Bristol. Thành phố đầy tàu thuyền, thủy thủ và chim biển.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The squire sent him with a letter to Silver's inn by the harbour.",
+     "vi": "Ngài điền chủ sai cậu mang thư đến quán trọ của Silver cạnh bến cảng.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim's heart was beating fast. A sailor with one leg! Was this the man?",
+     "vi": "Tim Jim đập thình thịch. Một thủy thủ có một chân! Có phải người đó không?",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Long John Silver was not frightening at all. He was tall and clean, with a big, happy face.",
+     "vi": "Nhưng Long John Silver chẳng đáng sợ chút nào. Ông cao lớn, sạch sẽ, khuôn mặt to và vui vẻ.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He moved quickly on his crutch.",
+     "vi": "Ông đi lại thoăn thoắt trên chiếc nạng.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On his shoulder sat a green parrot. \"Pieces of eight! Pieces of eight!\" it screamed.",
+     "vi": "Trên vai ông có một con vẹt xanh. \"Đồng bạc! Đồng bạc!\" nó rít lên.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Her name is Captain Flint, after the famous pirate,\" said Silver. \"Shake my hand, Jim, my boy!\"",
+     "vi": "\"Tên nó là Thuyền trưởng Flint, đặt theo tên tên cướp biển nổi tiếng,\" Silver nói. \"Bắt tay ta nào, Jim, cậu bé của ta!\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim shook his hand. \"He is a good man,\" Jim thought.",
+     "vi": "Jim bắt tay ông. \"Ông ấy là người tốt,\" Jim nghĩ.",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "⛵ 🧑‍✈️ ~😠 🌅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The captain of the Hispaniola was Captain Smollett. He was a strict man, and he did not smile much.",
+     "vi": "Thuyền trưởng của tàu Hispaniola là thuyền trưởng Smollett. Ông là người nghiêm khắc và ít khi cười.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir, I do not like this trip,\" he told the squire. \"And I do not like the crew.\"",
+     "vi": "\"Thưa ngài, tôi không thích chuyến đi này,\" ông nói với ngài điền chủ. \"Và tôi không thích đám thủy thủ.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everybody on this ship knows about the treasure and the map. Nobody told me!\"",
+     "vi": "\"Cả con tàu này ai cũng biết chuyện kho báu và tấm bản đồ. Vậy mà chẳng ai nói với tôi!\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The squire's face went red. The doctor looked at him, and the squire looked at his shoes.",
+     "vi": "Mặt ngài điền chủ đỏ lựng. Bác sĩ nhìn ông, còn ngài điền chủ thì cúi nhìn đôi giày của mình.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Early the next morning, the Hispaniola sailed out to sea. Jim stood at the side, full of joy.",
+     "vi": "Sáng sớm hôm sau, tàu Hispaniola giương buồm ra khơi. Jim đứng bên mạn tàu, lòng tràn ngập niềm vui.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not know it yet, but danger was sailing with them.",
+     "vi": "Cậu chưa biết rằng hiểm nguy cũng đang đi cùng họ trên con tàu ấy.",
+     "audio": "audio/l81.mp3"
+    }
+   ],
+   "img": "img/p12.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "treasure-island-q1",
+   "type": "choice",
+   "prompt": "Why did the captain pay Jim a silver coin every month?",
+   "promptVi": "Vì sao ông thuyền trưởng trả Jim một đồng bạc mỗi tháng?",
+   "img": "🪙",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "To clean his sea chest."
+    },
+    {
+     "text": "To watch for a sailor with one leg."
+    },
+    {
+     "text": "To bring him food every day."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "treasure-island-q2",
+   "type": "choice",
+   "prompt": "What did Jim find at the bottom of the sea chest?",
+   "promptVi": "Jim tìm thấy gì dưới đáy rương?",
+   "img": "🧰",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A big bag of gold."
+    },
+    {
+     "text": "A small packet with a map inside."
+    },
+    {
+     "text": "A green parrot."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "treasure-island-q3",
+   "type": "choice",
+   "prompt": "Why did Jim's mother take only some of the coins?",
+   "promptVi": "Vì sao mẹ Jim chỉ lấy một phần số tiền?",
+   "img": "👩",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "She took only the money the captain owed."
+    },
+    {
+     "text": "The pirates took the rest."
+    },
+    {
+     "text": "The other coins were not real."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "treasure-island-q4",
+   "type": "choice",
+   "prompt": "What mistake did the squire make in Bristol?",
+   "promptVi": "Ngài điền chủ đã sai lầm gì ở Bristol?",
+   "img": "🎩",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He told everybody about the treasure."
+    },
+    {
+     "text": "He forgot the map at home."
+    },
+    {
+     "text": "He bought a very small ship."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "treasure-island-q5",
+   "type": "choice",
+   "prompt": "Why was Captain Smollett unhappy before the trip?",
+   "promptVi": "Vì sao thuyền trưởng Smollett không vui trước chuyến đi?",
+   "img": "🧑‍✈️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He wanted to be the cook."
+    },
+    {
+     "text": "The crew knew too much about the treasure."
+    },
+    {
+     "text": "The ship was old and broken."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

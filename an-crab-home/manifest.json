@@ -1,0 +1,143 @@
+{
+  "id": "lib-an-crab-home",
+  "strand": "A",
+  "level": "k",
+  "title": "Little Crab's New Home",
+  "titleVi": "Ngôi nhà mới của cua nhỏ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện động vật VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/an-crab-home",
+  "bytes": 356704,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 500,
+      "sha": "d2eb065bf4ce37a5"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25869,
+      "sha": "85002ffa275cdbc1"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 22797,
+      "sha": "9423e9e4549418b9"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 32781,
+      "sha": "74fd66d299e705be"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 24237,
+      "sha": "c8cd935dd826a98e"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22509,
+      "sha": "7cd252b091998cf7"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18189,
+      "sha": "341a7fac5e117bf2"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32877,
+      "sha": "38921b2fea40c9c1"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15597,
+      "sha": "ea87bbc0d1b355c2"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11565,
+      "sha": "88d8e807ac93056b"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13005,
+      "sha": "69291287f85951f9"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11181,
+      "sha": "9c0822f8ae073719"
+    },
+    {
+      "path": "audio/w-big.mp3",
+      "bytes": 9596,
+      "sha": "ebdc3474789a520d"
+    },
+    {
+      "path": "audio/w-can.mp3",
+      "bytes": 9884,
+      "sha": "dd5aba8658c0f061"
+    },
+    {
+      "path": "audio/w-crab.mp3",
+      "bytes": 9884,
+      "sha": "aaffbf4a11960b37"
+    },
+    {
+      "path": "audio/w-perfect.mp3",
+      "bytes": 12044,
+      "sha": "18b1bda676965858"
+    },
+    {
+      "path": "audio/w-shell.mp3",
+      "bytes": 9884,
+      "sha": "a66f5990c38aae01"
+    },
+    {
+      "path": "audio/w-small.mp3",
+      "bytes": 10604,
+      "sha": "3cb2a28541de0368"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 8430,
+      "sha": "f47993df7cf5c7ac"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 9640,
+      "sha": "1042c1271ea3e141"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 9656,
+      "sha": "b74c19e834c3f6e3"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 7438,
+      "sha": "df574835a7ba0250"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 10600,
+      "sha": "4db7b053a2d718a1"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 13936,
+      "sha": "dceefc699d29b351"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4001,
+      "sha": "a59d091c72f6e0de"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

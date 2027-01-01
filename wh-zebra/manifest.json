@@ -1,0 +1,138 @@
+{
+  "id": "lib-wh-zebra",
+  "strand": "A",
+  "level": "k",
+  "title": "Why Do Zebras Have Stripes?",
+  "titleVi": "Vì sao ngựa vằn có sọc?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-zebra",
+  "bytes": 395743,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 471,
+      "sha": "7ca726dac61cd181"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 19341,
+      "sha": "a7183d7df12dcf8c"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 18669,
+      "sha": "bcc52b54f99e8187"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 29901,
+      "sha": "5db11a2da9ba242e"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 29229,
+      "sha": "b31a6c1ba37fd80d"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 28461,
+      "sha": "45f452aea3f889d5"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 16941,
+      "sha": "1f036a778bba8822"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13869,
+      "sha": "3cd6383eb0513ea9"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15693,
+      "sha": "d0e9101583a167db"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13677,
+      "sha": "f1652cf65c95a492"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14637,
+      "sha": "5743429ff50f7216"
+    },
+    {
+      "path": "audio/w-fly.mp3",
+      "bytes": 10892,
+      "sha": "ff940bb8da7f5420"
+    },
+    {
+      "path": "audio/w-neck.mp3",
+      "bytes": 8876,
+      "sha": "2104bb1eeb5f3a28"
+    },
+    {
+      "path": "audio/w-safe.mp3",
+      "bytes": 9884,
+      "sha": "f38618807acad8a4"
+    },
+    {
+      "path": "audio/w-shell.mp3",
+      "bytes": 9884,
+      "sha": "a66f5990c38aae01"
+    },
+    {
+      "path": "audio/w-stripes.mp3",
+      "bytes": 11324,
+      "sha": "8961eeead5888b7a"
+    },
+    {
+      "path": "audio/w-trunk.mp3",
+      "bytes": 9884,
+      "sha": "d2d64d5ada79e212"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20658,
+      "sha": "22506ef299399d78"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 30814,
+      "sha": "274506cf9893b2ce"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 22966,
+      "sha": "40818ff88a9e2891"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 19756,
+      "sha": "51d2bf4b1bfa3556"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 9120,
+      "sha": "22b3e10f6fb4a3df"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 26680,
+      "sha": "2f6782d86257eb4e"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4116,
+      "sha": "99a542579e9da063"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

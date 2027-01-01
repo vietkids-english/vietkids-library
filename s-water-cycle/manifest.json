@@ -1,0 +1,153 @@
+{
+  "id": "lib-s-water-cycle",
+  "strand": "B",
+  "level": "g2",
+  "title": "Where Does Rain Come From?",
+  "titleVi": "Mưa từ đâu đến?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-water-cycle",
+  "bytes": 414659,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 528,
+      "sha": "50d2b570c3cec95f"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 13101,
+      "sha": "3e66e70106255018"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 24909,
+      "sha": "8d506abed3907f19"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 28749,
+      "sha": "17b35a63ac2ed35d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 33357,
+      "sha": "76c893eaa9d4e8d0"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 35757,
+      "sha": "d97c64dc4ebb0832"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26541,
+      "sha": "cda27cabad513246"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 21165,
+      "sha": "00eccac3490ddb5f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 54861,
+      "sha": "8825de0b94f5afb7"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11565,
+      "sha": "31b98039e83179a8"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15789,
+      "sha": "01560a7bda2ac4d8"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12045,
+      "sha": "7bb9332df4e90962"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13197,
+      "sha": "98e9a7732d49335a"
+    },
+    {
+      "path": "audio/w-cloud.mp3",
+      "bytes": 9740,
+      "sha": "dcedd8f92950e8f4"
+    },
+    {
+      "path": "audio/w-cycle.mp3",
+      "bytes": 10460,
+      "sha": "34a485be6474b441"
+    },
+    {
+      "path": "audio/w-rain.mp3",
+      "bytes": 10172,
+      "sha": "bfc74bc6a26ece3b"
+    },
+    {
+      "path": "audio/w-river.mp3",
+      "bytes": 10460,
+      "sha": "995e8bf4996c8805"
+    },
+    {
+      "path": "audio/w-sea.mp3",
+      "bytes": 9596,
+      "sha": "40de6c6a22c97f7b"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10028,
+      "sha": "2b84a430961259e3"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 5374,
+      "sha": "cd53dfcf38ea792e"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 8302,
+      "sha": "6560f50f2a91f3fb"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 3790,
+      "sha": "011fbc4ca00863fb"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 3852,
+      "sha": "64e478d864541e56"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 6684,
+      "sha": "b328a9f08c6584ad"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 20368,
+      "sha": "94ecb805f94e8f74"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 9890,
+      "sha": "ac7824a6657a0538"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4379,
+      "sha": "990a569e24f16f02"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

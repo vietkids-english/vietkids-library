@@ -1,0 +1,158 @@
+{
+  "id": "lib-bremen",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Bremen Town Musicians",
+  "titleVi": "Những nhạc sĩ thành Bremen",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ Grimm (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/bremen",
+  "bytes": 581262,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 595,
+      "sha": "4fda15431823c8af"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 30285,
+      "sha": "449bfbc0c7d139d7"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 29613,
+      "sha": "247d880930175e8e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 26541,
+      "sha": "4866852b095e4128"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 36237,
+      "sha": "f88c0463a5c02997"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 19917,
+      "sha": "1167beed2f273b9c"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 48045,
+      "sha": "525bce77c1e16a6e"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 27885,
+      "sha": "58ecee5499dc9091"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 21837,
+      "sha": "abe5beff0a1de953"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 25677,
+      "sha": "0daacb25de9672c8"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32205,
+      "sha": "3e407859e77bfa5f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13293,
+      "sha": "71cf4900f64c5893"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15789,
+      "sha": "7ec971b4c0ac88be"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 9741,
+      "sha": "3cc2e0ac52c931c5"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13677,
+      "sha": "407863b7f49f6d59"
+    },
+    {
+      "path": "audio/w-donkey.mp3",
+      "bytes": 10604,
+      "sha": "5522b4013405502c"
+    },
+    {
+      "path": "audio/w-music.mp3",
+      "bytes": 10748,
+      "sha": "8fb4b5da8a6a4e78"
+    },
+    {
+      "path": "audio/w-robber.mp3",
+      "bytes": 10460,
+      "sha": "acfa18cde6903597"
+    },
+    {
+      "path": "audio/w-rooster.mp3",
+      "bytes": 11324,
+      "sha": "a44ab22970354ad2"
+    },
+    {
+      "path": "audio/w-together.mp3",
+      "bytes": 11468,
+      "sha": "6fbad9905f0cd44e"
+    },
+    {
+      "path": "audio/w-window.mp3",
+      "bytes": 9596,
+      "sha": "408e9afbe4a8bde3"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 24332,
+      "sha": "307a7e2b7b687dd1"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22132,
+      "sha": "8684f50bc7d7e629"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 30058,
+      "sha": "b3735f0eb741903d"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14646,
+      "sha": "5f3969dddd6cac6f"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 41474,
+      "sha": "6f6739d709c423ec"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 28040,
+      "sha": "d990769f36ba144d"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5043,
+      "sha": "73aa81e6d0a0278a"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

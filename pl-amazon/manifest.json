@@ -1,0 +1,153 @@
+{
+  "id": "lib-pl-amazon",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Amazon Rainforest",
+  "titleVi": "Rừng mưa Amazon",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách địa danh VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pl-amazon",
+  "bytes": 541300,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 565,
+      "sha": "afc038250ebb5795"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 34413,
+      "sha": "e643462608ae2c3e"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14637,
+      "sha": "de08566024ba4a54"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 36141,
+      "sha": "4718cfbb4c4ca399"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15117,
+      "sha": "f1efe54427cec8da"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 36813,
+      "sha": "1c6eefdae6805c91"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26829,
+      "sha": "1492bcd993927e6d"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 16269,
+      "sha": "35196c7886ee904d"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 37677,
+      "sha": "972cb1a7bb695628"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27309,
+      "sha": "a06d1161e838ee3f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12333,
+      "sha": "03a0c79481b5d1d1"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15213,
+      "sha": "553a2c6d30558767"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14445,
+      "sha": "78d9f4be7277f7fd"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 17948,
+      "sha": "f8fddb1e054eafc1"
+    },
+    {
+      "path": "audio/w-air.mp3",
+      "bytes": 9596,
+      "sha": "75f2bfea96a40362"
+    },
+    {
+      "path": "audio/w-dolphin.mp3",
+      "bytes": 11036,
+      "sha": "8209a4ec0dbcd5ca"
+    },
+    {
+      "path": "audio/w-parrot.mp3",
+      "bytes": 10748,
+      "sha": "7f029ed4ab0b4ade"
+    },
+    {
+      "path": "audio/w-rainforest.mp3",
+      "bytes": 12620,
+      "sha": "1d6224ff3a2414c1"
+    },
+    {
+      "path": "audio/w-river.mp3",
+      "bytes": 10460,
+      "sha": "efd5770d9bf52bec"
+    },
+    {
+      "path": "audio/w-snake.mp3",
+      "bytes": 10460,
+      "sha": "f542cd696d3ce0ca"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 33044,
+      "sha": "5601bbb0e91523c0"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17466,
+      "sha": "bd10ba064deb3cd4"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 12638,
+      "sha": "ec365248557adf3f"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 38512,
+      "sha": "5c1e5448ba28f936"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 24848,
+      "sha": "be338b00d97e382f"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 39434,
+      "sha": "4f365907185d017c"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4729,
+      "sha": "03858432a23a7dd5"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

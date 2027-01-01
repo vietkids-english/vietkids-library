@@ -1,0 +1,148 @@
+{
+  "id": "lib-stone-soup",
+  "strand": "B",
+  "level": "g2",
+  "title": "Stone Soup",
+  "titleVi": "Nồi canh đá",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện dân gian châu Âu (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/stone-soup",
+  "bytes": 481341,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 558,
+      "sha": "cd3685a60115f772"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 14636,
+      "sha": "750176ea3ba65f98"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 23949,
+      "sha": "fad034c014b0a2ef"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 29229,
+      "sha": "fe8a374298675894"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 29421,
+      "sha": "5b4e2d4c72df19ca"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 19341,
+      "sha": "67bfed156225d241"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 38157,
+      "sha": "ac8dbb382fdaa097"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 18957,
+      "sha": "42839370788286c8"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 28557,
+      "sha": "f9477e44855e183c"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 25293,
+      "sha": "dd653ba78bb295fd"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 16461,
+      "sha": "24e854ef8aace030"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11661,
+      "sha": "6801631f91192219"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12237,
+      "sha": "6774c765edf37ac7"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12332,
+      "sha": "fd9c8d6608db655f"
+    },
+    {
+      "path": "audio/w-carrot.mp3",
+      "bytes": 10316,
+      "sha": "f45db9feda05d04e"
+    },
+    {
+      "path": "audio/w-hungry.mp3",
+      "bytes": 11612,
+      "sha": "02fd5d53e1ea7e31"
+    },
+    {
+      "path": "audio/w-pot.mp3",
+      "bytes": 9740,
+      "sha": "1b43d8533bbba323"
+    },
+    {
+      "path": "audio/w-share.mp3",
+      "bytes": 9452,
+      "sha": "1952991918b9f8b1"
+    },
+    {
+      "path": "audio/w-soup.mp3",
+      "bytes": 9596,
+      "sha": "69abce0c06afe8c4"
+    },
+    {
+      "path": "audio/w-stone.mp3",
+      "bytes": 10316,
+      "sha": "562b9ddec9703c61"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 32820,
+      "sha": "869b706ba0f6bd44"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 21656,
+      "sha": "9eb58347b87db413"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 22418,
+      "sha": "1aaf7275940bdbac"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26120,
+      "sha": "1327a25430a9239c"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 31990,
+      "sha": "50cf65b0f9fcaf3c"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4516,
+      "sha": "56f1f4dcf4d2c43d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

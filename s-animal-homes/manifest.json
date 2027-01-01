@@ -1,0 +1,153 @@
+{
+  "id": "lib-s-animal-homes",
+  "strand": "B",
+  "level": "g1",
+  "title": "Animal Homes",
+  "titleVi": "Nhà của các con vật",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-animal-homes",
+  "bytes": 380054,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 524,
+      "sha": "d063b2d026e2b6b6"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 26061,
+      "sha": "ec320cb1958422ae"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13293,
+      "sha": "1f9912cd811b4efb"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 12333,
+      "sha": "bb25a2021107a43f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13005,
+      "sha": "189932e0584c1777"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 13581,
+      "sha": "f047daeedbb0215d"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 16845,
+      "sha": "6a948752ac190c4b"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 12813,
+      "sha": "18b683b90e04602e"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 19341,
+      "sha": "1718d00a9f4b2f08"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11757,
+      "sha": "94a5c31304653cbc"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11853,
+      "sha": "6c05a6abbef06319"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12333,
+      "sha": "1e347813bd6e7821"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14060,
+      "sha": "31e04f87596b4c70"
+    },
+    {
+      "path": "audio/w-den.mp3",
+      "bytes": 10028,
+      "sha": "ca16205a9a40b2f0"
+    },
+    {
+      "path": "audio/w-hive.mp3",
+      "bytes": 9596,
+      "sha": "7dca98c16fdf1ed3"
+    },
+    {
+      "path": "audio/w-home.mp3",
+      "bytes": 10028,
+      "sha": "ff86b31b58b9f12f"
+    },
+    {
+      "path": "audio/w-nest.mp3",
+      "bytes": 10028,
+      "sha": "df379f9382d9194f"
+    },
+    {
+      "path": "audio/w-shell.mp3",
+      "bytes": 9884,
+      "sha": "a47876c9d8cca0d4"
+    },
+    {
+      "path": "audio/w-web.mp3",
+      "bytes": 10316,
+      "sha": "e659081e2eaa2508"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 24936,
+      "sha": "5cc7dcdfa1d5503d"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20960,
+      "sha": "cd205234ccab43d5"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17664,
+      "sha": "9cd178ec9d0a853c"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 21510,
+      "sha": "6123b6be400acf5d"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 8442,
+      "sha": "ddc212be8515753e"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12662,
+      "sha": "1c09c571d8ac86f6"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 32266,
+      "sha": "e4440fd8726f2039"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3935,
+      "sha": "ef096e28bc26421d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

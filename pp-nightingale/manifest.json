@@ -1,0 +1,148 @@
+{
+  "id": "lib-pp-nightingale",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Lady with the Lamp",
+  "titleVi": "Người phụ nữ cầm đèn",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-nightingale",
+  "bytes": 473405,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 559,
+      "sha": "16f627c3dfdc8cbc"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 24621,
+      "sha": "71bcb437b7420d85"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14733,
+      "sha": "c7995e6f315673e4"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 20396,
+      "sha": "3d555b255c0d49c7"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 20013,
+      "sha": "7c80e499b10d2ffb"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 42861,
+      "sha": "13823a0fb94fe207"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24621,
+      "sha": "3a6e08f07bcd574c"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 16173,
+      "sha": "ab971ce85bc91d39"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 35373,
+      "sha": "0a8534d3333f365e"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 31533,
+      "sha": "9fc1d6165444697d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14157,
+      "sha": "30ef356b1cfb0b94"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12717,
+      "sha": "dacee93ce2c6886c"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15885,
+      "sha": "f6da51b26717e0d2"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12333,
+      "sha": "03816bf252201849"
+    },
+    {
+      "path": "audio/w-care.mp3",
+      "bytes": 9884,
+      "sha": "f872df9f4b2ae040"
+    },
+    {
+      "path": "audio/w-clean.mp3",
+      "bytes": 11180,
+      "sha": "b195618425f5fd3a"
+    },
+    {
+      "path": "audio/w-hospital.mp3",
+      "bytes": 11756,
+      "sha": "01b95232ab0fe29d"
+    },
+    {
+      "path": "audio/w-lamp.mp3",
+      "bytes": 9596,
+      "sha": "00addf08a177d3d3"
+    },
+    {
+      "path": "audio/w-nurse.mp3",
+      "bytes": 9884,
+      "sha": "d270a1e019ae8522"
+    },
+    {
+      "path": "audio/w-sick.mp3",
+      "bytes": 10028,
+      "sha": "a0315f1dc17a261e"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 21468,
+      "sha": "5f85e08f2eddfd8f"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 25514,
+      "sha": "fecb088ea0045dab"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20510,
+      "sha": "60be3fd9efb4df66"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 23778,
+      "sha": "c5a8ba37db43f80e"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 29164,
+      "sha": "54ec96b737e436e3"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4668,
+      "sha": "51e3c5326dd6990a"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

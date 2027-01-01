@@ -1,0 +1,173 @@
+{
+  "id": "lib-vn-dog-cat-pearl",
+  "strand": "B",
+  "level": "g2",
+  "title": "Why Dogs and Cats Don't Get Along",
+  "titleVi": "Chó, mèo và viên ngọc",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-dog-cat-pearl",
+  "bytes": 573700,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 610,
+      "sha": "ce777a2dd9971b9d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 30861,
+      "sha": "8b2353c9b687ad2b"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 20205,
+      "sha": "73e73145c0db7dd8"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 14349,
+      "sha": "c01fd1abb8f79f84"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 19629,
+      "sha": "d219b3bf4e21d0ed"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 30285,
+      "sha": "0c4e17af2b337456"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25485,
+      "sha": "1214bbe153ac8cce"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 37869,
+      "sha": "388764e902527e11"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 24141,
+      "sha": "497ebbf6bb81798a"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 34029,
+      "sha": "17a0b654394ce73f"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 20109,
+      "sha": "1191e4c41bf87deb"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29805,
+      "sha": "2707d7b915bb9b8a"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11853,
+      "sha": "bd085c0fb6558cd5"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15981,
+      "sha": "1fb9b8f537745b55"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12621,
+      "sha": "7e0c917b6b4445ac"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15405,
+      "sha": "5b205b97a2d6bbdb"
+    },
+    {
+      "path": "audio/w-cat.mp3",
+      "bytes": 9884,
+      "sha": "ea8a4bff93c1fb9e"
+    },
+    {
+      "path": "audio/w-dog.mp3",
+      "bytes": 9308,
+      "sha": "68f1893e61d3ea40"
+    },
+    {
+      "path": "audio/w-mouse.mp3",
+      "bytes": 9740,
+      "sha": "9c9ec066447bd80a"
+    },
+    {
+      "path": "audio/w-pearl.mp3",
+      "bytes": 10748,
+      "sha": "4280676df560920d"
+    },
+    {
+      "path": "audio/w-river.mp3",
+      "bytes": 10460,
+      "sha": "49d1600a6f4efe29"
+    },
+    {
+      "path": "audio/w-swim.mp3",
+      "bytes": 10460,
+      "sha": "d1789dcf99e9c4b5"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 38070,
+      "sha": "44f99dd3d4166cef"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 24718,
+      "sha": "d31e54083aeae6b0"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 13380,
+      "sha": "81e2e6d15f093e38"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 20324,
+      "sha": "e105b0cbc542a76a"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 18014,
+      "sha": "38b0053796d29afa"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12138,
+      "sha": "792fc7728deaafde"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 17222,
+      "sha": "695a5a859752027c"
+    },
+    {
+      "path": "img/v07.webp",
+      "bytes": 20636,
+      "sha": "3f91256da1760d2c"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5361,
+      "sha": "0ccb6edd1ddaf709"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,502 @@
+{
+ "id": "pp-da-vinci",
+ "pack": "lib-pp-da-vinci",
+ "title": "Leonardo da Vinci's Notebooks",
+ "titleVi": "Những cuốn sổ của Leonardo da Vinci",
+ "emoji": "🎨",
+ "level": "g3",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Look closely and ask questions. Art and science can be good friends.",
+  "vi": "Hãy quan sát kỹ và đặt câu hỏi. Nghệ thuật và khoa học có thể là đôi bạn tốt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "draw",
+   "vi": "vẽ",
+   "img": "✏️",
+   "audio": "audio/w-draw.mp3"
+  },
+  {
+   "word": "paint",
+   "vi": "vẽ tranh màu",
+   "img": "🎨",
+   "audio": "audio/w-paint.mp3"
+  },
+  {
+   "word": "angel",
+   "vi": "thiên thần",
+   "img": "👼",
+   "audio": "audio/w-angel.mp3"
+  },
+  {
+   "word": "mirror",
+   "vi": "cái gương",
+   "img": "👀",
+   "audio": "audio/w-mirror.mp3"
+  },
+  {
+   "word": "wing",
+   "vi": "cái cánh",
+   "img": "🦇",
+   "audio": "audio/w-wing.mp3"
+  },
+  {
+   "word": "smile",
+   "vi": "nụ cười",
+   "img": "🙂",
+   "audio": "audio/w-smile.mp3"
+  },
+  {
+   "word": "notebook",
+   "vi": "sổ tay",
+   "img": "📓",
+   "audio": "audio/w-notebook.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🌿 ⛰️ 🦎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leonardo was a boy in a village in Italy.",
+     "vi": "Leonardo từng là một cậu bé ở một làng quê nước Ý.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lived more than five hundred years ago.",
+     "vi": "Cậu sống cách đây hơn năm trăm năm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He loved to look at things.",
+     "vi": "Cậu rất thích ngắm nghía mọi vật.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maybe his pockets were full of leaves and stones.",
+     "vi": "Chắc hẳn túi cậu đầy lá cây và đá cuội.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maybe there was a little lizard in there too!",
+     "vi": "Có khi còn có cả một chú thằn lằn!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He liked to draw what he saw.",
+     "vi": "Thấy gì cậu cũng thích vẽ.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He drew birds, flowers, horses and water.",
+     "vi": "Cậu vẽ chim, vẽ hoa, vẽ ngựa, vẽ nước.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why does water go round and round?\" he wondered.",
+     "vi": "\"Sao nước cứ xoáy tròn nhỉ?\" cậu thắc mắc.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎨 👼 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Young Leonardo went to the city of Florence.",
+     "vi": "Chàng trai Leonardo đến thành phố Florence.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He learned from a painter named Verrocchio.",
+     "vi": "Anh học nghề ở xưởng của họa sĩ Verrocchio.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He washed brushes and mixed colours.",
+     "vi": "Anh rửa cọ và pha màu.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, the teacher painted a big picture.",
+     "vi": "Một hôm, thầy vẽ một bức tranh lớn.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Paint one angel here,\" he told Leonardo.",
+     "vi": "\"Con vẽ một thiên thần vào đây,\" thầy bảo Leonardo.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leonardo painted the angel. It was soft and beautiful.",
+     "vi": "Leonardo vẽ xong. Thiên thần dịu dàng và đẹp tuyệt.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The teacher looked and looked.",
+     "vi": "Thầy ngắm mãi, ngắm mãi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say he was very surprised. His student was so good!",
+     "vi": "Người ta kể thầy sững sờ. Học trò giỏi quá!",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📓 ✋ 🔍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leonardo wrote with his left hand.",
+     "vi": "Leonardo viết bằng tay trái.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He often wrote backwards, from right to left.",
+     "vi": "Ông thường viết ngược, từ phải sang trái.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Let's imagine a friend with his notebook.",
+     "vi": "Thử tưởng tượng một anh bạn ngó trộm sổ của ông nhé.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The friend turned it this way.",
+     "vi": "Anh bạn xoay sổ bên này.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He turned it that way.",
+     "vi": "Anh lại xoay bên kia.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He even turned it upside down!",
+     "vi": "Anh còn lộn ngược cả sổ lên!",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot read one word!\" said the friend.",
+     "vi": "\"Tôi chẳng đọc nổi một chữ!\" anh bạn kêu.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Try a mirror,\" said Leonardo with a smile.",
+     "vi": "\"Thử soi gương xem,\" Leonardo cười.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the mirror, all the words looked right again.",
+     "vi": "Soi vào gương, chữ lại xuôi như thường.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐦 🦇 ✈️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leonardo watched birds for hours.",
+     "vi": "Leonardo ngắm chim hàng giờ liền.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How do they stay up there?\" he asked.",
+     "vi": "\"Làm sao chúng ở mãi trên cao được?\" ông hỏi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at bats too.",
+     "vi": "Ông xem cả dơi nữa.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he drew flying machines with big wings.",
+     "vi": "Rồi ông vẽ những cỗ máy bay có đôi cánh to.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some wings looked like bat wings.",
+     "vi": "Có cái cánh trông hệt cánh dơi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People could not fly with them then.",
+     "vi": "Hồi đó chưa ai bay được bằng những máy ấy.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first real plane flew about four hundred years later.",
+     "vi": "Khoảng bốn trăm năm sau, máy bay thật đầu tiên mới cất cánh.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leonardo dreamed of flying long before that!",
+     "vi": "Leonardo đã mơ được bay từ trước đó rất lâu!",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🖼️ 🙂 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leonardo also painted a woman with a small smile.",
+     "vi": "Leonardo còn vẽ một người phụ nữ mỉm cười nhẹ.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "We call the painting the Mona Lisa.",
+     "vi": "Bức tranh ấy được gọi là Mona Lisa.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Is she happy? Is she shy?",
+     "vi": "Nàng đang vui ư? Hay đang e thẹn?",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Look at her again. Does the smile change?",
+     "vi": "Nhìn lại xem. Nụ cười có khác đi không?",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leonardo worked on the picture for years.",
+     "vi": "Leonardo vẽ bức tranh ấy suốt mấy năm trời.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A little paint here, a little paint there.",
+     "vi": "Chỗ này thêm chút màu, chỗ kia thêm chút màu.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, the painting is in a museum in Paris.",
+     "vi": "Ngày nay, bức tranh nằm trong một bảo tàng ở Paris.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many, many people go to see her smile.",
+     "vi": "Rất, rất nhiều người đến ngắm nụ cười của nàng.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "❓ 🐦 👅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "His notebooks were full of questions and things to do.",
+     "vi": "Sổ của ông đầy câu hỏi và những việc cần làm.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One line said, \"Describe the tongue of the woodpecker.\"",
+     "vi": "Có một dòng ghi: \"Tả cái lưỡi của chim gõ kiến.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A woodpecker's tongue!",
+     "vi": "Lưỡi chim gõ kiến cơ đấy!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Who thinks about that? Leonardo did!",
+     "vi": "Ai lại đi nghĩ chuyện đó? Leonardo đấy!",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You can have a question notebook too.",
+     "vi": "Con cũng có thể làm một cuốn sổ tay câu hỏi.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "What do you want to know?",
+     "vi": "Con muốn biết điều gì?",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Write it down, and draw it.",
+     "vi": "Hãy ghi lại, rồi vẽ ra.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You can write from left to right. That is fine!",
+     "vi": "Con cứ viết từ trái sang phải. Thế là ổn rồi!",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-da-vinci-q1",
+   "type": "choice",
+   "prompt": "What does young Leonardo like to do?",
+   "promptVi": "Cậu bé Leonardo thích làm gì?",
+   "img": "✏️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Drive a car"
+    },
+    {
+     "text": "Draw what he sees"
+    },
+    {
+     "text": "Sleep all day"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-da-vinci-q2",
+   "type": "choice",
+   "prompt": "What does Leonardo paint for his teacher?",
+   "promptVi": "Leonardo vẽ gì trong tranh của thầy?",
+   "img": "👼",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A plane"
+    },
+    {
+     "text": "An angel"
+    },
+    {
+     "text": "A woodpecker"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-da-vinci-q3",
+   "type": "choice",
+   "prompt": "What helps people read his backwards words?",
+   "promptVi": "Cái gì giúp đọc được chữ viết ngược của ông?",
+   "img": "👀",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A mirror"
+    },
+    {
+     "text": "A spoon"
+    },
+    {
+     "text": "A hat"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-da-vinci-q4",
+   "type": "choice",
+   "prompt": "What do some of his flying wings look like?",
+   "promptVi": "Cánh máy bay của ông trông giống gì?",
+   "img": "🦇",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Big leaves"
+    },
+    {
+     "text": "Bat wings"
+    },
+    {
+     "text": "Fish tails"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-da-vinci-q5",
+   "type": "choice",
+   "prompt": "Where is the Mona Lisa today?",
+   "promptVi": "Ngày nay tranh Mona Lisa ở đâu?",
+   "img": "🖼️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "In a museum in Paris"
+    },
+    {
+     "text": "In a village farm"
+    },
+    {
+     "text": "Under the sea"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

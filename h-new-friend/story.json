@@ -1,0 +1,526 @@
+{
+ "id": "h-new-friend",
+ "pack": "lib-h-new-friend",
+ "title": "The New Friend",
+ "titleVi": "Bạn mới",
+ "emoji": "🤝",
+ "level": "g3",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A new friend may feel shy. Ask him to play with you.",
+  "vi": "Bạn mới có thể còn ngại. Hãy rủ bạn ấy chơi cùng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "friend",
+   "vi": "bạn",
+   "img": "🤝",
+   "audio": "audio/w-friend.mp3"
+  },
+  {
+   "word": "sock",
+   "vi": "chiếc tất",
+   "img": "🧦",
+   "audio": "audio/w-sock.mp3"
+  },
+  {
+   "word": "shy",
+   "vi": "ngại ngùng",
+   "img": "😳",
+   "audio": "audio/w-shy.mp3"
+  },
+  {
+   "word": "shoe",
+   "vi": "chiếc giày",
+   "img": "👟",
+   "audio": "audio/w-shoe.mp3"
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3"
+  },
+  {
+   "word": "guard",
+   "vi": "bác bảo vệ",
+   "img": "👮",
+   "audio": "audio/w-guard.mp3"
+  },
+  {
+   "word": "cake",
+   "vi": "cái bánh",
+   "img": "🍰",
+   "audio": "audio/w-cake.mp3"
+  },
+  {
+   "word": "hello",
+   "vi": "xin chào",
+   "img": "👋",
+   "audio": "audio/w-hello.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🧦 😳 🏫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today there is a new boy in the class.",
+     "vi": "Hôm nay lớp có một bạn mới.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is Ben. He is from Canada,\" says the teacher.",
+     "vi": "\"Đây là Ben. Bạn ấy từ Canada đến,\" cô giáo nói.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben looks at his shoes.",
+     "vi": "Ben cứ nhìn xuống mũi giày.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello,\" he says in a very small voice.",
+     "vi": "\"Xin chào,\" bạn nói bé tí.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What?\" says Minh. \"I can't hear you!\"",
+     "vi": "\"Gì cơ?\" Minh hỏi. \"Tớ không nghe thấy!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then someone looks at Ben's feet.",
+     "vi": "Rồi có người nhìn xuống chân Ben.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One sock is red, and one sock is green!",
+     "vi": "Một chiếc tất đỏ, một chiếc tất xanh!",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some children laugh.",
+     "vi": "Mấy bạn cười rúc rích.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben's face turns as red as his red sock.",
+     "vi": "Mặt Ben đỏ lựng như chiếc tất đỏ.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "😔 🍱 💭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At break time, the yard is full of noise.",
+     "vi": "Giờ ra chơi, sân trường ồn ào náo nhiệt.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone is running and playing.",
+     "vi": "Ai cũng chạy nhảy, nô đùa.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Ben sits alone on a bench.",
+     "vi": "Nhưng Ben ngồi một mình trên ghế đá.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan sees him, and she stops.",
+     "vi": "Lan nhìn thấy, bèn dừng lại.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She thinks about her own first day here.",
+     "vi": "Em nhớ đến ngày đầu tiên của mình ở đây.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A first day with no friends is very long.",
+     "vi": "Ngày đầu chưa có bạn thì dài ơi là dài.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You eat alone, and you want to go home.",
+     "vi": "Mình ăn một mình và chỉ muốn về nhà.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know that face,\" says Lan.",
+     "vi": "\"Tớ biết vẻ mặt đó,\" Lan nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Minh, come with me!\"",
+     "vi": "\"Minh ơi, đi với tớ!\"",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏸 👟 🌳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Hi, Ben! Do you want to play?\" asks Lan.",
+     "vi": "\"Chào Ben! Cậu chơi không?\" Lan hỏi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She shows him a feather shuttlecock.",
+     "vi": "Em giơ quả cầu lông vũ cho bạn xem.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't play that,\" says Ben shyly.",
+     "vi": "\"Tớ không biết chơi,\" Ben ngại ngùng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Kick it with your foot. It's easy!\"",
+     "vi": "\"Lấy chân đá. Dễ lắm!\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan kicks it: one, two, three!",
+     "vi": "Lan tâng cầu: một, hai, ba!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now it is Ben's turn.",
+     "vi": "Giờ đến lượt Ben.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He kicks very hard, and he misses.",
+     "vi": "Bạn vung chân thật mạnh, và đá hụt.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But his shoe does not miss the tree.",
+     "vi": "Nhưng chiếc giày thì bay trúng cái cây.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no! My shoe can fly!\" says Ben.",
+     "vi": "\"Ôi không! Giày tớ biết bay!\" Ben kêu.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👟 🌳 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The shoe is high up in the branches.",
+     "vi": "Chiếc giày mắc tít trên cành.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't worry. I can get it,\" says Minh.",
+     "vi": "\"Đừng lo. Để tớ lấy cho,\" Minh nói.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He takes off his sandal and throws it.",
+     "vi": "Bạn tháo dép ra ném lên.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Up, up, up it goes!",
+     "vi": "Dép bay lên, lên, lên!",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And it does not come down.",
+     "vi": "Và chẳng thấy rơi xuống.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now there are two shoes in the tree!",
+     "vi": "Giờ trên cây có hai chiếc giày dép!",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh stands on one foot, and Ben stands on one foot.",
+     "vi": "Minh đứng một chân, Ben cũng đứng một chân.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are two birds,\" says Ben, and he laughs.",
+     "vi": "\"Bọn mình là hai chú chim,\" Ben nói rồi cười.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who wants to throw next?\" asks Lan.",
+     "vi": "\"Ai ném tiếp nào?\" Lan hỏi.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👮 🍰 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The school guard comes with a long pole.",
+     "vi": "Bác bảo vệ cầm cây sào dài đi tới.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look, this is a shoe tree!\" he laughs.",
+     "vi": "\"Cây này ra quả giày à!\" bác cười khà khà.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gets the shoe and the sandal down.",
+     "vi": "Bác khều chiếc giày và chiếc dép xuống.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben opens his bag and takes out some small cakes.",
+     "vi": "Ben mở cặp, lấy ra mấy cái bánh nhỏ.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My mum makes them. Please try one,\" he says.",
+     "vi": "\"Mẹ tớ làm đấy. Cậu ăn thử đi,\" bạn mời.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yummy!\" says Minh with his mouth full.",
+     "vi": "\"Ngon quá!\" Minh nói, miệng đầy bánh.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan teaches Ben to say hello in Vietnamese.",
+     "vi": "Lan dạy Ben nói \"xin chào\" bằng tiếng Việt.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben says it to the guard, and the guard says \"Hello!\" back.",
+     "vi": "Ben chào bác bằng tiếng Việt, bác đáp lại bằng tiếng Anh.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🧦 🌈 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Ben walks to school slowly.",
+     "vi": "Sáng hôm sau, Ben chậm chạp bước đến trường.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is wearing one red sock and one green sock.",
+     "vi": "Bạn lại đi một chiếc tất đỏ, một chiếc tất xanh.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, Ben!\" says Lan, and she lifts her foot.",
+     "vi": "\"Chào Ben!\" Lan gọi và giơ một chân lên.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One sock is pink, and one sock is white!",
+     "vi": "Một chiếc tất hồng, một chiếc tất trắng!",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh has one blue sock and one black sock.",
+     "vi": "Minh thì một chiếc xanh, một chiếc đen.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My mum is very surprised,\" says Minh.",
+     "vi": "\"Mẹ tớ ngạc nhiên lắm,\" Minh bảo.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben laughs and says \"Hello\" in a big, big voice.",
+     "vi": "Ben cười và cất tiếng chào thật to, thật to.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, everyone can hear him.",
+     "vi": "Lần này thì ai cũng nghe thấy.",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-new-friend-q1",
+   "type": "choice",
+   "prompt": "Where is Ben from?",
+   "promptVi": "Ben từ đâu đến?",
+   "img": "🌍",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Australia."
+    },
+    {
+     "text": "Canada."
+    },
+    {
+     "text": "Japan."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-new-friend-q2",
+   "type": "choice",
+   "prompt": "Why does Lan want to help Ben?",
+   "promptVi": "Sao Lan muốn giúp Ben?",
+   "img": "💭",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "She wants his cakes."
+    },
+    {
+     "text": "The guard tells her to."
+    },
+    {
+     "text": "She remembers her first day alone."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-new-friend-q3",
+   "type": "choice",
+   "prompt": "What flies into the tree first?",
+   "promptVi": "Cái gì bay lên cây trước?",
+   "img": "🌳",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Ben's shoe."
+    },
+    {
+     "text": "Minh's sandal."
+    },
+    {
+     "text": "The shuttlecock."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-new-friend-q4",
+   "type": "choice",
+   "prompt": "Who gets the shoes down?",
+   "promptVi": "Ai lấy giày xuống?",
+   "img": "👮",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The teacher."
+    },
+    {
+     "text": "The school guard."
+    },
+    {
+     "text": "Ben's mum."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-new-friend-q5",
+   "type": "choice",
+   "prompt": "Why do the friends wear different socks?",
+   "promptVi": "Sao các bạn đi tất khác màu?",
+   "img": "🧦",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Their mums have no socks."
+    },
+    {
+     "text": "To show Ben they are his friends."
+    },
+    {
+     "text": "To laugh at Ben."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "values"
+}

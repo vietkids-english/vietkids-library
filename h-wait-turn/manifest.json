@@ -1,0 +1,148 @@
+{
+  "id": "lib-h-wait-turn",
+  "strand": "B",
+  "level": "g2",
+  "title": "Wait Your Turn",
+  "titleVi": "Chờ đến lượt",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/h-wait-turn",
+  "bytes": 449073,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 495,
+      "sha": "750fa6d16496808b"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 36717,
+      "sha": "645f68c0d04ba613"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 21549,
+      "sha": "8eeed3304ec5ea42"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 26829,
+      "sha": "e0d4e739233bf48f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 21741,
+      "sha": "4724bbe6d30a56ab"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 29133,
+      "sha": "f837069125cd3d95"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26253,
+      "sha": "ce3c480bc29b6b0b"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 38541,
+      "sha": "68f25c312070899d"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 26445,
+      "sha": "ac9bcf84f094f1e5"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11661,
+      "sha": "378635f84f5ba385"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12045,
+      "sha": "f91230d8693f38ec"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12141,
+      "sha": "1e23e37ad70ad190"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12476,
+      "sha": "1f6792a7effcc0b3"
+    },
+    {
+      "path": "audio/w-fair.mp3",
+      "bytes": 9884,
+      "sha": "028a8bc9f5cd47b6"
+    },
+    {
+      "path": "audio/w-line.mp3",
+      "bytes": 9740,
+      "sha": "c1679574c3665450"
+    },
+    {
+      "path": "audio/w-slide.mp3",
+      "bytes": 10892,
+      "sha": "2521bbd923f3d81b"
+    },
+    {
+      "path": "audio/w-turn.mp3",
+      "bytes": 9740,
+      "sha": "ac64936c85cf0c5a"
+    },
+    {
+      "path": "audio/w-wait.mp3",
+      "bytes": 9740,
+      "sha": "0b1b69535c0c3994"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 15458,
+      "sha": "411c08642996edc7"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 16982,
+      "sha": "ef23d6ae57318abc"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 18370,
+      "sha": "1bc7771c31a3c44a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 17742,
+      "sha": "c67c3f0a24d96884"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 18670,
+      "sha": "883397be5b725201"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 9980,
+      "sha": "217ae0b9a8bc54d9"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 21552,
+      "sha": "9f408a8da985e36f"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4297,
+      "sha": "8d8e24398373e695"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

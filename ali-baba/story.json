@@ -1,0 +1,594 @@
+{
+ "id": "ali-baba",
+ "pack": "lib-ali-baba",
+ "title": "Ali Baba and the Forty Thieves",
+ "titleVi": "Ali Baba và bốn mươi tên cướp",
+ "emoji": "💰",
+ "level": "g4",
+ "origin": "One Thousand and One Nights (Antoine Galland, 1710)",
+ "originVi": "Nghìn lẻ một đêm",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Greed makes people forget; a calm and clever heart saves the day.",
+  "vi": "Lòng tham làm người ta quên hết; cái đầu bình tĩnh, thông minh cứu được cả nhà.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "thief",
+   "vi": "tên cướp",
+   "img": "🦹",
+   "audio": "audio/w-thief.mp3"
+  },
+  {
+   "word": "gold",
+   "vi": "vàng",
+   "img": "💰",
+   "audio": "audio/w-gold.mp3"
+  },
+  {
+   "word": "donkey",
+   "vi": "con lừa",
+   "img": "🐴",
+   "audio": "audio/w-donkey.mp3"
+  },
+  {
+   "word": "sesame",
+   "vi": "hạt vừng",
+   "img": "🌱",
+   "audio": "audio/w-sesame.mp3"
+  },
+  {
+   "word": "chalk",
+   "vi": "phấn",
+   "img": "✏️",
+   "audio": "audio/w-chalk.mp3"
+  },
+  {
+   "word": "jar",
+   "vi": "cái chum",
+   "img": "🏺",
+   "audio": "audio/w-jar.mp3"
+  },
+  {
+   "word": "captain",
+   "vi": "tên đầu sỏ",
+   "img": "👳",
+   "audio": "audio/w-captain.mp3"
+  },
+  {
+   "word": "clever",
+   "vi": "thông minh",
+   "img": "🧠",
+   "audio": "audio/w-clever.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "desert",
+   "art": "🌳 🦹 🪨 🐴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ali Baba was a poor woodcutter. He had a wife and three donkeys.",
+     "vi": "Ali Baba là một người đốn củi nghèo. Anh có một người vợ và ba con lừa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, he heard horses. He climbed a tree and hid in the leaves.",
+     "vi": "Một hôm, anh nghe tiếng vó ngựa. Anh trèo lên cây, nấp sau đám lá.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Forty men stopped below him. Each man carried a heavy bag.",
+     "vi": "Bốn mươi người đàn ông dừng ngay bên dưới. Ai cũng vác một bao nặng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These are no traders,\" thought Ali Baba. \"Every one is a thief!\"",
+     "vi": "\"Đây đâu phải lái buôn,\" Ali Baba nghĩ. \"Toàn là bọn cướp!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their captain stood before a high rock and shouted, \"Open, Sesame!\"",
+     "vi": "Tên đầu sỏ đứng trước vách đá cao và hô to: \"Vừng ơi, mở ra!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With a great groan, the rock opened like a door. The men went in.",
+     "vi": "Ầm ầm, vách đá mở ra như một cánh cửa. Cả bọn kéo vào trong.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ali Baba held his breath. A beetle walked on his nose, but he did not move.",
+     "vi": "Ali Baba nín thở. Một con bọ bò lên mũi, anh vẫn không nhúc nhích.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "💰 🏠 ⚖️ 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When the thieves left, Ali Baba tried the words.",
+     "vi": "Bọn cướp đi khuất, Ali Baba thử đọc câu thần chú.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside the cave were silk, silver and hills of gold coins.",
+     "vi": "Trong hang toàn lụa, bạc và những đống tiền vàng cao như đồi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took only a few bags and covered them with firewood.",
+     "vi": "Anh chỉ lấy vài túi nhỏ rồi phủ củi lên trên.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At home, his wife wanted to count it.",
+     "vi": "Về đến nhà, vợ anh muốn đong đếm số vàng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She borrowed a scale from Cassim, Ali Baba's rich brother.",
+     "vi": "Chị sang mượn cái cân của Cassim, người anh giàu có của Ali Baba.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cassim's wife was curious, so she put some wax under the pan.",
+     "vi": "Vợ Cassim tò mò nên bôi một ít sáp dưới đáy đĩa cân.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The scale came back with one gold coin stuck to the bottom.",
+     "vi": "Lúc cân được trả lại, một đồng tiền vàng dính chặt dưới đáy.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your brother has so much gold that he weighs it!\" she told Cassim.",
+     "vi": "\"Em trai mình lắm vàng đến mức phải cân đấy!\" chị ta bảo Cassim.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🐴 🐴 💰 ~😰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Cassim ran to his brother and asked until Ali Baba told him everything.",
+     "vi": "Cassim chạy sang hỏi dồn cho đến khi Ali Baba kể hết.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Before sunrise, Cassim set out with ten donkeys and twenty empty sacks.",
+     "vi": "Trời chưa sáng, Cassim đã lên đường với mười con lừa và hai mươi cái bao rỗng.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Open, Sesame!\" he said. He went in, and the rock closed behind him.",
+     "vi": "\"Vừng ơi, mở ra!\" anh ta hô. Anh ta vào trong, và vách đá khép lại sau lưng.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He saw so much gold that his head went round and round.",
+     "vi": "Thấy vàng nhiều quá, anh ta hoa cả mắt, quay cuồng đầu óc.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, the sacks were full, but he forgot the word.",
+     "vi": "Mãi rồi bao cũng đầy, nhưng anh ta quên mất câu thần chú.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Open, Barley!\" he said. Nothing happened. \"Open, Rice!\"",
+     "vi": "\"Lúa mạch ơi, mở ra!\" anh ta hô. Im phăng phắc. \"Gạo ơi, mở ra!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Open, Beans! Open, Onion soup!\" The rock stayed shut.",
+     "vi": "\"Đậu ơi, mở ra! Canh hành ơi, mở ra!\" Vách đá vẫn đóng im ỉm.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he heard horses, and his legs began to shake.",
+     "vi": "Rồi anh ta nghe tiếng vó ngựa, hai chân anh ta run lẩy bẩy.",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🌙 🦹 🐴 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The thieves found Cassim among the gold. They tied him up tightly.",
+     "vi": "Bọn cướp bắt gặp Cassim giữa đống vàng. Chúng trói anh ta thật chặt.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stay there,\" said the captain. \"Tomorrow you will tell us who sent you.\"",
+     "vi": "\"Nằm yên đó,\" tên đầu sỏ nói. \"Mai mày phải khai ai sai mày đến.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, Cassim's wife cried at Ali Baba's door.",
+     "vi": "Tối ấy, vợ Cassim đến đập cửa nhà Ali Baba mà khóc.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ali Baba was afraid, but Cassim was his brother.",
+     "vi": "Ali Baba sợ lắm, nhưng Cassim là anh ruột của mình.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He crept to the cave while the thieves were away, and he freed him.",
+     "vi": "Anh lén tới hang lúc bọn cướp đi vắng và cởi trói cho anh trai.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will never forget that word again,\" sobbed Cassim.",
+     "vi": "\"Anh sẽ không bao giờ quên câu ấy nữa,\" Cassim thút thít.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I hope you never need it again,\" said Ali Baba.",
+     "vi": "\"Em mong anh chẳng bao giờ cần đến nó nữa,\" Ali Baba đáp.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The captain came back and found only empty ropes. Someone knew their secret.",
+     "vi": "Tên đầu sỏ trở về, chỉ thấy mớ dây thừng trống không. Đã có người biết bí mật của chúng.",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "✏️ 🚪 👩 🏘️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon, one thief walked through the town, asking questions.",
+     "vi": "Chẳng bao lâu, một tên cướp lân la khắp phố dò hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He found Ali Baba's house and drew a white chalk mark on the door.",
+     "vi": "Hắn tìm ra nhà Ali Baba và vạch một dấu phấn trắng lên cửa.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now we can find it in the dark,\" he said to himself.",
+     "vi": "\"Thế là trời tối cũng tìm được,\" hắn lẩm bẩm.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Morgiana worked in Ali Baba's house. She was clever and missed nothing.",
+     "vi": "Morgiana giúp việc cho nhà Ali Baba. Cô thông minh và chẳng bỏ sót điều gì.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That mark was not there this morning,\" she said to herself.",
+     "vi": "\"Sáng nay làm gì có cái dấu này,\" cô tự nhủ.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So she chalked every door in the street.",
+     "vi": "Thế là cô vạch phấn lên mọi cánh cửa trong dãy phố.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At midnight, the thieves stood there with fifty doors and one mark each.",
+     "vi": "Nửa đêm, bọn cướp kéo đến thấy cửa nào cũng có một dấu giống nhau.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Which one is it?\" hissed the captain. The poor thief could not say.",
+     "vi": "\"Nhà nào hả?\" tên đầu sỏ rít lên. Tên kia ấp úng chẳng nói được.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🏺 🏺 🌙 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now the captain dressed up as an oil seller.",
+     "vi": "Lần này, tên đầu sỏ giả làm người bán dầu.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He brought mules with big jars and asked for a bed.",
+     "vi": "Hắn dắt đàn la chở những chum lớn đến xin ngủ nhờ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Kind Ali Baba gave him supper. The jars stayed in the yard.",
+     "vi": "Ali Baba tốt bụng mời hắn ăn tối. Mấy cái chum để ngoài sân.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Late at night, Morgiana's lamp went out. She needed a little oil.",
+     "vi": "Khuya, đèn của Morgiana tắt. Cô cần một ít dầu.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "As she came near the first jar, a voice whispered, \"Is it time?\"",
+     "vi": "Cô vừa lại gần chum đầu tiên thì có tiếng thì thào: \"Đến giờ chưa?\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her heart jumped. There was no oil in there. There was a man!",
+     "vi": "Tim cô thót lại. Trong chum chẳng có dầu. Có người!",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet,\" said Morgiana in a deep voice, like the oil seller.",
+     "vi": "\"Chưa đâu,\" Morgiana ồm ồm đáp, giả giọng người bán dầu.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She went to every jar and said the same thing.",
+     "vi": "Cô đi hết chum này sang chum khác và đáp y như thế.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🪢 👮 🍲 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Morgiana woke the neighbours. \"Shh! Bring rope,\" she said.",
+     "vi": "Morgiana đánh thức hàng xóm. \"Suỵt! Mang dây thừng sang,\" cô nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quietly, they tied the lids on the jars.",
+     "vi": "Mọi người khẽ khàng buộc chặt nắp chum.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each lid had small holes, so the men could breathe.",
+     "vi": "Nắp nào cũng có lỗ nhỏ để bọn người bên trong còn thở.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let us out!\" shouted a jar. \"Not yet,\" said Morgiana.",
+     "vi": "\"Thả bọn tao ra!\" một cái chum gào lên. \"Chưa đâu,\" Morgiana đáp.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she ran for the guards. The captain was eating soup again.",
+     "vi": "Rồi cô chạy đi gọi lính. Tên đầu sỏ lại đang húp thêm bát canh.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it time?\" asked Morgiana, smiling at him.",
+     "vi": "\"Đến giờ chưa?\" Morgiana mỉm cười hỏi hắn.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The captain dropped his spoon into the soup. This time, it really was.",
+     "vi": "Tên đầu sỏ đánh rơi thìa tõm vào bát canh. Lần này thì đến giờ thật rồi.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "💰 🏪 👩 👳 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, the stolen gold went back to its owners.",
+     "vi": "Hôm sau, số vàng bị cướp được trả lại cho chủ cũ.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Old farmers and young bakers cried and laughed at the same time.",
+     "vi": "Các bác nông dân già, các chị bán bánh trẻ vừa khóc vừa cười.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My wedding ring!\" said one old woman, hugging the little bag.",
+     "vi": "\"Nhẫn cưới của tôi!\" một bà cụ ôm chặt cái túi nhỏ, nói.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You saved us all,\" said Ali Baba. \"From today, you are free.\"",
+     "vi": "\"Cô đã cứu cả nhà,\" Ali Baba nói. \"Từ hôm nay, cô được tự do.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Morgiana opened her own shop, and everyone wanted to buy there.",
+     "vi": "Morgiana mở cửa hàng riêng, và ai cũng muốn đến đó mua.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cassim said sorry to his brother, and then he said it again.",
+     "vi": "Cassim xin lỗi em trai, rồi xin lỗi thêm lần nữa.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At dinner, he would not eat anything with sesame on it.",
+     "vi": "Đến bữa, món nào rắc vừng là anh ta nhất quyết không ăn.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ali-baba-q1",
+   "type": "choice",
+   "prompt": "What words opened the cave?",
+   "promptVi": "Câu nào mở được cửa hang?",
+   "img": "🪨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Open, Barley!"
+    },
+    {
+     "text": "Open, Sesame!"
+    },
+    {
+     "text": "Open, Rice!"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ali-baba-q2",
+   "type": "choice",
+   "prompt": "How did Cassim's wife learn about the gold?",
+   "promptVi": "Vợ Cassim biết chuyện vàng nhờ đâu?",
+   "img": "⚖️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Morgiana told her."
+    },
+    {
+     "text": "She saw the thieves."
+    },
+    {
+     "text": "A coin stuck to the scale."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ali-baba-q3",
+   "type": "choice",
+   "prompt": "Why did Cassim stay in the cave?",
+   "promptVi": "Vì sao Cassim bị kẹt trong hang?",
+   "img": "😰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "His donkeys ran away."
+    },
+    {
+     "text": "He fell asleep."
+    },
+    {
+     "text": "He forgot the magic word."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ali-baba-q4",
+   "type": "choice",
+   "prompt": "What did Morgiana do with the chalk?",
+   "promptVi": "Morgiana làm gì với viên phấn?",
+   "img": "✏️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "She washed the mark away."
+    },
+    {
+     "text": "She drew a map for the guards."
+    },
+    {
+     "text": "She marked every door the same."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ali-baba-q5",
+   "type": "choice",
+   "prompt": "Why did Morgiana answer \"Not yet\"?",
+   "promptVi": "Vì sao Morgiana trả lời \"Chưa đâu\"?",
+   "img": "🏺",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "To make the men stay in the jars."
+    },
+    {
+     "text": "She wanted them to eat."
+    },
+    {
+     "text": "She did not hear the question."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "folk"
+}

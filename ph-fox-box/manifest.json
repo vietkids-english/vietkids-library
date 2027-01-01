@@ -1,0 +1,153 @@
+{
+  "id": "lib-ph-fox-box",
+  "strand": "B",
+  "level": "g1",
+  "title": "Fox in a Box",
+  "titleVi": "Cáo trong hộp",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc phonics VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/ph-fox-box",
+  "bytes": 296565,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 519,
+      "sha": "5e10e9e2697593ad"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 10748,
+      "sha": "7abae6de82e57a1b"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 10701,
+      "sha": "da7ae621991cde41"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 11469,
+      "sha": "f21e8f592f77c8eb"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13772,
+      "sha": "754b29e2f40b4ea5"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15356,
+      "sha": "c50c51bd77278e7d"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 9645,
+      "sha": "1978728230fccab4"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 17805,
+      "sha": "a4eb229c8eb29cd8"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 14733,
+      "sha": "70adc606c4db33f8"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11853,
+      "sha": "8c13cafb8ce146a9"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11661,
+      "sha": "26fc10f54bb82f12"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12141,
+      "sha": "3972e2c5c63bb349"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9069,
+      "sha": "a7b5c284d88ddb60"
+    },
+    {
+      "path": "audio/w-box.mp3",
+      "bytes": 9884,
+      "sha": "65258cdd56290b52"
+    },
+    {
+      "path": "audio/w-fox.mp3",
+      "bytes": 10028,
+      "sha": "751c6b67ceea33a6"
+    },
+    {
+      "path": "audio/w-six.mp3",
+      "bytes": 9884,
+      "sha": "c0f9bb0aed4dc0e8"
+    },
+    {
+      "path": "audio/w-van.mp3",
+      "bytes": 8876,
+      "sha": "78d91b90d9c6bc0c"
+    },
+    {
+      "path": "audio/w-win.mp3",
+      "bytes": 9596,
+      "sha": "8957b28d8bbbe2b7"
+    },
+    {
+      "path": "audio/w-zip.mp3",
+      "bytes": 9164,
+      "sha": "7da6bdca213366b0"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 10182,
+      "sha": "bbcc3731c1c283e3"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10264,
+      "sha": "6037b2a43b58216c"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 24232,
+      "sha": "ee9a79955982c1f8"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 9850,
+      "sha": "a6818699c0e79dc5"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 10506,
+      "sha": "8f9397499de1fe92"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 10526,
+      "sha": "39f51f1f7d392e55"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 10408,
+      "sha": "2ca83dd5ff22cc88"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3693,
+      "sha": "600679d6e9964d57"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,672 @@
+{
+ "id": "sch-science-fair",
+ "pack": "lib-sch-science-fair",
+ "title": "The Science Fair",
+ "titleVi": "Hội chợ khoa học",
+ "emoji": "🏆",
+ "level": "g4",
+ "origin": "VietKids English School (original)",
+ "originVi": "Truyện học đường VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Mistakes help us learn. A good scientist tells the truth and tries again.",
+  "vi": "Sai lầm giúp ta học. Nhà khoa học giỏi nói thật và thử lại.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "filter",
+   "vi": "bộ lọc",
+   "img": "🚰",
+   "audio": "audio/w-filter.mp3"
+  },
+  {
+   "word": "sand",
+   "vi": "cát",
+   "img": "🏖️",
+   "audio": "audio/w-sand.mp3"
+  },
+  {
+   "word": "charcoal",
+   "vi": "than củi",
+   "img": "⚫",
+   "audio": "audio/w-charcoal.mp3"
+  },
+  {
+   "word": "muddy",
+   "vi": "đầy bùn",
+   "img": "🌧️",
+   "audio": "audio/w-muddy.mp3"
+  },
+  {
+   "word": "notebook",
+   "vi": "sổ ghi chép",
+   "img": "📓",
+   "audio": "audio/w-notebook.mp3"
+  },
+  {
+   "word": "germs",
+   "vi": "vi trùng",
+   "img": "🦠",
+   "audio": "audio/w-germs.mp3"
+  },
+  {
+   "word": "judge",
+   "vi": "giám khảo",
+   "img": "🧐",
+   "audio": "audio/w-judge.mp3"
+  },
+  {
+   "word": "honest",
+   "vi": "trung thực",
+   "img": "🤝",
+   "audio": "audio/w-honest.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🚀 🐱 🚰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Our school science fair is in three weeks,\" said Ms. Hoa.",
+     "vi": "\"Ba tuần nữa trường mình có hội chợ khoa học,\" cô Hoa nói.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan and Leo were going to work together.",
+     "vi": "Lan và Leo chung một nhóm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan liked to make plans. Leo liked to shout out ideas.",
+     "vi": "Lan thích lên kế hoạch. Leo thích hét toáng ý tưởng của mình.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A rocket!\" said Leo. \"A rocket that takes cats to the Moon!\"",
+     "vi": "\"Tên lửa!\" Leo nói. \"Tên lửa chở mèo lên Mặt Trăng!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My cat hates rockets,\" said Lan.",
+     "vi": "\"Mèo nhà tớ ghét tên lửa,\" Lan nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's make something useful instead,\" she said.",
+     "vi": "\"Mình làm cái gì có ích đi,\" cô bé nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After the big rains, the water near her grandma's house turned brown.",
+     "vi": "Sau những trận mưa lớn, nước gần nhà bà Lan chuyển màu nâu.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can we clean dirty water?\" she asked.",
+     "vi": "\"Mình làm sạch nước bẩn được không nhỉ?\" cô bé hỏi.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🧴 ⚫ 🏖️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Saturday, they met in Lan's kitchen.",
+     "vi": "Thứ Bảy, hai bạn gặp nhau trong bếp nhà Lan.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's mom cut a big plastic bottle in half.",
+     "vi": "Mẹ Lan cắt đôi một chai nhựa to.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They turned the top part upside down, like a funnel.",
+     "vi": "Hai bạn lật ngược phần trên, giống cái phễu.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First, they pushed a clean cloth into the neck of the bottle.",
+     "vi": "Đầu tiên, họ nhét miếng vải sạch vào cổ chai.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Next came black charcoal. Then came sand.",
+     "vi": "Tiếp đến là than củi đen. Rồi đến cát.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Small stones went on top.",
+     "vi": "Sỏi nhỏ nằm trên cùng.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each layer has a job,\" said Lan, reading her notes.",
+     "vi": "\"Mỗi lớp có một việc,\" Lan vừa nói vừa đọc ghi chép.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stones catch leaves. Sand catches small bits of dirt.\"",
+     "vi": "\"Sỏi giữ lá cây. Cát giữ những hạt đất nhỏ.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And charcoal helps with bad smells and colour.\"",
+     "vi": "\"Than giúp khử mùi và màu.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now find some muddy water,\" said Lan. Leo ran outside happily.",
+     "vi": "\"Giờ cậu đi kiếm nước bùn đi,\" Lan bảo. Leo hớn hở chạy ra ngoài.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚰 💦 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo came back with a bucket of very muddy water.",
+     "vi": "Leo quay lại với một xô nước bùn đặc.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pour slowly,\" said Lan.",
+     "vi": "\"Đổ từ từ thôi,\" Lan dặn.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Scientists are fast!\" said Leo, and poured it all.",
+     "vi": "\"Nhà khoa học phải nhanh chứ!\" Leo nói, rồi đổ ào một phát.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bottle shook. The cloth slipped.",
+     "vi": "Cái chai lắc lư. Miếng vải tuột ra.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash! Black water jumped all over Leo's white shirt.",
+     "vi": "Ào! Nước đen bắn đầy chiếc áo trắng của Leo.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan tried not to laugh. She did not do very well.",
+     "vi": "Lan cố nhịn cười. Nhịn không giỏi lắm.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My mom will not call this science,\" said Leo.",
+     "vi": "\"Mẹ tớ sẽ không gọi cái này là khoa học đâu,\" Leo nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They tried again. Drip, drip, drip.",
+     "vi": "Hai bạn thử lần nữa. Tí tách, tí tách.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water in the glass was still brown.",
+     "vi": "Nước trong cốc vẫn nâu sì.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📓 🤔 💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I give up,\" said Leo. \"Water does not want to be clean.\"",
+     "vi": "\"Tớ bỏ cuộc,\" Leo nói. \"Nước nó không muốn sạch đâu.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan opened her notebook and wrote, \"Test one: brown.\"",
+     "vi": "Lan mở sổ và ghi: \"Lần một: màu nâu.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We must remember what went wrong,\" she said.",
+     "vi": "\"Mình cần nhớ sai ở đâu,\" cô bé nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looked closely at the glass. Tiny black bits were swimming inside.",
+     "vi": "Cô bé nhìn kỹ cái cốc. Những vụn đen li ti đang bơi bên trong.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They come from the charcoal!\" said Lan.",
+     "vi": "\"Chúng từ than ra đấy!\" Lan nói.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So they washed the charcoal first. Then they washed the sand too.",
+     "vi": "Thế là hai bạn rửa than trước. Rồi rửa luôn cả cát.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Test two was better. Test three was brown again, because the sand was thin.",
+     "vi": "Lần hai khá hơn. Lần ba lại nâu, vì lớp cát quá mỏng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In test four, Leo sneezed and knocked it over.",
+     "vi": "Lần bốn, Leo hắt xì làm đổ luôn.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan wrote that down too.",
+     "vi": "Lan cũng ghi cả chuyện đó.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🥛 ✨ 🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One week later, they were ready for test five.",
+     "vi": "Một tuần sau, hai bạn sẵn sàng cho lần thử thứ năm.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo had a new idea. He made the sand layer much thicker.",
+     "vi": "Leo có ý mới. Cậu làm lớp cát dày hơn hẳn.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, he poured very, very slowly.",
+     "vi": "Lần này, cậu đổ cực kỳ chậm.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you a scientist or a snail?\" asked Lan.",
+     "vi": "\"Cậu là nhà khoa học hay ốc sên đấy?\" Lan hỏi.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A snail scientist,\" said Leo.",
+     "vi": "\"Nhà khoa học ốc sên,\" Leo đáp.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Drip. Drip. They waited with their noses near the glass.",
+     "vi": "Tí. Tách. Hai bạn chờ, mũi dí sát cốc.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water came out almost clear!",
+     "vi": "Nước chảy ra gần như trong veo!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We did it!\" Leo jumped with joy.",
+     "vi": "\"Làm được rồi!\" Leo nhảy cẫng lên.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He picked up the glass to drink.",
+     "vi": "Cậu cầm cốc lên định uống.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🦠 🔥 🙅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Stop!\" It was Lan's aunt, Dr. Kim.",
+     "vi": "\"Dừng lại!\" Đó là dì của Lan, tiến sĩ Kim.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She took the glass from Leo's hand.",
+     "vi": "Dì lấy chiếc cốc khỏi tay Leo.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clear water is not always safe water,\" she said.",
+     "vi": "\"Nước trong chưa chắc là nước sạch đâu,\" dì nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Germs are too small to see. They can pass through your filter.\"",
+     "vi": "\"Vi trùng nhỏ quá, mắt không thấy. Chúng có thể lọt qua bộ lọc.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at the glass. The glass looked innocent.",
+     "vi": "Leo nhìn cái cốc. Cái cốc trông rất vô tội.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So our filter is useless?\" asked Lan quietly.",
+     "vi": "\"Vậy bộ lọc của bọn con vô dụng ạ?\" Lan hỏi nhỏ.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not at all! It takes out mud and many dirty bits.\"",
+     "vi": "\"Không hề! Nó lọc được bùn và nhiều cặn bẩn.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But before drinking, you must still boil the water.\"",
+     "vi": "\"Nhưng trước khi uống, vẫn phải đun sôi.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan wrote in big letters, \"Clear is not always safe.\"",
+     "vi": "Lan viết chữ thật to: \"Trong chưa chắc sạch.\"",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌋 🧐 🗣️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On fair day, the hall was full of shiny robots.",
+     "vi": "Ngày hội chợ, hội trường đầy rô-bốt sáng loáng.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The team next to them had a volcano.",
+     "vi": "Nhóm bên cạnh có một ngọn núi lửa.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It blew foam all over the table.",
+     "vi": "Nó phun bọt tràn ra khắp bàn.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Our filter looks so small,\" said Leo.",
+     "vi": "\"Bộ lọc của mình bé tí,\" Leo nói.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a judge stopped at their table. He picked up their glass.",
+     "vi": "Rồi một thầy giám khảo dừng lại bên bàn. Thầy cầm cốc nước lên.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very clear!\" he said. \"May I drink it?\"",
+     "vi": "\"Trong quá!\" thầy nói. \"Tôi uống thử được chứ?\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo wanted to say yes. It would sound so wonderful.",
+     "vi": "Leo muốn nói được. Nghe thế oai biết mấy.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Lan stepped forward. \"Please don't drink it!\"",
+     "vi": "Nhưng Lan bước lên. \"Thầy đừng uống ạ!\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is not safe yet. There may be germs.\"",
+     "vi": "\"Nước chưa an toàn. Có thể còn vi trùng.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she showed him all five tests, even the bad ones.",
+     "vi": "Rồi cô bé cho thầy xem cả năm lần thử, kể cả những lần hỏng.",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏆 🤝 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the end, the robots won first prize.",
+     "vi": "Cuối buổi, nhóm rô-bốt đoạt giải nhất.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo clapped, but his shoulders dropped.",
+     "vi": "Leo vỗ tay, nhưng vai xụ xuống.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We have one more prize,\" said the judge.",
+     "vi": "\"Còn một giải nữa,\" giám khảo nói.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is for the Most Honest Scientists. Lan and Leo!\"",
+     "vi": "\"Giải Nhà khoa học trung thực nhất. Lan và Leo!\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is us!\" said Lan, and she pulled him up.",
+     "vi": "\"Là mình đấy!\" Lan nói và kéo cậu đứng dậy.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You told me what works and what does not,\" said the judge.",
+     "vi": "\"Các em cho tôi biết cái gì làm được và cái gì chưa,\" thầy nói.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is real science.\"",
+     "vi": "\"Đó mới là khoa học thật sự.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the way home, Leo carried the prize very carefully.",
+     "vi": "Trên đường về, Leo ôm phần thưởng thật cẩn thận.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Next year, we will boil the water too,\" he said.",
+     "vi": "\"Năm sau mình đun sôi nước luôn,\" cậu nói.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And then the cat rocket!\"",
+     "vi": "\"Rồi làm tên lửa chở mèo!\"",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "sch-science-fair-q1",
+   "type": "choice",
+   "prompt": "What did Lan and Leo make?",
+   "promptVi": "Lan và Leo làm gì?",
+   "img": "🚰",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A volcano."
+    },
+    {
+     "text": "A robot."
+    },
+    {
+     "text": "A water filter."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-science-fair-q2",
+   "type": "choice",
+   "prompt": "Why was there black dust in the water?",
+   "promptVi": "Vì sao trong nước có vụn đen?",
+   "img": "⚫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Leo added ink."
+    },
+    {
+     "text": "The bottle was black."
+    },
+    {
+     "text": "The charcoal was not washed."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-science-fair-q3",
+   "type": "choice",
+   "prompt": "What must you do before drinking the water?",
+   "promptVi": "Trước khi uống phải làm gì?",
+   "img": "🔥",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Boil it."
+    },
+    {
+     "text": "Shake it."
+    },
+    {
+     "text": "Add sand."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "sch-science-fair-q4",
+   "type": "choice",
+   "prompt": "What did Lan tell the judge?",
+   "promptVi": "Lan nói gì với giám khảo?",
+   "img": "🗣️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Please drink a lot."
+    },
+    {
+     "text": "Please don't drink it."
+    },
+    {
+     "text": "Look at the robot."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "sch-science-fair-q5",
+   "type": "choice",
+   "prompt": "Why did they win a prize?",
+   "promptVi": "Vì sao hai bạn được giải?",
+   "img": "🏆",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They told the truth about their tests."
+    },
+    {
+     "text": "Their table had the most foam."
+    },
+    {
+     "text": "Their rocket flew high."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "school"
+}

@@ -1,0 +1,466 @@
+{
+ "id": "thanh-giong",
+ "pack": "lib-thanh-giong",
+ "title": "Saint Giong",
+ "titleVi": "Thánh Gióng",
+ "emoji": "🐎",
+ "level": "g3",
+ "origin": "Vietnamese legend \"Thanh Giong\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A small child can do big things for his country.",
+  "vi": "Trẻ nhỏ cũng có thể làm việc lớn cho đất nước.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "village",
+   "vi": "ngôi làng",
+   "img": "🏡",
+   "audio": "audio/w-village.mp3"
+  },
+  {
+   "word": "iron",
+   "vi": "sắt",
+   "img": "⚙️",
+   "audio": "audio/w-iron.mp3"
+  },
+  {
+   "word": "horse",
+   "vi": "con ngựa",
+   "img": "🐎",
+   "audio": "audio/w-horse.mp3"
+  },
+  {
+   "word": "armour",
+   "vi": "áo giáp",
+   "img": "🛡️",
+   "audio": "audio/w-armour.mp3"
+  },
+  {
+   "word": "giant",
+   "vi": "người khổng lồ",
+   "img": "💪",
+   "audio": "audio/w-giant.mp3"
+  },
+  {
+   "word": "bamboo",
+   "vi": "cây tre",
+   "img": "🎋",
+   "audio": "audio/w-bamboo.mp3"
+  },
+  {
+   "word": "enemy",
+   "vi": "kẻ thù",
+   "img": "⚔️",
+   "audio": "audio/w-enemy.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👶 🤐 🏡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story about a boy in Giong village.",
+     "vi": "Người ta kể một chuyện xưa về cậu bé làng Gióng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is three years old, but he does not talk.",
+     "vi": "Cậu lên ba tuổi mà chẳng biết nói.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He does not walk, and he does not laugh.",
+     "vi": "Cậu chẳng biết đi, cũng chẳng biết cười.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Say Mum,\" says his mother. He says nothing.",
+     "vi": "\"Gọi mẹ đi con,\" mẹ bảo. Cậu chẳng nói gì.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Say rice,\" she says. He says nothing.",
+     "vi": "\"Nói cơm đi con,\" mẹ lại bảo. Cậu vẫn lặng thinh.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Say duck!\" He looks at the duck and says nothing.",
+     "vi": "\"Nói con vịt đi!\" Cậu nhìn con vịt rồi im re.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother is worried, but she loves him very much.",
+     "vi": "Mẹ lo lắm, nhưng mẹ thương cậu vô cùng.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "📣 🗣️ 🐎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, a strong enemy comes to the country.",
+     "vi": "Một ngày nọ, giặc mạnh tràn đến nước ta.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king's man goes from village to village with a drum.",
+     "vi": "Sứ giả của vua gõ trống đi khắp các làng.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who can help the king?\" he calls. \"Who can save our land?\"",
+     "vi": "\"Ai giúp được vua?\" ông rao. \"Ai cứu được đất nước?\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mother,\" says a little voice, \"please ask him to come in.\"",
+     "vi": "\"Mẹ ơi,\" một giọng non nớt cất lên, \"mẹ mời sứ giả vào đây.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother nearly drops her pot. Giong can talk!",
+     "vi": "Mẹ suýt đánh rơi cái nồi. Gióng biết nói rồi!",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tell the king to make an iron horse,\" says Giong.",
+     "vi": "\"Ông về tâu vua đúc cho ta một con ngựa sắt,\" Gióng nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I need an iron whip and iron armour too.\"",
+     "vi": "\"Ta cần cả roi sắt và áo giáp sắt nữa.\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🍚 🍆 👕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After that day, Giong starts to eat.",
+     "vi": "Từ hôm đó, Gióng bắt đầu ăn.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He eats seven pots of rice and three pots of eggplants.",
+     "vi": "Cậu ăn hết bảy nồi cơm và ba nồi cà.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"More, please!\" he says.",
+     "vi": "\"Con xin thêm ạ!\" cậu nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His shirt is new in the morning. At lunch, it is too small!",
+     "vi": "Áo mới may buổi sáng, đến trưa đã chật ních!",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother has no more rice in the house.",
+     "vi": "Trong nhà mẹ chẳng còn hạt gạo nào.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the whole village brings rice, fish and cloth.",
+     "vi": "Thế là cả làng góp gạo, góp cá, góp vải.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Eat, Giong, eat!\" they say. \"Grow, Giong, grow!\"",
+     "vi": "\"Ăn đi Gióng ơi!\" bà con nói. \"Lớn đi Gióng ơi!\"",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💪 🐎 🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The iron horse arrives, and the enemy is very near.",
+     "vi": "Ngựa sắt được đưa đến, giặc cũng đã kéo tới gần.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Giong stands up and stretches his arms.",
+     "vi": "Gióng đứng dậy, vươn vai một cái.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He grows and grows into a giant, taller than the roofs!",
+     "vi": "Cậu lớn vụt thành người khổng lồ, cao hơn cả mái nhà!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts on the armour and takes the whip.",
+     "vi": "Chàng mặc áo giáp, cầm roi sắt.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he pats the horse, and the horse opens its eyes.",
+     "vi": "Rồi chàng vỗ vào ngựa, ngựa bừng mở mắt.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puff! Fire comes out of its mouth.",
+     "vi": "Phù! Lửa phun ra từ miệng ngựa.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Goodbye, Mother!\" says Giong. \"Keep some rice for me!\"",
+     "vi": "\"Con đi đây, mẹ ơi!\" Gióng nói. \"Mẹ để phần cơm cho con nhé!\"",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🎋 ⚔️ 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The iron horse runs like the wind to meet the enemy.",
+     "vi": "Ngựa sắt phi như gió đến đón đánh giặc.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Giong swings his iron whip left and right.",
+     "vi": "Gióng vung roi sắt sang trái, sang phải.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the iron whip breaks in two! Oh no!",
+     "vi": "Bỗng roi sắt gãy làm đôi! Ôi thôi!",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now you have nothing!\" shouts the enemy leader.",
+     "vi": "\"Giờ thì mày tay không rồi!\" tướng giặc hét.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Giong looks around and sees some bamboo.",
+     "vi": "Gióng nhìn quanh và thấy mấy bụi tre.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pulls up a whole bamboo tree, roots and all.",
+     "vi": "Chàng nhổ cả cây tre, nguyên cả rễ.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The enemy takes one look, and they all run home.",
+     "vi": "Giặc mới nhìn thấy đã ùn ùn chạy về nước.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some even leave their shoes behind!",
+     "vi": "Có tên còn bỏ cả giày lại!",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⛰️ ☁️ 🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Giong rides to the top of Soc Mountain.",
+     "vi": "Gióng phi ngựa lên đỉnh núi Sóc.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He takes off his armour and looks at his village.",
+     "vi": "Chàng cởi áo giáp và ngoái nhìn làng quê.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he and the horse fly up into the sky.",
+     "vi": "Rồi cả người lẫn ngựa bay thẳng lên trời.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother still keeps a bowl of rice for him.",
+     "vi": "Mẹ vẫn để phần chàng một bát cơm.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say the horse's fire turns some bamboo yellow.",
+     "vi": "Người ta bảo lửa ngựa làm một số khóm tre ngả vàng.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every year, there is a Giong Festival.",
+     "vi": "Năm nào cũng có hội Gióng.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People remember the quiet boy who saves them all.",
+     "vi": "Người ta nhớ mãi cậu bé ít nói đã cứu tất cả mọi người.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "thanh-giong-q1",
+   "type": "choice",
+   "prompt": "What happens when Giong is three?",
+   "promptVi": "Lúc ba tuổi Gióng thế nào?",
+   "img": "👶",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He rides a horse."
+    },
+    {
+     "text": "He does not talk."
+    },
+    {
+     "text": "He cooks rice."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "thanh-giong-q2",
+   "type": "choice",
+   "prompt": "What does Giong ask the king for?",
+   "promptVi": "Gióng xin vua những gì?",
+   "img": "🐎",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "An iron horse, whip and armour."
+    },
+    {
+     "text": "A house and a cow."
+    },
+    {
+     "text": "A boat and a net."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "thanh-giong-q3",
+   "type": "choice",
+   "prompt": "Who brings rice for Giong?",
+   "promptVi": "Ai mang gạo cho Gióng ăn?",
+   "img": "🍚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The enemy."
+    },
+    {
+     "text": "The iron horse."
+    },
+    {
+     "text": "The whole village."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "thanh-giong-q4",
+   "type": "choice",
+   "prompt": "What does Giong use when the whip breaks?",
+   "promptVi": "Khi roi gãy, Gióng dùng gì?",
+   "img": "🎋",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A drum."
+    },
+    {
+     "text": "A big rice pot."
+    },
+    {
+     "text": "A bamboo tree."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "thanh-giong-q5",
+   "type": "choice",
+   "prompt": "Why does the village help Giong eat and grow?",
+   "promptVi": "Vì sao cả làng góp gạo cho Gióng?",
+   "img": "🤝",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He is selling rice."
+    },
+    {
+     "text": "He is cooking for the king."
+    },
+    {
+     "text": "He is going to fight for their land."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

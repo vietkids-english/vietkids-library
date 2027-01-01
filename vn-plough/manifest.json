@@ -1,0 +1,148 @@
+{
+  "id": "lib-vn-plough",
+  "strand": "B",
+  "level": "g2",
+  "title": "Carving a Plough by the Road",
+  "titleVi": "Đẽo cày giữa đường",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện ngụ ngôn Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-plough",
+  "bytes": 535448,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 531,
+      "sha": "89097a4931f932e4"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 22509,
+      "sha": "f394d89a08c7abbe"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16461,
+      "sha": "659d986d0d80b9a0"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 34989,
+      "sha": "8c696a979f3d45ef"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 12333,
+      "sha": "7010c3831066474b"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 37197,
+      "sha": "309fc5953156e198"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 41517,
+      "sha": "168dd7e0b9baa598"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 48141,
+      "sha": "077b0e1b3401e277"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 35757,
+      "sha": "4c7e0c72935c261d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12333,
+      "sha": "39103affee577fa8"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13005,
+      "sha": "82598c58054567df"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12045,
+      "sha": "52a5fb80d5ebf48e"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13389,
+      "sha": "2198eb3b44387472"
+    },
+    {
+      "path": "audio/w-advice.mp3",
+      "bytes": 10028,
+      "sha": "32739b77153aee01"
+    },
+    {
+      "path": "audio/w-plough.mp3",
+      "bytes": 10748,
+      "sha": "62c44c14b91a22f1"
+    },
+    {
+      "path": "audio/w-short.mp3",
+      "bytes": 10172,
+      "sha": "dd3296facd44b017"
+    },
+    {
+      "path": "audio/w-tall.mp3",
+      "bytes": 9308,
+      "sha": "857bf929c158afde"
+    },
+    {
+      "path": "audio/w-think.mp3",
+      "bytes": 9164,
+      "sha": "67e8812837d2b4ef"
+    },
+    {
+      "path": "audio/w-wood.mp3",
+      "bytes": 9740,
+      "sha": "4b370034f624914e"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 35502,
+      "sha": "a117878225a6c4c6"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 24942,
+      "sha": "62d8ebe9fda7173f"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19778,
+      "sha": "1874c746695f56da"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28184,
+      "sha": "25a4a315681cc9ab"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 30396,
+      "sha": "6de285ec56c7d8b5"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 32806,
+      "sha": "8e252fd41fc8964e"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4473,
+      "sha": "fda728d53d386935"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

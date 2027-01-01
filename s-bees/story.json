@@ -1,0 +1,532 @@
+{
+ "id": "s-bees",
+ "pack": "lib-s-bees",
+ "title": "Busy Bees",
+ "titleVi": "Những chú ong chăm chỉ",
+ "emoji": "🐝",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Bees help flowers make fruit, so be calm and kind to them.",
+  "vi": "Ong giúp hoa kết quả, nên hãy bình tĩnh và nhẹ nhàng với ong.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bee",
+   "vi": "con ong",
+   "img": "🐝",
+   "audio": "audio/w-bee.mp3"
+  },
+  {
+   "word": "sting",
+   "vi": "đốt, chích",
+   "img": "⚡",
+   "audio": "audio/w-sting.mp3"
+  },
+  {
+   "word": "flower",
+   "vi": "bông hoa",
+   "img": "🌼",
+   "audio": "audio/w-flower.mp3"
+  },
+  {
+   "word": "pollen",
+   "vi": "phấn hoa",
+   "img": "🌼",
+   "audio": "audio/w-pollen.mp3"
+  },
+  {
+   "word": "queen",
+   "vi": "ong chúa",
+   "img": "👑",
+   "audio": "audio/w-queen.mp3"
+  },
+  {
+   "word": "honey",
+   "vi": "mật ong",
+   "img": "🍯",
+   "audio": "audio/w-honey.mp3"
+  },
+  {
+   "word": "dance",
+   "vi": "nhảy múa",
+   "img": "💃",
+   "audio": "audio/w-dance.mp3"
+  },
+  {
+   "word": "scared",
+   "vi": "sợ hãi",
+   "img": "😨",
+   "audio": "audio/w-scared.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🍊 🐝 😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam has a cold glass of orange juice.",
+     "vi": "Nam có một ly nước cam mát lạnh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a bee lands next to it.",
+     "vi": "Bỗng một con ong đậu ngay bên cạnh.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam jumps up onto a chair.",
+     "vi": "Nam nhảy phắt lên ghế.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A bee! A bee! Help!\" he shouts.",
+     "vi": "\"Ong! Ong! Cứu con với!\" bạn hét.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He waves his hands round and round like two fans.",
+     "vi": "Bạn khua hai tay tít mù như quạt.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop, Nam,\" says Grandma.",
+     "vi": "\"Dừng lại nào, Nam,\" bà nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stand still. Be a tree.\"",
+     "vi": "\"Đứng yên. Làm cái cây đi.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A bee stings when it is scared.\"",
+     "vi": "\"Ong đốt khi nó sợ.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But I am scared!\" says Nam.",
+     "vi": "\"Nhưng con mới là người đang sợ!\" Nam nói.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌳 🌼 🐝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam stands very still, like a little tree.",
+     "vi": "Nam đứng im phăng phắc như cái cây nhỏ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bee flies round his head, then goes away.",
+     "vi": "Con ong lượn một vòng quanh đầu rồi bay đi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's follow it,\" says Grandma. \"Slowly.\"",
+     "vi": "\"Mình đi theo nó,\" bà nói. \"Đi chậm thôi.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bee goes into a big yellow flower.",
+     "vi": "Con ong chui vào một bông hoa vàng to.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is it doing?\" asks Nam.",
+     "vi": "\"Nó làm gì thế bà?\" Nam hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is drinking sweet juice,\" says Grandma.",
+     "vi": "\"Nó đang hút mật ngọt trong hoa,\" bà đáp.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at its legs.\"",
+     "vi": "\"Con nhìn chân nó xem.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yellow trousers!\" says Nam.",
+     "vi": "\"Nó mặc quần vàng!\" Nam kêu.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is pollen,\" says Grandma.",
+     "vi": "\"Đó là phấn hoa,\" bà bảo.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🎃 🍉 🍓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now the bee flies to the next flower.",
+     "vi": "Giờ con ong bay sang bông hoa bên cạnh.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the next, and the next.",
+     "vi": "Rồi bông nữa, bông nữa.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some pollen falls off in each flower.",
+     "vi": "Đến bông nào phấn cũng rơi lại một ít.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This helps the plant make fruit,\" says Grandma.",
+     "vi": "\"Nhờ thế cây mới đậu quả,\" bà nói.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bees help pumpkins, melons and strawberries.\"",
+     "vi": "\"Ong giúp bí ngô, dưa và dâu tây.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Strawberries too?\" asks Nam.",
+     "vi": "\"Cả dâu tây ạ?\" Nam hỏi.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Strawberries too,\" says Grandma.",
+     "vi": "\"Cả dâu tây,\" bà đáp.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looks at the little bee for a long time.",
+     "vi": "Nam ngắm con ong bé nhỏ thật lâu.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, Bee,\" he says. \"Please visit every strawberry flower.\"",
+     "vi": "\"Cảm ơn Ong nhé,\" bạn nói. \"Ghé hết hoa dâu giúp tớ.\"",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "👑 🏠 🐝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, they see a bee house at the end of the garden.",
+     "vi": "Cuối vườn có một cái tổ ong bằng gỗ.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They stand far away from it and watch.",
+     "vi": "Hai bà cháu đứng xa xa mà ngắm.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who lives there?\" asks Nam.",
+     "vi": "\"Ai ở trong đó ạ?\" Nam hỏi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One queen and very many workers,\" says Grandma.",
+     "vi": "\"Một ong chúa và rất nhiều ong thợ,\" bà đáp.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The queen lays the eggs.\"",
+     "vi": "\"Ong chúa đẻ trứng.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The workers clean, build and guard the door.\"",
+     "vi": "\"Ong thợ dọn dẹp, xây tổ và canh cửa.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They build little rooms with six sides.\"",
+     "vi": "\"Chúng xây những ô nhỏ có sáu cạnh.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clean, build, guard!\" says Nam. \"Busy, busy bees!\"",
+     "vi": "\"Dọn, xây, canh!\" Nam nói. \"Ong bận ơi là bận!\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💃 🐝 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Bees can dance too,\" says Grandma.",
+     "vi": "\"Ong còn biết nhảy nữa đấy,\" bà kể.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One bee finds some very good flowers.\"",
+     "vi": "\"Một con ong tìm được vườn hoa ngon.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then it flies home and does a dance.\"",
+     "vi": "\"Rồi nó về tổ và nhảy.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The dance shows the others the way.\"",
+     "vi": "\"Điệu nhảy chỉ đường cho cả đàn.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam wants to try.",
+     "vi": "Nam muốn thử.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wiggles left. He wiggles right.",
+     "vi": "Bạn lắc sang trái. Bạn lắc sang phải.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He turns round and round.",
+     "vi": "Bạn xoay vòng vòng.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What does your dance say?\" asks Grandma.",
+     "vi": "\"Điệu nhảy của con nói gì thế?\" bà hỏi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It says the cake is in the kitchen!\" says Nam.",
+     "vi": "\"Nó nói là bánh ở trong bếp ạ!\" Nam đáp.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌸 🏢 🍯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back home, Nam plants flowers on the balcony.",
+     "vi": "Về nhà, Nam trồng hoa ngoài ban công.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He waters them every day.",
+     "vi": "Ngày nào bạn cũng tưới.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, the flowers open.",
+     "vi": "Một sáng nọ, hoa nở.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon a bee comes to visit.",
+     "vi": "Chẳng mấy chốc, một con ong ghé thăm.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam does not jump on a chair.",
+     "vi": "Nam không nhảy lên ghế nữa.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stands still like a tree.",
+     "vi": "Bạn đứng im như cái cây.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello,\" he says softly. \"Have some juice.\"",
+     "vi": "\"Chào bạn,\" bạn nói khẽ. \"Mời bạn uống mật.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma brings bread and honey.",
+     "vi": "Bà bưng ra bánh mì với mật ong.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bees make this,\" she says. Nam eats and dances.",
+     "vi": "\"Ong làm ra đấy,\" bà nói. Nam vừa ăn vừa nhảy.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-bees-q1",
+   "type": "choice",
+   "prompt": "What should you do when a bee comes near?",
+   "promptVi": "Khi ong lại gần thì nên làm gì?",
+   "img": "🌳",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Wave your hands."
+    },
+    {
+     "text": "Stand still."
+    },
+    {
+     "text": "Shout loudly."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-bees-q2",
+   "type": "choice",
+   "prompt": "What is on the bee's legs?",
+   "promptVi": "Trên chân ong có gì?",
+   "img": "🌼",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Pollen"
+    },
+    {
+     "text": "Orange juice"
+    },
+    {
+     "text": "Honey cake"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-bees-q3",
+   "type": "choice",
+   "prompt": "How do bees help strawberry plants?",
+   "promptVi": "Ong giúp cây dâu thế nào?",
+   "img": "🍓",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They eat the leaves."
+    },
+    {
+     "text": "They carry pollen so fruit can grow."
+    },
+    {
+     "text": "They water the plants."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-bees-q4",
+   "type": "choice",
+   "prompt": "Who lays the eggs?",
+   "promptVi": "Ai đẻ trứng?",
+   "img": "👑",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Grandma"
+    },
+    {
+     "text": "The worker bee"
+    },
+    {
+     "text": "The queen bee"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-bees-q5",
+   "type": "choice",
+   "prompt": "Why does a bee dance?",
+   "promptVi": "Ong nhảy để làm gì?",
+   "img": "💃",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "To show the others the way to flowers"
+    },
+    {
+     "text": "To scare Nam"
+    },
+    {
+     "text": "To dry the honey"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,544 @@
+{
+ "id": "crow-pitcher",
+ "pack": "lib-crow-pitcher",
+ "title": "The Crow and the Jug",
+ "titleVi": "Quạ và cái bình",
+ "emoji": "🐦",
+ "level": "g3",
+ "origin": "Aesop's fable \"The Crow and the Pitcher\"",
+ "originVi": "Ngụ ngôn Aesop (Hy Lạp)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Little by little, you can solve a big problem.",
+  "vi": "Từng chút một, em có thể giải được bài toán khó.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "crow",
+   "vi": "con quạ",
+   "img": "🐦",
+   "audio": "audio/w-crow.mp3"
+  },
+  {
+   "word": "river",
+   "vi": "dòng sông",
+   "img": "🏞️",
+   "audio": "audio/w-river.mp3"
+  },
+  {
+   "word": "jug",
+   "vi": "cái bình",
+   "img": "🏺",
+   "audio": "audio/w-jug.mp3"
+  },
+  {
+   "word": "beak",
+   "vi": "cái mỏ",
+   "img": "🐤",
+   "audio": "audio/w-beak.mp3"
+  },
+  {
+   "word": "stone",
+   "vi": "viên sỏi",
+   "img": "⚪",
+   "audio": "audio/w-stone.mp3"
+  },
+  {
+   "word": "sparrow",
+   "vi": "chim sẻ",
+   "img": "🐥",
+   "audio": "audio/w-sparrow.mp3"
+  },
+  {
+   "word": "thirsty",
+   "vi": "khát",
+   "img": "💧",
+   "audio": "audio/w-thirsty.mp3"
+  },
+  {
+   "word": "little",
+   "vi": "một chút",
+   "img": "🔹",
+   "audio": "audio/w-little.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "☀️ 🏞️ 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is a very hot day, and there is no rain.",
+     "vi": "Trời nóng như đổ lửa, chẳng có giọt mưa nào.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mother Crow is flying over the dry fields.",
+     "vi": "Quạ mẹ đang bay trên những cánh đồng khô cháy.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She is so thirsty!",
+     "vi": "Cô khát khô cả cổ!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Water, water, I need some water,\" she says.",
+     "vi": "\"Nước ơi, nước ơi, tôi cần nước,\" cô nói.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She flies to the river, but the river is dry.",
+     "vi": "Cô bay ra sông, nhưng sông đã cạn.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looks in a pond, but there is only mud.",
+     "vi": "Cô ngó xuống ao, chỉ thấy toàn bùn.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looks in an old shoe.",
+     "vi": "Cô ngó vào một chiếc giày cũ.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No water there, just a very surprised frog!",
+     "vi": "Chẳng có nước, chỉ có chú ếch đang trố mắt!",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Water, water, I need some water.\"",
+     "vi": "\"Nước ơi, nước ơi, tôi cần nước.\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏺 👀 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then she sees a tall jug beside an old house.",
+     "vi": "Rồi cô thấy một cái bình cao bên ngôi nhà cũ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She flies down and looks inside.",
+     "vi": "Cô sà xuống, ghé mắt nhìn vào.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is water at the bottom!",
+     "vi": "Dưới đáy có nước!",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lucky me!\" says Crow.",
+     "vi": "\"May quá đi mất!\" quạ reo.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She puts her beak into the jug.",
+     "vi": "Cô thò mỏ vào bình.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the water is too low.",
+     "vi": "Nhưng nước ở sâu quá.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She stretches her neck as long as she can.",
+     "vi": "Cô vươn cổ dài hết cỡ.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her beak still cannot reach the water.",
+     "vi": "Mỏ cô vẫn không chạm tới nước.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So near and so far,\" she says.",
+     "vi": "\"Gần thế mà xa thế,\" cô thở dài.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Water, water, I need some water.\"",
+     "vi": "\"Nước ơi, nước ơi, tôi cần nước.\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "😣 🏺 🦶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I can push the jug over,\" she thinks.",
+     "vi": "\"Mình đẩy đổ cái bình là xong,\" cô nghĩ.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pushes with her head, and she pushes with her wings.",
+     "vi": "Cô húc bằng đầu, rồi đẩy bằng cánh.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The jug does not move at all. It is too heavy.",
+     "vi": "Cái bình không nhúc nhích. Nó nặng quá.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I can jump in!\" says Crow.",
+     "vi": "\"Thế thì mình nhảy vào!\" quạ nói.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She jumps head first. Bump!",
+     "vi": "Cô chúi đầu nhảy vào. Cộp!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now her head is stuck, and her legs are kicking.",
+     "vi": "Thế là đầu cô kẹt cứng, hai chân đạp loạn xạ.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Help! It is dark in here!\"",
+     "vi": "\"Cứu! Trong này tối quá!\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pulls and pulls. Puff! She is out.",
+     "vi": "Cô giật, giật mãi. Phụt! Đầu chui ra được.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now her head looks like an old brush.",
+     "vi": "Lông đầu cô xù lên như cái chổi cùn.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐥 ⚪ 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Little Sparrow is watching from a branch.",
+     "vi": "Chú chim sẻ nhỏ đậu trên cành nãy giờ đứng xem.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give up,\" says Sparrow. \"You cannot drink that water.\"",
+     "vi": "\"Bỏ đi,\" sẻ bảo. \"Cô không uống được nước đó đâu.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet,\" says Crow. \"Let me think.\"",
+     "vi": "\"Chưa được thôi,\" quạ đáp. \"Để tôi nghĩ đã.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looks at the jug, and she looks at the ground.",
+     "vi": "Cô nhìn cái bình, rồi nhìn xuống đất.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are many small stones there.",
+     "vi": "Dưới đất có rất nhiều sỏi nhỏ.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She picks up one stone and drops it in.",
+     "vi": "Cô gắp một viên, thả vào bình.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! The water comes up a little.",
+     "vi": "Tõm! Nước dâng lên một chút.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did you see that?\" says Crow.",
+     "vi": "\"Cậu thấy chưa?\" quạ hỏi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I see one stone,\" says Sparrow. \"You need many!\"",
+     "vi": "\"Tôi thấy một viên,\" sẻ nói. \"Cô cần cả đống!\"",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⚪ 🔢 😓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Crow gets another stone. Plop!",
+     "vi": "Quạ gắp thêm một viên. Tõm!",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And another one. Plop!",
+     "vi": "Thêm viên nữa. Tõm!",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stone by stone, the water comes up,\" she says.",
+     "vi": "\"Thêm viên sỏi, nước lên một tí,\" cô ngân nga.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her wings are tired, and her beak is sore.",
+     "vi": "Cánh cô mỏi rã, mỏ cô đau ê.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She stops to rest, but she does not give up.",
+     "vi": "Cô nghỉ một lát, nhưng không bỏ cuộc.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She counts, \"Eighteen, nineteen, twenty!\"",
+     "vi": "Cô đếm: \"Mười tám, mười chín, hai mươi!\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now Sparrow is counting too.",
+     "vi": "Giờ thì chim sẻ cũng đếm theo.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stone by stone, the water comes up!\" he sings.",
+     "vi": "\"Thêm viên sỏi, nước lên một tí!\" chú hát.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water is very near the top.",
+     "vi": "Nước đã lên gần tới miệng bình.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💧 🐦 🐥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, Crow puts her beak into the jug.",
+     "vi": "Cuối cùng, quạ thò mỏ vào bình.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cool water is right there!",
+     "vi": "Làn nước mát ở ngay đó!",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She drinks and drinks.",
+     "vi": "Cô uống, uống mãi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come and drink with me,\" she says to Sparrow.",
+     "vi": "\"Lại đây uống với tôi,\" cô gọi sẻ.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sparrow hops up and takes a sip.",
+     "vi": "Chim sẻ nhảy lên, nhấp một ngụm.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How can you do that?\" he asks.",
+     "vi": "\"Sao cô làm được hay thế?\" chú hỏi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Little by little,\" says Crow with a smile.",
+     "vi": "\"Từng chút một,\" quạ mỉm cười.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Scientists test real crows. They can do this too!",
+     "vi": "Các nhà khoa học đã thử với quạ thật. Chúng cũng làm được!",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now, on hot days, Crow looks for stones first.",
+     "vi": "Từ đó, ngày nóng nực, quạ đi tìm sỏi trước tiên.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "crow-pitcher-q1",
+   "type": "choice",
+   "prompt": "What does Crow need?",
+   "promptVi": "Quạ cần gì?",
+   "img": "💧",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A new nest."
+    },
+    {
+     "text": "Some water."
+    },
+    {
+     "text": "Some corn."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "crow-pitcher-q2",
+   "type": "choice",
+   "prompt": "Why can't Crow drink at first?",
+   "promptVi": "Sao lúc đầu quạ không uống được?",
+   "img": "🏺",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The water is too hot."
+    },
+    {
+     "text": "Sparrow sits on the jug."
+    },
+    {
+     "text": "The water is too low in the jug."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "crow-pitcher-q3",
+   "type": "choice",
+   "prompt": "What happens when Crow jumps in?",
+   "promptVi": "Quạ nhảy vào bình thì sao?",
+   "img": "😣",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The jug breaks."
+    },
+    {
+     "text": "She swims in the water."
+    },
+    {
+     "text": "Her head gets stuck."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "crow-pitcher-q4",
+   "type": "choice",
+   "prompt": "Why do the stones help?",
+   "promptVi": "Sỏi giúp được nhờ đâu?",
+   "img": "⚪",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They push the water up."
+    },
+    {
+     "text": "They break the jug."
+    },
+    {
+     "text": "They make more rain."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "crow-pitcher-q5",
+   "type": "choice",
+   "prompt": "What kind of bird is Crow?",
+   "promptVi": "Quạ là con chim thế nào?",
+   "img": "💡",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Patient and clever."
+    },
+    {
+     "text": "Lazy and sleepy."
+    },
+    {
+     "text": "Angry and loud."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "fable"
+}

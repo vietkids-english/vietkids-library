@@ -1,0 +1,720 @@
+{
+ "id": "so-money",
+ "pack": "lib-so-money",
+ "title": "Saving for a Bike",
+ "titleVi": "Tiết kiệm mua xe đạp",
+ "emoji": "🚲",
+ "level": "g4",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Saving takes patience. Think about needs and wants before you spend.",
+  "vi": "Tiết kiệm cần kiên nhẫn. Tiêu tiền thì nghĩ xem mình cần hay chỉ muốn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "save",
+   "vi": "để dành",
+   "img": "🐷",
+   "audio": "audio/w-save.mp3"
+  },
+  {
+   "word": "spend",
+   "vi": "tiêu",
+   "img": "💸",
+   "audio": "audio/w-spend.mp3"
+  },
+  {
+   "word": "share",
+   "vi": "chia sẻ",
+   "img": "🤲",
+   "audio": "audio/w-share.mp3"
+  },
+  {
+   "word": "jar",
+   "vi": "cái lọ",
+   "img": "🏺",
+   "audio": "audio/w-jar.mp3"
+  },
+  {
+   "word": "need",
+   "vi": "thứ cần",
+   "img": "🍚",
+   "audio": "audio/w-need.mp3"
+  },
+  {
+   "word": "want",
+   "vi": "thứ muốn",
+   "img": "🎮",
+   "audio": "audio/w-want.mp3"
+  },
+  {
+   "word": "money",
+   "vi": "tiền",
+   "img": "💵",
+   "audio": "audio/w-money.mp3"
+  },
+  {
+   "word": "week",
+   "vi": "tuần",
+   "img": "📅",
+   "audio": "audio/w-week.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🚲 😖 💙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh's bike came from his big cousin.",
+     "vi": "Chiếc xe đạp của Minh là đồ anh họ để lại.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It used to be red. Now it was mostly brown.",
+     "vi": "Hồi trước nó màu đỏ. Giờ gần như màu nâu.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And Minh had grown very tall.",
+     "vi": "Mà Minh thì cao vổng lên rồi.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he rode it, his knees hit the handlebars.",
+     "vi": "Đạp xe, đầu gối bạn cứ đập vào ghi-đông.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A frog on a bike!\" the children shouted.",
+     "vi": "\"Ếch đi xe đạp!\" lũ trẻ trêu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Minh saw a tall blue bike with a silver bell.",
+     "vi": "Một hôm, Minh thấy chiếc xe xanh cao ráo, có chuông bạc.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How much is it?\" he asked the seller.",
+     "vi": "\"Xe này bao nhiêu tiền ạ?\" bạn hỏi chú bán hàng.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One million five hundred thousand dong,\" said the seller.",
+     "vi": "\"Một triệu năm trăm nghìn đồng,\" chú đáp.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh had seven thousand dong and a marble.",
+     "vi": "Minh có bảy nghìn đồng và một viên bi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He still rang the silver bell. Ting!",
+     "vi": "Bạn vẫn bấm thử chuông bạc. Kính coong!",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐷 🏺 🏺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Minh asked, \"Mum, can you buy it for me?\"",
+     "vi": "Về nhà, Minh hỏi: \"Mẹ ơi, mẹ mua cho con nhé?\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mum was quiet for a moment.",
+     "vi": "Mẹ im lặng một lúc.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not now,\" she said. \"But you can save for it.\"",
+     "vi": "\"Bây giờ thì chưa,\" mẹ nói. \"Nhưng con có thể để dành mà mua.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She put a clay pig and two jars on the table.",
+     "vi": "Mẹ đặt lên bàn một con heo đất và hai cái lọ.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your pocket money can go three ways.\"",
+     "vi": "\"Tiền tiêu vặt của con sẽ chia ba.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This jar is to spend. This jar is to share.\"",
+     "vi": "\"Lọ này để tiêu. Lọ này để chia sẻ.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And the pig is to save.\"",
+     "vi": "\"Còn chú heo để dành dụm.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why is the pig so fat?\" asked Minh.",
+     "vi": "\"Sao con heo béo thế ạ?\" Minh hỏi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is not fat. He is hopeful,\" said Mum.",
+     "vi": "\"Nó không béo. Nó đang đầy hy vọng,\" mẹ đáp.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh looked inside. It was dark and empty.",
+     "vi": "Minh ghé mắt nhìn. Bên trong tối om, trống không.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "✏️ 📅 😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I can save thirty thousand dong every week,\" said Minh.",
+     "vi": "\"Mỗi tuần con để dành được ba mươi nghìn,\" Minh nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" said Mum. \"How many weeks will it take?\"",
+     "vi": "\"Tốt,\" mẹ nói. \"Thế mất bao nhiêu tuần?\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh took a pencil. He counted, and counted again.",
+     "vi": "Minh cầm bút chì. Bạn tính đi rồi tính lại.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ten weeks made only three hundred thousand.",
+     "vi": "Mười tuần mới được có ba trăm nghìn.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Twenty weeks made six hundred thousand.",
+     "vi": "Hai mươi tuần được sáu trăm nghìn.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last he had the answer.",
+     "vi": "Cuối cùng bạn cũng ra đáp số.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fifty weeks!\"",
+     "vi": "\"Năm mươi tuần!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He fell backwards, and so did his chair.",
+     "vi": "Bạn ngã ngửa ra, cả người lẫn ghế.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is almost a year! I will be an old man!\"",
+     "vi": "\"Gần một năm! Lúc đó con già mất rồi!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My knees will be in my ears!\"",
+     "vi": "\"Đầu gối con sẽ chạm tới mang tai mất!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then how can you go faster?\" asked Mum.",
+     "vi": "\"Thế làm sao cho nhanh hơn?\" mẹ hỏi.",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🚿 📚 🍋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh thought very hard, and then he went to work.",
+     "vi": "Minh nghĩ nát óc, rồi bắt tay vào làm.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First, he washed Grandpa Ba's motorbike for twenty thousand dong.",
+     "vi": "Đầu tiên, bạn rửa xe máy cho ông Ba, công hai mươi nghìn đồng.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hose jumped like a snake.",
+     "vi": "Cái vòi nước nhảy loạn như con rắn.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The motorbike got a little wet. Poor Grandpa got very wet.",
+     "vi": "Xe chỉ ướt sơ sơ. Tội ông thì ướt như chuột lột.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is this shower free?\" asked Grandpa.",
+     "vi": "\"Thế ông được tắm miễn phí à?\" ông hỏi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh also sold his old comic books to friends.",
+     "vi": "Minh còn bán lại truyện tranh cũ cho bạn bè.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On hot Sundays, he and Mum made lemonade.",
+     "vi": "Chủ nhật nóng nực, hai mẹ con pha nước chanh.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sold it at the gate.",
+     "vi": "Bạn bày bán trước cổng.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each night, the pig got a little heavier.",
+     "vi": "Tối nào chú heo cũng nặng thêm một tí.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🥤 🎮 😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was not easy.",
+     "vi": "Để dành đâu có dễ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After school, his friends drank bubble tea.",
+     "vi": "Tan học, các bạn rủ nhau uống trà sữa.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They played a new game at the game shop.",
+     "vi": "Rồi lại chơi trò mới ở tiệm điện tử.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One hot day, Minh took thirty thousand from the pig.",
+     "vi": "Một hôm nóng quá, Minh móc heo lấy ba mươi nghìn.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tea was sweet and cold. It was gone in two minutes.",
+     "vi": "Trà sữa vừa ngọt vừa mát. Hai phút là hết veo.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So was a week of saving.",
+     "vi": "Cả tuần dành dụm cũng đi theo.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, he told Mum.",
+     "vi": "Tối đó, bạn kể với mẹ.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was it a need or a want?\" she asked.",
+     "vi": "\"Đó là thứ con cần hay con muốn?\" mẹ hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rice and school books are needs.\"",
+     "vi": "\"Cơm và sách vở là thứ cần.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And bubble tea?\"",
+     "vi": "\"Còn trà sữa?\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A want,\" said Minh in a small voice.",
+     "vi": "\"Thứ muốn ạ,\" Minh lí nhí.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wants are fine,\" said Mum. \"Just choose carefully.\"",
+     "vi": "\"Muốn cũng chẳng sao,\" mẹ bảo. \"Chỉ cần chọn cho kỹ.\"",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🧥 🏔️ 🤲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In November, Ms. Hoa told the class about a mountain village.",
+     "vi": "Tháng Mười một, cô Hoa kể cho lớp nghe về một bản trên núi.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was very cold there, and some children had no warm coats.",
+     "vi": "Trên đó rét lắm, mà có bạn không có áo ấm.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh thought about them at dinner.",
+     "vi": "Đến bữa tối, Minh vẫn nghĩ về các bạn ấy.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His share jar had fifty thousand dong.",
+     "vi": "Lọ chia sẻ đang có năm mươi nghìn đồng.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He could see the blue bike in his head.",
+     "vi": "Chiếc xe xanh cứ hiện ra trong đầu bạn.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This money was not for the bike.",
+     "vi": "Tiền này không phải để mua xe.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gave all of it for a coat.",
+     "vi": "Bạn góp hết để mua áo.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you sure?\" asked Mum.",
+     "vi": "\"Con chắc chưa?\" mẹ hỏi.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My knees can wait,\" said Minh. \"That child is cold now.\"",
+     "vi": "\"Đầu gối con chờ được,\" Minh đáp. \"Còn bạn ấy đang rét.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mum turned away and wiped her eyes.",
+     "vi": "Mẹ quay đi, lau mắt.",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🔨 💵 🚲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Seven months later, Minh broke open the pig.",
+     "vi": "Bảy tháng sau, Minh đập heo.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thirty weeks of saving made nine hundred thousand.",
+     "vi": "Ba mươi tuần để dành được chín trăm nghìn.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Washing, books and lemonade made five hundred and eighty thousand.",
+     "vi": "Rửa xe, bán truyện, bán nước chanh được năm trăm tám mươi nghìn.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minus one bubble tea, that was one million four hundred and fifty thousand.",
+     "vi": "Trừ cốc trà sữa, còn một triệu bốn trăm năm mươi nghìn.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fifty thousand short,\" he said. His lips shook.",
+     "vi": "\"Thiếu năm mươi nghìn,\" bạn nói, môi run run.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will add that,\" said Mum. \"You have earned it.\"",
+     "vi": "\"Mẹ bù vào cho,\" mẹ nói. \"Con xứng đáng mà.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They ran to the shop, but the window was empty.",
+     "vi": "Hai mẹ con chạy ra cửa hàng, nhưng tủ kính trống trơn.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the seller came out from the back, with the blue bike.",
+     "vi": "Bỗng chú bán hàng dắt chiếc xe xanh từ trong nhà ra.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You looked every week,\" he said. \"So I kept it.\"",
+     "vi": "\"Tuần nào cháu cũng ra ngắm,\" chú nói. \"Nên chú để phần.\"",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🚲 🔔 🎁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh rode home on his blue bike.",
+     "vi": "Minh đạp chiếc xe xanh về nhà.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His knees did not touch anything at all.",
+     "vi": "Đầu gối chẳng còn đụng vào đâu nữa.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He rang the bell at dogs, hens and Grandpa Ba.",
+     "vi": "Bạn bấm chuông chào chó, chào gà, chào cả ông Ba.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A frog on a bike!\" shouted one child, from habit.",
+     "vi": "\"Ếch đi xe đạp!\" một đứa quen miệng hét.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he saw the bike and stopped.",
+     "vi": "Rồi nó thấy chiếc xe, im bặt.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little Ben, Minh's cousin, was waiting at the gate.",
+     "vi": "Ben, em họ Minh, đang đợi trước cổng.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh gave him the old red bike.",
+     "vi": "Minh cho em chiếc xe đỏ cũ.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was just the right size for him.",
+     "vi": "Nó vừa khít với em.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he gave Ben the pig, empty and glued.",
+     "vi": "Rồi Minh đưa em chú heo rỗng ruột đã dán keo.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is this for?\" asked Ben.",
+     "vi": "\"Cái này để làm gì ạ?\" Ben hỏi.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"For your next bike,\" said Minh. \"Start now!\"",
+     "vi": "\"Để mua chiếc xe sau,\" Minh nói. \"Bỏ từ bây giờ đi!\"",
+     "audio": "audio/l82.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-money-q1",
+   "type": "choice",
+   "prompt": "Why did Minh want a new bike?",
+   "promptVi": "Vì sao Minh muốn xe mới?",
+   "img": "🚲",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "His old bike was lost."
+    },
+    {
+     "text": "His cousin wanted the old one now."
+    },
+    {
+     "text": "His old bike was too small."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-money-q2",
+   "type": "choice",
+   "prompt": "What were the three places for Minh's money?",
+   "promptVi": "Tiền của Minh chia vào ba việc gì?",
+   "img": "🏺",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Eat, play and sleep."
+    },
+    {
+     "text": "Spend, save and share."
+    },
+    {
+     "text": "Home, school and shop."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-money-q3",
+   "type": "choice",
+   "prompt": "Which one is a need?",
+   "promptVi": "Đâu là thứ cần?",
+   "img": "🍚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Bubble tea."
+    },
+    {
+     "text": "Rice."
+    },
+    {
+     "text": "A new game."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-money-q4",
+   "type": "choice",
+   "prompt": "Why did the seller keep the bike for Minh?",
+   "promptVi": "Vì sao chú bán hàng để phần xe cho Minh?",
+   "img": "🔔",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Minh washed his motorbike."
+    },
+    {
+     "text": "He saw Minh come to look every week."
+    },
+    {
+     "text": "Mum paid for it months before."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-money-q5",
+   "type": "choice",
+   "prompt": "What did Minh learn from the bubble tea?",
+   "promptVi": "Sau cốc trà sữa, Minh hiểu ra điều gì?",
+   "img": "🥤",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Bubble tea is a need."
+    },
+    {
+     "text": "A quick treat can cost a week of saving."
+    },
+    {
+     "text": "Saving is not useful."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "social"
+}

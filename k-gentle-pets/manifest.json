@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-gentle-pets",
+  "strand": "A",
+  "level": "k",
+  "title": "Be Gentle",
+  "titleVi": "Nhẹ nhàng nhé",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-gentle-pets",
+  "bytes": 387908,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 500,
+      "sha": "828fe1990d3d2d04"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 20205,
+      "sha": "56c93fd445d2837b"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 21645,
+      "sha": "625708436ced621a"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 30093,
+      "sha": "0ebf97951fabe1a3"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 21165,
+      "sha": "8a58a884763b6209"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 21453,
+      "sha": "36cd0e3e91600ec4"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18477,
+      "sha": "1f52c21975619fc3"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30285,
+      "sha": "2a47767314530509"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14349,
+      "sha": "b056abbb6760b206"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11757,
+      "sha": "72af33163baedf7c"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11853,
+      "sha": "e09535c87fa31b73"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12044,
+      "sha": "95d13599562f0137"
+    },
+    {
+      "path": "audio/w-gentle.mp3",
+      "bytes": 11612,
+      "sha": "d4d8cefed9fa6677"
+    },
+    {
+      "path": "audio/w-kind.mp3",
+      "bytes": 11036,
+      "sha": "32a7a266ea00b21b"
+    },
+    {
+      "path": "audio/w-pet.mp3",
+      "bytes": 10028,
+      "sha": "42a49f965fbc0a9f"
+    },
+    {
+      "path": "audio/w-pull.mp3",
+      "bytes": 10028,
+      "sha": "ca91112d51ac9fca"
+    },
+    {
+      "path": "audio/w-scared.mp3",
+      "bytes": 10892,
+      "sha": "9ba16effae236c24"
+    },
+    {
+      "path": "audio/w-tail.mp3",
+      "bytes": 9884,
+      "sha": "8702facfe70e4deb"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 19240,
+      "sha": "4acc9af3c3c1f4bc"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 16510,
+      "sha": "d0203601933c4bad"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15954,
+      "sha": "8fa1168c091420df"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 11290,
+      "sha": "f14b89aca0fdf8c5"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 20142,
+      "sha": "7204aa19777c8420"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 23454,
+      "sha": "0ef60ffb80e9cbf8"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4012,
+      "sha": "93b3c2c5cdb9b102"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

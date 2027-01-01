@@ -1,0 +1,158 @@
+{
+  "id": "lib-vn-sand-crab",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Sand Crab and the Magic Pearl",
+  "titleVi": "Sự tích con dã tràng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-sand-crab",
+  "bytes": 477921,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 557,
+      "sha": "dc6be73ae0bfcf8e"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16365,
+      "sha": "7a5329e7e7b26eaa"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 34605,
+      "sha": "18e1b323f7bd6b03"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 21069,
+      "sha": "636cc56ed91ec62d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 44589,
+      "sha": "57703ab4c63e932f"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 30189,
+      "sha": "c3d0206ba7fd1ec2"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 19341,
+      "sha": "bdca276a8b48a8d2"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 14157,
+      "sha": "bcef8a88efc407e0"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 26157,
+      "sha": "45be588fb98e4c88"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32205,
+      "sha": "c22807b0e92e5206"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12429,
+      "sha": "260974ab1654d3c3"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 10797,
+      "sha": "1e88cfb3d1671be0"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15693,
+      "sha": "1cc39b1681a7f8e7"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16173,
+      "sha": "c368b921c143c895"
+    },
+    {
+      "path": "audio/w-animals.mp3",
+      "bytes": 11612,
+      "sha": "ed8b1b0b58db5794"
+    },
+    {
+      "path": "audio/w-crab.mp3",
+      "bytes": 10460,
+      "sha": "c4134705204d0330"
+    },
+    {
+      "path": "audio/w-pearl.mp3",
+      "bytes": 10748,
+      "sha": "d9b1ea8703847f21"
+    },
+    {
+      "path": "audio/w-sand.mp3",
+      "bytes": 10604,
+      "sha": "19cdf2166ec86cba"
+    },
+    {
+      "path": "audio/w-sea.mp3",
+      "bytes": 9596,
+      "sha": "ae8f92c610b38843"
+    },
+    {
+      "path": "audio/w-snake.mp3",
+      "bytes": 10460,
+      "sha": "5678d915bbee45a6"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 13022,
+      "sha": "906d309566369b14"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 25760,
+      "sha": "350229c1de2f75c4"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21712,
+      "sha": "03d5e0aea08b5366"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12434,
+      "sha": "63e4b28296dc6e60"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 12028,
+      "sha": "c9d73514da3f4eb1"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 19164,
+      "sha": "4d2c863e16130f8c"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 11138,
+      "sha": "8a9cdd0c6b16ae67"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4857,
+      "sha": "b31151099149d6af"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,612 @@
+{
+ "id": "vn-weigh-elephant",
+ "pack": "lib-vn-weigh-elephant",
+ "title": "Luong The Vinh Weighs an Elephant",
+ "titleVi": "Lương Thế Vinh cân voi",
+ "emoji": "🐘",
+ "level": "g4",
+ "origin": "Vietnamese folk story about Luong The Vinh",
+ "originVi": "Giai thoại Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When a job is too big, cut it into small parts. Then think, and try.",
+  "vi": "Khi việc to quá thì chia nhỏ ra. Rồi nghĩ và thử.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "elephant",
+   "vi": "con voi",
+   "img": "🐘",
+   "audio": "audio/w-elephant.mp3"
+  },
+  {
+   "word": "boat",
+   "vi": "con thuyền",
+   "img": "⛵",
+   "audio": "audio/w-boat.mp3"
+  },
+  {
+   "word": "stone",
+   "vi": "hòn đá",
+   "img": "🪨",
+   "audio": "audio/w-stone.mp3"
+  },
+  {
+   "word": "weigh",
+   "vi": "cân",
+   "img": "⚖️",
+   "audio": "audio/w-weigh.mp3"
+  },
+  {
+   "word": "measure",
+   "vi": "đo",
+   "img": "📏",
+   "audio": "audio/w-measure.mp3"
+  },
+  {
+   "word": "mark",
+   "vi": "vạch dấu",
+   "img": "✏️",
+   "audio": "audio/w-mark.mp3"
+  },
+  {
+   "word": "envoy",
+   "vi": "sứ thần",
+   "img": "📜",
+   "audio": "audio/w-envoy.mp3"
+  },
+  {
+   "word": "clever",
+   "vi": "thông minh",
+   "img": "💡",
+   "audio": "audio/w-clever.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "👦 ⚽ 🕳️ 💧 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, a boy called Luong The Vinh loved games and numbers.",
+     "vi": "Ngày xưa, có cậu bé Lương Thế Vinh rất mê trò chơi và con số.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, he and his friends played ball with a green pomelo.",
+     "vi": "Một hôm, cậu cùng bạn đá bóng bằng một quả bưởi xanh.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thump! The pomelo rolled into a narrow, deep hole.",
+     "vi": "Bịch! Quả bưởi lăn tọt xuống một cái hố hẹp và sâu.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Our ball is gone!\" cried a friend. \"My arm is too short!\"",
+     "vi": "\"Mất bóng rồi!\" một bạn mếu máo. \"Tay tớ ngắn quá!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vinh looked into the hole. Then he looked at the pond.",
+     "vi": "Vinh nhìn xuống hố. Rồi cậu nhìn sang cái ao.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bring me some water,\" said Vinh.",
+     "vi": "\"Lấy cho tớ ít nước,\" Vinh nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you thirsty now?\" asked his friend.",
+     "vi": "\"Giờ này mà cậu khát à?\" bạn cậu hỏi.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vinh poured bucket after bucket into the hole. Up floated the pomelo!",
+     "vi": "Vinh đổ hết gàu này đến gàu khác xuống hố. Quả bưởi nổi lên!",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🎓 📏 🌾 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Vinh grew up and studied hard. He was very good at maths.",
+     "vi": "Vinh lớn lên, học hành chăm chỉ. Chàng rất giỏi toán.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He won first place in the king's great exam.",
+     "vi": "Chàng đỗ đầu kỳ thi lớn của nhà vua, gọi là đỗ Trạng nguyên.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now he was an important man, but he did not sit still.",
+     "vi": "Giờ đã là quan to, nhưng ông chẳng chịu ngồi yên.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walked in the muddy fields to measure land for farmers.",
+     "vi": "Ông lội ruộng bùn để đo đất giúp nông dân.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir, your robe is getting dirty!\" said a farmer.",
+     "vi": "\"Bẩm quan, áo ngài bẩn hết rồi!\" một bác nông dân nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Robes can be washed,\" he laughed. \"I must measure your field well.\"",
+     "vi": "\"Áo bẩn thì giặt,\" ông cười. \"Ruộng của bác phải đo cho đúng.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One year, an envoy came from the north. He had heard about Vinh.",
+     "vi": "Một năm nọ, có sứ thần từ phương Bắc sang. Ông ta đã nghe danh Vinh.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is he really so clever?\" asked the envoy. \"We shall see.\"",
+     "vi": "\"Ông ta thông minh đến thế thật ư?\" sứ thần hỏi. \"Để rồi xem.\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐘 ⚖️ 😰 ~😅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, the envoy saw a huge elephant near the river.",
+     "vi": "Hôm sau, sứ thần trông thấy một con voi khổng lồ gần bờ sông.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Great Scholar,\" he said with a smile, \"please weigh that elephant.\"",
+     "vi": "\"Thưa quan Trạng,\" ông ta mỉm cười, \"xin ngài cân giúp con voi kia.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The other officials began to sweat. No scale was big enough.",
+     "vi": "Các quan toát mồ hôi. Chẳng có cái cân nào đủ lớn.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One official tried anyway. He tied a hand scale to the elephant's leg.",
+     "vi": "Một viên quan vẫn cứ thử. Ông buộc cái cân tay vào chân voi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Snap! The scale broke, and the elephant ate the string.",
+     "vi": "Rắc! Cân gãy đôi, còn voi thì nhai luôn sợi dây.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe we can ask the elephant how heavy he is,\" said another official.",
+     "vi": "\"Hay ta hỏi xem nó nặng bao nhiêu,\" một viên quan khác bàn.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vinh did not laugh or sweat. He only looked at the river.",
+     "vi": "Vinh không cười, cũng chẳng toát mồ hôi. Ông chỉ nhìn dòng sông.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please lend me a big boat,\" said Vinh.",
+     "vi": "\"Xin cho tôi mượn một chiếc thuyền lớn,\" Vinh nói.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⛵ 🐘 🎋 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A wide wooden boat came to the bank. It smelled of fish.",
+     "vi": "Một chiếc thuyền gỗ rộng cập bờ, còn thoang thoảng mùi cá.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Walk on board, please,\" Vinh told the elephant politely.",
+     "vi": "\"Mời ông voi lên thuyền,\" Vinh lễ phép bảo.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The elephant looked at the boat. Then he sat down.",
+     "vi": "Voi nhìn chiếc thuyền. Rồi nó ngồi phịch xuống.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two men pushed him from behind. He did not move at all.",
+     "vi": "Hai người đàn ông đẩy từ phía sau. Nó chẳng nhúc nhích.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He will never get on,\" said the envoy happily.",
+     "vi": "\"Nó chẳng đời nào lên đâu,\" sứ thần khoái chí nói.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is not lazy. He is only worried,\" said Vinh.",
+     "vi": "\"Nó không lười đâu, chỉ sợ thôi,\" Vinh bảo.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He held up a long, sweet stick of sugarcane.",
+     "vi": "Ông giơ lên một cây mía dài ngọt lịm.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The elephant stood up at once. Step by step, he followed it on board.",
+     "vi": "Voi đứng dậy ngay. Từng bước một, nó đi theo cây mía lên thuyền.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⛵ ✏️ 🌊 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The boat sank lower and lower into the water.",
+     "vi": "Chiếc thuyền chìm dần, chìm dần xuống nước.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop!\" cried an official. \"The elephant will drown us all!\"",
+     "vi": "\"Dừng lại!\" một viên quan la lên. \"Voi làm đắm thuyền mất!\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the boat stopped sinking. It floated quietly with its heavy guest.",
+     "vi": "Nhưng thuyền thôi chìm. Nó nổi êm ru cùng vị khách nặng ký.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vinh took a brush and drew a mark on the side.",
+     "vi": "Vinh cầm bút lông, kẻ một vạch dấu bên mạn thuyền.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mark was exactly where the water touched the boat.",
+     "vi": "Vạch ấy nằm đúng chỗ mặt nước chạm vào thuyền.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he led the elephant back to the bank with more sugarcane.",
+     "vi": "Rồi ông lại lấy mía dắt voi lên bờ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boat rose up again, and the mark left the water.",
+     "vi": "Thuyền nổi cao trở lại, vạch dấu nhô khỏi mặt nước.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is one line for?\" asked the envoy. \"An elephant is not a line.\"",
+     "vi": "\"Một vạch thì làm được gì?\" sứ thần hỏi. \"Con voi đâu phải cái vạch.\"",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🪨 ⛵ ⚖️ ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now bring stones, please,\" said Vinh. \"Many stones!\"",
+     "vi": "\"Giờ xin mang đá lại đây,\" Vinh nói. \"Càng nhiều càng tốt!\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Men carried stone after stone into the boat.",
+     "vi": "Mọi người khuân hết hòn đá này đến hòn đá khác xuống thuyền.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Again, the boat sank slowly. The water crept up to the mark.",
+     "vi": "Thuyền lại từ từ chìm. Nước mon men lên tới vạch.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Enough!\" said Vinh. \"The stones are as heavy as the elephant.\"",
+     "vi": "\"Đủ rồi!\" Vinh nói. \"Số đá này nặng bằng con voi.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How do you know?\" asked a young official.",
+     "vi": "\"Sao ngài biết ạ?\" một viên quan trẻ hỏi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The same weight pushes the boat down to the same line.\"",
+     "vi": "\"Cùng sức nặng thì thuyền chìm tới cùng một vạch.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they weighed the stones, one small basket at a time.",
+     "vi": "Sau đó họ cân đá, từng sọt nhỏ một.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vinh added all the numbers. Now he knew the elephant's weight!",
+     "vi": "Vinh cộng hết các con số lại. Thế là biết voi nặng bao nhiêu!",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "river",
+   "art": "📖 📏 🤓 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The envoy was not ready to give up.",
+     "vi": "Sứ thần vẫn chưa chịu thua.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He opened a thick book and tore out one thin page.",
+     "vi": "Ông ta mở một cuốn sách dày và xé ra một trang mỏng.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you measure how thick this page is?\" he asked.",
+     "vi": "\"Ngài đo được trang giấy này dày bao nhiêu không?\" ông ta hỏi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The page was as thin as a dragonfly's wing.",
+     "vi": "Trang giấy mỏng như cánh chuồn chuồn.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"May I borrow the whole book?\" asked Vinh.",
+     "vi": "\"Cho tôi mượn cả cuốn sách được không?\" Vinh hỏi.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pressed the book flat and measured it with a ruler.",
+     "vi": "Ông ép sách cho phẳng rồi lấy thước đo.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he counted the sheets and divided the thickness by that number.",
+     "vi": "Rồi ông đếm số tờ và đem độ dày chia cho số ấy.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One sheet is too small to measure,\" he said. \"Many are not.\"",
+     "vi": "\"Một tờ thì mỏng quá, khó đo,\" ông nói. \"Nhiều tờ thì đo được.\"",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🙇 ⛵ 👦 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The envoy was quiet for a long time. Then he bowed deeply.",
+     "vi": "Sứ thần lặng đi hồi lâu. Rồi ông ta cúi rạp chào.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I came to test you,\" he said. \"Today I learned from you.\"",
+     "vi": "\"Tôi đến để thử tài ngài,\" ông ta nói. \"Hôm nay tôi lại học được từ ngài.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vinh bowed back. \"You asked very good questions,\" he said kindly.",
+     "vi": "Vinh cúi chào đáp lễ. \"Ngài ra câu đố hay lắm,\" ông ôn tồn nói.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A small boy on the bank pulled Vinh's sleeve.",
+     "vi": "Một cậu bé trên bến kéo tay áo Vinh.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir, what is your secret?\" asked the boy.",
+     "vi": "\"Quan ơi, bí quyết của quan là gì ạ?\" cậu bé hỏi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When a job is too big,\" said Vinh, \"cut it into small parts.\"",
+     "vi": "\"Khi việc to quá,\" Vinh nói, \"thì chia nhỏ ra.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy showed him a pomelo. \"It always falls into holes,\" he said sadly.",
+     "vi": "Cậu bé chìa quả bưởi. \"Nó cứ rơi xuống hố,\" cậu buồn thiu nói.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vinh laughed. \"Ah! Then let me tell you about water.\"",
+     "vi": "Vinh bật cười. \"À! Thế để ta kể cháu nghe chuyện đổ nước.\"",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-weigh-elephant-q1",
+   "type": "choice",
+   "prompt": "How did young Vinh get the pomelo back?",
+   "promptVi": "Cậu bé Vinh lấy lại quả bưởi bằng cách nào?",
+   "img": "💧",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He dug with a spoon."
+    },
+    {
+     "text": "He filled the hole with water."
+    },
+    {
+     "text": "He asked his father."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-weigh-elephant-q2",
+   "type": "choice",
+   "prompt": "What did Vinh use to get the elephant on board?",
+   "promptVi": "Vinh dùng gì để dắt voi lên thuyền?",
+   "img": "🎋",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A big stick to hit it."
+    },
+    {
+     "text": "A drum."
+    },
+    {
+     "text": "Sugarcane."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-weigh-elephant-q3",
+   "type": "choice",
+   "prompt": "Why did Vinh draw a mark on the boat?",
+   "promptVi": "Vì sao Vinh kẻ vạch lên thuyền?",
+   "img": "✏️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "To know how low the elephant made it sink."
+    },
+    {
+     "text": "To make the boat pretty."
+    },
+    {
+     "text": "To show the elephant where to sit."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-weigh-elephant-q4",
+   "type": "choice",
+   "prompt": "Why did he weigh stones?",
+   "promptVi": "Vì sao ông cân đá?",
+   "img": "🪨",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They were small enough to weigh and as heavy as the elephant."
+    },
+    {
+     "text": "The elephant liked stones."
+    },
+    {
+     "text": "Stones were worth a lot of money."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-weigh-elephant-q5",
+   "type": "choice",
+   "prompt": "How did he measure one page?",
+   "promptVi": "Ông đo một trang giấy thế nào?",
+   "img": "📖",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He weighed the page on a boat."
+    },
+    {
+     "text": "He guessed with his eyes."
+    },
+    {
+     "text": "He measured the book and divided by the number of sheets."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

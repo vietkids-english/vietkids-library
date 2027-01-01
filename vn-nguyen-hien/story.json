@@ -1,0 +1,753 @@
+{
+ "id": "vn-nguyen-hien",
+ "pack": "lib-vn-nguyen-hien",
+ "title": "The Boy Top Scholar",
+ "titleVi": "Trạng nguyên nhỏ tuổi Nguyễn Hiền",
+ "emoji": "🐦",
+ "level": "g5",
+ "origin": "Vietnamese history and folk stories about Nguyen Hien",
+ "originVi": "Giai thoại lịch sử Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Where there is a will, there is a way. Being poor cannot stop a curious, hard-working mind.",
+  "vi": "Có chí thì nên. Nghèo khó không thể ngăn cản một trí óc ham học và chăm chỉ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "scholar",
+   "vi": "trạng nguyên",
+   "img": "🎓",
+   "audio": "audio/w-scholar.mp3"
+  },
+  {
+   "word": "monk",
+   "vi": "nhà sư",
+   "img": "🙏",
+   "audio": "audio/w-monk.mp3"
+  },
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "🪁",
+   "audio": "audio/w-kite.mp3"
+  },
+  {
+   "word": "exam",
+   "vi": "kỳ thi",
+   "img": "📝",
+   "audio": "audio/w-exam.mp3"
+  },
+  {
+   "word": "king",
+   "vi": "nhà vua",
+   "img": "👑",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "thread",
+   "vi": "sợi chỉ",
+   "img": "🧵",
+   "audio": "audio/w-thread.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ ốc",
+   "img": "🐚",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👦 🙏 📖 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "About eight hundred years ago, in the village of Duong A, there lived a boy named Nguyen Hien.",
+     "vi": "Khoảng tám trăm năm trước, ở làng Dương A, có một cậu bé tên là Nguyễn Hiền.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His father had died, and his mother worked very hard to buy rice.",
+     "vi": "Cha mất sớm, mẹ cậu phải làm lụng vất vả mới đủ gạo ăn.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Near their house was a pagoda, where an old monk taught children to read.",
+     "vi": "Gần nhà có một ngôi chùa, nơi một nhà sư già dạy trẻ con học chữ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hien was too small for class, so he swept the steps and listened.",
+     "vi": "Hiền còn bé quá chưa được vào lớp, nên cậu vừa quét thềm vừa nghe.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, the monk read a long page. A big boy tried to repeat it and forgot.",
+     "vi": "Một hôm, sư đọc một trang dài. Một anh lớn đọc lại thì quên tiệt.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From the door, little Hien said the whole page without one mistake.",
+     "vi": "Đứng ngoài cửa, bé Hiền đọc vanh vách cả trang, không sai một chữ.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How many times have you heard it?\" asked the monk. \"Once,\" said Hien.",
+     "vi": "\"Con nghe bài này mấy lần rồi?\" sư hỏi. \"Một lần ạ,\" Hiền đáp.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🍃 🐃 🪁 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The monk let Hien study, but Hien had no money for paper or ink.",
+     "vi": "Sư cho Hiền theo học, nhưng cậu không có tiền mua giấy mực.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he wrote on the ground with a stick, and on banana leaves.",
+     "vi": "Cậu bèn lấy que viết xuống đất, viết lên lá chuối.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the leaves were full, he washed the buffalo and wrote on its back.",
+     "vi": "Lá kín chữ rồi, cậu tắm cho trâu và viết luôn lên lưng nó.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say that at night, he read by the light of fireflies in an eggshell.",
+     "vi": "Người ta kể rằng ban đêm, cậu đọc sách dưới ánh đom đóm nhốt trong vỏ trứng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He also loved flying kites with the buffalo boys.",
+     "vi": "Cậu còn mê thả diều với đám trẻ chăn trâu.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your kite is up so high!\" said one boy. \"What did you do?\"",
+     "vi": "\"Diều của cậu bay cao thế!\" một đứa trầm trồ. \"Làm kiểu gì vậy?\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I watched the wind first,\" said Hien. \"Then I watched your kite fall.\"",
+     "vi": "\"Tớ xem gió trước,\" Hiền đáp. \"Rồi tớ xem diều cậu rơi.\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🍙 👩 🛶 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1247, the king held a great exam in the capital, Thang Long.",
+     "vi": "Năm 1247, triều đình mở kỳ thi lớn ở kinh đô Thăng Long.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hien should go!\" said the neighbours. \"He knows more than all of us.\"",
+     "vi": "\"Cho thằng Hiền đi thi đi!\" bà con bảo. \"Nó biết hơn cả làng này.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother was worried. \"He still cries when he loses his kite!\"",
+     "vi": "Mẹ cậu lo lắm. \"Mất cái diều nó còn khóc nữa là!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And who will tie your belt?\" she asked him.",
+     "vi": "\"Rồi ai thắt lưng áo cho con?\" mẹ hỏi cậu.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I only cried once,\" said Hien. \"Twice,\" said his mother.",
+     "vi": "\"Con mới khóc có một lần,\" Hiền cãi. \"Hai lần,\" mẹ đáp.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, she made rice balls and tied them in a clean cloth.",
+     "vi": "Cuối cùng, mẹ nắm cơm, gói vào tấm khăn sạch.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The road was long. Hien walked and walked, and ate his last rice ball before noon.",
+     "vi": "Đường xa lắm. Hiền đi mãi, đi mãi, và chưa đến trưa đã chén hết nắm cơm cuối cùng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A kind boatman gave him a sweet potato and took him across the river.",
+     "vi": "Một bác lái đò tốt bụng cho củ khoai rồi chở cậu qua sông.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📝 🧔 👦 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The exam hall was full of grown men. Some had long grey beards.",
+     "vi": "Trường thi toàn người lớn. Có người râu bạc dài thượt.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Little boy,\" laughed one old man, \"are you looking for your father?\"",
+     "vi": "\"Bé ơi,\" một ông già cười, \"cháu đi tìm bố đấy à?\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, sir,\" said Hien politely. \"I am looking for my seat.\"",
+     "vi": "\"Thưa không ạ,\" Hiền lễ phép đáp. \"Cháu đang tìm chỗ ngồi thi.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A guard helped him climb up.",
+     "vi": "Một anh lính canh phải đỡ cậu trèo lên.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The seat was so high that his feet did not touch the floor.",
+     "vi": "Ghế cao đến nỗi chân cậu không chạm đất.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old man chewed his brush and stared at the roof.",
+     "vi": "Ông già cắn đuôi bút, ngước nhìn mái nhà.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had written only the date.",
+     "vi": "Ông mới viết được mỗi ngày tháng.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hien swung his feet and wrote, line after line, without stopping.",
+     "vi": "Còn Hiền vừa đung đưa chân vừa viết, hết dòng này đến dòng khác, không ngừng tay.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎓 👑 ❓ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When the results came, everybody was amazed. Hien was first!",
+     "vi": "Đến ngày xướng tên, ai nấy sửng sốt. Hiền đỗ đầu!",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At about thirteen, he was the youngest Top Scholar in our history.",
+     "vi": "Mới chừng mười ba tuổi, cậu là Trạng nguyên trẻ nhất trong lịch sử nước ta.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "King Tran Thai Tong called him to the palace. \"Who taught you?\" he asked.",
+     "vi": "Vua Trần Thái Tông cho gọi cậu vào cung. \"Ai dạy khanh?\" vua hỏi.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The story says that Hien lifted his chin.",
+     "vi": "Truyện kể rằng Hiền vênh mặt lên.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I teach myself, Your Majesty. When I do not understand a word, I ask the monk.\"",
+     "vi": "\"Tâu bệ hạ, thần tự học. Chữ nào không hiểu thì thần hỏi nhà sư.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king did not smile. \"You are clever, but you are young, and you have not learned manners.\"",
+     "vi": "Vua không cười. \"Khanh thông minh, nhưng còn nhỏ, lại chưa biết lễ phép.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go home and learn manners for three years,\" he said.",
+     "vi": "\"Hãy về nhà học lễ ba năm,\" vua phán.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏠 😞 🙏 ~😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hien walked home with a long face. He did not even want his kite.",
+     "vi": "Hiền lủi thủi về nhà, mặt dài thượt. Diều cũng chẳng buồn thả.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was first,\" he told the monk. \"Why did the king send me away?\"",
+     "vi": "\"Con đỗ đầu cơ mà,\" cậu nói với sư. \"Sao vua lại đuổi con về?\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The monk poured tea into a cup. He did not stop when it was full.",
+     "vi": "Sư rót trà vào chén. Chén đầy rồi mà sư vẫn rót.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop!\" cried Hien. \"Nothing more can go in!\"",
+     "vi": "\"Thôi ạ!\" Hiền kêu. \"Chén không chứa thêm được nữa đâu!\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said the monk. \"A full head is like a full cup.\"",
+     "vi": "\"Phải,\" sư nói. \"Cái đầu tự cho là đầy cũng như chén đầy vậy.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You know many words,\" he added. \"But do you know how to listen?\"",
+     "vi": "\"Con biết nhiều chữ,\" sư nói tiếp. \"Nhưng con đã biết lắng nghe chưa?\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hien was quiet. Then he wiped the table without being asked.",
+     "vi": "Hiền lặng thinh. Rồi chẳng ai bảo, cậu tự lấy khăn lau bàn.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From that day, he listened to farmers, cooks and even the buffalo boys.",
+     "vi": "Từ hôm ấy, cậu lắng nghe cả bác nông dân, cô nấu bếp và đám trẻ chăn trâu.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐚 🧵 🧔 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Some time later, an envoy from the north came to the palace.",
+     "vi": "Ít lâu sau, một sứ thần phương Bắc đến triều đình.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put a long, curly shell and a thin thread on the table.",
+     "vi": "Ông ta đặt lên bàn một chiếc vỏ ốc xoắn dài và một sợi chỉ mảnh.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can your country pass the thread through the shell?\" he asked with a smile.",
+     "vi": "\"Quý quốc có ai xâu được chỉ qua ruột ốc không?\" ông ta cười hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If not,\" he added, \"your scholars are not so clever.\"",
+     "vi": "\"Nếu không,\" ông ta nói thêm, \"thì người học rộng nước Nam cũng chẳng tài giỏi gì.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One official pushed the thread. It bent.",
+     "vi": "Một vị quan đẩy sợi chỉ vào. Chỉ gập lại.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Another blew on it until his face was purple.",
+     "vi": "Một vị khác phùng má thổi đến tím cả mặt.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A third one sucked the other end and swallowed the thread.",
+     "vi": "Vị thứ ba hút ở đầu bên kia, nuốt luôn sợi chỉ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The envoy tried very hard not to laugh.",
+     "vi": "Sứ thần cố lắm mới nhịn được cười.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king sighed. Then he remembered a boy with bare feet.",
+     "vi": "Vua thở dài. Chợt ngài nhớ tới cậu bé đi chân đất.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐘 🟤 🦋 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The king sent a messenger to Duong A.",
+     "vi": "Vua sai một viên quan về làng Dương A.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In a yard, the messenger saw some children playing with mud.",
+     "vi": "Đến một khoảng sân, viên quan thấy đám trẻ đang nghịch đất.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was hot and tired, and there was mud on his fine shoes.",
+     "vi": "Ông vừa nóng vừa mệt, đôi hài đẹp lấm đầy bùn.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One boy had made a clay elephant. Its trunk curled, and its ears flapped!",
+     "vi": "Một cậu bé nặn được con voi đất. Vòi nó ngoe nguẩy, tai nó phe phẩy!",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it magic?\" asked the messenger.",
+     "vi": "\"Phép thuật hay sao thế này?\" viên quan thốt lên.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said the boy. \"A leech is in the trunk, and two butterflies move the ears.\"",
+     "vi": "\"Đâu có,\" cậu bé nói. \"Trong vòi có con đỉa, còn hai cái tai là do hai con bướm quạt.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The messenger knew at once that this was Hien. \"Come to the king now!\" he said.",
+     "vi": "Viên quan biết ngay đây là Hiền. \"Mau theo ta về chầu vua!\" ông bảo.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐜 🧵 🎶 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hien crossed his arms. \"The king said I had no manners. Is it good manners to call me like a buffalo?\"",
+     "vi": "Hiền khoanh tay. \"Vua bảo cháu chưa biết lễ. Thế gọi cháu như gọi trâu là đúng lễ ạ?\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The poor messenger did not know what to say.",
+     "vi": "Viên quan tội nghiệp cứng họng.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Hien began to sing, as if to himself.",
+     "vi": "Rồi Hiền cất tiếng hát, như hát chơi một mình.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Catch a big ant, and tie a thread around its middle,\" he sang.",
+     "vi": "\"Bắt con kiến càng, buộc chỉ ngang lưng,\" cậu hát.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Close one end with paper,\" Hien sang on, \"and put sweet fat at the other end.\"",
+     "vi": "\"Một đầu lấy giấy mà bưng,\" Hiền hát tiếp, \"một đầu bôi mỡ thơm lừng gọi mời.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ant smells the fat,\" he sang again, \"and through it goes!\"",
+     "vi": "\"Kiến nghe mùi mỡ,\" cậu lại hát, \"kiến mừng kiến sang!\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The messenger wrote it all down and ran back to the capital.",
+     "vi": "Viên quan chép lấy chép để rồi ba chân bốn cẳng chạy về kinh.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He forgot his hat on the clay elephant.",
+     "vi": "Ông quên luôn cái mũ trên đầu con voi đất.",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐜 🎉 🙇 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At court, the ant walked into the shell. Everyone held their breath.",
+     "vi": "Giữa triều, con kiến bò vào vỏ ốc. Ai nấy nín thở.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out it came at the other end, with the thread! The envoy bowed.",
+     "vi": "Nó chui ra ở đầu kia, kéo theo sợi chỉ! Sứ thần cúi đầu thán phục.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The officials cheered, and one of them jumped so high that his cap fell.",
+     "vi": "Các quan reo hò, có ông nhảy cẫng lên rơi cả mũ.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the king sent a fine carriage and flags to bring Hien.",
+     "vi": "Vua liền cho xe kiệu, cờ lọng về đón Hiền.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, Hien bowed low. \"Your Majesty, I still have much to learn.\"",
+     "vi": "Lần này, Hiền cúi lạy thật cung kính. \"Tâu bệ hạ, thần còn phải học nhiều.\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he turned and thanked the old monk, who had come with him.",
+     "vi": "Rồi cậu quay sang cảm tạ nhà sư già đi cùng.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who taught you?\" asked the king again, with a smile.",
+     "vi": "\"Ai dạy khanh?\" vua mỉm cười hỏi lại.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My mother, my friends and an old monk with a very full teapot.\"",
+     "vi": "\"Mẹ thần, bạn bè thần, và một nhà sư già có ấm trà đầy ắp ạ.\"",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌊 🌾 🛕 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People say Hien grew up to serve the country well.",
+     "vi": "Người ta kể rằng Hiền lớn lên làm quan, hết lòng giúp nước.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He helped build river banks against floods and open new rice fields.",
+     "vi": "Ông chăm lo đắp đê ngăn lũ, mở mang thêm ruộng lúa.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, there are temples for him, and schools carry his name.",
+     "vi": "Ngày nay, có đền thờ ông, và có những ngôi trường mang tên ông.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In one yard, a girl named Lan put a drop of honey at the end of a shell.",
+     "vi": "Trong một khoảng sân, bé Lan nhỏ giọt mật ong vào một đầu vỏ ốc.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her grandfather told her the whole story today.",
+     "vi": "Hôm nay, ông đã kể cho bé nghe trọn câu chuyện này.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go on, little ant,\" she whispered.",
+     "vi": "\"Đi đi nào, kiến con,\" bé thì thầm.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ant ate the honey first and walked away. Lan laughed. \"You need manners too!\"",
+     "vi": "Kiến chén mật trước rồi bỏ đi mất. Lan cười khanh khách. \"Mày cũng phải đi học lễ thôi!\"",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-nguyen-hien-q1",
+   "type": "choice",
+   "prompt": "Who taught Hien to read?",
+   "promptVi": "Ai dạy Hiền học chữ?",
+   "img": "🙏",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The king."
+    },
+    {
+     "text": "A messenger."
+    },
+    {
+     "text": "An old monk."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-nguyen-hien-q2",
+   "type": "choice",
+   "prompt": "What did Hien write on when he had no paper?",
+   "promptVi": "Không có giấy, Hiền viết lên đâu?",
+   "img": "🍃",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The ground and banana leaves."
+    },
+    {
+     "text": "Silk and wood."
+    },
+    {
+     "text": "Walls and stones."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-nguyen-hien-q3",
+   "type": "choice",
+   "prompt": "Why did the king send him home?",
+   "promptVi": "Vì sao vua cho cậu về nhà?",
+   "img": "👑",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He needed to learn manners."
+    },
+    {
+     "text": "He failed the exam."
+    },
+    {
+     "text": "He lost the thread."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-nguyen-hien-q4",
+   "type": "choice",
+   "prompt": "What pulled the thread through the shell?",
+   "promptVi": "Con gì kéo sợi chỉ qua vỏ ốc?",
+   "img": "🐜",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "An ant."
+    },
+    {
+     "text": "A leech."
+    },
+    {
+     "text": "A butterfly."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-nguyen-hien-q5",
+   "type": "choice",
+   "prompt": "Why did the monk keep pouring tea?",
+   "promptVi": "Vì sao nhà sư cứ rót trà mãi?",
+   "img": "🍵",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Because Hien was thirsty."
+    },
+    {
+     "text": "To show that a proud head cannot learn more."
+    },
+    {
+     "text": "Because he could not see the cup."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

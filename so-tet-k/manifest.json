@@ -1,0 +1,143 @@
+{
+  "id": "lib-so-tet-k",
+  "strand": "A",
+  "level": "k",
+  "title": "Happy Tet!",
+  "titleVi": "Chúc mừng năm mới!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-tet-k",
+  "bytes": 401417,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 509,
+      "sha": "fa076037ac83e8c0"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 23757,
+      "sha": "54183fc6d304d561"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 15693,
+      "sha": "6f9b48bfe6210608"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 13101,
+      "sha": "7a04c10aa85dc29f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25485,
+      "sha": "bccb1c9156498cc8"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 29517,
+      "sha": "b2db818822bded2a"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 16076,
+      "sha": "c043c4fde886afb6"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 28077,
+      "sha": "8fb1db3fadc6c2bc"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15021,
+      "sha": "afdb35c218310deb"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 18477,
+      "sha": "505824c375fc8d81"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13389,
+      "sha": "ad0dba518698c591"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12332,
+      "sha": "4a4ffa12808e6ea9"
+    },
+    {
+      "path": "audio/w-cake.mp3",
+      "bytes": 10316,
+      "sha": "4d5fe0d9539c9ff3"
+    },
+    {
+      "path": "audio/w-family.mp3",
+      "bytes": 11180,
+      "sha": "b2b4b26d56a1962a"
+    },
+    {
+      "path": "audio/w-flowers.mp3",
+      "bytes": 11756,
+      "sha": "6521bd76ae3026f3"
+    },
+    {
+      "path": "audio/w-red-envelope.mp3",
+      "bytes": 13484,
+      "sha": "370dd4d595394263"
+    },
+    {
+      "path": "audio/w-tet.mp3",
+      "bytes": 10172,
+      "sha": "914a05abb6dad331"
+    },
+    {
+      "path": "audio/w-wish.mp3",
+      "bytes": 10172,
+      "sha": "10bb62ee3002b3e1"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 18090,
+      "sha": "06638b5d8db7c012"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22086,
+      "sha": "2d1c22ef1a46b437"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 12260,
+      "sha": "5f2062cd3f834725"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18826,
+      "sha": "4ccfcde7d3ed59be"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 9858,
+      "sha": "b678fd277aee9a58"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 37866,
+      "sha": "8f3784f7803fe485"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3917,
+      "sha": "0a56bf25f126da41"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

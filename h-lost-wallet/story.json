@@ -1,0 +1,532 @@
+{
+ "id": "h-lost-wallet",
+ "pack": "lib-h-lost-wallet",
+ "title": "The Lost Wallet",
+ "titleVi": "Chiếc ví bị đánh rơi",
+ "emoji": "👛",
+ "level": "g3",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you find something, give it back. Someone may need it.",
+  "vi": "Nhặt được của rơi thì trả lại. Có người đang cần nó.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "wallet",
+   "vi": "cái ví",
+   "img": "👛",
+   "audio": "audio/w-wallet.mp3"
+  },
+  {
+   "word": "money",
+   "vi": "tiền",
+   "img": "💵",
+   "audio": "audio/w-money.mp3"
+  },
+  {
+   "word": "photo",
+   "vi": "tấm ảnh",
+   "img": "📷",
+   "audio": "audio/w-photo.mp3"
+  },
+  {
+   "word": "police",
+   "vi": "công an",
+   "img": "👮",
+   "audio": "audio/w-police.mp3"
+  },
+  {
+   "word": "ice cream",
+   "vi": "kem",
+   "img": "🍦",
+   "audio": "audio/w-ice-cream.mp3"
+  },
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3"
+  },
+  {
+   "word": "hungry",
+   "vi": "đói",
+   "img": "😋",
+   "audio": "audio/w-hungry.mp3"
+  },
+  {
+   "word": "sad",
+   "vi": "buồn",
+   "img": "😢",
+   "audio": "audio/w-sad.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🌧️ 👛 🍜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The rain stops, and the street is shiny and wet.",
+     "vi": "Mưa tạnh, đường phố ướt bóng loáng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia and Leo are walking home.",
+     "vi": "Mia và Leo đang đi bộ về nhà.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo jumps in every puddle. Splash! Splash!",
+     "vi": "Vũng nước nào Leo cũng nhảy vào. Tõm! Tõm!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Beside the noodle shop, Mia sees something brown.",
+     "vi": "Cạnh quán phở, Mia thấy một vật màu nâu.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it a frog?\" asks Leo.",
+     "vi": "\"Con ếch à?\" Leo hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, frogs don't have zips!\" says Mia.",
+     "vi": "\"Không, ếch làm gì có khóa kéo!\" Mia đáp.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a little old wallet.",
+     "vi": "Đó là một chiếc ví nhỏ đã cũ.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She picks it up and opens it.",
+     "vi": "Em nhặt lên, mở ra xem.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "💵 🍦 🏢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Wow! Look at all that money!\" says Leo.",
+     "vi": "\"Oa! Nhiều tiền chưa kìa!\" Leo kêu.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His eyes are as round as two eggs.",
+     "vi": "Mắt bạn tròn xoe như hai quả trứng.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We can buy ice cream,\" he says.",
+     "vi": "\"Bọn mình mua được kem đấy,\" bạn nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want one as tall as a building!\"",
+     "vi": "\"Một cây kem to, cao bằng cả tòa nhà!\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can eat it from the top.\"",
+     "vi": "\"Tớ sẽ ăn từ trên nóc ăn xuống.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You need a very long ladder,\" says Mia.",
+     "vi": "\"Thế cậu cần cái thang dài lắm,\" Mia bảo.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And it is not our money, Leo.\"",
+     "vi": "\"Mà tiền này không phải của mình đâu, Leo.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His tummy says something: Boom!",
+     "vi": "Cái bụng bạn lên tiếng: Ọc!",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My tummy does not agree,\" says Leo.",
+     "vi": "\"Bụng tớ không đồng ý,\" Leo nói.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📷 👶 😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Mia finds a small photo inside.",
+     "vi": "Rồi Mia thấy trong ví có một tấm ảnh nhỏ.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a photo of a baby with two tiny teeth.",
+     "vi": "Ảnh một em bé mới nhú hai cái răng.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The baby is smiling at them.",
+     "vi": "Em bé đang cười với hai bạn.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Someone is sad now,\" says Mia.",
+     "vi": "\"Giờ này chắc có người đang buồn,\" Mia nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Someone is looking and looking for this.\"",
+     "vi": "\"Người ta đang tìm, tìm mãi cái ví này.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looks at the baby for a long time.",
+     "vi": "Leo ngắm em bé thật lâu.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He thinks about his lost toy robot.",
+     "vi": "Bạn nhớ con rô-bốt đồ chơi bị mất.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are right,\" he says. \"Let's give it back.\"",
+     "vi": "\"Cậu nói đúng,\" bạn nói. \"Mình đem trả đi.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's take it to the police station.\"",
+     "vi": "\"Mình mang đến đồn công an.\"",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "☀️ 🍦 😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now the sun is out, and it is very hot.",
+     "vi": "Giờ nắng lên, trời nóng hầm hập.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the way, they pass an ice cream shop.",
+     "vi": "Trên đường, hai bạn đi ngang một tiệm kem.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't look, Leo,\" says Mia.",
+     "vi": "\"Đừng nhìn, Leo,\" Mia dặn.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they pass another one.",
+     "vi": "Lại đi ngang một tiệm nữa.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't look, don't stop!\" says Mia.",
+     "vi": "\"Đừng nhìn, đừng dừng!\" Mia nhắc.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then comes one more!",
+     "vi": "Rồi thêm một tiệm nữa!",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo is so hungry, and his tummy is loud.",
+     "vi": "Leo đói quá, bụng réo ầm ầm.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walks with his hands over his eyes.",
+     "vi": "Bạn lấy tay che mắt mà đi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! He walks into a tree.",
+     "vi": "Cốp! Bạn đâm sầm vào gốc cây.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry, tree,\" says Leo. \"Don't look, don't stop!\"",
+     "vi": "\"Xin lỗi bác cây,\" Leo nói. \"Đừng nhìn, đừng dừng!\"",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👮 👵 😭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the station, they give the wallet to a police officer.",
+     "vi": "Đến đồn, hai bạn đưa ví cho cô công an.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, an old woman runs in.",
+     "vi": "Vừa lúc ấy, một bà cụ hớt hải chạy vào.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My wallet!\" she cries. \"I can't find my wallet!\"",
+     "vi": "\"Ví của tôi!\" bà kêu. \"Tôi mất ví rồi!\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is in it?\" asks the officer.",
+     "vi": "\"Trong ví có gì hả bà?\" cô công an hỏi.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some money,\" she says, \"and a photo of a baby with two teeth.\"",
+     "vi": "\"Có ít tiền,\" bà đáp, \"và ảnh một đứa bé hai cái răng.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The officer gives her the wallet.",
+     "vi": "Cô công an trao ví cho bà.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old woman begins to cry.",
+     "vi": "Bà cụ rơm rớm nước mắt.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The money is for the doctor,\" she says. \"My grandchild is ill.\"",
+     "vi": "\"Tiền này để trả bác sĩ,\" bà nói. \"Cháu bà đang ốm.\"",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🍦 👵 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The old woman takes their hands.",
+     "vi": "Bà cụ nắm tay hai đứa.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come with me, my dears,\" she says.",
+     "vi": "\"Đi với bà nào, hai cháu,\" bà bảo.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She stops beside an ice cream cart.",
+     "vi": "Bà dừng bên một chiếc xe kem.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is her cart! She sells ice cream!",
+     "vi": "Xe của bà đấy! Bà bán kem!",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gives them two green bean ice lollies.",
+     "vi": "Bà cho mỗi bạn một que kem đậu xanh.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I look now?\" asks Leo.",
+     "vi": "\"Giờ tớ được nhìn chưa?\" Leo hỏi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now you can look!\" says Mia.",
+     "vi": "\"Giờ thì nhìn thoải mái!\" Mia đáp.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo takes a big bite and closes his eyes.",
+     "vi": "Leo cắn một miếng to, nhắm tịt mắt.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is the best ice cream in the world,\" he says.",
+     "vi": "\"Đây là que kem ngon nhất trên đời,\" bạn nói.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-lost-wallet-q1",
+   "type": "choice",
+   "prompt": "Where do they find the wallet?",
+   "promptVi": "Hai bạn nhặt được ví ở đâu?",
+   "img": "👛",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "At school."
+    },
+    {
+     "text": "In a tree."
+    },
+    {
+     "text": "Beside a noodle shop."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-lost-wallet-q2",
+   "type": "choice",
+   "prompt": "What does Leo dream about?",
+   "promptVi": "Leo mơ gì?",
+   "img": "🍦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A new toy robot."
+    },
+    {
+     "text": "A long ladder."
+    },
+    {
+     "text": "An ice cream as tall as a building."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-lost-wallet-q3",
+   "type": "choice",
+   "prompt": "Why does Mia want to give the wallet back?",
+   "promptVi": "Sao Mia muốn trả ví?",
+   "img": "😢",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It is too heavy."
+    },
+    {
+     "text": "Leo tells her to."
+    },
+    {
+     "text": "Someone is sad without it."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-lost-wallet-q4",
+   "type": "choice",
+   "prompt": "What is the money for?",
+   "promptVi": "Tiền trong ví để làm gì?",
+   "img": "💵",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "For a building."
+    },
+    {
+     "text": "For the doctor."
+    },
+    {
+     "text": "For a new cart."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-lost-wallet-q5",
+   "type": "choice",
+   "prompt": "Who sells ice cream?",
+   "promptVi": "Ai bán kem?",
+   "img": "👵",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Mia's mum."
+    },
+    {
+     "text": "The police officer."
+    },
+    {
+     "text": "The old woman."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "values"
+}

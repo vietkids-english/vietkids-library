@@ -1,0 +1,666 @@
+{
+ "id": "s-deep-sea",
+ "pack": "lib-s-deep-sea",
+ "title": "The Deep, Dark Sea",
+ "titleVi": "Biển sâu tăm tối",
+ "emoji": "🐋",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "There is still so much we do not know about the sea. Keep asking and keep it clean.",
+  "vi": "Biển còn bao điều ta chưa biết. Hãy cứ hỏi và giữ biển sạch.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "deep",
+   "vi": "sâu",
+   "img": "🌊",
+   "audio": "audio/w-deep.mp3"
+  },
+  {
+   "word": "robot",
+   "vi": "người máy",
+   "img": "🤖",
+   "audio": "audio/w-robot.mp3"
+  },
+  {
+   "word": "cable",
+   "vi": "dây cáp",
+   "img": "🪢",
+   "audio": "audio/w-cable.mp3"
+  },
+  {
+   "word": "dark",
+   "vi": "tối",
+   "img": "🌑",
+   "audio": "audio/w-dark.mp3"
+  },
+  {
+   "word": "squid",
+   "vi": "con mực",
+   "img": "🦑",
+   "audio": "audio/w-squid.mp3"
+  },
+  {
+   "word": "glow",
+   "vi": "phát sáng",
+   "img": "✨",
+   "audio": "audio/w-glow.mp3"
+  },
+  {
+   "word": "cup",
+   "vi": "cái cốc",
+   "img": "🥤",
+   "audio": "audio/w-cup.mp3"
+  },
+  {
+   "word": "worm",
+   "vi": "con giun",
+   "img": "🪱",
+   "audio": "audio/w-worm.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "ocean",
+   "art": "🚢 🤖 🪢 ~😬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam stood on a research ship with his grandmother, Dr. Linh.",
+     "vi": "Nam đứng trên tàu nghiên cứu cùng bà ngoại, tiến sĩ Linh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today they were sending a little robot down.",
+     "vi": "Hôm nay hai bà cháu sẽ thả một chú rô-bốt nhỏ xuống biển.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"His name is Bubble,\" said Grandma. \"He goes where we cannot.\"",
+     "vi": "\"Tên nó là Bong Bóng,\" bà nói. \"Nó đến được nơi người không đến được.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A very long cable connected Bubble to the ship.",
+     "vi": "Một sợi cáp dài thật dài nối Bong Bóng với tàu.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can drive him,\" said Grandma, and she gave Nam the stick.",
+     "vi": "\"Cháu lái nó nhé,\" bà nói rồi đưa cần điều khiển cho Nam.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me?\" Nam's hands shook. \"What if I break him?\"",
+     "vi": "\"Cháu ấy ạ?\" Tay Nam run lên. \"Nhỡ cháu làm hỏng thì sao?\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then go slowly,\" said Grandma. \"The sea is not in a hurry.\"",
+     "vi": "\"Thế thì lái chậm thôi,\" bà bảo. \"Biển có vội đâu.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash! Bubble sank under the waves and waved one metal arm.",
+     "vi": "Tõm! Bong Bóng lặn xuống sóng, vẫy vẫy cánh tay sắt.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🐟 🔵 👕 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "His lamps were off. On the screen, the water was bright blue and full of fish.",
+     "vi": "Đèn của Bong Bóng chưa bật. Trên màn hình, nước xanh biếc và đầy cá.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam had tied a red sock to Bubble for fun.",
+     "vi": "Nam đã buộc chơi một chiếc tất đỏ vào người Bong Bóng.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon he stared hard at the screen.",
+     "vi": "Chẳng mấy chốc, cậu dán mắt vào màn hình.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma! Somebody changed my sock! It is black now!\"",
+     "vi": "\"Bà ơi! Ai đổi tất của cháu rồi! Giờ nó màu đen!\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma laughed. \"Nobody touched it. Water takes the colours away.\"",
+     "vi": "Bà bật cười. \"Chẳng ai động vào đâu. Nước lấy mất màu đấy.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Red light disappears first in water,\" she explained.",
+     "vi": "\"Trong nước, ánh sáng đỏ biến mất trước tiên,\" bà giải thích.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So a red thing looks dark.\"",
+     "vi": "\"Cho nên đồ màu đỏ trông tối thui.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bubble went down past one hundred and fifty metres.",
+     "vi": "Bong Bóng lặn qua mốc một trăm năm mươi mét.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Poor sock,\" said Nam. \"It was my best one.\"",
+     "vi": "\"Tội nghiệp cái tất,\" Nam nói. \"Chiếc đẹp nhất của cháu đấy.\"",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🦑 👀 🥤 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At two hundred metres, the sunlight was almost gone, so Nam switched on the lamps.",
+     "vi": "Đến độ sâu hai trăm mét, ánh nắng gần như tắt hẳn, nên Nam bật đèn lên.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A squid slid past with eyes as round as buttons.",
+     "vi": "Một con mực lướt qua, mắt tròn như hai cái khuy.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why are the eyes here so big?\" asked Nam.",
+     "vi": "\"Sao mắt mấy con ở đây to thế ạ?\" Nam hỏi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big eyes can catch a tiny bit of light,\" said Grandma.",
+     "vi": "\"Mắt to thì hứng được chút ánh sáng le lói,\" bà đáp.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she told him something strange.",
+     "vi": "Rồi bà kể cho cậu một điều lạ.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Down here, water presses hard on everything,\" she said.",
+     "vi": "\"Dưới này, nước ép rất mạnh lên mọi thứ,\" bà nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Remember your foam cup on Bubble?\"",
+     "vi": "\"Nhớ cái cốc xốp cháu buộc vào Bong Bóng không?\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam nodded. He had drawn a happy face on it.",
+     "vi": "Nam gật đầu. Cậu đã vẽ lên đó một khuôn mặt cười.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Watch your friend,\" said Grandma with a wink.",
+     "vi": "\"Để ý bạn cốc của cháu nhé,\" bà nháy mắt.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🌑 ✨ 🤖 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At one thousand metres, there was no sunlight at all.",
+     "vi": "Xuống một nghìn mét, chẳng còn một tia nắng nào.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water was very cold, only a few degrees.",
+     "vi": "Nước lạnh buốt, chỉ vài độ.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now turn off Bubble's lamps,\" said Grandma quietly.",
+     "vi": "\"Giờ cháu tắt đèn của Bong Bóng đi,\" bà khẽ bảo.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But it will be totally dark!\" said Nam.",
+     "vi": "\"Thế thì tối om mất ạ!\" Nam nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Try it and see,\" said Grandma.",
+     "vi": "\"Cứ thử rồi xem,\" bà đáp.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Click. For a moment, there was only black.",
+     "vi": "Tách. Trong giây lát, chỉ có một màu đen.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a blue spot shone, and a green one, and many more.",
+     "vi": "Rồi một đốm xanh lam lóe lên, một đốm xanh lục, rồi vô số đốm.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stars! There are stars in the sea!\" whispered Nam.",
+     "vi": "\"Sao kìa! Dưới biển có sao!\" Nam thì thào.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those are animals,\" said Grandma. \"Their bodies can glow.\"",
+     "vi": "\"Sinh vật đấy,\" bà nói. \"Cơ thể chúng tự phát sáng được.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They use light to find food, call friends or escape.\"",
+     "vi": "\"Chúng dùng ánh sáng để kiếm ăn, gọi bạn hay chạy trốn.\"",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🎣 🐟 🍪 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam took a biscuit and leaned close to the screen.",
+     "vi": "Nam lấy một cái bánh quy rồi ghé sát màn hình.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One small light was dancing in front of Bubble.",
+     "vi": "Một đốm sáng nhỏ nhảy múa trước mặt Bong Bóng.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, little light,\" said Nam. \"Come here!\"",
+     "vi": "\"Chào đèn bé,\" Nam nói. \"Lại đây nào!\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma turned on the lamps. Behind the light were sharp teeth!",
+     "vi": "Bà bật đèn lên. Sau đốm sáng là hàm răng nhọn hoắt!",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam yelled and jumped. The biscuit flew into Grandma's tea.",
+     "vi": "Nam hét lên, nhảy dựng. Cái bánh bay tõm vào cốc trà của bà.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's a monster!\" he shouted.",
+     "vi": "\"Quái vật!\" cậu la toáng.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's an anglerfish,\" said Grandma, fishing out the biscuit.",
+     "vi": "\"Cá cần câu đấy,\" bà nói, tay vớt cái bánh ra.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The female has a glowing bait on her head.\"",
+     "vi": "\"Cá cái có một cái mồi phát sáng trên đầu.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Small fish come to see it, and then, snap!\"",
+     "vi": "\"Cá nhỏ mò tới xem, thế là đớp!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fish was really no bigger than a football.",
+     "vi": "Thật ra con cá chẳng to hơn quả bóng là mấy.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "❄️ 🍽️ 🐌 ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "As Bubble went lower, white bits began to fall around him.",
+     "vi": "Bong Bóng xuống sâu hơn, những vụn trắng bắt đầu rơi quanh nó.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's snowing!\" said Nam. \"Under the sea?\"",
+     "vi": "\"Tuyết rơi kìa!\" Nam nói. \"Dưới đáy biển ạ?\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We call it marine snow,\" said Grandma. \"But it is not cold snow.\"",
+     "vi": "\"Người ta gọi là tuyết biển,\" bà nói. \"Nhưng không phải tuyết lạnh đâu.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is tiny bits of dead things and waste.\"",
+     "vi": "\"Đó là vụn xác sinh vật và cả phân của chúng.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yuck!\" said Nam, and he made a face.",
+     "vi": "\"Eo ơi!\" Nam nhăn mặt.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yuck for you,\" said Grandma. \"It is dinner for them.\"",
+     "vi": "\"Cháu thì eo ơi,\" bà cười. \"Với chúng là bữa tối đấy.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No plants can grow down there in the dark.",
+     "vi": "Dưới bóng tối ấy, chẳng cây nào mọc nổi.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So many animals wait for food from above.",
+     "vi": "Cho nên nhiều con vật chờ thức ăn từ trên rơi xuống.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A sea cucumber was eating some off the mud.",
+     "vi": "Một con hải sâm đang xơi vụn ăn trên lớp bùn.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🌋 🪱 🦀 🛍️ ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Near two thousand metres, they found a tall rock like a chimney.",
+     "vi": "Gần hai nghìn mét, họ gặp một mỏm đá cao như ống khói.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Black hot water was pouring out of the top.",
+     "vi": "Nước nóng đen kịt phun ra từ đỉnh.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Long red worms and white crabs crowded around it.",
+     "vi": "Quanh đó chen chúc những con giun đỏ dài và lũ cua trắng.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How can they live without the sun?\" asked Nam.",
+     "vi": "\"Không có mặt trời sao chúng sống được ạ?\" Nam hỏi.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tiny germs make food from chemicals in the hot water,\" said Grandma.",
+     "vi": "\"Vi khuẩn li ti tạo thức ăn từ chất hóa học trong nước nóng,\" bà đáp.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those germs feed the worms and the crabs.\"",
+     "vi": "\"Vi khuẩn lại nuôi giun và cua.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Nam saw something that did not belong there.",
+     "vi": "Rồi Nam thấy một thứ chẳng thuộc về nơi này.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a plastic bag, caught on a rock.",
+     "vi": "Một cái túi ni lông mắc trên đá.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam carefully picked it up with Bubble's arm.",
+     "vi": "Nam rón rén điều khiển tay Bong Bóng gắp nó lên.",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🥤 😆 🔬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, Bubble came back up with the plastic bag.",
+     "vi": "Cuối cùng, Bong Bóng nổi lên, mang theo cái túi ni lông.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looked for his cup and found something very small.",
+     "vi": "Nam tìm cái cốc của mình và thấy một vật bé xíu.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My cup! It's as small as my thumb!\"",
+     "vi": "\"Cốc của cháu! Bé bằng ngón tay cái!\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The happy face was still there, but it was tiny.",
+     "vi": "Khuôn mặt cười vẫn còn, có điều nhỏ tí teo.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The water squeezed the air out of the foam,\" said Grandma.",
+     "vi": "\"Nước đã ép không khí ra khỏi lớp xốp,\" bà nói.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam put the little cup in his pocket.",
+     "vi": "Nam cất cái cốc tí hon vào túi.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you know everything about the deep sea now?\" he asked.",
+     "vi": "\"Giờ bà biết hết về biển sâu chưa ạ?\" cậu hỏi.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no,\" said Grandma. \"We have seen only a small part.\"",
+     "vi": "\"Ồ chưa,\" bà đáp. \"Ta mới chỉ thấy một phần nhỏ thôi.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looked at the blue water. \"Then I have a job.\"",
+     "vi": "Nam ngắm làn nước xanh. \"Thế thì cháu có việc làm rồi.\"",
+     "audio": "audio/l73.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-deep-sea-q1",
+   "type": "choice",
+   "prompt": "Which colour disappeared first under water?",
+   "promptVi": "Dưới nước, màu nào biến mất trước?",
+   "img": "🔴",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Blue."
+    },
+    {
+     "text": "White."
+    },
+    {
+     "text": "Red."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-deep-sea-q2",
+   "type": "choice",
+   "prompt": "What did Nam see when the lamps were off?",
+   "promptVi": "Khi tắt đèn, Nam thấy gì?",
+   "img": "✨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Lights from the ship."
+    },
+    {
+     "text": "Animals that glowed."
+    },
+    {
+     "text": "Real stars."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-deep-sea-q3",
+   "type": "choice",
+   "prompt": "What is marine snow?",
+   "promptVi": "Tuyết biển là gì?",
+   "img": "❄️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Tiny bits of food falling from above."
+    },
+    {
+     "text": "White sand."
+    },
+    {
+     "text": "Frozen sea water."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-deep-sea-q4",
+   "type": "choice",
+   "prompt": "Why did the foam cup become small?",
+   "promptVi": "Vì sao cái cốc xốp bị nhỏ lại?",
+   "img": "🥤",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The deep water pressed it very hard."
+    },
+    {
+     "text": "A fish bit it."
+    },
+    {
+     "text": "The sun dried it."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-deep-sea-q5",
+   "type": "choice",
+   "prompt": "Why does Nam say he has a job?",
+   "promptVi": "Vì sao Nam nói cậu có việc làm?",
+   "img": "🔬",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "There is still much to learn about the sea."
+    },
+    {
+     "text": "Grandma will pay him to cook."
+    },
+    {
+     "text": "He wants to sell cups."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,532 @@
+{
+ "id": "so-jobs",
+ "pack": "lib-so-jobs",
+ "title": "When I Grow Up",
+ "titleVi": "Khi em lớn lên",
+ "emoji": "👩‍🍳",
+ "level": "g3",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every job helps people. You have time to try things and find what you love.",
+  "vi": "Nghề nào cũng giúp ích cho mọi người. Con còn nhiều thời gian để thử và tìm điều mình thích.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "job",
+   "vi": "nghề nghiệp",
+   "img": "💼",
+   "audio": "audio/w-job.mp3"
+  },
+  {
+   "word": "nurse",
+   "vi": "y tá",
+   "img": "💉",
+   "audio": "audio/w-nurse.mp3"
+  },
+  {
+   "word": "farmer",
+   "vi": "nông dân",
+   "img": "🌾",
+   "audio": "audio/w-farmer.mp3"
+  },
+  {
+   "word": "engineer",
+   "vi": "kỹ sư",
+   "img": "👷",
+   "audio": "audio/w-engineer.mp3"
+  },
+  {
+   "word": "bridge",
+   "vi": "cây cầu",
+   "img": "🌉",
+   "audio": "audio/w-bridge.mp3"
+  },
+  {
+   "word": "chef",
+   "vi": "đầu bếp",
+   "img": "🍳",
+   "audio": "audio/w-chef.mp3"
+  },
+  {
+   "word": "rice",
+   "vi": "lúa, gạo",
+   "img": "🍚",
+   "audio": "audio/w-rice.mp3"
+  },
+  {
+   "word": "bandage",
+   "vi": "băng gạc",
+   "img": "🤕",
+   "audio": "audio/w-bandage.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "💼 🤔 🏫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today is Job Day at school.",
+     "vi": "Hôm nay trường có Ngày Nghề Nghiệp.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What do you want to be?\" asks Miss Hoa.",
+     "vi": "\"Lớn lên em muốn làm gì?\" cô Hoa hỏi.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A singer!\" says one girl.",
+     "vi": "\"Làm ca sĩ ạ!\" một bạn gái nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A pilot!\" says one boy.",
+     "vi": "\"Làm phi công ạ!\" một bạn trai nói.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Miss Hoa looks at Minh.",
+     "vi": "Rồi cô Hoa nhìn sang Minh.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What do you want to be, Minh?\"",
+     "vi": "\"Còn Minh, em muốn làm gì?\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh looks up and looks down.",
+     "vi": "Minh nhìn lên rồi lại nhìn xuống.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I do not know,\" he says.",
+     "vi": "\"Em chưa biết ạ,\" cậu đáp.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then watch and ask,\" says Miss Hoa.",
+     "vi": "\"Vậy em cứ xem và hỏi nhé,\" cô Hoa bảo.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "💉 🤕 ✋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo's mum is the first guest.",
+     "vi": "Vị khách đầu tiên là mẹ của Leo.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She is a nurse.",
+     "vi": "Cô ấy là y tá.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I help sick people feel better,\" she says.",
+     "vi": "\"Cô giúp người ốm mau khỏe,\" cô nói.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who wants to try a bandage?\" she asks.",
+     "vi": "\"Ai muốn thử băng bó nào?\" cô hỏi.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me!\" says Minh. \"My hand hurts a lot.\"",
+     "vi": "\"Em ạ!\" Minh nói. \"Tay em đau lắm.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She wraps his hand round and round.",
+     "vi": "Cô quấn tay cậu hết vòng này sang vòng khác.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Which hand hurts?\" asks the nurse.",
+     "vi": "\"Đau tay nào ấy nhỉ?\" cô y tá hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The other one,\" says Minh.",
+     "vi": "\"Tay bên kia ạ,\" Minh đáp.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone laughs, and Minh laughs too.",
+     "vi": "Cả lớp cười, Minh cũng cười.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌾 🌅 🍚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next guest is a farmer.",
+     "vi": "Vị khách tiếp theo là một bác nông dân.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has one grain of rice in his hand.",
+     "vi": "Trên tay bác có một hạt gạo.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I grow this,\" he says.",
+     "vi": "\"Bác trồng ra nó đấy,\" bác nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I get up before the sun.\"",
+     "vi": "\"Bác dậy trước cả mặt trời.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Before the sun?\" says Minh. \"Is that possible?\"",
+     "vi": "\"Trước mặt trời ạ?\" Minh hỏi. \"Có thể thế sao bác?\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Every grain of rice needs water, sun and work.\"",
+     "vi": "\"Hạt gạo nào cũng cần nước, nắng và công sức.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At lunch, Minh looks at his bowl.",
+     "vi": "Đến bữa trưa, Minh nhìn bát cơm.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He eats every grain, one by one.",
+     "vi": "Cậu ăn hết, không sót hạt nào.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌉 📄 🍎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then an engineer comes in. \"I plan bridges,\" she says.",
+     "vi": "Rồi một cô kỹ sư bước vào. \"Cô thiết kế những cây cầu,\" cô nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gives Minh a sheet of paper.",
+     "vi": "Cô đưa Minh một tờ giấy.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you make a bridge from paper?\"",
+     "vi": "\"Các em làm được cầu bằng giấy không?\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh puts an apple on flat paper.",
+     "vi": "Minh đặt quả táo lên tờ giấy phẳng.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! The apple falls down.",
+     "vi": "Tõm! Quả táo rơi xuống.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no, my bridge!\" says Minh.",
+     "vi": "\"Ôi, cầu của em!\" Minh kêu.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The engineer folds the paper up and down.",
+     "vi": "Cô kỹ sư gấp tờ giấy thành nếp lên, nếp xuống.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the bridge holds the apple!",
+     "vi": "Giờ cây cầu đỡ được quả táo!",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wow!\" says Minh. \"Strong paper!\"",
+     "vi": "\"Oa!\" Minh reo. \"Giấy khỏe quá!\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🍳 👃 🌿",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The last guest is a chef.",
+     "vi": "Vị khách cuối cùng là một chú đầu bếp.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has a tall white hat and a big moustache.",
+     "vi": "Chú đội mũ trắng cao nghều, ria mép rậm rì.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Smell my hands,\" he says. \"What do I cook?\"",
+     "vi": "\"Ngửi tay chú đi,\" chú nói. \"Chú nấu gì nào?\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh sniffs. \"Garlic!\"",
+     "vi": "Minh hít hít. \"Tỏi ạ!\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes!\" says the chef. Minh sniffs again. \"Lemon!\"",
+     "vi": "\"Đúng!\" chú nói. Minh ngửi tiếp. \"Chanh ạ!\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You have a very good nose,\" says the chef.",
+     "vi": "\"Mũi cháu thính lắm,\" chú khen.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A good nose helps a chef,\" he says.",
+     "vi": "\"Mũi thính giúp đầu bếp nhiều lắm,\" chú nói.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is a nose a job?\" asks Minh.",
+     "vi": "\"Làm mũi có phải một nghề không ạ?\" Minh hỏi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A chef needs one!\" says the chef.",
+     "vi": "\"Đầu bếp cần cái mũi lắm đấy!\" chú đáp.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌉 🍳 💉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Job Day is nearly over.",
+     "vi": "Ngày Nghề Nghiệp sắp hết.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What do you want to be?\" asks Miss Hoa.",
+     "vi": "\"Lớn lên em muốn làm gì?\" cô Hoa hỏi.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, Minh stands up fast.",
+     "vi": "Lần này, Minh đứng phắt dậy.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A nurse who cooks on a bridge!\"",
+     "vi": "\"Một y tá nấu ăn trên cầu ạ!\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And I grow my own rice!\" says Minh.",
+     "vi": "\"Và em tự trồng lúa nữa!\" Minh nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The class laughs. Miss Hoa laughs too.",
+     "vi": "Cả lớp cười. Cô Hoa cũng cười.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You will be very busy,\" she says.",
+     "vi": "\"Em sẽ bận lắm đấy,\" cô nói.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is that too many jobs?\" asks Minh.",
+     "vi": "\"Thế có nhiều nghề quá không ạ?\" Minh hỏi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You have time,\" says Miss Hoa. \"Try them all.\"",
+     "vi": "\"Em còn nhiều thời gian,\" cô Hoa nói. \"Cứ thử hết xem.\"",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-jobs-q1",
+   "type": "choice",
+   "prompt": "What day is it at school?",
+   "promptVi": "Ở trường hôm nay là ngày gì?",
+   "img": "💼",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Sports Day"
+    },
+    {
+     "text": "Job Day"
+    },
+    {
+     "text": "Book Day"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-jobs-q2",
+   "type": "choice",
+   "prompt": "Who gets up before the sun?",
+   "promptVi": "Ai dậy trước mặt trời?",
+   "img": "🌅",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The farmer"
+    },
+    {
+     "text": "The chef"
+    },
+    {
+     "text": "The singer"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-jobs-q3",
+   "type": "choice",
+   "prompt": "Why can the paper bridge hold the apple?",
+   "promptVi": "Vì sao cầu giấy đỡ được quả táo?",
+   "img": "🌉",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The paper is folded up and down."
+    },
+    {
+     "text": "Minh holds it from below."
+    },
+    {
+     "text": "The apple is made of paper."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-jobs-q4",
+   "type": "choice",
+   "prompt": "What does Minh do with the chef?",
+   "promptVi": "Minh làm gì với chú đầu bếp?",
+   "img": "👃",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He eats the chef's lunch."
+    },
+    {
+     "text": "He washes the chef's hat."
+    },
+    {
+     "text": "He smells the chef's hands."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-jobs-q5",
+   "type": "choice",
+   "prompt": "Does Minh's hand really hurt?",
+   "promptVi": "Tay Minh có đau thật không?",
+   "img": "🤕",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "No, he just wants a bandage."
+    },
+    {
+     "text": "Yes, a farmer steps on it."
+    },
+    {
+     "text": "Yes, he falls off a bridge."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "social"
+}

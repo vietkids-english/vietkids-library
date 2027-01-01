@@ -1,0 +1,675 @@
+{
+ "id": "pp-lovelace",
+ "pack": "lib-pp-lovelace",
+ "title": "Ada Lovelace, the First Programmer",
+ "titleVi": "Ada Lovelace, người lập trình đầu tiên",
+ "emoji": "💻",
+ "level": "g5",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Math and imagination together can create the future. Girls and boys can all be great at science and coding.",
+  "vi": "Toán học và trí tưởng tượng cùng nhau có thể tạo nên tương lai. Bạn gái hay bạn trai đều có thể giỏi khoa học và lập trình.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "maths",
+   "vi": "toán học",
+   "img": "➗",
+   "audio": "audio/w-maths.mp3"
+  },
+  {
+   "word": "imagination",
+   "vi": "trí tưởng tượng",
+   "img": "💭",
+   "audio": "audio/w-imagination.mp3"
+  },
+  {
+   "word": "machine",
+   "vi": "cỗ máy",
+   "img": "⚙️",
+   "audio": "audio/w-machine.mp3"
+  },
+  {
+   "word": "gear",
+   "vi": "bánh răng",
+   "img": "⚙️",
+   "audio": "audio/w-gear.mp3"
+  },
+  {
+   "word": "loom",
+   "vi": "khung cửi (máy dệt)",
+   "img": "🧵",
+   "audio": "audio/w-loom.mp3"
+  },
+  {
+   "word": "instructions",
+   "vi": "lời chỉ dẫn",
+   "img": "📋",
+   "audio": "audio/w-instructions.mp3"
+  },
+  {
+   "word": "program",
+   "vi": "chương trình",
+   "img": "💻",
+   "audio": "audio/w-program.mp3"
+  },
+  {
+   "word": "computer",
+   "vi": "máy tính",
+   "img": "🖥️",
+   "audio": "audio/w-computer.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👶 📚 ➗ ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ada was born in London in 1815. Her father was a famous poet, Lord Byron.",
+     "vi": "Ada sinh ra ở London năm 1815. Cha cô là nhà thơ nổi tiếng Lord Byron.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When she was still a tiny baby, her parents parted. Soon her father left England, and she never saw him again.",
+     "vi": "Khi cô còn đỏ hỏn, cha mẹ chia tay. Chẳng bao lâu cha rời nước Anh, và cô không bao giờ gặp lại ông.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her mother loved maths. She did not love wild dreams.",
+     "vi": "Mẹ cô mê toán. Bà không mê những giấc mơ viển vông.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She was afraid that Ada would dream too much, like a poet. Numbers, she thought, were much safer.",
+     "vi": "Bà sợ Ada sẽ mơ mộng quá nhiều như một nhà thơ. Bà nghĩ các con số thì an toàn hơn nhiều.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So little Ada had lessons in maths, science and music, which was unusual for a girl then.",
+     "vi": "Thế là cô bé Ada được học toán, khoa học và âm nhạc, điều hiếm thấy với con gái thời ấy.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But nobody could switch off her imagination. It simply moved in with the numbers.",
+     "vi": "Nhưng chẳng ai tắt được trí tưởng tượng của cô. Nó chỉ dọn đến ở chung với các con số.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐦 🐎 🐱 ~💭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At twelve, Ada decided that she was going to fly.",
+     "vi": "Năm mười hai tuổi, Ada quyết định mình sẽ bay.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She studied the wings of birds. She tried paper, silk and feathers. Her cat, Puff, probably wanted to eat them.",
+     "vi": "Cô nghiên cứu cánh chim. Cô thử giấy, lụa và lông vũ. Con mèo Puff chắc chỉ muốn chén mấy cái lông.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She even planned a flying horse with a steam engine inside and huge wings.",
+     "vi": "Cô còn thiết kế một con ngựa bay, bụng chứa máy hơi nước, hai cánh khổng lồ.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She called her new science \"Flyology.\"",
+     "vi": "Cô đặt tên môn khoa học mới của mình là \"Bay học\".",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She wrote to her mother about her plan. One day she might carry letters through the air, faster than the post!",
+     "vi": "Cô viết thư kể kế hoạch cho mẹ. Biết đâu một ngày cô sẽ mang thư bay trên trời, nhanh hơn cả bưu điện!",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her mother was not so excited. She wanted more lessons and fewer wings.",
+     "vi": "Mẹ cô thì chẳng hào hứng mấy. Bà muốn con thêm bài vở và bớt cánh đi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Perhaps Ada hid one feather under her pillow, just in case.",
+     "vi": "Biết đâu Ada đã giấu một chiếc lông vũ dưới gối, phòng khi cần.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🤒 🛏️ 📖 ~😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then, at thirteen, she caught measles. After the fever, her legs would not work.",
+     "vi": "Rồi năm mười ba tuổi, cô mắc bệnh sởi. Hết sốt thì đôi chân không chịu nghe lời.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For nearly a year, she had to stay in bed. The girl who wanted to fly could not even walk.",
+     "vi": "Gần một năm trời cô phải nằm trên giường. Cô bé muốn bay giờ đến đi cũng không được.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Imagine her saying, \"Puff, I'm so bored!\" Puff just went to sleep.",
+     "vi": "Cứ tưởng tượng cô kêu: \"Puff ơi, chị chán quá!\" Còn Puff thì lăn ra ngủ.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She asked for her slate and worked on maths problems. A hard one could make a whole afternoon disappear.",
+     "vi": "Cô xin cái bảng con rồi ngồi giải toán. Một bài khó có thể làm cả buổi chiều biến mất.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later she began to walk again, first with crutches.",
+     "vi": "Sau đó cô tập đi lại, lúc đầu bằng nạng.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It took about three years. Maybe some days she fell, and some days she cried.",
+     "vi": "Phải mất chừng ba năm. Có lẽ có hôm cô ngã, có hôm cô khóc.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But her mind had been running all that time.",
+     "vi": "Nhưng suốt thời gian ấy, đầu óc cô vẫn chạy.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎉 ⚙️ 🕯️ ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1833, when she was seventeen, Ada met an inventor named Charles Babbage at a party.",
+     "vi": "Năm 1833, khi mười bảy tuổi, Ada gặp nhà phát minh Charles Babbage ở một bữa tiệc.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon after, she and her mother visited his house. There stood a small part of his calculating machine.",
+     "vi": "Vài hôm sau, hai mẹ con đến nhà ông. Ở đó đặt một phần nhỏ của cỗ máy tính toán ông chế ra.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was made of shining brass, with wheel upon wheel and gear upon gear.",
+     "vi": "Nó làm bằng đồng thau sáng loáng, bánh xe chồng bánh xe, bánh răng nối bánh răng.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Babbage turned the handle. Click, click, click. A new number appeared.",
+     "vi": "Ông Babbage quay tay cầm. Lách cách, lách cách. Một con số mới hiện ra.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Perhaps one visitor said, \"What a pretty toy,\" and looked for the cakes.",
+     "vi": "Có lẽ một vị khách đã nói \"Đồ chơi xinh quá\", mắt còn tìm bánh ngọt.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Imagine Ada standing very still and asking, \"How does it know what comes next?\"",
+     "vi": "Hãy hình dung Ada đứng im phăng phắc và hỏi: \"Làm sao nó biết số tiếp theo là gì ạ?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Perhaps Mr. Babbage stopped turning then. At last, here was the right question!",
+     "vi": "Có lẽ lúc ấy ông Babbage ngừng tay. Cuối cùng cũng có người hỏi đúng câu cần hỏi!",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "✉️ 👩‍🏫 ➗ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ada wanted to learn more, but girls could not study at university.",
+     "vi": "Ada muốn học thêm, nhưng con gái không được vào đại học.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Luckily, she had a wise friend called Mary Somerville, a famous writer about science and maths.",
+     "vi": "May thay, cô có người bạn tên Mary Somerville, một tác giả nổi tiếng viết về khoa học và toán.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ada visited her and sent her letter after letter.",
+     "vi": "Ada đến thăm bà và gửi cho bà hết thư này đến thư khác.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Perhaps some letters said, \"Help! This problem is winning!\" We can imagine Mrs. Somerville smiling as she read.",
+     "vi": "Có lẽ có lá thư viết: \"Cứu cháu! Bài toán này đang thắng!\" Ta hình dung bà Somerville vừa đọc vừa cười.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She encouraged Ada and helped her to go further.",
+     "vi": "Bà động viên Ada và giúp cô tiến xa hơn.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ada grew up, married, and became the Countess of Lovelace. She had three children.",
+     "vi": "Ada khôn lớn, lấy chồng, trở thành Bá tước phu nhân Lovelace. Cô có ba người con.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But she did not say goodbye to maths.",
+     "vi": "Nhưng cô không chia tay với toán.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🧵 🕳️ 📋 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Babbage was already dreaming of a bigger machine, the Analytical Engine.",
+     "vi": "Ông Babbage lúc này đã mơ đến một cỗ máy lớn hơn: Máy Phân tích.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It would take its instructions from cards with holes in them.",
+     "vi": "Nó sẽ nhận lời chỉ dẫn từ những tấm bìa đục lỗ.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He borrowed the idea from the Jacquard loom, a machine that wove beautiful patterns into cloth.",
+     "vi": "Ông mượn ý này từ khung cửi Jacquard, loại máy dệt ra những hoa văn đẹp trên vải.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A hole told one thread to move. No hole told it to stay.",
+     "vi": "Có lỗ là bảo sợi chỉ nhích lên. Không lỗ là bảo nó nằm yên.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On a trip to the north of England, Ada and her mother visited factories and saw clever weaving machines.",
+     "vi": "Trong một chuyến lên miền bắc nước Anh, hai mẹ con thăm các xưởng và xem những cỗ máy dệt khéo léo.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Perhaps Ada thought about the cards again and again. If holes could make flowers on cloth, what else could they make?",
+     "vi": "Có lẽ Ada cứ nghĩ mãi về những tấm bìa. Nếu lỗ trên bìa làm ra được hoa trên vải, thì còn làm ra được gì nữa?",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🇫🇷 ✍️ 📄 ~🤓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1842, an Italian engineer, Luigi Menabrea, published an article in French about the Engine.",
+     "vi": "Năm 1842, kỹ sư người Ý Luigi Menabrea đăng một bài bằng tiếng Pháp viết về cỗ máy.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ada put it into English. Mr. Babbage later remembered that he asked her to add some notes of her own.",
+     "vi": "Ada dịch bài đó sang tiếng Anh. Sau này ông Babbage nhớ lại rằng ông đã đề nghị cô viết thêm ghi chú của riêng mình.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maybe she thought, \"Just a few lines.\"",
+     "vi": "Có lẽ cô nghĩ: \"Vài dòng thôi mà.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She wrote and wrote. Pages covered the desk, the chairs and probably the cat's favourite corner.",
+     "vi": "Cô viết mãi, viết mãi. Giấy phủ kín bàn, kín ghế, chắc là kín cả góc ngủ quen thuộc của mèo.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When she finished in 1843, her \"few\" notes were about three times as long as the article.",
+     "vi": "Khi cô viết xong vào năm 1843, \"vài dòng\" ghi chú đã dài gần gấp ba bài báo.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She named them with letters, from A to G.",
+     "vi": "Cô đặt tên chúng theo chữ cái, từ A đến G.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🔢 🐞 🕯️ ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Note G was the hardest. Ada wanted to show how the Engine could work out a special list, the Bernoulli numbers.",
+     "vi": "Ghi chú G là khó nhất. Ada muốn chỉ ra cách cỗ máy tính một dãy số đặc biệt: số Bernoulli.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A machine cannot guess. It needs every step in the right order.",
+     "vi": "Máy không biết đoán. Nó cần từng bước một, đúng thứ tự.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Which numbers come first? Where should each answer wait? When must the machine go back and repeat?",
+     "vi": "Số nào làm trước? Kết quả cất ở đâu? Khi nào máy phải quay lại làm tiếp vòng nữa?",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Babbage helped with some of the algebra. Ada checked it and found a serious mistake.",
+     "vi": "Ông Babbage làm giúp một phần đại số. Ada kiểm lại và phát hiện một lỗi nghiêm trọng.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dear Mr. Babbage,\" she might have said, \"your sum is wrong.\"",
+     "vi": "Có lẽ cô đã nói: \"Thưa ông Babbage, phép tính của ông sai rồi.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mistake was put right. Today, Note G is often called the first computer program.",
+     "vi": "Lỗi ấy được sửa lại. Ngày nay, Ghi chú G thường được gọi là chương trình máy tính đầu tiên.",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎵 ⚙️ 💡 ~✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But Ada saw something even bigger.",
+     "vi": "Nhưng Ada còn nhìn thấy điều lớn hơn nữa.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Most people thought such a machine was only for numbers. Ada wondered, could numbers stand for other things?",
+     "vi": "Đa số nghĩ máy ấy chỉ để tính số. Ada thì tự hỏi: liệu con số có thể đại diện cho những thứ khác không?",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A number could stand for a musical note. Then, with the right rules, a machine might even write music.",
+     "vi": "Một con số có thể thay cho một nốt nhạc. Khi ấy, có quy tắc đúng, máy thậm chí có thể soạn nhạc.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She wrote this idea in her notes. It sounded very strange in 1843.",
+     "vi": "Cô ghi ý này vào phần ghi chú. Năm 1843, nghe nó lạ lùng lắm.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She also warned that the machine could not invent ideas. It only did what people told it.",
+     "vi": "Cô cũng lưu ý rằng cỗ máy không tự nghĩ ra ý tưởng. Nó chỉ làm điều con người bảo nó làm.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dreams and careful thinking were working together.",
+     "vi": "Mơ mộng và suy nghĩ cẩn thận đang cùng nhau làm việc.",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "home",
+   "art": "⏳ 🌹 📖 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Analytical Engine was never built. It cost too much. The government had already stopped paying for his first machine.",
+     "vi": "Máy Phân tích không bao giờ được chế tạo. Nó quá tốn kém. Trước đó chính phủ đã thôi trả tiền cho cỗ máy đầu tiên của ông rồi.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So Ada never saw her program run.",
+     "vi": "Vì thế Ada chưa từng được thấy chương trình của mình chạy.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She became very ill, and in 1852 she died. She was only thirty-six.",
+     "vi": "Cô lâm bệnh nặng và qua đời năm 1852, khi mới ba mươi sáu tuổi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For many years, few people remembered her notes.",
+     "vi": "Suốt nhiều năm, ít ai còn nhớ đến những ghi chú ấy.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, about a hundred years after she wrote them, people who were building real computers read them again.",
+     "vi": "Rồi khoảng một trăm năm sau khi chúng ra đời, những người đang chế tạo máy tính thật đã đọc lại.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They must have been amazed. A woman with a quill pen had already imagined what they were making!",
+     "vi": "Hẳn họ phải kinh ngạc. Một người phụ nữ viết bằng bút lông ngỗng đã hình dung ra thứ họ đang làm!",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐢 💻 👧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Around 1980, a new programming language was given a special name: Ada.",
+     "vi": "Khoảng năm 1980, một ngôn ngữ lập trình mới được đặt một cái tên đặc biệt: Ada.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And every year, on the second Tuesday of October, people celebrate Ada Lovelace Day. They honour women in science and technology.",
+     "vi": "Hằng năm, vào thứ Ba tuần thứ hai của tháng Mười, người ta kỷ niệm Ngày Ada Lovelace. Họ tôn vinh phụ nữ làm khoa học và công nghệ.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On that day, a girl called Lan was writing instructions for a little robot turtle.",
+     "vi": "Đúng ngày ấy, bé Lan đang viết lời chỉ dẫn cho một chú rùa rô-bốt.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go forward. Turn right. Go forward,\" she typed.",
+     "vi": "\"Tiến lên. Rẽ phải. Tiến lên,\" em gõ.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The turtle marched straight into her teacher's shoe.",
+     "vi": "Chú rùa hùng dũng đâm thẳng vào giày cô giáo.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan found the mistake, fixed one step and tried again. This time, the turtle went around the shoe.",
+     "vi": "Lan tìm ra lỗi, sửa một bước rồi thử lại. Lần này chú rùa đi vòng qua chiếc giày.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, Ada,\" she whispered.",
+     "vi": "\"Cảm ơn bà Ada,\" em thì thầm.",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-lovelace-q1",
+   "type": "choice",
+   "prompt": "What did Ada call her study of flying?",
+   "promptVi": "Ada gọi môn nghiên cứu về bay của mình là gì?",
+   "img": "🐦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Skyology."
+    },
+    {
+     "text": "Flyology."
+    },
+    {
+     "text": "Birdology."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-lovelace-q2",
+   "type": "choice",
+   "prompt": "What did Ada do while she was ill in bed?",
+   "promptVi": "Khi ốm nằm giường, Ada làm gì?",
+   "img": "🛏️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "She wrote poems for her father."
+    },
+    {
+     "text": "She built a flying horse."
+    },
+    {
+     "text": "She worked on maths problems."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-lovelace-q3",
+   "type": "choice",
+   "prompt": "What gave Mr. Babbage the idea of cards with holes?",
+   "promptVi": "Ông Babbage lấy ý tưởng bìa đục lỗ từ đâu?",
+   "img": "🧵",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A clock with many gears."
+    },
+    {
+     "text": "A piano that played music."
+    },
+    {
+     "text": "A loom that wove patterns."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-lovelace-q4",
+   "type": "choice",
+   "prompt": "Why is Note G special?",
+   "promptVi": "Vì sao Ghi chú G đặc biệt?",
+   "img": "📋",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It shows how to build a steam engine."
+    },
+    {
+     "text": "It is a poem about flying."
+    },
+    {
+     "text": "It gives a machine step-by-step instructions."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-lovelace-q5",
+   "type": "choice",
+   "prompt": "Why did Ada never see her program run?",
+   "promptVi": "Vì sao Ada không được thấy chương trình của mình chạy?",
+   "img": "⚙️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The machine was never built."
+    },
+    {
+     "text": "Mr. Babbage lost the program."
+    },
+    {
+     "text": "She forgot to finish her notes."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

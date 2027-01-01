@@ -1,0 +1,699 @@
+{
+ "id": "eighty-days-6",
+ "pack": "lib-eighty-days-6",
+ "title": "Eighty Days 6: The Long Noses",
+ "titleVi": "80 ngày vòng quanh thế giới 6: Những chiếc mũi dài",
+ "emoji": "🤡",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1872)",
+ "originVi": "Tiểu thuyết của Jules Verne (1872) · Chương 6",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you fall down, get up and keep going.",
+  "vi": "Ngã thì đứng dậy và đi tiếp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "circus",
+   "vi": "gánh xiếc",
+   "img": "🎪",
+   "audio": "audio/w-circus.mp3"
+  },
+  {
+   "word": "nose",
+   "vi": "cái mũi",
+   "img": "👃",
+   "audio": "audio/w-nose.mp3"
+  },
+  {
+   "word": "pyramid",
+   "vi": "kim tự tháp người",
+   "img": "🔺",
+   "audio": "audio/w-pyramid.mp3"
+  },
+  {
+   "word": "audience",
+   "vi": "khán giả",
+   "img": "👏",
+   "audio": "audio/w-audience.mp3"
+  },
+  {
+   "word": "ocean",
+   "vi": "đại dương",
+   "img": "🌊",
+   "audio": "audio/w-ocean.mp3"
+  },
+  {
+   "word": "buffalo",
+   "vi": "bò rừng",
+   "img": "🦬",
+   "audio": "audio/w-buffalo.mp3"
+  },
+  {
+   "word": "bridge",
+   "vi": "cây cầu",
+   "img": "🌉",
+   "audio": "audio/w-bridge.mp3"
+  },
+  {
+   "word": "engineer",
+   "vi": "người lái tàu hỏa",
+   "img": "👷",
+   "audio": "audio/w-engineer.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🚢 😵 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Fix put sleeping medicine in his drink, so Passepartout missed his master. But where was he?",
+     "vi": "Fix bỏ thuốc ngủ vào cốc, khiến Passepartout lạc mất ông chủ. Nhưng anh đang ở đâu?",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He woke up with a terrible headache. The floor was moving. He could smell salt and smoke.",
+     "vi": "Anh tỉnh dậy, đầu đau như búa bổ. Sàn nhà đang lắc lư. Anh ngửi thấy mùi muối biển và khói.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was on the Carnatic! Half asleep, he had walked out of the inn and up onto the ship.",
+     "vi": "Anh đang ở trên tàu Carnatic! Nửa tỉnh nửa mê, anh đã lảo đảo ra khỏi quán và leo lên tàu.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mr. Fogg!\" he shouted, and he ran to every cabin. \"Miss Aouda!\"",
+     "vi": "\"Ông Fogg ơi!\" anh gọi to và chạy đến từng phòng. \"Cô Aouda ơi!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are not on this ship,\" said an officer.",
+     "vi": "\"Họ không có trên tàu này,\" một sĩ quan nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Passepartout remembered everything. He never told them the new time!",
+     "vi": "Lúc ấy Passepartout mới nhớ ra tất cả. Anh chưa hề báo cho họ giờ tàu chạy mới!",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My master will lose his bet because of me,\" he said, and he hid his face in his hands.",
+     "vi": "\"Vì mình mà ông chủ thua cược mất thôi,\" anh nói, rồi ôm lấy mặt.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏮 🧥 🍚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the thirteenth of November, the ship reached Yokohama, in Japan. Passepartout had not one coin in his pocket.",
+     "vi": "Ngày mười ba tháng Mười Một, tàu đến Yokohama, Nhật Bản. Túi Passepartout không còn một xu.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walked past food stalls. He smelled rice, fish and hot soup. His stomach made a noise like a small dog.",
+     "vi": "Anh đi ngang các quầy đồ ăn. Anh ngửi thấy mùi cơm, cá và canh nóng. Bụng anh kêu ư ử như chó con.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good morning,\" he said politely to a bowl of noodles. \"I would like to know you better.\"",
+     "vi": "\"Chào buổi sáng,\" anh lễ phép nói với một tô mì. \"Tôi rất muốn được làm quen với bạn.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he sold his coat and bought some rice. It was delicious, but it was soon gone.",
+     "vi": "Thế là anh bán áo khoác, mua ít cơm. Cơm ngon tuyệt, nhưng loáng cái đã hết.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That afternoon, he saw a man with a big drum and a bright poster of a circus.",
+     "vi": "Chiều hôm đó, anh thấy một người đàn ông đánh trống to, cầm tấm quảng cáo sặc sỡ của một gánh xiếc.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A circus!\" said Passepartout. \"At last, something that I know!\"",
+     "vi": "\"Xiếc!\" Passepartout reo. \"Cuối cùng cũng có thứ mình rành!\"",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎪 👃 🤸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The circus boss looked at him from head to toe. \"Are you strong?\" he asked.",
+     "vi": "Ông chủ gánh xiếc ngắm anh từ đầu đến chân. \"Anh có khỏe không?\" ông hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very strong, especially after dinner.\"",
+     "vi": "\"Khỏe lắm, nhất là sau bữa tối.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you sing while you stand on your head?\"",
+     "vi": "\"Anh vừa trồng cây chuối vừa hát được chứ?\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I used to do it every Sunday.\"",
+     "vi": "\"Hồi trước Chủ nhật nào tôi cũng làm thế.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good. You can join the Long Noses.\"",
+     "vi": "\"Tốt. Anh vào đội Mũi Dài.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Long Noses wore bright wings and enormous false noses, as long as a man's arm.",
+     "vi": "Đội Mũi Dài đeo đôi cánh sặc sỡ và chiếc mũi giả khổng lồ, dài bằng cả cánh tay.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They did a famous trick. They lay down and made a human pyramid, one man on top of another.",
+     "vi": "Họ có một tiết mục nổi tiếng. Họ nằm xuống, xếp thành kim tự tháp người, người nọ chồng lên người kia.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout was the strongest, so he had to stay at the very bottom.",
+     "vi": "Passepartout khỏe nhất nên phải nằm tận dưới cùng.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🔺 👏 👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next evening, the tent was full. The drums played. Up went one man, then another, and another.",
+     "vi": "Tối hôm sau, rạp chật kín. Trống đánh rộn ràng. Một người trèo lên, rồi người nữa, rồi người nữa.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The audience clapped loudly. Passepartout's back hurt and his nose itched.",
+     "vi": "Khán giả vỗ tay rầm rầm. Lưng Passepartout đau ê ẩm, mũi thì ngứa.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lifted his eyes, just a little. In the third row sat a tall man in a black hat.",
+     "vi": "Anh khẽ ngước mắt lên. Ở hàng ghế thứ ba có một người đàn ông cao, đội mũ đen.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Next to him sat a young woman in green.",
+     "vi": "Ngồi cạnh ông là một cô gái mặc đồ xanh lá.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My master!\" shouted Passepartout. \"Miss Aouda!\"",
+     "vi": "\"Ông chủ!\" Passepartout hét lên. \"Cô Aouda!\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He jumped up and ran. Behind him, the whole pyramid came down like a pile of pancakes.",
+     "vi": "Anh bật dậy chạy đi. Sau lưng anh, cả kim tự tháp đổ sụp như chồng bánh kếp.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Noses flew everywhere. The boss screamed, and the audience thought that it was the best show of the year.",
+     "vi": "Mũi giả bay tứ tung. Ông chủ gánh xiếc gào lên, còn khán giả tưởng đó là tiết mục hay nhất năm.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🤗 ✨ 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg paid the angry boss. Then he looked at Passepartout's wings.",
+     "vi": "Ông Fogg đền tiền cho ông chủ xiếc đang nổi đóa. Rồi ông ngắm đôi cánh của Passepartout.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"To the ship,\" was all that he said.",
+     "vi": "\"Ra tàu thôi,\" ông chỉ nói có thế.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aouda held Passepartout's hand. \"We stopped the American ship with a cannon,\" she said.",
+     "vi": "Aouda nắm tay Passepartout. \"Chúng tôi đã bắn thần công để gọi tàu Mỹ dừng lại,\" cô kể.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mr. Fogg heard that you were on the Carnatic. He looked for you all over the town.\"",
+     "vi": "\"Ông Fogg nghe nói anh đi tàu Carnatic. Ông đã tìm anh khắp thành phố.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout swallowed hard. Should he tell his master about Fix?",
+     "vi": "Passepartout nuốt khan. Anh có nên kể với ông chủ về Fix không?",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet,\" he thought. \"He has enough to think about.\"",
+     "vi": "\"Chưa vội,\" anh nghĩ. \"Ông chủ đã đủ chuyện phải lo rồi.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix was on the dock too. His warrant arrived at last, but it was useless in Japan.",
+     "vi": "Fix cũng ở trên bến. Lệnh bắt cuối cùng cũng đến tay ông ta, nhưng lại vô dụng ở Nhật.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now he wanted Mr. Fogg to reach England quickly!",
+     "vi": "Giờ ông ta lại mong ông Fogg về Anh thật nhanh!",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚢 😠 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the second day, Passepartout found Fix hiding behind a lifeboat. He picked him up by his jacket.",
+     "vi": "Ngày thứ hai trên tàu, Passepartout bắt gặp Fix đang nấp sau một chiếc xuồng cứu sinh. Anh túm áo nhấc bổng ông ta lên.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sleeping medicine!\" he said, and he shook him like an apple tree.",
+     "vi": "\"Thuốc ngủ này!\" anh nói, rồi rung ông ta như rung cây táo.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait! Wait!\" cried Fix. \"Before, I tried to stop your master. Now I will help him.\"",
+     "vi": "\"Khoan! Khoan!\" Fix kêu. \"Trước đây tôi tìm cách cản ông chủ anh. Giờ tôi sẽ giúp ông ấy.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You think that he is honest now?\" asked Passepartout.",
+     "vi": "\"Giờ ông tin ông ấy lương thiện rồi à?\" Passepartout hỏi.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, I still think that he is a thief,\" said Fix. \"But I can only arrest him in England.\"",
+     "vi": "\"Không, tôi vẫn nghĩ ông ta là trộm,\" Fix đáp. \"Nhưng tôi chỉ bắt được ông ta ở Anh.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout thought about this and put Fix down. \"Help us,\" he said. \"But one more trick, and you will swim home.\"",
+     "vi": "Passepartout ngẫm nghĩ rồi đặt Fix xuống. \"Thì giúp đi,\" anh nói. \"Nhưng giở trò lần nữa là ông bơi về nhà đấy.\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌊 ⌚ 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They sailed on the General Grant across the Pacific Ocean, the biggest ocean on Earth.",
+     "vi": "Họ đi tàu General Grant vượt Thái Bình Dương, đại dương lớn nhất trên Trái Đất.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the twenty-third of November, Passepartout looked at the ship's clock, then at his watch.",
+     "vi": "Ngày hai mươi ba tháng Mười Một, Passepartout nhìn đồng hồ trên tàu, rồi nhìn đồng hồ của mình.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They showed exactly the same time!",
+     "vi": "Hai cái chỉ đúng cùng một giờ!",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ha!\" he shouted, and he danced on the deck. \"I knew that the sun would be right one day!",
+     "vi": "\"Ha!\" anh reo lên, nhảy múa trên boong. \"Tôi biết mà, rồi mặt trời cũng có ngày đúng!",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Where is that Fix? I want him to see this!\"",
+     "vi": "Ông Fix đâu rồi? Tôi muốn ông ta thấy cảnh này!\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not know one little thing. A watch face has only twelve hours.",
+     "vi": "Anh không biết một chuyện nho nhỏ. Mặt đồng hồ chỉ có mười hai giờ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It cannot tell morning from night. Perhaps the ship and the watch did not agree as well as he believed.",
+     "vi": "Nó không phân biệt được sáng với tối. Có lẽ con tàu và cái đồng hồ chưa \"đồng ý\" với nhau như anh tưởng.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚂 ♣️ ❄️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the third of December, they reached San Francisco. That evening, they were on the train to New York.",
+     "vi": "Ngày mùng ba tháng Mười Hai, họ đến San Francisco. Ngay tối đó, họ lên tàu đi New York.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The American train was like a small town on wheels. It had warm stoves, soft seats and beds at night.",
+     "vi": "Đoàn tàu Mỹ giống như một thị trấn nhỏ có bánh xe. Có lò sưởi ấm, ghế êm và giường ngủ ban đêm.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg taught Aouda to play cards. Passepartout and Fix played too, because the game needed four people.",
+     "vi": "Ông Fogg dạy Aouda chơi bài. Passepartout và Fix cũng vào chơi, vì phải đủ bốn người mới thành ván.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You win again,\" said Aouda. \"Do you never lose, Mr. Fogg?\"",
+     "vi": "\"Ông lại thắng rồi,\" Aouda nói. \"Ông Fogg không bao giờ thua à?\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very often,\" said Mr. Fogg. \"But I never stop before the end.\"",
+     "vi": "\"Thua luôn chứ,\" ông Fogg đáp. \"Nhưng tôi không bao giờ bỏ giữa chừng.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aouda looked at him over her cards. She did not look away for a long time.",
+     "vi": "Aouda nhìn ông qua những quân bài. Mãi cô vẫn chưa rời mắt.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout saw it. He began to sing a happy French song, very badly.",
+     "vi": "Passepartout trông thấy hết. Anh bèn nghêu ngao một bài hát Pháp vui nhộn, dở tệ.",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚂 🦬 ⏳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Out on the wide, empty plains, the train suddenly stopped. Everyone ran to the windows.",
+     "vi": "Giữa đồng bằng mênh mông vắng vẻ, tàu bỗng dừng lại. Mọi người chạy ra cửa sổ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A brown river of animals was crossing the track.",
+     "vi": "Một dòng sông muông thú màu nâu đang tràn qua đường ray.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were buffalo, ten thousand of them! Their feet shook the ground.",
+     "vi": "Là bò rừng, cả vạn con! Chân chúng nện rung chuyển mặt đất.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Move!\" shouted Passepartout from the window. \"We are in a hurry!\"",
+     "vi": "\"Tránh ra!\" Passepartout hét qua cửa sổ. \"Chúng tôi đang vội!\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The buffalo did not care about any bet. They walked slowly, one after another.",
+     "vi": "Đàn bò chẳng thèm quan tâm đến vụ cá cược nào. Chúng cứ thủng thẳng nối đuôi nhau đi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It took three hours. Mr. Fogg played cards and did not look up once.",
+     "vi": "Mất đúng ba tiếng. Ông Fogg ngồi chơi bài, không ngẩng lên lấy một lần.",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌉 ⚠️ 🚂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Two days later, a man with a red lamp stopped the train near Medicine Bow.",
+     "vi": "Hai ngày sau, một người cầm đèn đỏ chặn tàu lại gần Medicine Bow.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The bridge is broken!\" he said. \"It cannot carry the train. You must wait.\"",
+     "vi": "\"Cầu hỏng rồi!\" ông nói. \"Nó không chịu nổi đoàn tàu đâu. Mọi người phải chờ.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Below, a river roared over sharp rocks. The old bridge creaked in the wind.",
+     "vi": "Phía dưới, dòng sông gầm réo trên những tảng đá nhọn. Cây cầu cũ kẽo kẹt trong gió.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The engineer rubbed his chin. \"If we go very, very fast, we may fly over it.\"",
+     "vi": "Người lái tàu xoa cằm. \"Nếu ta chạy thật nhanh, thật nhanh, có khi bay qua được.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"May?\" said Passepartout. \"I do not like that word!",
+     "vi": "\"Có khi ư?\" Passepartout nói. \"Tôi chẳng ưa mấy chữ ấy!",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Perhaps the passengers could walk across first.\" Nobody listened to him.",
+     "vi": "Hay để hành khách đi bộ qua trước đã.\" Chẳng ai thèm nghe.",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚂 💨 💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The engineer drove the train back a whole mile. Then he stopped and pulled the whistle.",
+     "vi": "Người lái tàu cho tàu lùi hẳn một dặm. Rồi anh dừng lại và kéo còi.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hold on!\" he shouted. The train started forward, faster and faster.",
+     "vi": "\"Bám chắc vào!\" anh hô. Đoàn tàu lao về phía trước, mỗi lúc một nhanh.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The trees became a green line. Aouda shut her eyes. Passepartout forgot to breathe.",
+     "vi": "Cây cối nhòe thành một vệt xanh. Aouda nhắm mắt. Passepartout quên cả thở.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Whoosh! They were on the bridge. Whoosh! They were across.",
+     "vi": "Vù! Tàu đã lên cầu. Vù! Tàu đã sang bên kia.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Behind them came a great crash. The whole bridge fell into the river.",
+     "vi": "Phía sau vang lên một tiếng rầm long trời. Cả cây cầu sụp xuống sông.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout sat down on the floor. \"Did we really do that?\"",
+     "vi": "Passepartout ngồi bệt xuống sàn. \"Mình vừa làm thế thật đấy à?\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said Mr. Fogg. \"Your turn to deal the cards.\"",
+     "vi": "\"Phải,\" ông Fogg nói. \"Đến lượt anh chia bài.\"",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "eighty-days-6-q1",
+   "type": "choice",
+   "prompt": "How did Passepartout get onto the Carnatic?",
+   "promptVi": "Passepartout lên tàu Carnatic bằng cách nào?",
+   "img": "🚢",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He walked there half asleep."
+    },
+    {
+     "text": "Mr. Fogg carried him there."
+    },
+    {
+     "text": "Fix sent him a ticket."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-6-q2",
+   "type": "choice",
+   "prompt": "Why did the pyramid fall down?",
+   "promptVi": "Vì sao kim tự tháp người đổ?",
+   "img": "🔺",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Passepartout ran to his master."
+    },
+    {
+     "text": "The top man was too heavy."
+    },
+    {
+     "text": "A buffalo came into the tent."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-6-q3",
+   "type": "choice",
+   "prompt": "Why did Passepartout dance on the twenty-third of November?",
+   "promptVi": "Vì sao ngày hai mươi ba tháng Mười Một Passepartout nhảy múa?",
+   "img": "⌚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He saw land at last."
+    },
+    {
+     "text": "His watch showed the same time as the ship's clock."
+    },
+    {
+     "text": "He won a game of cards."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-6-q4",
+   "type": "choice",
+   "prompt": "What stopped the train for three hours?",
+   "promptVi": "Cái gì làm tàu dừng ba tiếng?",
+   "img": "🦬",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Heavy snow."
+    },
+    {
+     "text": "Ten thousand buffalo."
+    },
+    {
+     "text": "A broken engine."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-6-q5",
+   "type": "choice",
+   "prompt": "Why did Fix now want Mr. Fogg to reach England quickly?",
+   "promptVi": "Vì sao giờ Fix lại mong ông Fogg về Anh nhanh?",
+   "img": "👮",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He could only arrest him in England."
+    },
+    {
+     "text": "He wanted Mr. Fogg to win."
+    },
+    {
+     "text": "He missed his own home."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

@@ -1,0 +1,478 @@
+{
+ "id": "so-vietnam",
+ "pack": "lib-so-vietnam",
+ "title": "My Country, Viet Nam",
+ "titleVi": "Đất nước em, Việt Nam",
+ "emoji": "🇻🇳",
+ "level": "g3",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every part of Viet Nam has something special.",
+  "vi": "Miền nào của Việt Nam cũng có điều đặc biệt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "train",
+   "vi": "tàu hỏa",
+   "img": "🚆",
+   "audio": "audio/w-train.mp3"
+  },
+  {
+   "word": "capital",
+   "vi": "thủ đô",
+   "img": "🏙️",
+   "audio": "audio/w-capital.mp3"
+  },
+  {
+   "word": "mountain",
+   "vi": "núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountain.mp3"
+  },
+  {
+   "word": "tunnel",
+   "vi": "đường hầm",
+   "img": "🚇",
+   "audio": "audio/w-tunnel.mp3"
+  },
+  {
+   "word": "noodle",
+   "vi": "sợi mì",
+   "img": "🍜",
+   "audio": "audio/w-noodle.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🦇",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "boat",
+   "vi": "thuyền",
+   "img": "⛵",
+   "audio": "audio/w-boat.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🚆 🏙️ 🎒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia is from Australia, and today she is in Ha Noi.",
+     "vi": "Mia đến từ nước Úc, và hôm nay bạn đang ở Hà Nội.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She is taking a train with Lan and Lan's dad.",
+     "vi": "Bạn sắp đi tàu cùng Lan và bố Lan.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ha Noi is our capital,\" says Lan.",
+     "vi": "\"Hà Nội là thủ đô nước mình đấy,\" Lan nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is more than one thousand years old!\"",
+     "vi": "\"Thủ đô hơn một nghìn năm tuổi rồi!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wow!\" says Mia. \"Is that older than your dad?\"",
+     "vi": "\"Ôi!\" Mia kêu. \"Thế là già hơn cả bố bạn à?\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just a little,\" says Dad, and he laughs.",
+     "vi": "\"Hơn một tí thôi,\" bố cười.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are going to Ho Chi Minh City,\" says Lan.",
+     "vi": "\"Bọn mình đi vào Thành phố Hồ Chí Minh,\" Lan bảo.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Get ready for surprises!\"",
+     "vi": "\"Chuẩn bị đón bất ngờ nhé!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "⛰️ 🌾 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The train goes out of the city.",
+     "vi": "Tàu rời thành phố.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia sees green rice fields, ducks and water buffaloes.",
+     "vi": "Mia thấy đồng lúa xanh, đàn vịt và những con trâu.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Far up in the north, there are big mountains,\" says Lan.",
+     "vi": "\"Tít ngoài Bắc có nhiều núi lớn lắm,\" Lan kể.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fansipan is the highest mountain in Viet Nam.\"",
+     "vi": "\"Fansipan là ngọn núi cao nhất Việt Nam.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The rice fields there look like green steps.\"",
+     "vi": "\"Ruộng lúa trên đó trông như những bậc thang xanh.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Steps for a giant?\" asks Mia.",
+     "vi": "\"Bậc thang cho người khổng lồ à?\" Mia hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Steps for farmers,\" says Lan. \"But a giant can use them too!\"",
+     "vi": "\"Cho các bác nông dân,\" Lan đáp. \"Nhưng khổng lồ đi nhờ cũng được!\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🚇 🌊 🔢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, the train stops in Hue, an old city.",
+     "vi": "Hôm sau, tàu dừng ở Huế, một thành phố cổ.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then it climbs slowly up the Hai Van Pass.",
+     "vi": "Rồi tàu chầm chậm leo lên đèo Hải Vân.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The blue sea is right there, outside the window!",
+     "vi": "Biển xanh ở ngay ngoài cửa sổ!",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, everything is dark. \"A tunnel!\" says Mia. \"One!\"",
+     "vi": "Bỗng tối om. \"Đường hầm!\" Mia reo. \"Một!\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then it is light again, and then it is dark again.",
+     "vi": "Trời sáng ra, rồi lại tối.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Two!\" says Mia. \"Three!\"",
+     "vi": "\"Hai!\" Mia đếm. \"Ba!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She closes her eyes for a second. \"Four!\"",
+     "vi": "Bạn nhắm mắt một giây. \"Bốn!\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is not a tunnel,\" says Lan. \"Those are your eyes!\"",
+     "vi": "\"Đấy không phải hầm,\" Lan bảo. \"Đấy là mắt bạn nhắm!\"",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🍜 🥣 😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dad has a game: one new food in every big city.",
+     "vi": "Bố bày trò: mỗi thành phố lớn nếm một món mới.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In Ha Noi, Mia has pho. Yum!",
+     "vi": "Ở Hà Nội, Mia ăn phở. Ngon quá!",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In Hue, she has beef noodle soup. It is spicy!",
+     "vi": "Đến Huế, bạn ăn bún bò. Cay ơi là cay!",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In Da Nang, she has Quang noodles with peanuts.",
+     "vi": "Đến Đà Nẵng, bạn ăn mì Quảng rắc lạc.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Noodles, noodles, more noodles!\" sings Lan.",
+     "vi": "\"Mì, mì, lại mì nữa!\" Lan hát.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia's tummy is very round now.",
+     "vi": "Bụng Mia giờ tròn vo.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My tummy is a mountain,\" she says. \"It is higher than Fansipan!\"",
+     "vi": "\"Bụng tớ thành núi rồi,\" bạn than. \"Cao hơn cả Fansipan!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But then she sees banana cake, and she takes two.",
+     "vi": "Thế mà thấy bánh chuối, bạn vẫn lấy hai cái.",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏮 🦇 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, the train rocks softly, and Dad tells stories.",
+     "vi": "Đêm xuống, tàu lắc lư êm êm, bố kể chuyện.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Near Da Nang, there is an old town called Hoi An,\" he says.",
+     "vi": "\"Gần Đà Nẵng có phố cổ Hội An,\" bố kể.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"At night, it has many colourful lanterns.\"",
+     "vi": "\"Tối đến, phố treo rất nhiều đèn lồng đủ màu.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And Son Doong is the biggest cave in the world.\"",
+     "vi": "\"Còn Sơn Đoòng là hang động lớn nhất thế giới.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How big?\" asks Mia.",
+     "vi": "\"Lớn cỡ nào ạ?\" Mia hỏi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So big that trees grow inside, and it has clouds,\" says Dad.",
+     "vi": "\"Lớn đến mức trong hang có cả cây mọc và có mây,\" bố đáp.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clouds in a cave!\" says Mia. \"What a surprise!\"",
+     "vi": "\"Mây ở trong hang!\" Mia thốt lên. \"Bất ngờ thật!\"",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🛵 ⛵ 🍍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, they are in Ho Chi Minh City.",
+     "vi": "Cuối cùng cả nhà đến Thành phố Hồ Chí Minh.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is the biggest city in Viet Nam, with so many motorbikes!",
+     "vi": "Đây là thành phố lớn nhất Việt Nam, xe máy ơi là nhiều!",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next day, they go to the Mekong Delta.",
+     "vi": "Hôm sau, họ xuống đồng bằng sông Cửu Long.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the floating market, people sell fruit from their boats.",
+     "vi": "Ở chợ nổi, người ta bán trái cây ngay trên thuyền.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Our country looks like a letter S,\" says Lan.",
+     "vi": "\"Nước mình có hình chữ S đấy,\" Lan nói.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"S for Surprise!\" says Mia, with a big pineapple in her arms.",
+     "vi": "\"S là Surprise, bất ngờ!\" Mia nói, tay ôm quả dứa to.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When is the train home?\" she asks. \"I am hungry again!\"",
+     "vi": "\"Bao giờ có tàu về?\" bạn hỏi. \"Tớ lại đói rồi!\"",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-vietnam-q1",
+   "type": "choice",
+   "prompt": "How does Mia go to Ho Chi Minh City?",
+   "promptVi": "Mia đi vào Thành phố Hồ Chí Minh bằng gì?",
+   "img": "🚆",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "By train."
+    },
+    {
+     "text": "By bike."
+    },
+    {
+     "text": "By plane."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-vietnam-q2",
+   "type": "choice",
+   "prompt": "What is the highest mountain in Viet Nam?",
+   "promptVi": "Núi cao nhất Việt Nam là núi nào?",
+   "img": "⛰️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Fansipan."
+    },
+    {
+     "text": "Son Doong."
+    },
+    {
+     "text": "Hai Van."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-vietnam-q3",
+   "type": "choice",
+   "prompt": "What does Mia count?",
+   "promptVi": "Mia đếm cái gì?",
+   "img": "🚇",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Bowls."
+    },
+    {
+     "text": "Tunnels."
+    },
+    {
+     "text": "Buffaloes."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-vietnam-q4",
+   "type": "choice",
+   "prompt": "What is special about Son Doong?",
+   "promptVi": "Sơn Đoòng có gì đặc biệt?",
+   "img": "🦇",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It is a floating market."
+    },
+    {
+     "text": "It is an old train."
+    },
+    {
+     "text": "It is the biggest cave in the world."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-vietnam-q5",
+   "type": "choice",
+   "prompt": "Why is Mia's tummy so round?",
+   "promptVi": "Vì sao bụng Mia tròn vo?",
+   "img": "🍜",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She drinks sea water."
+    },
+    {
+     "text": "She sleeps all day."
+    },
+    {
+     "text": "She eats a lot of food on the trip."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "social"
+}

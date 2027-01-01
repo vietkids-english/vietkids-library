@@ -1,0 +1,672 @@
+{
+ "id": "pp-shakespeare",
+ "pack": "lib-pp-shakespeare",
+ "title": "William Shakespeare's Words",
+ "titleVi": "Những con chữ của William Shakespeare",
+ "emoji": "🎭",
+ "level": "g4",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Good stories and good words can live for hundreds of years.",
+  "vi": "Truyện hay và lời hay có thể sống hàng trăm năm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "glove",
+   "vi": "găng tay",
+   "img": "🧤",
+   "audio": "audio/w-glove.mp3"
+  },
+  {
+   "word": "actor",
+   "vi": "diễn viên",
+   "img": "🎭",
+   "audio": "audio/w-actor.mp3"
+  },
+  {
+   "word": "play",
+   "vi": "vở kịch",
+   "img": "🎭",
+   "audio": "audio/w-play.mp3"
+  },
+  {
+   "word": "stage",
+   "vi": "sân khấu",
+   "img": "🎪",
+   "audio": "audio/w-stage.mp3"
+  },
+  {
+   "word": "audience",
+   "vi": "khán giả",
+   "img": "👥",
+   "audio": "audio/w-audience.mp3"
+  },
+  {
+   "word": "word",
+   "vi": "từ ngữ",
+   "img": "🔤",
+   "audio": "audio/w-word.mp3"
+  },
+  {
+   "word": "cannon",
+   "vi": "súng đại bác",
+   "img": "💣",
+   "audio": "audio/w-cannon.mp3"
+  },
+  {
+   "word": "fire",
+   "vi": "đám cháy",
+   "img": "🔥",
+   "audio": "audio/w-fire.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🧤 👃 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1564, a baby called William was born in Stratford, in England.",
+     "vi": "Năm 1564, một em bé tên William chào đời ở Stratford, nước Anh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His father made gloves.",
+     "vi": "Cha cậu làm găng tay.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The house was full of soft leather and very strong smells.",
+     "vi": "Trong nhà ngổn ngang da mềm và nặng mùi vô cùng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maybe Will had to hold the soft skins for his father.",
+     "vi": "Có lẽ Will phải giữ mấy tấm da mềm cho cha.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "We can imagine the boy holding his nose with one hand.",
+     "vi": "Ta hình dung cậu bé một tay bịt mũi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gloves were lovely things. Making them was not.",
+     "vi": "Găng tay thì đẹp. Làm ra chúng thì chẳng đẹp chút nào.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rich people wore them to look important.",
+     "vi": "Người giàu đeo găng cho ra vẻ quan trọng.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little Will watched hands all day: big hands, small hands, proud hands.",
+     "vi": "Cậu Will ngắm tay suốt ngày: tay to, tay nhỏ, tay kiêu kỳ.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏫 🌅 🎭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Will probably went to the town school.",
+     "vi": "Có lẽ Will học trường của thị trấn.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "School started very early in the morning and ended late.",
+     "vi": "Trường vào học từ sáng sớm, mãi chiều muộn mới tan.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was a lot of Latin, an old language.",
+     "vi": "Học nhiều tiếng La-tinh, một thứ tiếng cổ.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maybe the teacher shouted, \"Again!\" many times.",
+     "vi": "Có lẽ thầy giáo cứ quát mãi: \"Đọc lại!\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But sometimes actors came to town with a cart.",
+     "vi": "Nhưng thỉnh thoảng có đoàn diễn viên đánh xe bò về thị trấn.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They had bright clothes, drums and wooden swords.",
+     "vi": "Họ mang áo quần sặc sỡ, trống và kiếm gỗ.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Will probably saw them.",
+     "vi": "Hẳn là Will đã xem.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One man was a king. A minute later, he was a clown!",
+     "vi": "Một người đang làm vua. Một phút sau đã thành anh hề!",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "What a wonderful job. No leather at all.",
+     "vi": "Nghề gì mà tuyệt thế. Chẳng dính tí da thuộc nào.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏙️ 🎭 ✒️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When Will grew up, he went to London.",
+     "vi": "Lớn lên, Will lên London.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was big, noisy, smelly and exciting.",
+     "vi": "Thành phố to, ồn, nặng mùi và náo nhiệt.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He joined a group of actors.",
+     "vi": "Anh gia nhập một đoàn diễn viên.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not only act. He also wrote new plays.",
+     "vi": "Anh không chỉ đóng kịch. Anh còn viết kịch mới.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the daytime, he worked at the theatre.",
+     "vi": "Ban ngày, anh làm việc ở rạp.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maybe he wrote at night, by candlelight.",
+     "vi": "Có lẽ đêm đến anh ngồi viết dưới ánh nến.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wrote with a feather, and he dipped it in ink.",
+     "vi": "Anh viết bằng bút lông ngỗng chấm mực.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People wanted new stories all the time.",
+     "vi": "Khán giả lúc nào cũng đòi chuyện mới.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People always wanted to know what happened next.",
+     "vi": "Khán giả lúc nào cũng muốn biết rồi sao nữa.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Will was very good at telling them.",
+     "vi": "Kể cho họ nghe thì Will giỏi lắm.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏛️ 🌰 👥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1599, Will and his friends had a new theatre: the Globe.",
+     "vi": "Năm 1599, Will và các bạn có rạp mới: rạp Globe.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was round, and it had no roof in the middle.",
+     "vi": "Rạp hình tròn, khoảng giữa để hở trời.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If it rained, many people got wet.",
+     "vi": "Trời mưa thì khối người ướt.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cheapest ticket was one penny. You stood near the stage.",
+     "vi": "Vé rẻ nhất một xu. Vé ấy phải đứng sát sân khấu.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The audience ate nuts and apples and talked loudly.",
+     "vi": "Khán giả ăn hạt dẻ, gặm táo, nói chuyện oang oang.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When a play was boring, people say some threw food.",
+     "vi": "Người ta kể khi kịch chán, có người ném cả đồ ăn.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And there was no pause button.",
+     "vi": "Mà hồi đó làm gì có nút tạm dừng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So an actor had to be good, or he might meet a flying apple.",
+     "vi": "Thế nên diễn phải hay, không thì ăn táo bay.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Imagine Will peeking out. No apples yet!",
+     "vi": "Cứ tưởng tượng Will hé màn ngó ra. May quá, chưa thấy quả táo nào!",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👗 ⚡ 🎳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Here is a funny thing. There were no women on that stage.",
+     "vi": "Có chuyện này ngộ lắm. Sân khấu ấy không có phụ nữ.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boys and young men played the girls.",
+     "vi": "Các vai con gái do các cậu trai đóng.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their voices had not changed yet.",
+     "vi": "Giọng các cậu chưa vỡ.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They wore long dresses and spoke in high voices.",
+     "vi": "Họ mặc váy dài, nói giọng cao vút.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just imagine a princess whose voice suddenly broke!",
+     "vi": "Thử tưởng tượng nàng công chúa đang nói bỗng vỡ giọng ồm ồm!",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And what about thunder?",
+     "vi": "Thế còn tiếng sấm thì sao?",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were no speakers or music machines then.",
+     "vi": "Thời đó làm gì có loa hay máy phát nhạc.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Someone rolled a heavy ball on wood above the stage.",
+     "vi": "Người ta lăn một quả cầu nặng trên sàn gỗ phía trên sân khấu.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rumble, rumble, BOOM! The whole audience looked up.",
+     "vi": "Ầm ầm, đùng! Khán giả ngước cả lên.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little children may have hidden behind their mothers.",
+     "vi": "Có khi mấy đứa bé nấp vội sau lưng mẹ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A trumpet sounded, and the play could begin.",
+     "vi": "Kèn trổi lên, thế là vở diễn bắt đầu.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📜 💔 💀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Will wrote about thirty-seven plays.",
+     "vi": "Will viết chừng ba mươi bảy vở kịch.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some made people laugh until they cried.",
+     "vi": "Có vở làm người ta cười chảy nước mắt.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some simply made them cry.",
+     "vi": "Có vở thì chỉ làm người ta khóc.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In Romeo and Juliet, two young people love each other, but their families are enemies.",
+     "vi": "Trong Romeo và Juliet, hai người trẻ yêu nhau, nhưng hai nhà lại thù địch.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In Hamlet, a sad prince tries to find out who killed his father.",
+     "vi": "Trong Hamlet, một hoàng tử u sầu đi tìm kẻ hại cha mình.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are kings, ghosts, fairies and very silly men.",
+     "vi": "Có vua, có hồn ma, có tiên, có cả những anh chàng ngốc hết chỗ nói.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "What a busy pen!",
+     "vi": "Cây bút ấy bận rộn thật!",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One fool even gets the head of a donkey.",
+     "vi": "Có anh còn bị biến ra cái đầu lừa.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He does not notice it at first!",
+     "vi": "Lúc đầu anh ta còn chẳng hay biết!",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🔤 🧀 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Will loved playing with words.",
+     "vi": "Will mê chơi chữ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many words that we still use are in his plays.",
+     "vi": "Nhiều chữ ta còn dùng đến nay có trong kịch của ông.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A wild goose chase\" is in Romeo and Juliet.",
+     "vi": "Cụm \"a wild goose chase\", công dã tràng, có trong Romeo và Juliet.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At school, Leo and Lan played a word fight in his style.",
+     "vi": "Ở lớp, Leo và Lan đấu khẩu kiểu Shakespeare.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You old sock!\" said Leo, in a grand voice.",
+     "vi": "\"Ngươi là chiếc tất cũ!\" Leo dõng dạc.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You wet noodle!\" said Lan.",
+     "vi": "\"Ngươi là sợi bún nhũn!\" Lan đáp.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You very old cheese!\"",
+     "vi": "\"Ngươi là miếng phô mai để lâu!\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo opened his mouth, but nothing came out.",
+     "vi": "Leo há miệng mà tịt ngóm.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I win,\" said Lan, and she bowed.",
+     "vi": "\"Ta thắng,\" Lan nói rồi cúi chào.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Will did not write those lines. But he might have smiled.",
+     "vi": "Mấy câu ấy không phải của Will. Nhưng chắc ông cũng phải phì cười.",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "💣 🔥 🌍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1613, the Globe was showing a play about a king.",
+     "vi": "Năm 1613, rạp Globe đang diễn một vở về một ông vua.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A cannon on stage fired, with noise but no ball.",
+     "vi": "Một khẩu đại bác trên sân khấu nổ, chỉ có tiếng, không có đạn.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A tiny piece of burning paper flew up to the straw roof.",
+     "vi": "Một mẩu giấy cháy bé xíu bay lên mái rơm.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, everyone watched the play. Then came the fire!",
+     "vi": "Lúc đầu ai cũng mải xem. Rồi lửa bùng lên!",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People ran out. One man's trousers began to burn.",
+     "vi": "Mọi người chạy ùa ra. Quần một ông bén lửa.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put it out with a drink.",
+     "vi": "Ông ấy dập bằng đồ uống của mình.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The theatre burned down, and then it was built again.",
+     "vi": "Rạp cháy rụi, rồi được dựng lại.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Will died in 1616. His words are still alive.",
+     "vi": "Will mất năm 1616. Lời của ông vẫn còn sống.",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-shakespeare-q1",
+   "type": "choice",
+   "prompt": "What was the job of Will's father?",
+   "promptVi": "Cha của Will làm nghề gì?",
+   "img": "🧤",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He was a king."
+    },
+    {
+     "text": "He was a teacher."
+    },
+    {
+     "text": "He made gloves."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-shakespeare-q2",
+   "type": "choice",
+   "prompt": "Who played the girls on the stage?",
+   "promptVi": "Ai đóng vai con gái trên sân khấu?",
+   "img": "👗",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Boys and young men."
+    },
+    {
+     "text": "Old women."
+    },
+    {
+     "text": "Queens."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-shakespeare-q3",
+   "type": "choice",
+   "prompt": "How did they make thunder?",
+   "promptVi": "Người ta làm tiếng sấm thế nào?",
+   "img": "⚡",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They rolled a heavy ball on wood."
+    },
+    {
+     "text": "They used a loudspeaker."
+    },
+    {
+     "text": "They banged a door."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-shakespeare-q4",
+   "type": "choice",
+   "prompt": "What started the fire at the Globe?",
+   "promptVi": "Cái gì gây cháy rạp Globe?",
+   "img": "🔥",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A candle in bed."
+    },
+    {
+     "text": "A cannon shot on the stage."
+    },
+    {
+     "text": "A kitchen stove."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-shakespeare-q5",
+   "type": "choice",
+   "prompt": "Why did an actor need to be good at the Globe?",
+   "promptVi": "Vì sao diễn viên phải diễn hay?",
+   "img": "👥",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Good actors did not get wet."
+    },
+    {
+     "text": "Good actors got free nuts."
+    },
+    {
+     "text": "A bored audience might throw food."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

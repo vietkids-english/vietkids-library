@@ -1,0 +1,508 @@
+{
+ "id": "thumbelina",
+ "pack": "lib-thumbelina",
+ "title": "Thumbelina",
+ "titleVi": "Cô bé Tí Hon",
+ "emoji": "🌷",
+ "level": "g3",
+ "origin": "Fairy tale by Hans Christian Andersen (1835)",
+ "originVi": "Truyện cổ Andersen",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A small friend with a kind heart can fly very far.",
+  "vi": "Người bạn bé nhỏ có lòng tốt có thể bay thật xa.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "seed",
+   "vi": "hạt giống",
+   "img": "🌱",
+   "audio": "audio/w-seed.mp3"
+  },
+  {
+   "word": "thumb",
+   "vi": "ngón tay cái",
+   "img": "👍",
+   "audio": "audio/w-thumb.mp3"
+  },
+  {
+   "word": "toad",
+   "vi": "con cóc",
+   "img": "🐸",
+   "audio": "audio/w-toad.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "mole",
+   "vi": "chuột chũi",
+   "img": "🐭",
+   "audio": "audio/w-mole.mp3"
+  },
+  {
+   "word": "swallow",
+   "vi": "chim én",
+   "img": "🐦",
+   "audio": "audio/w-swallow.mp3"
+  },
+  {
+   "word": "crown",
+   "vi": "vương miện",
+   "img": "👑",
+   "audio": "audio/w-crown.mp3"
+  },
+  {
+   "word": "wings",
+   "vi": "đôi cánh",
+   "img": "🦋",
+   "audio": "audio/w-wings.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🌱 🌷 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An old woman lives alone in a little house.",
+     "vi": "Có một bà cụ sống một mình trong căn nhà nhỏ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She plants a tiny seed in a pot.",
+     "vi": "Bà trồng một hạt giống bé xíu vào chậu.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon there is a red tulip.",
+     "vi": "Chẳng bao lâu, một bông tulip đỏ mọc lên.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then it opens. Look!",
+     "vi": "Rồi bông hoa nở ra. Nhìn kìa!",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside sits a girl as small as your thumb!",
+     "vi": "Bên trong có một cô bé nhỏ bằng ngón tay cái!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, little one!\" says the old woman. \"You are Thumbelina.\"",
+     "vi": "\"Chào con, bé tí hon!\" bà nói. \"Con là Thumbelina.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her bed is half of a walnut shell.",
+     "vi": "Giường của cô là nửa cái vỏ quả óc chó.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her blanket is one soft rose petal.",
+     "vi": "Chăn của cô là một cánh hoa hồng mềm.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Small, small, but happy!\" sings Thumbelina.",
+     "vi": "\"Bé tẹo, bé teo, mà vui ghê!\" Thumbelina hát.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐸 🍃 🐟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One night, a big green toad hops in.",
+     "vi": "Một đêm nọ, một con cóc xanh to đùng nhảy vào.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A wife for my son!\" says the toad.",
+     "vi": "\"Đây sẽ là vợ của con trai ta!\" cóc nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She takes the walnut bed to the pond.",
+     "vi": "Cóc bê cả giường vỏ óc chó ra ao.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She puts Thumbelina on a lily leaf.",
+     "vi": "Cóc đặt Thumbelina lên một lá súng.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thumbelina wakes up and sees only water.",
+     "vi": "Thumbelina thức dậy, chỉ thấy toàn là nước.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I do not want to live in the mud!\" she cries.",
+     "vi": "\"Con không muốn sống dưới bùn đâu!\" cô khóc.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two little fish hear her. They bite the leaf stem.",
+     "vi": "Hai chú cá nhỏ nghe thấy. Chúng cắn đứt cuống lá.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The leaf floats away. \"Small, small, but free!\" sings Thumbelina.",
+     "vi": "Chiếc lá trôi đi. \"Bé tẹo, bé teo, mà tự do!\" Thumbelina hát.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "☀️ ❄️ 🐭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "All summer, Thumbelina lives in the forest.",
+     "vi": "Suốt mùa hè, Thumbelina sống trong rừng.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She drinks dew and talks to the bees.",
+     "vi": "Cô uống sương và trò chuyện với bầy ong.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then winter comes. Snow falls like big white feathers.",
+     "vi": "Rồi mùa đông đến. Tuyết rơi như những chiếc lông trắng to.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh, I am so cold,\" she says.",
+     "vi": "\"Ôi, mình lạnh quá,\" cô nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She knocks at a little door. Knock, knock!",
+     "vi": "Cô gõ một cánh cửa nhỏ. Cốc, cốc!",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come in, you poor thing!\" says Field Mouse.",
+     "vi": "\"Vào đây đi, tội nghiệp bé!\" chuột đồng nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can cook and tell me stories.\"",
+     "vi": "\"Cháu nấu ăn và kể chuyện cho bà nghe nhé.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Small, small, but warm!\" sings Thumbelina.",
+     "vi": "\"Bé tẹo, bé teo, mà ấm ghê!\" Thumbelina hát.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🕶️ 🐭 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Field Mouse has a rich friend, Mister Mole.",
+     "vi": "Chuột đồng có ông bạn giàu là chuột chũi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I hate the sun,\" says Mole. \"I hate flowers too.\"",
+     "vi": "\"Ta ghét mặt trời,\" chuột chũi nói. \"Ta ghét cả hoa nữa.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Marry me and live in the dark!\" he says.",
+     "vi": "\"Lấy ta rồi sống trong bóng tối nhé!\" ông ta nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he falls asleep in his soup.",
+     "vi": "Nói xong, ông ta ngủ gục vào bát súp.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In a dark tunnel, Thumbelina finds a swallow.",
+     "vi": "Trong đường hầm tối, Thumbelina thấy một chú chim én.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bird is very cold and does not move.",
+     "vi": "Chú chim lạnh cóng và nằm im.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She covers him with leaves every night.",
+     "vi": "Đêm nào cô cũng đắp lá cho chú.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you,\" says the swallow in spring, and he flies away.",
+     "vi": "Mùa xuân, én nói \"Cảm ơn bạn,\" rồi bay đi.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐦 🌸 ✈️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The mouse wants a wedding before next winter.",
+     "vi": "Chuột đồng muốn làm đám cưới trước mùa đông tới.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thumbelina says goodbye to the sun.",
+     "vi": "Thumbelina ra chào tạm biệt mặt trời.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot see you in Mole's house,\" she says.",
+     "vi": "\"Ở nhà chuột chũi, con không được thấy ông mặt trời nữa,\" cô nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she hears a song. It is the swallow!",
+     "vi": "Bỗng cô nghe tiếng hót. Chính là chim én!",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come with me to the land of flowers,\" he says.",
+     "vi": "\"Đi với mình tới xứ sở hoa nhé,\" én nói.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She climbs on his back and holds on.",
+     "vi": "Cô trèo lên lưng én và bám thật chặt.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They fly over hills, rivers and the blue sea.",
+     "vi": "Họ bay qua đồi, qua sông và biển xanh.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Small, small, but flying!\" sings Thumbelina.",
+     "vi": "\"Bé tẹo, bé teo, mà biết bay!\" Thumbelina hát.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "👑 🦋 🌷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the warm land, there are big white flowers.",
+     "vi": "Ở xứ ấm áp có những bông hoa trắng thật to.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In one flower stands a young man with a crown.",
+     "vi": "Trong một bông hoa có chàng trai đội vương miện.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is as small as she is!",
+     "vi": "Chàng cũng bé y như cô!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am the flower prince,\" he says.",
+     "vi": "\"Ta là hoàng tử hoa,\" chàng nói.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gives her two shiny wings.",
+     "vi": "Chàng tặng cô đôi cánh lấp lánh.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Small, small, but home!\" sings Thumbelina.",
+     "vi": "\"Bé tẹo, bé teo, về nhà rồi!\" Thumbelina hát.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Far away, the old woman opens her window.",
+     "vi": "Ở nơi xa, bà cụ mở cửa sổ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The swallow sings her the whole story, and she smiles.",
+     "vi": "Chim én hót cho bà nghe cả câu chuyện, và bà mỉm cười.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "thumbelina-q1",
+   "type": "choice",
+   "prompt": "Where does Thumbelina first appear?",
+   "promptVi": "Thumbelina xuất hiện lần đầu ở đâu?",
+   "img": "🌷",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In a pond"
+    },
+    {
+     "text": "In a red tulip"
+    },
+    {
+     "text": "In a mouse house"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "thumbelina-q2",
+   "type": "choice",
+   "prompt": "Who helps her get away from the toad?",
+   "promptVi": "Ai giúp cô thoát khỏi cóc?",
+   "img": "🐟",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Two little fish"
+    },
+    {
+     "text": "The flower prince"
+    },
+    {
+     "text": "Mister Mole"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "thumbelina-q3",
+   "type": "choice",
+   "prompt": "Why does Thumbelina not like Mole's house?",
+   "promptVi": "Vì sao Thumbelina không thích nhà chuột chũi?",
+   "img": "🕶️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It is too big and loud."
+    },
+    {
+     "text": "It has too much snow."
+    },
+    {
+     "text": "It is dark, with no sun or flowers."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "thumbelina-q4",
+   "type": "choice",
+   "prompt": "Why does the swallow help her?",
+   "promptVi": "Vì sao chim én giúp cô?",
+   "img": "🐦",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The toad asked him to."
+    },
+    {
+     "text": "She was kind to him when he was cold."
+    },
+    {
+     "text": "She gave him a gold crown."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "thumbelina-q5",
+   "type": "choice",
+   "prompt": "What does the prince give her?",
+   "promptVi": "Hoàng tử tặng cô gì?",
+   "img": "🦋",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A walnut bed"
+    },
+    {
+     "text": "Two shiny wings"
+    },
+    {
+     "text": "A lily leaf"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

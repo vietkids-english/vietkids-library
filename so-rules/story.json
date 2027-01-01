@@ -1,0 +1,795 @@
+{
+ "id": "so-rules",
+ "pack": "lib-so-rules",
+ "title": "The Class Vote",
+ "titleVi": "Cuộc bầu chọn của lớp",
+ "emoji": "🗳️",
+ "level": "g5",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Good rules are safe, fair and clear. Listen to everyone, even to people who lose the vote.",
+  "vi": "Luật tốt thì an toàn, công bằng và dễ hiểu. Hãy lắng nghe mọi người, kể cả người thua phiếu.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rule",
+   "vi": "luật",
+   "img": "📜",
+   "audio": "audio/w-rule.mp3"
+  },
+  {
+   "word": "fair",
+   "vi": "công bằng",
+   "img": "⚖️",
+   "audio": "audio/w-fair.mp3"
+  },
+  {
+   "word": "safe",
+   "vi": "an toàn",
+   "img": "💛",
+   "audio": "audio/w-safe.mp3"
+  },
+  {
+   "word": "vote",
+   "vi": "bỏ phiếu",
+   "img": "🗳️",
+   "audio": "audio/w-vote.mp3"
+  },
+  {
+   "word": "secret",
+   "vi": "kín",
+   "img": "🤫",
+   "audio": "audio/w-secret.mp3"
+  },
+  {
+   "word": "majority",
+   "vi": "đa số",
+   "img": "👥",
+   "audio": "audio/w-majority.mp3"
+  },
+  {
+   "word": "idea",
+   "vi": "ý kiến",
+   "img": "💡",
+   "audio": "audio/w-idea.mp3"
+  },
+  {
+   "word": "meeting",
+   "vi": "cuộc họp",
+   "img": "🏫",
+   "audio": "audio/w-meeting.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "⚽ 🍱 😭 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo loved football more than noodles, and he loved noodles very much.",
+     "vi": "Leo mê bóng đá hơn mì, mà cậu thì cực kỳ mê mì.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At break, he ran out with his ball. Lan was there with a skipping rope.",
+     "vi": "Giờ ra chơi, cậu ôm bóng chạy ra. Lan đã đứng đó với dây nhảy.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We were here first,\" said Lan.",
+     "vi": "\"Bọn tớ đến trước,\" Lan nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can skip anywhere,\" said Leo. \"Football needs space!\"",
+     "vi": "\"Nhảy dây thì đâu chẳng nhảy được,\" Leo cãi. \"Đá bóng mới cần chỗ!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They argued louder and louder. Leo kicked the ball to show how much space.",
+     "vi": "Hai đứa cãi mỗi lúc một to. Leo đá một cú để cho thấy cần rộng cỡ nào.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ball flew over three heads and landed in Linh's lunch box. Rice went everywhere.",
+     "vi": "Quả bóng bay qua ba cái đầu rồi đáp trúng hộp cơm của Linh. Cơm văng tứ tung.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh, from Class One, saw her egg on the ground and began to cry.",
+     "vi": "Linh, học sinh lớp Một, thấy quả trứng nằm dưới đất thì òa khóc.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo wanted to say sorry, but he said, \"Why was her lunch there?\"",
+     "vi": "Leo muốn xin lỗi, thế mà lại nói: \"Ai bảo để cơm ở đấy?\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚩 🏃 🤯 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss Hoa saw it all. Next lesson, she took them outside with a flag.",
+     "vi": "Cô Hoa chứng kiến hết. Tiết sau, cô dẫn cả lớp ra sân với một lá cờ.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ten minutes of Catch the Flag,\" she said. \"With no rules.\"",
+     "vi": "\"Mình chơi cướp cờ mười phút,\" cô nói. \"Không có luật gì hết.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No rules!\" shouted Leo. \"Best game ever!\"",
+     "vi": "\"Không luật!\" Leo reo. \"Trò hay nhất trên đời!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, it was wonderful. Then Ben hid the flag in the toilet.",
+     "vi": "Lúc đầu vui thật. Rồi Ben đem cờ giấu trong nhà vệ sinh.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two children held Leo's feet. Someone brought a bicycle.",
+     "vi": "Hai bạn giữ chân Leo. Có bạn còn dắt cả xe đạp vào.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's cheating!\" cried Leo.",
+     "vi": "\"Ăn gian!\" Leo kêu.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No rules,\" said Miss Hoa calmly, and she looked at her watch.",
+     "vi": "\"Không có luật mà,\" cô Hoa thản nhiên đáp rồi nhìn đồng hồ.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon nobody was playing. Some were angry, and one had lost a shoe.",
+     "vi": "Chẳng bao lâu không còn ai chơi. Vài bạn giận, một bạn mất giày.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who wants four more minutes?\" asked the teacher. No hand went up.",
+     "vi": "\"Ai muốn chơi nốt bốn phút?\" cô hỏi. Không ai giơ tay.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "💡 🙋 🗣️ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back inside, Miss Hoa said, \"You use the yard, so you try making the rules.\"",
+     "vi": "Vào lớp, cô Hoa bảo: \"Các em là người dùng sân, nên các em thử đặt luật đi.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, everybody had an idea, and everybody wanted to say it first.",
+     "vi": "Tự dưng ai cũng có ý kiến, và ai cũng muốn nói trước.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Football every day!\" said Leo.",
+     "vi": "\"Ngày nào cũng đá bóng!\" Leo nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No balls ever!\" said a girl with a plaster on her sore knee.",
+     "vi": "\"Cấm tiệt bóng!\" một bạn gái đang dán băng đầu gối đau nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only children whose names start with B!\" said Ben.",
+     "vi": "\"Chỉ bạn nào tên bắt đầu bằng chữ B mới được đá!\" Ben nói.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan suggested taking turns. A quiet boy wanted to cut the yard in half.",
+     "vi": "Lan đề nghị chia ngày. Một bạn trai ít nói muốn chia đôi sân.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Miss Hoa did not choose. She only asked, \"What makes a rule a good one?\"",
+     "vi": "Cô Hoa không chọn hộ. Cô chỉ hỏi: \"Một luật thế nào thì gọi là tốt?\"",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "💛 ⚖️ 👶 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, she invited a guest. In came Linh with her lunch box.",
+     "vi": "Tiếp đó, cô mời một vị khách. Linh ôm hộp cơm bước vào.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Linh,\" said Miss Hoa, \"what do you do at break?\"",
+     "vi": "\"Linh ơi,\" cô Hoa hỏi, \"giờ ra chơi em làm gì?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I hide,\" said Linh. \"Big balls come.\"",
+     "vi": "\"Em trốn ạ,\" Linh đáp. \"Bóng to hay bay tới.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The room became very quiet. Leo looked at his desk.",
+     "vi": "Cả lớp lặng phắc. Leo cúi nhìn mặt bàn.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A good rule keeps people safe,\" said Lan at last.",
+     "vi": "\"Luật tốt là giữ cho mọi người an toàn,\" mãi Lan mới nói.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has to be fair, not only for loud kids,\" said the quiet boy.",
+     "vi": "\"Phải công bằng, không chỉ cho bạn to mồm,\" bạn ít nói bảo.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And everybody must understand it,\" said Leo. \"Even Linh.\"",
+     "vi": "\"Với lại ai cũng phải hiểu được,\" Leo nói. \"Kể cả em Linh.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Miss Hoa wrote three words on the board: safe, fair, clear.",
+     "vi": "Cô Hoa viết lên bảng ba chữ: an toàn, công bằng, dễ hiểu.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone agreed to give the little ones the corner by the tree.",
+     "vi": "Cả lớp nhất trí dành góc sân cạnh gốc cây cho các em nhỏ.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🥢 🗣️ 👂 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There were still three plans for the rest of the yard.",
+     "vi": "Phần sân còn lại vẫn còn ba phương án.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Miss Hoa held up a short stick. \"Only the person with the stick may speak.\"",
+     "vi": "Cô Hoa giơ một cây gậy ngắn. \"Ai cầm gậy mới được nói.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo took it first and talked for a long time about football.",
+     "vi": "Leo cầm trước và nói về bóng đá một hồi dài.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Lan got it. Leo held his own mouth shut.",
+     "vi": "Rồi gậy sang tay Lan. Leo tự bịt miệng lại.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some of us don't play football,\" said Lan. \"We wait all week for a place.\"",
+     "vi": "\"Có những bạn không đá bóng,\" Lan nói. \"Bọn tớ đợi cả tuần mà chẳng có chỗ.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo had never thought about that. He did not like thinking about it now.",
+     "vi": "Leo chưa bao giờ nghĩ đến chuyện đó. Giờ cậu cũng chẳng thích nghĩ.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Say what you heard,\" said Miss Hoa.",
+     "vi": "\"Em nhắc lại điều vừa nghe xem,\" cô Hoa bảo.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo sighed. \"Lan wants a place too.\"",
+     "vi": "Leo thở dài. \"Lan cũng muốn có chỗ chơi.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you,\" said Lan, and she looked surprised.",
+     "vi": "\"Cảm ơn cậu,\" Lan nói, vẻ ngạc nhiên.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🗳️ ✏️ 🤫 ~😬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now we vote,\" said Miss Hoa. \"It will be a secret vote.\"",
+     "vi": "\"Giờ mình bỏ phiếu,\" cô Hoa nói. \"Bỏ phiếu kín.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gave each child one small piece of paper. There were thirty children, so there were thirty pieces.",
+     "vi": "Cô phát cho mỗi bạn một mẩu giấy nhỏ. Lớp có ba mươi bạn, vậy là ba mươi mẩu.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why secret?\" asked Ben. \"I want to see what my friends write.\"",
+     "vi": "\"Sao phải kín ạ?\" Ben hỏi. \"Em muốn xem các bạn viết gì.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is why,\" said the teacher. \"Nobody should choose just to please a friend.\"",
+     "vi": "\"Chính vì thế,\" cô đáp. \"Không ai nên chọn chỉ để chiều lòng bạn.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo gave his best friend a look that said, \"Football!\" His friend hid the paper.",
+     "vi": "Leo nhìn bạn thân, ánh mắt như bảo: \"Bóng đá nhé!\" Bạn cậu lấy tay che phiếu.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hey!\" said Leo.",
+     "vi": "\"Ơ kìa!\" Leo nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Secret,\" said his friend.",
+     "vi": "\"Bí mật,\" bạn ấy đáp.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They folded their papers and put them into an old shoe box.",
+     "vi": "Các bạn gấp phiếu, thả vào một hộp giày cũ.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📊 ✋ 😞 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss Hoa opened the papers, and Lan made a line for each.",
+     "vi": "Cô Hoa mở phiếu, còn Lan gạch một vạch cho mỗi phiếu.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Football every day got the first three papers. Leo jumped up and danced.",
+     "vi": "Ba phiếu đầu tiên đều chọn ngày nào cũng đá bóng. Leo bật dậy nhảy múa.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then came turns, turns, half the yard and turns. Leo stopped dancing.",
+     "vi": "Sau đó là chia ngày, chia ngày, chia đôi sân, rồi chia ngày. Leo thôi nhảy.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the end, taking turns had seventeen votes. Football every day had eight. Half the yard had five.",
+     "vi": "Kết quả: chia ngày được mười bảy phiếu. Ngày nào cũng đá bóng được tám. Chia đôi sân được năm.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Seventeen, eight and five,\" said Lan. \"That makes thirty.\"",
+     "vi": "\"Mười bảy, tám và năm,\" Lan nói. \"Đủ ba mươi.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Seventeen is more than half,\" said Miss Hoa. \"That is the majority.\"",
+     "vi": "\"Mười bảy là hơn một nửa,\" cô Hoa nói. \"Đó là đa số.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the yard was for football only on Monday, Wednesday and Friday.",
+     "vi": "Vậy là bóng đá chỉ được dùng sân thứ Hai, thứ Tư và thứ Sáu.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo put his chin on the desk and did not move.",
+     "vi": "Leo gục cằm xuống bàn, không nhúc nhích.",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "⚽ 💢 ❓ ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After school, Leo sat on the steps, hugging his ball. Lan sat down next to him.",
+     "vi": "Tan trường, Leo ngồi trên bậc thềm ôm quả bóng. Lan đến ngồi bên cạnh.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tomorrow is Tuesday,\" he said. \"I'm going to play football anyway.\"",
+     "vi": "\"Mai là thứ Ba,\" cậu nói. \"Tớ cứ đá đấy.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That breaks the rule.\"",
+     "vi": "\"Thế là phạm luật.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I didn't vote for that rule!\"",
+     "vi": "\"Tớ có bầu cho luật đó đâu!\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan did not argue. She twisted her rope for a while.",
+     "vi": "Lan không cãi. Bạn xoắn sợi dây một lúc.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Leo,\" she said, \"if your idea had won, would you want us to follow it?\"",
+     "vi": "\"Leo này,\" bạn nói, \"nếu ý cậu thắng, cậu có muốn bọn tớ theo không?\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Of course!\"",
+     "vi": "\"Tất nhiên!\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Even if we hated it?\"",
+     "vi": "\"Kể cả khi bọn tớ ghét nó?\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo opened his mouth, but no answer came out. He picked at the ball for a long time.",
+     "vi": "Leo há miệng nhưng chẳng nói được gì. Cậu cứ cạy cạy quả bóng rất lâu.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's a mean question,\" he said at last.",
+     "vi": "\"Hỏi kiểu đấy ác thật,\" mãi cậu mới nói.",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👥 ➕ 🤝 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Lan asked for the talking stick before the first lesson.",
+     "vi": "Sáng hôm sau, Lan xin cây gậy phát biểu trước tiết đầu.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We won,\" she said. \"But eight people are unhappy. Can we hear them again?\"",
+     "vi": "\"Bên tớ thắng rồi,\" bạn nói. \"Nhưng còn tám bạn không vui. Mình nghe các bạn ấy lần nữa được không?\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo stared, then took it. \"We just want to touch a ball sometimes.\"",
+     "vi": "Leo tròn mắt rồi cầm lấy. \"Bọn tớ chỉ muốn thỉnh thoảng được chạm bóng.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After some talk, they agreed. On Tuesday and Thursday, they could practise passing beside the back wall.",
+     "vi": "Bàn một hồi, cả lớp đồng ý. Thứ Ba và thứ Năm, nhóm bóng được tập chuyền cạnh bức tường sau.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They would use a soft ball and no hard kicks.",
+     "vi": "Chỉ dùng bóng mềm, không sút mạnh.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's try all the rules for one month,\" said Miss Hoa. \"Then we'll have another meeting.\"",
+     "vi": "\"Mình thử toàn bộ luật trong một tháng,\" cô Hoa nói. \"Rồi họp lại.\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Villages and countries also talk, decide and try again,\" she added.",
+     "vi": "\"Làng xóm, đất nước cũng bàn, quyết định rồi thử lại,\" cô nói thêm.",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🤾 🤸 😆 ~🤣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At break that day, the soft ball was flat, so Leo tried skipping for the first time.",
+     "vi": "Giờ ra chơi hôm ấy, bóng mềm bị xẹp, nên lần đầu tiên Leo thử nhảy dây.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Easy,\" he said. \"It's just jumping.\"",
+     "vi": "\"Dễ ợt,\" cậu nói. \"Nhảy lên thôi chứ gì.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One jump. The rope caught his ear.",
+     "vi": "Nhảy cái thứ nhất. Dây vướng vào tai.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two jumps. The rope caught his nose, his knees and somehow Lan.",
+     "vi": "Cái thứ hai. Dây quấn vào mũi, vào đầu gối, và chẳng hiểu sao quấn cả Lan.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Down they went in a big heap. Linh laughed so much that she got hiccups.",
+     "vi": "Cả hai ngã chổng kềnh. Linh cười đến phát nấc.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo's face turned red. Then he heard himself laughing too.",
+     "vi": "Leo đỏ bừng mặt. Rồi cậu nghe chính mình cũng đang cười.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Again,\" he said, and he stood up.",
+     "vi": "\"Lại nào,\" cậu nói rồi đứng dậy.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "By the end of break, he could do five jumps without falling.",
+     "vi": "Hết giờ ra chơi, cậu nhảy được năm cái không ngã.",
+     "audio": "audio/l83.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏫 ✋ 📜 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One month later, the class had its meeting. Linh came and asked for the stick.",
+     "vi": "Một tháng sau, lớp họp lại. Linh đến và xin cầm gậy.",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sometimes a ball still comes to our corner,\" she said. \"Can we kick it back?\"",
+     "vi": "\"Thỉnh thoảng bóng vẫn bay vào góc bọn em,\" em nói. \"Bọn em đá trả được không ạ?\"",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You?\" said Ben. \"You're too small!\"",
+     "vi": "\"Em á?\" Ben nói. \"Em bé tí thế kia!\"",
+     "audio": "audio/l86.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Listen first,\" said Leo. \"She has the stick.\"",
+     "vi": "\"Nghe đã,\" Leo nói. \"Em ấy đang cầm gậy.\"",
+     "audio": "audio/l87.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He thought for a moment. \"I can teach them on Fridays,\" he said.",
+     "vi": "Cậu nghĩ một lát. \"Thứ Sáu anh dạy các em đá nhé,\" cậu nói.",
+     "audio": "audio/l88.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Miss Hoa asked who agreed. Every hand went up, and nobody needed to count.",
+     "vi": "Cô Hoa hỏi ai đồng ý. Mọi cánh tay đều giơ lên, chẳng cần đếm.",
+     "audio": "audio/l89.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Friday, Linh took a long run and kicked as hard as she could.",
+     "vi": "Thứ Sáu, Linh lấy đà thật xa rồi sút hết sức.",
+     "audio": "audio/l90.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ball rolled about one metre. Leo cheered like it was the year's best goal.",
+     "vi": "Quả bóng lăn chừng một mét. Leo hò reo như thể đó là bàn đẹp nhất năm.",
+     "audio": "audio/l91.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-rules-q1",
+   "type": "choice",
+   "prompt": "What did Miss Hoa's game without rules show?",
+   "promptVi": "Trò chơi không luật cho thấy điều gì?",
+   "img": "🚩",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Games are always better without rules."
+    },
+    {
+     "text": "Only teachers can play with flags."
+    },
+    {
+     "text": "Without rules, the game soon stopped being fun."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-rules-q2",
+   "type": "choice",
+   "prompt": "Why was the vote secret?",
+   "promptVi": "Vì sao phải bỏ phiếu kín?",
+   "img": "🤫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "So everyone could choose freely."
+    },
+    {
+     "text": "So the vote would be faster."
+    },
+    {
+     "text": "So Miss Hoa could choose for them."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-rules-q3",
+   "type": "choice",
+   "prompt": "How many votes did taking turns get?",
+   "promptVi": "Phương án chia ngày được mấy phiếu?",
+   "img": "📊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Five."
+    },
+    {
+     "text": "Seventeen."
+    },
+    {
+     "text": "Eight."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-rules-q4",
+   "type": "choice",
+   "prompt": "Why didn't Leo have an answer to Lan's question?",
+   "promptVi": "Vì sao Leo không trả lời được câu hỏi của Lan?",
+   "img": "❓",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He had forgotten what football was."
+    },
+    {
+     "text": "He did not hear her."
+    },
+    {
+     "text": "He saw he would want others to follow his rule too."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-rules-q5",
+   "type": "choice",
+   "prompt": "What did Leo offer to do at the meeting?",
+   "promptVi": "Ở buổi họp, Leo nhận làm gì?",
+   "img": "⚽",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Buy a new lunch box every week."
+    },
+    {
+     "text": "Teach the little ones to kick on Fridays."
+    },
+    {
+     "text": "Stop playing football forever."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "social"
+}

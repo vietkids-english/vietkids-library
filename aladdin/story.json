@@ -1,0 +1,594 @@
+{
+ "id": "aladdin",
+ "pack": "lib-aladdin",
+ "title": "Aladdin and the Magic Lamp",
+ "titleVi": "Aladdin và cây đèn thần",
+ "emoji": "🪔",
+ "level": "g4",
+ "origin": "One Thousand and One Nights (Antoine Galland, 1710)",
+ "originVi": "Nghìn lẻ một đêm",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Courage and honesty are more precious than any treasure.",
+  "vi": "Lòng can đảm và sự thật thà quý hơn mọi kho báu.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "uncle",
+   "vi": "chú",
+   "img": "👨",
+   "audio": "audio/w-uncle.mp3"
+  },
+  {
+   "word": "lamp",
+   "vi": "cây đèn",
+   "img": "🪔",
+   "audio": "audio/w-lamp.mp3"
+  },
+  {
+   "word": "ring",
+   "vi": "chiếc nhẫn",
+   "img": "💍",
+   "audio": "audio/w-ring.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🕳️",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "jewel",
+   "vi": "đá quý",
+   "img": "💎",
+   "audio": "audio/w-jewel.mp3"
+  },
+  {
+   "word": "palace",
+   "vi": "cung điện",
+   "img": "🏯",
+   "audio": "audio/w-palace.mp3"
+  },
+  {
+   "word": "princess",
+   "vi": "công chúa",
+   "img": "👸",
+   "audio": "audio/w-princess.mp3"
+  },
+  {
+   "word": "secret",
+   "vi": "bí mật",
+   "img": "🤫",
+   "audio": "audio/w-secret.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "desert",
+   "art": "👦 👩 👨 👘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Aladdin was poor, noisy and always late for supper. He lived with his mother.",
+     "vi": "Aladdin nghèo, ồn ào và lúc nào cũng về ăn cơm muộn. Cậu sống với mẹ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, a tall man in a purple cloak stopped him.",
+     "vi": "Một hôm, một người đàn ông cao lêu nghêu mặc áo choàng tím chặn cậu lại.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My dear boy!\" the man cried. \"I am your uncle from far away!\"",
+     "vi": "\"Cháu yêu của ta!\" ông ta kêu lên. \"Ta là chú của cháu, từ xa về đây!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I did not know I had an uncle,\" said Aladdin, scratching his head.",
+     "vi": "\"Cháu đâu biết mình có chú,\" Aladdin gãi đầu nói.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now you know,\" said the stranger, and he gave him a new red coat.",
+     "vi": "\"Giờ thì biết rồi,\" người lạ nói, rồi tặng cậu chiếc áo khoác đỏ mới tinh.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aladdin turned round and round like a prince.",
+     "vi": "Aladdin xoay hết vòng này đến vòng khác, oai như hoàng tử.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother frowned. \"Nobody gives nice coats for nothing,\" she said.",
+     "vi": "Mẹ cậu cau mày. \"Chẳng ai tự dưng cho áo đẹp đâu,\" bà nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🏜️ 🪨 💍 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, they walked far into the desert.",
+     "vi": "Sáng hôm sau, hai người đi thật xa vào sa mạc.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, when Aladdin's feet hurt, they stopped.",
+     "vi": "Cuối cùng, khi chân Aladdin đau nhừ, họ mới dừng lại.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The man threw some powder on a fire and said strange magic words.",
+     "vi": "Người đàn ông rắc một nhúm bột vào lửa và đọc mấy câu thần chú lạ lùng.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ground shook. The big stone moved, and there were steps going down!",
+     "vi": "Mặt đất rung chuyển. Tảng đá lớn dịch đi, lộ ra những bậc thang dẫn xuống!",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take this ring,\" said the man. \"It will keep you safe.\"",
+     "vi": "\"Cầm lấy chiếc nhẫn này,\" ông ta nói. \"Nó sẽ giữ cho cháu bình an.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bring me the old lamp at the end of the cave,\" he went on. \"Touch nothing else!\"",
+     "vi": "\"Mang cho ta cây đèn cũ ở cuối hang,\" ông ta dặn tiếp. \"Đừng đụng vào thứ gì khác!\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just an old lamp?\" asked Aladdin. The man's eyes shone strangely.",
+     "vi": "\"Chỉ một cây đèn cũ thôi ạ?\" Aladdin hỏi. Mắt người đàn ông loé lên rất lạ.",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "💎 🌳 🪔 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Down in the cave, Aladdin saw a garden without any sun.",
+     "vi": "Dưới hang, Aladdin thấy một khu vườn không hề có mặt trời.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The trees had fruit of red, green and white. Each fruit was a jewel!",
+     "vi": "Cây trĩu những quả đỏ, xanh, trắng. Quả nào cũng là một viên đá quý!",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aladdin put some pretty ones in his pockets.",
+     "vi": "Aladdin nhét mấy quả xinh xắn vào túi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he found the lamp, small, dusty and ordinary.",
+     "vi": "Rồi cậu tìm thấy cây đèn, bé tí, bụi bặm và tầm thường.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the top of the steps, the man stretched out his hand.",
+     "vi": "Ở đầu bậc thang, người đàn ông chìa tay xuống.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give me the lamp first!\" he shouted. \"Then I will pull you up.\"",
+     "vi": "\"Đưa đèn cho ta trước đã!\" ông ta quát. \"Rồi ta sẽ kéo cháu lên.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pull me up first,\" said Aladdin. \"Then you can have it, Uncle.\"",
+     "vi": "\"Chú kéo cháu lên trước đi,\" Aladdin nói. \"Rồi cháu đưa chú, chú ạ.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The man's face turned dark. With one angry word, he shut the stone.",
+     "vi": "Mặt ông ta sa sầm. Chỉ một lời giận dữ, ông ta đóng sập tảng đá.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🕳️ 💍 ✨ 🏠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everything was black. Aladdin shouted until his voice was gone.",
+     "vi": "Xung quanh tối đen như mực. Aladdin gào đến khản cả giọng.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is not my uncle at all,\" he said sadly. \"Mother was right!\"",
+     "vi": "\"Ông ấy chẳng phải chú mình,\" cậu buồn bã nói. \"Mẹ nói đúng thật!\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was cold, hungry and missed his mother.",
+     "vi": "Cậu vừa lạnh, vừa đói, lại nhớ mẹ.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He rubbed his hands to warm them, and he rubbed the ring.",
+     "vi": "Cậu xoa hai tay cho ấm, và vô tình cọ vào chiếc nhẫn.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Pop! A little green genie with big ears came out and bowed.",
+     "vi": "Bụp! Một ông thần xanh lá bé nhỏ, tai to, hiện ra cúi chào.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am the servant of the ring,\" he said. \"What do you wish?\"",
+     "vi": "\"Tôi là đầy tớ của chiếc nhẫn,\" thần nói. \"Cậu chủ muốn gì ạ?\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Home!\" cried Aladdin at once. \"Please, please take me home!\"",
+     "vi": "\"Về nhà!\" Aladdin kêu ngay. \"Làm ơn đưa tôi về nhà!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next moment, he saw his own front door.",
+     "vi": "Chớp mắt một cái, cậu đã thấy cửa nhà mình.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🪔 🧞 👩 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "His mother hugged him and cried. But there was no rice at all.",
+     "vi": "Mẹ ôm cậu mà khóc. Nhưng trong nhà chẳng còn lấy một hạt gạo.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will sell that old lamp,\" she said, and she began to clean it.",
+     "vi": "\"Mẹ sẽ đem bán cây đèn cũ kia,\" bà nói, rồi bắt đầu lau nó.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Whoosh! A giant blue genie filled the whole kitchen, from floor to roof.",
+     "vi": "Vù! Một ông thần xanh dương khổng lồ choán hết căn bếp, từ nền nhà đến nóc.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am the slave of the lamp!\" he roared. \"Give me your order!\"",
+     "vi": "\"Ta là nô bộc của cây đèn!\" thần gầm lên. \"Hãy ra lệnh đi!\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aladdin's mother hid her head in a big cooking pot.",
+     "vi": "Mẹ Aladdin chui cả đầu vào một cái nồi to.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aladdin shook too, but his stomach was louder.",
+     "vi": "Aladdin cũng run, nhưng cái bụng réo còn to hơn.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dinner, please,\" he said. \"With bread. And maybe some sweet figs?\"",
+     "vi": "\"Xin cho một bữa tối ạ,\" cậu nói. \"Có bánh mì. Thêm ít quả sung ngọt được không ạ?\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hot food appeared, and his mother came out.",
+     "vi": "Thức ăn nóng hổi hiện ra, và mẹ cậu liền chui ra.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "👸 🏯 💒 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Years passed. Aladdin learned to trade, and he worked hard in the market.",
+     "vi": "Nhiều năm trôi qua. Aladdin học buôn bán và chăm chỉ làm ăn ở chợ.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, he saw the princess. She was laughing at a runaway goat.",
+     "vi": "Một sáng nọ, cậu trông thấy công chúa. Nàng đang cười một con dê sổng chuồng.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From that moment, Aladdin could not think of anyone else.",
+     "vi": "Từ giây phút ấy, Aladdin chẳng còn nghĩ được đến ai khác.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With his savings and the genie's help, he built a palace.",
+     "vi": "Bằng tiền dành dụm và phép của thần đèn, chàng dựng một cung điện.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king agreed to the wedding. The princess liked Aladdin's funny stories.",
+     "vi": "Nhà vua đồng ý cho cưới. Công chúa rất thích những chuyện vui chàng kể.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you have any more stories?\" she asked one evening after the wedding.",
+     "vi": "\"Chàng còn chuyện gì nữa không?\" một tối sau đám cưới, nàng hỏi.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aladdin looked at the old lamp on a shelf.",
+     "vi": "Aladdin liếc nhìn cây đèn cũ trên kệ.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not tonight,\" he said, and he kept his secret.",
+     "vi": "\"Đêm nay thì hết rồi,\" chàng đáp, và giữ kín bí mật của mình.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🪔 👨 👸 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Far away, the stranger heard about the rich young man. He understood everything.",
+     "vi": "Ở một nơi xa, người lạ nghe tin về chàng trai trẻ giàu có. Ông ta hiểu ra tất cả.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He bought shiny lamps and walked under the palace windows.",
+     "vi": "Ông ta mua một mớ đèn sáng choang rồi đi rao dưới cửa sổ cung điện.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"New lamps for old!\" he shouted. \"New lamps for old lamps!\"",
+     "vi": "\"Đổi đèn mới lấy đèn cũ đây!\" ông ta rao. \"Đèn mới đổi đèn cũ đây!\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a silly man!\" laughed the princess. \"Let us make him happy.\"",
+     "vi": "\"Ông này ngốc thật!\" công chúa bật cười. \"Ta làm cho ông ấy vui đi.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gave him the dusty lamp.",
+     "vi": "Nàng đưa cho ông ta cây đèn bụi bặm.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The man rubbed it at once. \"Take this palace away!\" he ordered.",
+     "vi": "Ông ta cọ đèn ngay tức thì. \"Dời cung điện này đi!\" ông ta ra lệnh.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When Aladdin came home, the palace and his wife were gone. Only a goat stood on the sand.",
+     "vi": "Khi Aladdin trở về, cung điện và vợ chàng đã biến mất. Chỉ còn một con dê đứng trơ trọi trên cát.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🥤 😴 🪔 🏯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"This is my fault,\" said Aladdin. He rubbed the ring again.",
+     "vi": "\"Lỗi tại mình,\" Aladdin nói. Chàng lại cọ chiếc nhẫn.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little green genie could not move the palace back.",
+     "vi": "Thần nhẫn bé xíu không đủ phép dời cung điện về.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But he could carry Aladdin to the princess, far across the sea.",
+     "vi": "Nhưng thần đưa được Aladdin đến chỗ công chúa, tít bên kia biển.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Smile at the stranger tonight,\" said Aladdin, giving her sleeping powder.",
+     "vi": "\"Tối nay nàng cứ tươi cười với lão người lạ,\" Aladdin nói, đưa nàng gói thuốc ngủ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The princess poured him a drink and smiled sweetly.",
+     "vi": "Công chúa rót nước mời ông ta và cười thật ngọt ngào.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One sip, and he was snoring like an old camel.",
+     "vi": "Mới nhấp một ngụm, ông ta đã ngáy khò khò như con lạc đà già.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aladdin took back the lamp, and the genie carried them all home.",
+     "vi": "Aladdin lấy lại cây đèn, và thần đèn đưa cả nhà trở về.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No more secrets about big things,\" he promised. She squeezed his hand.",
+     "vi": "\"Từ nay chuyện lớn ta không giấu nàng nữa,\" chàng hứa. Nàng siết chặt tay chàng.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "aladdin-q1",
+   "type": "choice",
+   "prompt": "What did the stranger want Aladdin to get?",
+   "promptVi": "Người lạ muốn Aladdin lấy thứ gì?",
+   "img": "🪔",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A gold ring."
+    },
+    {
+     "text": "A red coat."
+    },
+    {
+     "text": "An old lamp."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "aladdin-q2",
+   "type": "choice",
+   "prompt": "How did Aladdin get out of the cave?",
+   "promptVi": "Aladdin ra khỏi hang bằng cách nào?",
+   "img": "💍",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The genie of the ring took him home."
+    },
+    {
+     "text": "He climbed up a long rope."
+    },
+    {
+     "text": "His mother opened the stone."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "aladdin-q3",
+   "type": "choice",
+   "prompt": "What did Aladdin ask the lamp genie for first?",
+   "promptVi": "Điều đầu tiên Aladdin xin thần đèn là gì?",
+   "img": "🍞",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A new coat."
+    },
+    {
+     "text": "Dinner."
+    },
+    {
+     "text": "A palace."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "aladdin-q4",
+   "type": "choice",
+   "prompt": "Why did the princess give away the lamp?",
+   "promptVi": "Vì sao công chúa đem đổi cây đèn?",
+   "img": "👸",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "She did not know it was magic."
+    },
+    {
+     "text": "The lamp was broken."
+    },
+    {
+     "text": "Aladdin told her to do it."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "aladdin-q5",
+   "type": "choice",
+   "prompt": "What did Aladdin learn at the end?",
+   "promptVi": "Cuối truyện Aladdin rút ra điều gì?",
+   "img": "🤫",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Do not hide important things from his wife."
+    },
+    {
+     "text": "Sell every old lamp."
+    },
+    {
+     "text": "Never go to the market."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "folk"
+}

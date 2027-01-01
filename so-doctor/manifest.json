@@ -1,0 +1,143 @@
+{
+  "id": "lib-so-doctor",
+  "strand": "A",
+  "level": "k",
+  "title": "At the Doctor",
+  "titleVi": "Đi khám bác sĩ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-doctor",
+  "bytes": 395737,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 507,
+      "sha": "2409d6ce286160cf"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 23661,
+      "sha": "a0d2c3db127cbba4"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14253,
+      "sha": "ee9db4da99185ced"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 16077,
+      "sha": "e7b14359f3b06394"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27501,
+      "sha": "1f6adff5674a366b"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27309,
+      "sha": "4a74d61aae875d39"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 20109,
+      "sha": "4828962bfff2fff5"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 31245,
+      "sha": "f5fedb659c18e12f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 10701,
+      "sha": "b67feb55b6d15c51"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14157,
+      "sha": "e95dc03b2388dd36"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14349,
+      "sha": "2563c63b4ad78a2b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12332,
+      "sha": "4203d4fa72208200"
+    },
+    {
+      "path": "audio/w-better.mp3",
+      "bytes": 10460,
+      "sha": "1ed138027c4cca43"
+    },
+    {
+      "path": "audio/w-brave.mp3",
+      "bytes": 10460,
+      "sha": "f6d0be1d0e8dbe51"
+    },
+    {
+      "path": "audio/w-cough.mp3",
+      "bytes": 9164,
+      "sha": "cf563590d035981c"
+    },
+    {
+      "path": "audio/w-doctor.mp3",
+      "bytes": 10604,
+      "sha": "334e60ce62f3622c"
+    },
+    {
+      "path": "audio/w-medicine.mp3",
+      "bytes": 11612,
+      "sha": "bb8f5166758c5a5c"
+    },
+    {
+      "path": "audio/w-sick.mp3",
+      "bytes": 10172,
+      "sha": "710d810bc11c511f"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17388,
+      "sha": "650904e2483dde25"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 16504,
+      "sha": "249b92385b98aefc"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21004,
+      "sha": "c68f4f3ebf3de753"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 22050,
+      "sha": "65bf5c356808740e"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 17134,
+      "sha": "05aed3cfb666915a"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 22926,
+      "sha": "e7dac6f0c19f01f2"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4058,
+      "sha": "a51198a2f248f6ed"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

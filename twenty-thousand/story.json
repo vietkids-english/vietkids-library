@@ -1,0 +1,730 @@
+{
+ "id": "twenty-thousand",
+ "pack": "lib-twenty-thousand",
+ "title": "Twenty Thousand Leagues Under the Sea 1: The Sea Monster",
+ "titleVi": "Hai vạn dặm dưới đáy biển 1: Quái vật biển",
+ "emoji": "🐙",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1870)",
+ "originVi": "Tiểu thuyết của Jules Verne (1870) · Chương 1",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A true friend stays with you when things go wrong.",
+  "vi": "Người bạn thật sự luôn ở bên ta khi gặp chuyện chẳng lành.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "monster",
+   "vi": "quái vật",
+   "img": "👾",
+   "audio": "audio/w-monster.mp3"
+  },
+  {
+   "word": "scientist",
+   "vi": "nhà khoa học",
+   "img": "🧑‍🔬",
+   "audio": "audio/w-scientist.mp3"
+  },
+  {
+   "word": "harpoon",
+   "vi": "cây lao móc",
+   "img": "🔱",
+   "audio": "audio/w-harpoon.mp3"
+  },
+  {
+   "word": "prize",
+   "vi": "giải thưởng",
+   "img": "🏆",
+   "audio": "audio/w-prize.mp3"
+  },
+  {
+   "word": "glow",
+   "vi": "ánh sáng phát ra",
+   "img": "✨",
+   "audio": "audio/w-glow.mp3"
+  },
+  {
+   "word": "metal",
+   "vi": "kim loại",
+   "img": "🔩",
+   "audio": "audio/w-metal.mp3"
+  },
+  {
+   "word": "submarine",
+   "vi": "tàu ngầm",
+   "img": "🚢",
+   "audio": "audio/w-submarine.mp3"
+  },
+  {
+   "word": "captain",
+   "vi": "thuyền trưởng",
+   "img": "👨‍✈️",
+   "audio": "audio/w-captain.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sea",
+   "art": "🚢 🌊 ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1866, sailors all over the world told the same strange story.",
+     "vi": "Năm 1866, thủy thủ khắp thế giới kể cho nhau nghe cùng một câu chuyện kỳ lạ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There is a monster in the sea!\" they said. \"It is longer than our ship, and it is very fast.\"",
+     "vi": "\"Dưới biển có quái vật!\" họ nói. \"Nó dài hơn cả tàu của chúng tôi, mà lại bơi rất nhanh.\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, it had a strange glow, like a giant lamp under the water.",
+     "vi": "Ban đêm, nó tỏa ra một thứ ánh sáng kỳ lạ, như một ngọn đèn khổng lồ dưới nước.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, it hit a big ship called the Scotia. It made a hole in the side of the ship!",
+     "vi": "Một hôm, nó húc vào một con tàu lớn tên là Scotia. Nó làm thủng một lỗ bên mạn tàu!",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Luckily, nobody was hurt, and the Scotia reached the port safely.",
+     "vi": "May thay, không ai bị thương, và tàu Scotia về đến cảng an toàn.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But now people were afraid to travel by sea. \"What is it?\" everyone asked. \"A giant whale? A sea snake?\"",
+     "vi": "Nhưng giờ người ta sợ đi biển. \"Nó là con gì vậy?\" ai cũng hỏi. \"Một con cá voi khổng lồ? Hay một con rắn biển?\"",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🧑‍🔬 ✉️ 🧳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Professor Aronnax was a French scientist. He knew a lot about sea animals.",
+     "vi": "Giáo sư Aronnax là một nhà khoa học người Pháp. Ông hiểu biết rất nhiều về các loài vật dưới biển.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1867, he was visiting New York. One day, a letter came to his hotel.",
+     "vi": "Năm 1867, ông đang ở New York. Một hôm, có lá thư gửi đến khách sạn của ông.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please join us on our fast navy ship, the Abraham Lincoln,\" it said. \"We are going to hunt the monster.\"",
+     "vi": "\"Mời ông lên con tàu hải quân tốc hành Abraham Lincoln của chúng tôi,\" thư viết. \"Chúng tôi sắp đi săn con quái vật.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor's heart beat fast. \"Conseil!\" he called.",
+     "vi": "Tim giáo sư đập rộn ràng. \"Conseil!\" ông gọi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Conseil was his helper. He was always calm, and he loved to put animals into groups.",
+     "vi": "Conseil là người giúp việc của ông. Anh lúc nào cũng điềm tĩnh, và rất thích xếp các loài vật vào từng nhóm.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pack our bags, Conseil. We leave in two hours. We are going to hunt a monster.\"",
+     "vi": "\"Thu xếp hành lý đi, Conseil. Hai tiếng nữa chúng ta lên đường. Chúng ta đi săn quái vật.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"As you wish, sir,\" said Conseil. He did not even look surprised.",
+     "vi": "\"Tùy ông ạ,\" Conseil đáp. Anh thậm chí chẳng tỏ ra ngạc nhiên chút nào.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🧔 🔱 🐋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the ship, the professor met a big, strong man with a harpoon in his hand.",
+     "vi": "Trên tàu, giáo sư gặp một người đàn ông to khỏe, tay cầm cây lao móc.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ned Land, from Canada,\" said the man. \"I hunt whales. I am the best harpoon man in the world.\"",
+     "vi": "\"Ned Land, người Canada,\" người đó nói. \"Tôi săn cá voi. Tôi là tay phóng lao giỏi nhất thế giới.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then you can help us catch the monster,\" said the professor.",
+     "vi": "\"Vậy anh có thể giúp chúng tôi bắt con quái vật,\" giáo sư nói.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned laughed. \"There is no monster, Professor. It is just a big whale. I have seen hundreds of whales.\"",
+     "vi": "Ned bật cười. \"Làm gì có quái vật, thưa giáo sư. Chỉ là một con cá voi to thôi. Tôi đã thấy hàng trăm con cá voi rồi.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No whale can make a hole in a strong ship,\" said the professor. \"This animal must be bigger and stronger.\"",
+     "vi": "\"Không con cá voi nào làm thủng nổi một con tàu chắc chắn,\" giáo sư nói. \"Con vật này chắc phải to và khỏe hơn nhiều.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They argued about it every day. But they also became good friends.",
+     "vi": "Ngày nào họ cũng tranh cãi chuyện đó. Nhưng họ cũng trở thành đôi bạn thân.",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "👨‍✈️ 🏆 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The ship sailed for months. It went south, around America, and into the great Pacific Ocean.",
+     "vi": "Con tàu đi biển suốt mấy tháng trời. Nó đi về phía nam, vòng qua châu Mỹ, rồi tiến vào Thái Bình Dương mênh mông.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Commander Farragut, the captain, offered a prize. \"Two thousand dollars to the first man who sees the monster!\"",
+     "vi": "Thuyền trưởng Farragut treo giải thưởng. \"Hai nghìn đô la cho người đầu tiên nhìn thấy quái vật!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every sailor watched the sea day and night. But they saw only water, sky and a few fish.",
+     "vi": "Thủy thủ nào cũng canh biển ngày đêm. Nhưng họ chỉ thấy nước, trời và dăm con cá.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After three months, the men were tired and sad.",
+     "vi": "Sau ba tháng, ai nấy đều mệt mỏi và chán nản.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three more days,\" said Commander Farragut. \"If we see nothing, we will go home.\"",
+     "vi": "\"Thêm ba ngày nữa thôi,\" thuyền trưởng Farragut nói. \"Nếu không thấy gì, chúng ta sẽ quay về.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Conseil looked at the empty sea. \"Perhaps the monster is shy, sir,\" he said.",
+     "vi": "Conseil nhìn mặt biển trống trơn. \"Thưa ông, có lẽ con quái vật nhút nhát,\" anh nói.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🧔 ✨+ 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the very last night, near Japan, a loud voice broke the silence.",
+     "vi": "Vào đêm cuối cùng, ở gần Nhật Bản, một giọng nói vang lên phá tan sự im lặng.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There it is!\" shouted Ned Land. \"Look, over there!\"",
+     "vi": "\"Nó kia rồi!\" Ned Land hét lên. \"Nhìn kìa, đằng kia!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everybody ran to the side of the ship. In the dark sea, there was a huge glowing shape.",
+     "vi": "Mọi người chạy ùa ra mạn tàu. Giữa biển đêm tối đen có một hình thù khổng lồ đang phát sáng.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The light was white and blue, and very bright.",
+     "vi": "Ánh sáng màu trắng xanh, chói lóa.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Full speed!\" cried Commander Farragut. The engines roared, and the ship raced after the light.",
+     "vi": "\"Hết tốc lực!\" thuyền trưởng Farragut ra lệnh. Máy tàu gầm lên, con tàu lao theo vệt sáng.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the monster was faster. It swam in circles around them, as if it was playing.",
+     "vi": "Nhưng con quái vật nhanh hơn. Nó bơi vòng quanh họ, như thể đang đùa giỡn.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All night and all the next day, they chased it.",
+     "vi": "Suốt đêm ấy và cả ngày hôm sau, họ đuổi theo nó.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🔱 💦 🧔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next night, the monster lay still on the water. Maybe it was asleep.",
+     "vi": "Đêm hôm sau, con quái vật nằm im trên mặt nước. Có lẽ nó đang ngủ.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ship moved closer, very slowly and quietly.",
+     "vi": "Con tàu tiến lại gần, thật chậm và thật khẽ.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned stood at the front with his harpoon. His arm was strong, and his eyes were sharp.",
+     "vi": "Ned đứng ở mũi tàu với cây lao móc. Cánh tay anh khỏe, đôi mắt anh tinh.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He threw it with all his power. Clang! The harpoon hit something hard and fell into the sea.",
+     "vi": "Anh phóng lao bằng tất cả sức lực. Keng! Cây lao chạm phải thứ gì đó rất cứng rồi rơi xuống biển.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, the light went out. Two huge waves of water crashed onto the deck.",
+     "vi": "Bỗng nhiên, ánh sáng tắt phụt. Hai cột nước khổng lồ đổ ập xuống boong tàu.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ship shook. The professor lost his balance, and he fell over the side into the black sea!",
+     "vi": "Con tàu rung chuyển. Giáo sư mất thăng bằng và rơi qua mạn tàu, xuống làn nước đen ngòm!",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🏊 🤝 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The water was cold and dark. The professor's heavy clothes pulled him down.",
+     "vi": "Nước lạnh buốt và tối om. Quần áo nặng trĩu kéo giáo sư chìm xuống.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a hand held his arm. \"Lean on me, sir,\" said a calm voice.",
+     "vi": "Rồi có một bàn tay nắm lấy tay ông. \"Thưa ông, ông cứ dựa vào tôi,\" một giọng nói điềm tĩnh vang lên.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Conseil! He had jumped into the sea after his master.",
+     "vi": "Đó là Conseil! Anh đã nhảy xuống biển theo chủ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Conseil! Why did you jump?\"",
+     "vi": "\"Conseil! Sao anh lại nhảy xuống?\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I work for you, sir. So I follow you,\" said Conseil simply.",
+     "vi": "\"Tôi làm việc cho ông, thưa ông. Nên ông đi đâu tôi theo đó,\" Conseil đáp giản dị.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He cut the professor's heavy coat with his knife, so he could swim more easily.",
+     "vi": "Anh lấy dao rạch chiếc áo khoác nặng của giáo sư để ông bơi dễ hơn.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They swam for hours. The lights of their ship grew smaller and smaller.",
+     "vi": "Họ bơi suốt mấy tiếng đồng hồ. Ánh đèn con tàu nhỏ dần, nhỏ dần.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🧔 🔩 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, the professor had no more strength. His head went under the water.",
+     "vi": "Cuối cùng, giáo sư kiệt sức. Đầu ông chìm xuống nước.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a strong hand pulled him up. He was lying on something hard and dry.",
+     "vi": "Rồi một bàn tay khỏe mạnh kéo ông lên. Ông thấy mình đang nằm trên một thứ gì đó cứng và khô.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ned!\" cried the professor. \"You are here too! Are we on the monster's back?\"",
+     "vi": "\"Ned!\" giáo sư kêu lên. \"Anh cũng ở đây à! Chúng ta đang ở trên lưng quái vật sao?\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said Ned. \"And this monster is very strange. Knock on it!\"",
+     "vi": "\"Đúng thế,\" Ned nói. \"Mà con quái vật này lạ lắm. Ông gõ thử xem!\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor knocked. Tock, tock. It was not skin. It was metal, with rows of iron bolts!",
+     "vi": "Giáo sư gõ thử. Cốc, cốc. Đó không phải là da. Đó là kim loại, có những hàng đinh tán bằng sắt!",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is not an animal,\" whispered the professor. \"It is a boat that can go under the sea. It is a submarine!\"",
+     "vi": "\"Đây không phải con vật,\" giáo sư thì thầm. \"Đây là con thuyền đi được dưới biển. Đây là một chiếc tàu ngầm!\"",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🚪 ~😠 🍽️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At sunrise, the submarine began to move. Ned stamped on the metal. \"Open up! Let us in!\"",
+     "vi": "Lúc mặt trời mọc, chiếc tàu ngầm bắt đầu chuyển động. Ned giậm chân lên lớp kim loại. \"Mở ra! Cho chúng tôi vào!\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A door opened on top. Eight strong men came out and pulled the three friends inside.",
+     "vi": "Một cửa sập trên nóc mở ra. Tám người đàn ông lực lưỡng bước ra kéo ba người bạn vào trong.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They put them in a small dark room and locked the door.",
+     "vi": "Họ đưa cả ba vào một căn phòng nhỏ tối om rồi khóa cửa lại.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pirates!\" shouted Ned, and he banged on the door. \"Let us out!\"",
+     "vi": "\"Cướp biển!\" Ned hét lên, rồi đập cửa ầm ầm. \"Thả chúng tôi ra!\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please be calm, Ned,\" said Conseil. \"Angry people get hungry faster.\"",
+     "vi": "\"Anh Ned, xin anh bình tĩnh,\" Conseil nói. \"Người hay nổi nóng thì mau đói lắm.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon, a light came on, and a man brought food. It was strange, but it was delicious.",
+     "vi": "Chẳng bao lâu, đèn bật sáng và có người mang đồ ăn vào. Món ăn lạ lắm, nhưng rất ngon.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is this meat?\" asked Ned. Nobody knew.",
+     "vi": "\"Thịt gì thế này?\" Ned hỏi. Chẳng ai biết cả.",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "👨‍✈️ ~😐 🧑‍🔬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, a tall man came in. His eyes were dark and proud.",
+     "vi": "Lát sau, một người đàn ông cao lớn bước vào. Đôi mắt ông sẫm màu và đầy kiêu hãnh.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am Captain Nemo,\" he said in perfect French. \"This is my submarine, the Nautilus.",
+     "vi": "\"Ta là thuyền trưởng Nemo,\" ông nói bằng tiếng Pháp rất chuẩn. \"Đây là tàu ngầm của ta, tàu Nautilus.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You chased my ship, and you threw a harpoon at it. But I will not hurt you.\"",
+     "vi": "Các ông đã đuổi theo tàu của ta, còn phóng lao vào nó. Nhưng ta sẽ không làm hại các ông.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, Captain,\" said the professor. \"When can we go home?\"",
+     "vi": "\"Cảm ơn thuyền trưởng,\" giáo sư nói. \"Khi nào chúng tôi được về nhà?\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never,\" said Nemo quietly. \"Nobody on land must know my secret.",
+     "vi": "\"Không bao giờ,\" Nemo khẽ nói. \"Không ai trên đất liền được biết bí mật của ta.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You can walk freely on my ship. But you can never leave it.\"",
+     "vi": "Các ông được tự do đi lại trên tàu. Nhưng các ông sẽ không bao giờ được rời khỏi nó.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned's face went red. The professor's heart went cold.",
+     "vi": "Mặt Ned đỏ bừng. Tim giáo sư lạnh toát.",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🪟+ 🐠 🐙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Nemo smiled for the first time. \"Come with me, Professor. I want to show you something.\"",
+     "vi": "Rồi lần đầu tiên Nemo mỉm cười. \"Đi theo ta, giáo sư. Ta muốn cho ông xem cái này.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took him to a beautiful room with soft lamps and thousands of books.",
+     "vi": "Ông dẫn giáo sư đến một căn phòng tuyệt đẹp, đèn dịu và hàng nghìn cuốn sách.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nemo touched a button. Two metal walls slid open, and behind them was thick glass.",
+     "vi": "Nemo chạm vào một cái nút. Hai tấm vách kim loại trượt ra, phía sau là lớp kính dày.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Outside, the sea was full of light. Fish of every colour swam past the window.",
+     "vi": "Bên ngoài, biển ngập tràn ánh sáng. Những đàn cá đủ mọi màu sắc bơi ngang qua cửa kính.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My electric lights help me to see the sea,\" said Nemo. \"Here, I am free. The sea gives me everything.\"",
+     "vi": "\"Đèn điện giúp ta ngắm biển cả,\" Nemo nói. \"Ở đây, ta được tự do. Biển cho ta tất cả.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor forgot to be afraid. He pressed his face to the glass like a child.",
+     "vi": "Giáo sư quên cả sợ hãi. Ông áp mặt vào cửa kính như một đứa trẻ.",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🧔 ✉️ 🌲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, the professor told his friends everything.",
+     "vi": "Tối hôm đó, giáo sư kể cho hai người bạn nghe mọi chuyện.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are prisoners,\" said Ned angrily. \"One day, I will escape. You will see!\"",
+     "vi": "\"Chúng ta là tù nhân,\" Ned giận dữ nói. \"Rồi sẽ có ngày tôi trốn thoát. Các ông cứ chờ xem!\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Perhaps,\" said the professor. \"But I am also the luckiest scientist in the world.",
+     "vi": "\"Có thể lắm,\" giáo sư nói. \"Nhưng tôi cũng là nhà khoa học may mắn nhất thế giới.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Think of all the wonderful things that we can see!\"",
+     "vi": "Hãy nghĩ xem chúng ta sẽ được thấy bao nhiêu điều kỳ diệu!\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, a short note arrived from Captain Nemo.",
+     "vi": "Đúng lúc đó, có một mẩu thư ngắn của thuyền trưởng Nemo gửi đến.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tomorrow, I invite you to a walk in my forest,\" it said.",
+     "vi": "Thư viết: \"Ngày mai, ta mời các ông đi dạo trong khu rừng của ta.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned scratched his head. \"A forest? Under the sea? Is this man crazy?\"",
+     "vi": "Ned gãi đầu. \"Một khu rừng ư? Dưới đáy biển ư? Ông ta điên rồi à?\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor did not know. But he could not wait to find out.",
+     "vi": "Giáo sư cũng không biết. Nhưng ông nóng lòng muốn biết lắm rồi.",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p12.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "twenty-thousand-q1",
+   "type": "choice",
+   "prompt": "What was the \"sea monster\" really?",
+   "promptVi": "\"Quái vật biển\" thật ra là gì?",
+   "img": "🚢",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A sea snake."
+    },
+    {
+     "text": "A submarine."
+    },
+    {
+     "text": "A giant whale."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "twenty-thousand-q2",
+   "type": "choice",
+   "prompt": "What did Commander Farragut offer to the first man who saw the monster?",
+   "promptVi": "Thuyền trưởng Farragut hứa thưởng gì cho người đầu tiên nhìn thấy quái vật?",
+   "img": "🏆",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A new harpoon."
+    },
+    {
+     "text": "A trip to Japan."
+    },
+    {
+     "text": "Two thousand dollars."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "twenty-thousand-q3",
+   "type": "choice",
+   "prompt": "Why did Ned's harpoon fall into the sea?",
+   "promptVi": "Vì sao cây lao của Ned rơi xuống biển?",
+   "img": "🔱",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The monster caught it."
+    },
+    {
+     "text": "It hit hard metal."
+    },
+    {
+     "text": "Ned threw it too far."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "twenty-thousand-q4",
+   "type": "choice",
+   "prompt": "How do we know that Conseil really cared about the professor?",
+   "promptVi": "Nhờ đâu ta biết Conseil thật lòng quan tâm đến giáo sư?",
+   "img": "❤️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He packed his bags."
+    },
+    {
+     "text": "He jumped into the sea to help him."
+    },
+    {
+     "text": "He liked putting animals into groups."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "twenty-thousand-q5",
+   "type": "choice",
+   "prompt": "Why did Captain Nemo say that they could never leave?",
+   "promptVi": "Vì sao thuyền trưởng Nemo nói họ không bao giờ được rời đi?",
+   "img": "🤫",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Nobody on land must know his secret."
+    },
+    {
+     "text": "He wanted their money."
+    },
+    {
+     "text": "He needed them to drive the ship."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

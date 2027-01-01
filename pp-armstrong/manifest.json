@@ -1,0 +1,494 @@
+{
+  "id": "lib-pp-armstrong",
+  "strand": "B",
+  "level": "g4",
+  "title": "First Steps on the Moon",
+  "titleVi": "Những bước chân đầu tiên trên Mặt Trăng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m",
+    "flux-2-klein"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-armstrong",
+  "bytes": 2227130,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 2458,
+      "sha": "a16ed422ddbe73d5"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 22988,
+      "sha": "279939f32c128e3e"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14636,
+      "sha": "967bb221a2a335f7"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 16844,
+      "sha": "b0f59e3ecf0dd760"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 21356,
+      "sha": "b8b45dba306addd3"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16556,
+      "sha": "affaa17c64e34182"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 14156,
+      "sha": "8fcfe4baa3f4f2d2"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 13964,
+      "sha": "904ec8ffad978c8d"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 11468,
+      "sha": "e44f332d2ccf4fa0"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 20588,
+      "sha": "a8e662adcdc104ed"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 11372,
+      "sha": "fee061758744f593"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 12716,
+      "sha": "58d4fae98ee82740"
+    },
+    {
+      "path": "audio/l12.mp3",
+      "bytes": 14828,
+      "sha": "471c9ac8bad153ac"
+    },
+    {
+      "path": "audio/l13.mp3",
+      "bytes": 16268,
+      "sha": "185c447c4e5b7c05"
+    },
+    {
+      "path": "audio/l14.mp3",
+      "bytes": 18188,
+      "sha": "37c45b6e290f2f32"
+    },
+    {
+      "path": "audio/l15.mp3",
+      "bytes": 15500,
+      "sha": "aab5d4511c007be5"
+    },
+    {
+      "path": "audio/l16.mp3",
+      "bytes": 14444,
+      "sha": "e401783bd83fc1e2"
+    },
+    {
+      "path": "audio/l17.mp3",
+      "bytes": 18476,
+      "sha": "5eb16235f5827b83"
+    },
+    {
+      "path": "audio/l18.mp3",
+      "bytes": 14444,
+      "sha": "5bf059e661d7df71"
+    },
+    {
+      "path": "audio/l19.mp3",
+      "bytes": 18668,
+      "sha": "4f52c4537650d1ab"
+    },
+    {
+      "path": "audio/l20.mp3",
+      "bytes": 13100,
+      "sha": "d55ce9e00951c308"
+    },
+    {
+      "path": "audio/l21.mp3",
+      "bytes": 22220,
+      "sha": "89d6608a650b2821"
+    },
+    {
+      "path": "audio/l22.mp3",
+      "bytes": 22508,
+      "sha": "d8c65cc3e995286c"
+    },
+    {
+      "path": "audio/l23.mp3",
+      "bytes": 14636,
+      "sha": "00a43045c2e78221"
+    },
+    {
+      "path": "audio/l24.mp3",
+      "bytes": 14828,
+      "sha": "b22116b57d570582"
+    },
+    {
+      "path": "audio/l25.mp3",
+      "bytes": 21452,
+      "sha": "2345b0528d455c60"
+    },
+    {
+      "path": "audio/l26.mp3",
+      "bytes": 20300,
+      "sha": "5f1bc693805edde6"
+    },
+    {
+      "path": "audio/l27.mp3",
+      "bytes": 26828,
+      "sha": "96869f1eaf75267b"
+    },
+    {
+      "path": "audio/l28.mp3",
+      "bytes": 17612,
+      "sha": "36cad664b6ccc943"
+    },
+    {
+      "path": "audio/l29.mp3",
+      "bytes": 20204,
+      "sha": "e1d106656fa2d74e"
+    },
+    {
+      "path": "audio/l30.mp3",
+      "bytes": 19724,
+      "sha": "46059223ce60b96d"
+    },
+    {
+      "path": "audio/l31.mp3",
+      "bytes": 27788,
+      "sha": "cc9c3c4851ba62f1"
+    },
+    {
+      "path": "audio/l32.mp3",
+      "bytes": 20492,
+      "sha": "bccc2c5146ef7072"
+    },
+    {
+      "path": "audio/l33.mp3",
+      "bytes": 18188,
+      "sha": "123eb62e68bc1fba"
+    },
+    {
+      "path": "audio/l34.mp3",
+      "bytes": 13484,
+      "sha": "07ab1f7369bf21c7"
+    },
+    {
+      "path": "audio/l35.mp3",
+      "bytes": 17708,
+      "sha": "c693a98997b8b8e0"
+    },
+    {
+      "path": "audio/l36.mp3",
+      "bytes": 13580,
+      "sha": "0b1a871ba34570ec"
+    },
+    {
+      "path": "audio/l37.mp3",
+      "bytes": 26348,
+      "sha": "7a0784be515a083e"
+    },
+    {
+      "path": "audio/l38.mp3",
+      "bytes": 15884,
+      "sha": "6a1d0414c6a596de"
+    },
+    {
+      "path": "audio/l39.mp3",
+      "bytes": 19532,
+      "sha": "faa530ef2af44a3f"
+    },
+    {
+      "path": "audio/l40.mp3",
+      "bytes": 14924,
+      "sha": "bcd4e7d048810882"
+    },
+    {
+      "path": "audio/l41.mp3",
+      "bytes": 21548,
+      "sha": "98812e697cd7603c"
+    },
+    {
+      "path": "audio/l42.mp3",
+      "bytes": 21452,
+      "sha": "88d8596585f433ce"
+    },
+    {
+      "path": "audio/l43.mp3",
+      "bytes": 10700,
+      "sha": "d62758b51defd79b"
+    },
+    {
+      "path": "audio/l44.mp3",
+      "bytes": 13292,
+      "sha": "f2e093e95740e895"
+    },
+    {
+      "path": "audio/l45.mp3",
+      "bytes": 16748,
+      "sha": "1099be0489cce726"
+    },
+    {
+      "path": "audio/l46.mp3",
+      "bytes": 19436,
+      "sha": "f40680fe524712e8"
+    },
+    {
+      "path": "audio/l47.mp3",
+      "bytes": 16748,
+      "sha": "a207606cc676c41c"
+    },
+    {
+      "path": "audio/l48.mp3",
+      "bytes": 16652,
+      "sha": "07c2eff050a02bd1"
+    },
+    {
+      "path": "audio/l49.mp3",
+      "bytes": 13100,
+      "sha": "ac6493eb9c857440"
+    },
+    {
+      "path": "audio/l50.mp3",
+      "bytes": 21932,
+      "sha": "7b7fe592b2d67ada"
+    },
+    {
+      "path": "audio/l51.mp3",
+      "bytes": 12716,
+      "sha": "2cd1dc77ccc08f91"
+    },
+    {
+      "path": "audio/l52.mp3",
+      "bytes": 19916,
+      "sha": "1ee94124dfb65aaa"
+    },
+    {
+      "path": "audio/l53.mp3",
+      "bytes": 13580,
+      "sha": "0da1c11ac1d299c5"
+    },
+    {
+      "path": "audio/l54.mp3",
+      "bytes": 13868,
+      "sha": "ce0ddb90ab978343"
+    },
+    {
+      "path": "audio/l55.mp3",
+      "bytes": 16460,
+      "sha": "859f85fb34c627ec"
+    },
+    {
+      "path": "audio/l56.mp3",
+      "bytes": 14540,
+      "sha": "b86c3f8709ec6752"
+    },
+    {
+      "path": "audio/l57.mp3",
+      "bytes": 14348,
+      "sha": "c162368469e59fe5"
+    },
+    {
+      "path": "audio/l58.mp3",
+      "bytes": 18188,
+      "sha": "f0490a85a33898a6"
+    },
+    {
+      "path": "audio/l59.mp3",
+      "bytes": 12524,
+      "sha": "1ec4c16e7ded9ce3"
+    },
+    {
+      "path": "audio/l60.mp3",
+      "bytes": 15884,
+      "sha": "4a05c93cf76aeb31"
+    },
+    {
+      "path": "audio/l61.mp3",
+      "bytes": 22412,
+      "sha": "d0bb68ee9377939e"
+    },
+    {
+      "path": "audio/l62.mp3",
+      "bytes": 12332,
+      "sha": "7abe1e3d61533128"
+    },
+    {
+      "path": "audio/l63.mp3",
+      "bytes": 14924,
+      "sha": "8eede9b6b099735d"
+    },
+    {
+      "path": "audio/l64.mp3",
+      "bytes": 15020,
+      "sha": "81224cffad7e2b8f"
+    },
+    {
+      "path": "audio/l65.mp3",
+      "bytes": 14060,
+      "sha": "9f8d9fa1ccec8d81"
+    },
+    {
+      "path": "audio/l66.mp3",
+      "bytes": 17612,
+      "sha": "e1b9b62fd9756f18"
+    },
+    {
+      "path": "audio/l67.mp3",
+      "bytes": 17612,
+      "sha": "3dc824081b72a089"
+    },
+    {
+      "path": "audio/l68.mp3",
+      "bytes": 18188,
+      "sha": "6b9a5c4cf5c20f1d"
+    },
+    {
+      "path": "audio/l69.mp3",
+      "bytes": 14828,
+      "sha": "a614dfc1bb0b95c0"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 21548,
+      "sha": "83fb12eb079b92f1"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12620,
+      "sha": "4374910d73da96d8"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9932,
+      "sha": "eaaeffc2cc0134e6"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14924,
+      "sha": "6a16b414c7c52250"
+    },
+    {
+      "path": "audio/q4.mp3",
+      "bytes": 11948,
+      "sha": "79b0a2b6fbfe8b8e"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "bytes": 14636,
+      "sha": "f0acda29cc41f582"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 10893,
+      "sha": "03684f90c301f2a5"
+    },
+    {
+      "path": "audio/w-astronaut.mp3",
+      "bytes": 10460,
+      "sha": "8b5bb7a8703ca7a6"
+    },
+    {
+      "path": "audio/w-computer.mp3",
+      "bytes": 10028,
+      "sha": "3a93e7495bf9028e"
+    },
+    {
+      "path": "audio/w-footprint.mp3",
+      "bytes": 10460,
+      "sha": "0faae87894b78813"
+    },
+    {
+      "path": "audio/w-fuel.mp3",
+      "bytes": 9884,
+      "sha": "bead252a17058740"
+    },
+    {
+      "path": "audio/w-ladder.mp3",
+      "bytes": 9164,
+      "sha": "17d91f4aa8a1abcd"
+    },
+    {
+      "path": "audio/w-moon.mp3",
+      "bytes": 9020,
+      "sha": "75d0d4d5adb11bf5"
+    },
+    {
+      "path": "audio/w-pilot.mp3",
+      "bytes": 9452,
+      "sha": "4c061d006413e136"
+    },
+    {
+      "path": "audio/w-rocket.mp3",
+      "bytes": 10604,
+      "sha": "2a10110f42882b67"
+    },
+    {
+      "path": "img/p01.webp",
+      "bytes": 99732,
+      "sha": "d98d4a8c97f40055"
+    },
+    {
+      "path": "img/p02.webp",
+      "bytes": 80146,
+      "sha": "8c48517a34138155"
+    },
+    {
+      "path": "img/p03.webp",
+      "bytes": 137918,
+      "sha": "b39554a5c3ada5a0"
+    },
+    {
+      "path": "img/p04.webp",
+      "bytes": 67574,
+      "sha": "65e17720c3ab54dd"
+    },
+    {
+      "path": "img/p05.webp",
+      "bytes": 138662,
+      "sha": "f2bada5fbf45ce98"
+    },
+    {
+      "path": "img/p06.webp",
+      "bytes": 73454,
+      "sha": "a0faa0675892ae4b"
+    },
+    {
+      "path": "img/p07.webp",
+      "bytes": 71430,
+      "sha": "71ea1c00ab827cf1"
+    },
+    {
+      "path": "img/p08.webp",
+      "bytes": 110106,
+      "sha": "7614ffaabd9c7169"
+    },
+    {
+      "path": "img/t.webp",
+      "bytes": 71402,
+      "sha": "b049ecbb821af967"
+    },
+    {
+      "path": "story.json",
+      "bytes": 19255,
+      "sha": "dba5b9d220eb32b9"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

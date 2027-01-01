@@ -1,0 +1,515 @@
+{
+ "id": "oops-1-08",
+ "pack": "lib-oops-1-08",
+ "title": "One Small Umbrella",
+ "titleVi": "Chiếc ô bé xíu",
+ "emoji": "☂️",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 8",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you need help, just ask.",
+  "vi": "Khi cần giúp đỡ, con cứ hỏi nhé.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "umbrella",
+   "vi": "cái ô",
+   "img": "☂️",
+   "audio": "audio/w-umbrella.mp3"
+  },
+  {
+   "word": "wet",
+   "vi": "ướt",
+   "img": "💦",
+   "audio": "audio/w-wet.mp3"
+  },
+  {
+   "word": "dry",
+   "vi": "khô",
+   "img": "🌵",
+   "audio": "audio/w-dry.mp3"
+  },
+  {
+   "word": "wind",
+   "vi": "gió",
+   "img": "🌬️",
+   "audio": "audio/w-wind.mp3"
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3"
+  },
+  {
+   "word": "jump",
+   "vi": "nhảy",
+   "img": "🤸",
+   "audio": "audio/w-jump.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🌧️ ☂️ 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "School is over. And it is raining. Very, very hard.",
+     "vi": "Tan học rồi. Trời mưa. Mưa to, to lắm.",
+     "audio": "audio/a01.mp3",
+     "say": 5.25
+    },
+    {
+     "who": "narrator",
+     "en": "Six friends stand at the door.",
+     "vi": "Sáu đứa bạn đứng ở cửa.",
+     "audio": "audio/a02.mp3",
+     "say": 1.8
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Who has an umbrella?",
+     "vi": "Ai có ô không?",
+     "audio": "audio/a03.mp3",
+     "say": 0.93
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "I do! Look!",
+     "vi": "Tớ có! Nhìn này!",
+     "audio": "audio/a04.mp3",
+     "say": 1.55
+    },
+    {
+     "who": "narrator",
+     "en": "It is very small. It is too small, even for Cherry.",
+     "vi": "Cái ô bé tí. Một mình Cherry che còn chẳng đủ.",
+     "audio": "audio/a05.mp3",
+     "say": 3.83
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "No problem. I have a plan.",
+     "vi": "Chuyện nhỏ. Tớ có kế rồi.",
+     "audio": "audio/a06.mp3",
+     "say": 1.65
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚶 👃 ☂️",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Plan one. We walk in a line. Follow me!",
+     "vi": "Kế một. Mình đi thành hàng dọc. Theo tớ!",
+     "audio": "audio/a07.mp3",
+     "say": 2.7
+    },
+    {
+     "who": "narrator",
+     "en": "They walk in a long line. Minh Nam holds the umbrella.",
+     "vi": "Cả bọn đi một hàng dài. Minh Nam cầm ô.",
+     "audio": "audio/a08.mp3",
+     "say": 3.93
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "My head is wet!",
+     "vi": "Đầu tớ ướt rồi!",
+     "audio": "audio/a09.mp3",
+     "say": 1.16
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "My bag is wet!",
+     "vi": "Cặp tớ ướt rồi!",
+     "audio": "audio/a10.mp3",
+     "say": 0.93
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "All of me is wet!",
+     "vi": "Cả người tớ ướt rồi!",
+     "audio": "audio/a11.mp3",
+     "say": 1.38
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "But my nose is dry. The plan is working.",
+     "vi": "Nhưng mũi tớ khô. Kế này được đấy.",
+     "audio": "audio/a12.mp3",
+     "say": 2.63
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏃 🌧️ 📏",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Plan two. Run between the raindrops.",
+     "vi": "Kế hai. Chạy luồn giữa các giọt mưa.",
+     "audio": "audio/a13.mp3",
+     "say": 2.24
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Can you do that?",
+     "vi": "Làm thế được á?",
+     "audio": "audio/a14.mp3",
+     "say": 0.85
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Yes! You only need to be very thin and very fast.",
+     "vi": "Được! Chỉ cần thật mỏng và thật nhanh.",
+     "audio": "audio/a15.mp3",
+     "say": 4.47
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa runs. Left, right, left, right!",
+     "vi": "Khoa chạy. Trái, phải, trái, phải!",
+     "audio": "audio/a16.mp3",
+     "say": 2.19
+    },
+    {
+     "who": "narrator",
+     "en": "He comes back. He is very wet.",
+     "vi": "Bạn quay lại. Người ướt sũng.",
+     "audio": "audio/a17.mp3",
+     "say": 3.17
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "I hit all of them.",
+     "vi": "Tớ đụng trúng hết.",
+     "audio": "audio/a18.mp3",
+     "say": 1.25
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌬️ ☂️ 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Plan three! Give me the umbrella! Round and round!",
+     "vi": "Kế ba! Đưa ô đây! Xoay vòng vòng nào!",
+     "audio": "audio/a19.mp3",
+     "say": 2.8
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Vu, no!",
+     "vi": "Vũ, đừng!",
+     "audio": "audio/a20.mp3",
+     "say": 2.32
+    },
+    {
+     "who": "narrator",
+     "en": "Here comes the wind. The umbrella turns over, like a big bowl.",
+     "vi": "Gió ùa tới. Cái ô lật ngược, thành một cái bát to.",
+     "audio": "audio/a21.mp3",
+     "say": 4.49
+    },
+    {
+     "who": "narrator",
+     "en": "The bowl gets full of water.",
+     "vi": "Cái bát hứng đầy nước.",
+     "audio": "audio/a22.mp3",
+     "say": 1.96
+    },
+    {
+     "who": "narrator",
+     "en": "Then it looks for Minh Nam.",
+     "vi": "Rồi nó đi tìm Minh Nam.",
+     "audio": "audio/a23.mp3",
+     "say": 1.49
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "My nose! My dry nose!",
+     "vi": "Mũi tớ! Cái mũi khô của tớ!",
+     "audio": "audio/a24.mp3",
+     "say": 2.09
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌬️ ☂️ 🏃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then the wind takes the umbrella away. Six friends run.",
+     "vi": "Rồi gió cuốn cái ô đi. Sáu đứa đuổi theo.",
+     "audio": "audio/a25.mp3",
+     "say": 2.83
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Come back, little umbrella!",
+     "vi": "Quay lại đi, ô bé ơi!",
+     "audio": "audio/a26.mp3",
+     "say": 1.15
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "It is faster than me!",
+     "vi": "Nó chạy nhanh hơn tớ!",
+     "audio": "audio/a27.mp3",
+     "say": 1.48
+    },
+    {
+     "who": "narrator",
+     "en": "They catch it at last. It is still upside down.",
+     "vi": "Mãi mới tóm được. Cái ô vẫn lộn ngược.",
+     "audio": "audio/a28.mp3",
+     "say": 3.48
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "💦 🤸 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now everyone is wet. Nothing is dry.",
+     "vi": "Giờ ai cũng ướt. Chẳng còn chỗ nào khô.",
+     "audio": "audio/a29.mp3",
+     "say": 2.96
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Well... now we can't get wetter.",
+     "vi": "Thôi... giờ có muốn ướt thêm cũng chẳng được.",
+     "audio": "audio/a30.mp3",
+     "say": 1.46
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "So let's jump!",
+     "vi": "Vậy thì nhảy thôi!",
+     "audio": "audio/a31.mp3",
+     "say": 1.31
+    },
+    {
+     "who": "narrator",
+     "en": "Jump! Splash! Jump! Splash!",
+     "vi": "Nhảy! Tõm! Nhảy! Tõm!",
+     "audio": "audio/a32.mp3",
+     "say": 2.26
+    },
+    {
+     "who": "narrator",
+     "en": "Even Bao Ngoc jumps. One very neat jump.",
+     "vi": "Cả Bảo Ngọc cũng nhảy. Một cú thật ngay ngắn.",
+     "audio": "audio/a33.mp3",
+     "say": 3.18
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📦 ☂️ 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Miss My comes out with a big box.",
+     "vi": "Lúc đó cô My bê ra một cái thùng to.",
+     "audio": "audio/a34.mp3",
+     "say": 2.46
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "I have six umbrellas in here. Why didn't you ask?",
+     "vi": "Cô có sáu cái ô ở đây. Sao các con không hỏi?",
+     "audio": "audio/a35.mp3",
+     "say": 3.13
+    },
+    {
+     "who": "narrator",
+     "en": "Six friends look at her. Water goes drip, drip, drip.",
+     "vi": "Sáu đứa nhìn cô. Nước nhỏ tong tỏng.",
+     "audio": "audio/a36.mp3",
+     "say": 3.39
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "That was plan four.",
+     "vi": "Đấy là kế bốn ạ.",
+     "audio": "audio/a37.mp3",
+     "say": 1.02
+    },
+    {
+     "who": "narrator",
+     "en": "They take the umbrellas. They open them.",
+     "vi": "Cả bọn nhận ô. Bung ô ra.",
+     "audio": "audio/a38.mp3",
+     "say": 2.06
+    },
+    {
+     "who": "narrator",
+     "en": "The rain stops. The sun comes out.",
+     "vi": "Mưa tạnh. Mặt trời ló ra.",
+     "audio": "audio/a39.mp3",
+     "say": 1.91
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "☀️ ☂️ 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They walk home with Miss My and six umbrellas. In the hot sun.",
+     "vi": "Cả bọn về cùng cô My, che sáu cái ô. Giữa trời nắng.",
+     "audio": "audio/a40.mp3",
+     "say": 3.98
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "We have umbrellas now. We must use them!",
+     "vi": "Giờ có ô rồi. Phải dùng chứ!",
+     "audio": "audio/a41.mp3",
+     "say": 2.34
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Look! A very big puddle!",
+     "vi": "Nhìn kìa! Một vũng nước siêu to!",
+     "audio": "audio/a42.mp3",
+     "say": 1.76
+    },
+    {
+     "who": "narrator",
+     "en": "Vu jumps. The water goes up. It comes down on Miss My.",
+     "vi": "Vũ nhảy. Nước bắn tung lên. Rơi hết xuống cô My.",
+     "audio": "audio/a43.mp3",
+     "say": 3.79
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Now I need an umbrella.",
+     "vi": "Giờ thì cô cần ô rồi.",
+     "audio": "audio/a44.mp3",
+     "say": 2.04
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a45.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-08-q1",
+   "type": "choice",
+   "prompt": "Who has the small umbrella?",
+   "promptVi": "Ai có chiếc ô nhỏ?",
+   "img": "☂️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Hai Anh"
+    },
+    {
+     "text": "Cherry"
+    },
+    {
+     "text": "Khoa"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-08-q2",
+   "type": "choice",
+   "prompt": "What stays dry in plan one?",
+   "promptVi": "Ở kế một, cái gì còn khô?",
+   "img": "👃",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Bao Ngoc's head"
+    },
+    {
+     "text": "Vu's bag"
+    },
+    {
+     "text": "Minh Nam's nose"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "oops-1-08-q3",
+   "type": "choice",
+   "prompt": "What does Miss My bring?",
+   "promptVi": "Cô My mang gì ra?",
+   "img": "📦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A hot soup"
+    },
+    {
+     "text": "Six umbrellas"
+    },
+    {
+     "text": "A big towel"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "oops"
+}

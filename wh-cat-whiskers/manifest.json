@@ -1,0 +1,143 @@
+{
+  "id": "lib-wh-cat-whiskers",
+  "strand": "A",
+  "level": "k",
+  "title": "Why Do Cats Have Whiskers?",
+  "titleVi": "Vì sao mèo có ria?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-cat-whiskers",
+  "bytes": 405658,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 499,
+      "sha": "b46e9d817d8b3ea0"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 17037,
+      "sha": "48fb326d3aead9d1"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 21069,
+      "sha": "29554cbdb312ab75"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18765,
+      "sha": "503dbf52eb52cb4c"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 31245,
+      "sha": "14e5581c78e67382"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22989,
+      "sha": "a00d1e892b0c1d2a"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 27981,
+      "sha": "320300115d51c559"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 26829,
+      "sha": "2294ab9a1448790e"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15501,
+      "sha": "326b2e6d0e74b1aa"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13773,
+      "sha": "5bd97b5c95534e15"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13197,
+      "sha": "3d542612f38af3a9"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14541,
+      "sha": "a0c31509c5a4e61d"
+    },
+    {
+      "path": "audio/w-box.mp3",
+      "bytes": 10028,
+      "sha": "f69ea2a99d62f563"
+    },
+    {
+      "path": "audio/w-cat.mp3",
+      "bytes": 10028,
+      "sha": "49bb45879a34165e"
+    },
+    {
+      "path": "audio/w-dark.mp3",
+      "bytes": 10460,
+      "sha": "9c89ef0dd21ea60f"
+    },
+    {
+      "path": "audio/w-feet.mp3",
+      "bytes": 9740,
+      "sha": "fe02ed5f808be3de"
+    },
+    {
+      "path": "audio/w-purr.mp3",
+      "bytes": 9740,
+      "sha": "c60e3d2189beea43"
+    },
+    {
+      "path": "audio/w-whiskers.mp3",
+      "bytes": 12332,
+      "sha": "bd1b12910f65e69e"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20158,
+      "sha": "32e8c4c5e5bdae7a"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 25536,
+      "sha": "e0cbbed6750c6704"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 11216,
+      "sha": "7eacd90883980fa8"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18946,
+      "sha": "f5de5c07daaa7e37"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21960,
+      "sha": "362c888b63156efd"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 17878,
+      "sha": "e0bfc5b2162c65ad"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4210,
+      "sha": "af62849d3db04327"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

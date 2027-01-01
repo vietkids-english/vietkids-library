@@ -1,0 +1,801 @@
+{
+ "id": "so-volunteer",
+ "pack": "lib-so-volunteer",
+ "title": "The Flood Volunteers",
+ "titleVi": "Những tình nguyện viên mùa lũ",
+ "emoji": "🤝",
+ "level": "g5",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When people are in trouble, ask what they need, give with respect and stay their friend.",
+  "vi": "Khi có người hoạn nạn, hãy hỏi họ cần gì, cho đi bằng sự tôn trọng và tiếp tục làm bạn với họ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "flood",
+   "vi": "lũ",
+   "img": "🌊",
+   "audio": "audio/w-flood.mp3"
+  },
+  {
+   "word": "volunteer",
+   "vi": "tình nguyện viên",
+   "img": "🙋",
+   "audio": "audio/w-volunteer.mp3"
+  },
+  {
+   "word": "donate",
+   "vi": "quyên góp",
+   "img": "📦",
+   "audio": "audio/w-donate.mp3"
+  },
+  {
+   "word": "mud",
+   "vi": "bùn",
+   "img": "👣",
+   "audio": "audio/w-mud.mp3"
+  },
+  {
+   "word": "soap",
+   "vi": "xà phòng",
+   "img": "🧼",
+   "audio": "audio/w-soap.mp3"
+  },
+  {
+   "word": "hen",
+   "vi": "con gà mái",
+   "img": "🐔",
+   "audio": "audio/w-hen.mp3"
+  },
+  {
+   "word": "bell",
+   "vi": "cái chuông",
+   "img": "🔔",
+   "audio": "audio/w-bell.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "📺 🌧️ 🌊 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One evening in October, Lan was struggling with her maths homework and watching the rain.",
+     "vi": "Một tối tháng Mười, Lan vừa vật lộn với bài toán vừa ngó mưa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Mum turned up the sound of the news.",
+     "vi": "Bỗng mẹ vặn to tiếng bản tin thời sự.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Far away in central Viet Nam, it had rained for days. A flood had covered whole villages.",
+     "vi": "Tít miền Trung, trời mưa mấy ngày liền. Lũ ngập cả làng này qua làng khác.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The brown water was fast. Only roofs and banana tops stood out.",
+     "vi": "Nước đục chảy xiết. Chỉ còn mái nhà và ngọn chuối nhô lên.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan saw a girl her age holding a plastic bag above her head.",
+     "vi": "Lan thấy một bạn gái trạc tuổi mình giơ cái túi ni lông lên khỏi đầu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What's in her bag?\" asked Lan.",
+     "vi": "\"Trong túi bạn ấy có gì hả mẹ?\" Lan hỏi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe the things she can't lose,\" said Mum quietly.",
+     "vi": "\"Chắc là những thứ bạn ấy không thể để mất,\" mẹ khẽ đáp.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looked at her own dry school bag by the door for a long time.",
+     "vi": "Lan nhìn chiếc cặp khô ráo của mình bên cửa, nhìn mãi.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📦 🦖 💡 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Miss Hoa asked, \"What can our class do?\"",
+     "vi": "Sáng hôm sau, cô Hoa hỏi: \"Lớp mình làm được gì?\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We can donate things!\" said Lan.",
+     "vi": "\"Mình quyên góp đồ ạ!\" Lan nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo ran home at lunch and came back with a green dinosaur lamp. Its neck was broken.",
+     "vi": "Trưa đó, Leo chạy về nhà, mang đến một cái đèn khủng long xanh. Cổ nó gãy gập.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's broken,\" he said happily, \"so I don't need it!\"",
+     "vi": "\"Nó hỏng rồi,\" cậu hớn hở, \"nên tớ không cần nữa!\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Imagine your house is full of mud,\" said Miss Hoa gently. \"A box arrives with this inside.\"",
+     "vi": "\"Em thử tưởng tượng nhà em ngập bùn,\" cô Hoa nhẹ nhàng nói. \"Có thùng quà gửi đến, bên trong là thứ này.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at the dinosaur, and it looked at the floor.",
+     "vi": "Leo nhìn con khủng long, còn nó gục mặt xuống đất.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'd feel like a rubbish bin,\" he said.",
+     "vi": "\"Em sẽ thấy mình như cái thùng rác ạ,\" cậu nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What will you give?\"",
+     "vi": "\"Vậy em sẽ tặng gì?\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Something I would still be happy to use,\" said Leo, and he took his lamp home.",
+     "vi": "\"Thứ mà chính em vẫn còn muốn dùng ạ,\" Leo đáp rồi mang đèn về.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📞 🧼 🔦 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan wanted to start packing at once, but Miss Hoa stopped her.",
+     "vi": "Lan muốn đóng gói ngay, nhưng cô Hoa ngăn lại.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't guess,\" she said. \"Ask someone who is there.\"",
+     "vi": "\"Đừng đoán mò,\" cô nói. \"Phải hỏi người đang ở đó.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She called a nurse at a village health station. Lan was allowed to make the list.",
+     "vi": "Cô gọi cho một chị y tá ở trạm y tế xã. Lan được giao ghi danh sách.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We have lots of old clothes,\" said the nurse.",
+     "vi": "\"Quần áo cũ nhiều lắm rồi,\" chị y tá nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What we need,\" she said, \"is clean water, soap, flashlights and notebooks.\"",
+     "vi": "\"Cái bọn chị cần,\" chị nói, \"là nước sạch, xà phòng, đèn pin và vở.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan crossed out \"teddy bears\".",
+     "vi": "Lan gạch mục \"gấu bông\".",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why soap?\" asked Leo.",
+     "vi": "\"Sao lại cần xà phòng ạ?\" Leo hỏi.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Flood water is dirty,\" said the nurse. \"Clean hands help stop sickness.\"",
+     "vi": "\"Nước lũ bẩn lắm,\" chị y tá đáp. \"Tay sạch thì đỡ sinh bệnh.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And the children?\" asked Lan. \"What do they want?\"",
+     "vi": "\"Còn các bạn nhỏ thì sao ạ?\" Lan hỏi. \"Các bạn muốn gì?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The nurse paused. \"To go back to school,\" she said.",
+     "vi": "Chị y tá ngừng một chút. \"Được đi học lại,\" chị nói.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🧶 📦 💪 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "For a week, the classroom looked like a small shop.",
+     "vi": "Suốt một tuần, lớp học trông như cái cửa hàng nhỏ.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh brought notebooks. Mia's family brought water. Ben brought lemon soap.",
+     "vi": "Minh mang vở. Nhà Mia góp nước. Ben mang xà phòng chanh.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma Tu brought a bag of hats. She had knitted them at night.",
+     "vi": "Bà Tư xách đến một túi mũ. Bà thức đêm đan đấy.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Winter comes after the water,\" she said. \"Wet heads get cold.\"",
+     "vi": "\"Hết nước là đến rét,\" bà nói. \"Đầu ướt thì lạnh lắm.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo had money for only two flashlights. Beside the big boxes, he felt small.",
+     "vi": "Leo chỉ đủ tiền mua hai cái đèn pin. Đứng cạnh mấy thùng to, cậu thấy mình bé nhỏ.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he stayed after school every day. He counted, packed and taped.",
+     "vi": "Thế là chiều nào cậu cũng ở lại. Đếm, xếp, dán.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Once, he taped his sleeve to a box and nearly posted himself.",
+     "vi": "Có lần cậu dán luôn tay áo vào thùng, suýt tự gửi mình đi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your time is a gift too,\" said Miss Hoa, cutting him free.",
+     "vi": "\"Thời gian của em cũng là quà đấy,\" cô Hoa vừa cắt băng dính giải cứu vừa nói.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚌 🛣️ 👨‍👩‍👧 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can I go with the boxes?\" asked Lan that night.",
+     "vi": "\"Con đi theo mấy thùng hàng được không ạ?\" tối đó Lan hỏi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not into flood water,\" said Dad at once. \"That's work for trained rescuers.\"",
+     "vi": "\"Không được vào vùng nước lũ,\" bố nói ngay. \"Đó là việc của người cứu hộ được tập huấn.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Muddy water can hide deep holes and broken wires,\" he said.",
+     "vi": "\"Nước đục có thể che mất hố sâu và dây điện đứt,\" bố nói.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's face fell, but she nodded. She sent her boxes and waited.",
+     "vi": "Mặt Lan xịu xuống, nhưng bạn vẫn gật đầu. Bạn gửi hàng đi rồi chờ.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ten days later, the water was gone, and roads were safe.",
+     "vi": "Mười ngày sau, nước rút hết, đường đã an toàn.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's aunt, Dr. Kim, was taking a second load. Now the whole family could go.",
+     "vi": "Dì Kim của Lan chở chuyến hàng thứ hai vào đó. Lần này cả nhà Lan được đi.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You will do what the grown-ups say,\" said Dr. Kim.",
+     "vi": "\"Cháu phải nghe lời người lớn nhé,\" dì Kim dặn.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes!\" said Lan, and she climbed in quickly.",
+     "vi": "\"Vâng ạ!\" Lan đáp rồi leo tót lên xe.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏠 👣 🎒 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The first thing Lan noticed was the smell. Then she saw the mud.",
+     "vi": "Điều đầu tiên Lan nhận thấy là mùi. Sau đó bạn thấy bùn.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was on the road, the walls and even the tree branches.",
+     "vi": "Bùn trên đường, trên tường, cả trên cành cây.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A bed stood in a garden. A rice pot lay under a bush.",
+     "vi": "Một cái giường nằm giữa vườn. Cái nồi cơm lăn dưới bụi cây.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan had practised a cheerful speech. Now she forgot every word.",
+     "vi": "Lan đã tập sẵn một bài nói thật vui. Giờ thì quên sạch.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Beside a well, a thin girl was scrubbing a school bag, again and again.",
+     "vi": "Bên giếng, một bạn gái gầy gò đang chà chiếc cặp, chà đi chà lại.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have a new bag for you,\" said Lan, too loudly.",
+     "vi": "\"Tớ có cặp mới cho bạn này,\" Lan nói, hơi to quá.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The girl did not look up. \"This one is from my dad,\" she said.",
+     "vi": "Bạn kia không ngẩng lên. \"Cái này bố tớ mua,\" bạn nói.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan felt silly. Then she asked, \"Is there another brush?\"",
+     "vi": "Lan thấy mình vô duyên. Rồi bạn hỏi: \"Còn cái bàn chải nào không?\"",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏫 📚 ☀️ ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The girl's name was Thao. There was another brush, and soon there were two muddy girls.",
+     "vi": "Bạn ấy tên Thảo. Có bàn chải thật, và chẳng mấy chốc có hai đứa lem luốc.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At Thao's school, volunteers were carrying desks into the sun.",
+     "vi": "Ở trường Thảo, các tình nguyện viên đang khiêng bàn ghế ra phơi.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The girls washed them one by one. Under some mud, there was a tiny drawn fish.",
+     "vi": "Hai bạn cọ từng chiếc. Dưới một lớp bùn hiện ra hình con cá vẽ bé xíu.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's my desk!\" said Thao, and she smiled for the first time.",
+     "vi": "\"Bàn của tớ đấy!\" Thảo reo lên, và lần đầu tiên bạn cười.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Near the gate, her teacher was drying books. He opened them and hung the wet pages on a line.",
+     "vi": "Gần cổng, thầy giáo của Thảo đang phơi sách. Thầy giở ra, vắt những trang ướt lên dây.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did it page by page, because they were the only copies.",
+     "vi": "Thầy làm từng trang một, vì chỉ còn mỗi bộ ấy.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will they be all right?\" asked Lan.",
+     "vi": "\"Sách có còn dùng được không ạ?\" Lan hỏi.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wavy,\" said the teacher, \"but readable.\"",
+     "vi": "\"Hơi nhăn nhúm,\" thầy đáp, \"nhưng vẫn đọc được.\"",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏠 🐔 🌙 ~🥺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At dinner, the two families ate rice together. A brown hen walked between their feet.",
+     "vi": "Bữa tối, hai nhà ăn cơm chung. Một con gà mái nâu đi lại dưới chân.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's Miss Brown,\" said Thao. \"She stayed with me that night.\"",
+     "vi": "\"Cô Nâu đấy,\" Thảo nói. \"Đêm ấy cô ấy ở với tớ.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pointed up to a small wooden loft under the roof.",
+     "vi": "Bạn chỉ lên căn gác lửng nhỏ bằng gỗ sát mái nhà.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The water came at night. Mum woke me, and we climbed up there with a bag of rice.\"",
+     "vi": "\"Nước lên lúc đêm. Mẹ gọi tớ dậy, cả nhà ôm bao gạo leo lên đó.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I carried Miss Brown up in my arms,\" she said.",
+     "vi": "\"Tớ ôm cô Nâu trong tay mà leo lên,\" bạn kể.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Were you scared?\" asked Lan.",
+     "vi": "\"Cậu có sợ không?\" Lan hỏi.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. So I told the hen stories until it was light. She was not interested.\"",
+     "vi": "\"Có. Nên tớ kể chuyện cho gà nghe đến sáng. Cô ấy chẳng thèm nghe.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan could not think of anything wise. She just moved closer.",
+     "vi": "Lan không nghĩ ra câu gì sâu sắc. Bạn chỉ nhích lại gần.",
+     "audio": "audio/l67.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📏 🔔 🧱 ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Thao showed Lan a brown line on the wall of the house.",
+     "vi": "Sáng hôm sau, Thảo chỉ cho Lan một vệt nâu trên tường nhà.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was higher than Lan could reach.",
+     "vi": "Nó cao đến mức Lan với không tới.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's where the water stopped,\" said Thao. \"The old line, lower down, is from another year.\"",
+     "vi": "\"Nước lên đến đấy,\" Thảo nói. \"Vệt cũ thấp hơn là của một năm khác.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When the river reaches the red stone by the bridge,\" she said, \"we pack. We don't wait.\"",
+     "vi": "\"Hễ nước sông chạm hòn đá đỏ cạnh cầu,\" bạn nói, \"là nhà tớ gói đồ. Không chần chừ.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the end of the lane, a bell hung with a long rope.",
+     "vi": "Cuối ngõ treo một cái chuông, dây thòng xuống dài.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If it rings hard at night,\" said Thao, \"everybody runs to high ground.\"",
+     "vi": "\"Đêm mà chuông giật liên hồi,\" Thảo nói, \"là cả xóm chạy lên chỗ cao.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I came to help you,\" said Lan, \"and you're the teacher.\"",
+     "vi": "\"Tớ đến để giúp cậu,\" Lan nói, \"mà hóa ra cậu làm cô giáo.\"",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌱 ✉️ 🤝 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before they left, Dr. Kim looked up at the bare hills.",
+     "vi": "Trước lúc về, dì Kim ngước nhìn những quả đồi trọc.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Forests can hold some rain and soil,\" she said. \"People here will plant trees this spring.\"",
+     "vi": "\"Rừng giữ lại được một phần nước mưa và đất,\" dì nói. \"Mùa xuân này bà con sẽ trồng cây.\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Trees can't stop every flood,\" she added, \"but they help.\"",
+     "vi": "\"Cây không chặn được mọi trận lũ,\" dì nói thêm, \"nhưng cũng đỡ.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad said new houses and new rice would take months.",
+     "vi": "Bố bảo dựng lại nhà, cấy lại lúa phải mất nhiều tháng.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People will still need help after the news stops,\" he said.",
+     "vi": "\"Thời sự thôi nhắc thì bà con vẫn còn cần giúp,\" bố nói.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan and Thao stood beside the truck.",
+     "vi": "Lan và Thảo đứng cạnh xe.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will you forget us?\" asked Thao.",
+     "vi": "\"Cậu có quên bọn tớ không?\" Thảo hỏi.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Our class will write every term,\" said Lan. \"And we'll send books.\"",
+     "vi": "\"Học kỳ nào lớp tớ cũng viết thư,\" Lan đáp. \"Gửi cả sách nữa.\"",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Promise?\" They hooked their little fingers together.",
+     "vi": "\"Hứa nhé?\" Hai đứa ngoéo tay nhau.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Send one with pictures,\" said Thao. \"For Miss Brown.\"",
+     "vi": "\"Gửi quyển nào có tranh ấy,\" Thảo dặn. \"Cho cô Nâu.\"",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "town",
+   "art": "💌 🐔 🥚 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A month later, a letter arrived. Miss Hoa let Lan read it aloud.",
+     "vi": "Một tháng sau, có thư gửi đến. Cô Hoa cho Lan đọc to trước lớp.",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dear friends,\" it began. \"Our school is open again. The books are very wavy.\"",
+     "vi": "\"Các bạn thân mến,\" thư mở đầu. \"Trường tớ mở lại rồi. Sách nhăn như sóng ấy.\"",
+     "audio": "audio/l86.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I still use my old bag, and the new one on Fridays.\"",
+     "vi": "\"Tớ vẫn dùng cặp cũ, còn cặp mới thì dùng thứ Sáu.\"",
+     "audio": "audio/l87.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The knitted hats are warm,\" Thao wrote. \"My little brother sleeps in his.\"",
+     "vi": "\"Mũ len ấm lắm,\" Thảo viết. \"Em trai tớ đi ngủ cũng đội.\"",
+     "audio": "audio/l88.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now some big news. You sent the soap in a strong box. We kept the box by the door.\"",
+     "vi": "\"Giờ đến tin quan trọng. Các bạn gửi xà phòng trong một cái thùng rất chắc. Nhà tớ để thùng cạnh cửa.\"",
+     "audio": "audio/l89.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yesterday, I looked inside. Miss Brown was sitting there, very proud.\"",
+     "vi": "\"Hôm qua tớ ngó vào. Cô Nâu đang ngồi trong đó, vênh váo lắm.\"",
+     "audio": "audio/l90.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Under her was an egg!\"",
+     "vi": "\"Dưới bụng cô ấy có một quả trứng!\"",
+     "audio": "audio/l91.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo cheered the loudest. He had taped that box himself.",
+     "vi": "Leo reo to nhất. Cái thùng ấy chính tay cậu dán.",
+     "audio": "audio/l92.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-volunteer-q1",
+   "type": "choice",
+   "prompt": "Why did Leo take his dinosaur lamp home?",
+   "promptVi": "Vì sao Leo mang đèn khủng long về?",
+   "img": "🦖",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Miss Hoa wanted a different colour."
+    },
+    {
+     "text": "He wanted to read at night."
+    },
+    {
+     "text": "It was broken, and people should get things they can use."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-volunteer-q2",
+   "type": "choice",
+   "prompt": "How did the class learn what people needed?",
+   "promptVi": "Lớp biết người dân cần gì bằng cách nào?",
+   "img": "📞",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "They guessed from a film."
+    },
+    {
+     "text": "They asked a nurse who was there."
+    },
+    {
+     "text": "They asked a toy shop."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-volunteer-q3",
+   "type": "choice",
+   "prompt": "Why couldn't Lan go when the flood was high?",
+   "promptVi": "Vì sao lúc lũ cao Lan không được đi?",
+   "img": "🌊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Flood water is dangerous, and rescue is for trained people."
+    },
+    {
+     "text": "The truck had no seats."
+    },
+    {
+     "text": "She had too much homework."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-volunteer-q4",
+   "type": "choice",
+   "prompt": "What did Lan learn from Thao?",
+   "promptVi": "Lan học được gì từ Thảo?",
+   "img": "🔔",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "How to build a truck."
+    },
+    {
+     "text": "How her village watches the river and warns people."
+    },
+    {
+     "text": "How to cook lemon soap."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "so-volunteer-q5",
+   "type": "choice",
+   "prompt": "Where did the hen lay her egg?",
+   "promptVi": "Con gà mái đẻ trứng ở đâu?",
+   "img": "🥚",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "In the box that had carried the soap."
+    },
+    {
+     "text": "On the fish desk."
+    },
+    {
+     "text": "In the new school bag."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "social"
+}

@@ -1,0 +1,173 @@
+{
+  "id": "lib-gingerbread",
+  "strand": "A",
+  "level": "k",
+  "title": "The Gingerbread Man",
+  "titleVi": "Chú bé Bánh Gừng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện dân gian Anh (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/gingerbread",
+  "bytes": 567892,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 636,
+      "sha": "c40e2e9a7fca2cae"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16749,
+      "sha": "be2f458908d8f9de"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14252,
+      "sha": "aeb4156cbb14bc10"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 14829,
+      "sha": "8461934b601695c8"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 53421,
+      "sha": "5bf215fc783ac4e6"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 29997,
+      "sha": "34b584d789395cd4"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18381,
+      "sha": "f4f8b4400353fa95"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 18669,
+      "sha": "7a73658e90f7555f"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 24333,
+      "sha": "56b328e971cfc0a9"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 23181,
+      "sha": "cd8c22e75ee75bc5"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 27213,
+      "sha": "5715a834f0ad41f1"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 25436,
+      "sha": "7abd39360e075458"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 24237,
+      "sha": "1f4077664cf3867a"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14445,
+      "sha": "2365ab4613d9d9ea"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11469,
+      "sha": "b01dc39e73df6ba3"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12908,
+      "sha": "d0f7080723c5904b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15212,
+      "sha": "64c327017884ab37"
+    },
+    {
+      "path": "audio/w-cow.mp3",
+      "bytes": 9164,
+      "sha": "00ed529530000d5b"
+    },
+    {
+      "path": "audio/w-fox.mp3",
+      "bytes": 10892,
+      "sha": "383073fa63535cbd"
+    },
+    {
+      "path": "audio/w-horse.mp3",
+      "bytes": 9884,
+      "sha": "657de24497dba9ce"
+    },
+    {
+      "path": "audio/w-river.mp3",
+      "bytes": 10892,
+      "sha": "02b3d1b145129355"
+    },
+    {
+      "path": "audio/w-run.mp3",
+      "bytes": 9164,
+      "sha": "39007d80a05e7343"
+    },
+    {
+      "path": "audio/w-swim.mp3",
+      "bytes": 10892,
+      "sha": "8bf080f411f4fe70"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 24330,
+      "sha": "f91e2addcc66d95b"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 28584,
+      "sha": "7fbb5e6a420c3b08"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 25860,
+      "sha": "99e6cd49b05a59c5"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18186,
+      "sha": "646d06f22d91ff75"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 18254,
+      "sha": "fdc3cfe5d63284ab"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 21552,
+      "sha": "9d943bd4d2b25c4c"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 19608,
+      "sha": "62675256e0fd0006"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5262,
+      "sha": "bc5ad092f30553a1"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

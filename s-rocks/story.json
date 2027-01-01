@@ -1,0 +1,520 @@
+{
+ "id": "s-rocks",
+ "pack": "lib-s-rocks",
+ "title": "Rocks Tell Stories",
+ "titleVi": "Những hòn đá biết kể chuyện",
+ "emoji": "⛰️",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every rock has a story. Look closely, and it can tell us about the Earth long ago.",
+  "vi": "Hòn đá nào cũng có chuyện của nó. Nhìn kỹ, đá kể cho ta nghe về Trái Đất xa xưa.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rock",
+   "vi": "hòn đá",
+   "img": "⛰️",
+   "audio": "audio/w-rock.mp3"
+  },
+  {
+   "word": "volcano",
+   "vi": "núi lửa",
+   "img": "🌋",
+   "audio": "audio/w-volcano.mp3"
+  },
+  {
+   "word": "layer",
+   "vi": "lớp",
+   "img": "🍰",
+   "audio": "audio/w-layer.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ sò",
+   "img": "🐚",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "marble",
+   "vi": "đá hoa",
+   "img": "⚪",
+   "audio": "audio/w-marble.mp3"
+  },
+  {
+   "word": "heavy",
+   "vi": "nặng",
+   "img": "🏋️",
+   "audio": "audio/w-heavy.mp3"
+  },
+  {
+   "word": "story",
+   "vi": "câu chuyện",
+   "img": "📖",
+   "audio": "audio/w-story.mp3"
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "⛰️ 🎒 📖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan walks up a hill with Dr. Kim.",
+     "vi": "Lan leo đồi cùng dì Kim.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim is her aunt, and a scientist.",
+     "vi": "Dì Kim là em của mẹ Lan, lại là nhà khoa học.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Every rock tells a story,\" says Dr. Kim.",
+     "vi": "\"Hòn đá nào cũng kể một câu chuyện,\" dì Kim nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan puts a grey rock to her ear.",
+     "vi": "Lan áp một hòn đá xám vào tai.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This one is very quiet,\" she says.",
+     "vi": "\"Hòn này im thin thít,\" bé nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You listen with your eyes,\" laughs Dr. Kim.",
+     "vi": "\"Phải nghe bằng mắt cơ,\" dì Kim cười.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan likes the grey rock anyway.",
+     "vi": "Dù sao Lan vẫn thích hòn đá xám.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Into the bag it goes!",
+     "vi": "Thế là nó chui tọt vào ba lô!",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌋 ⚫ 🍞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, Lan finds a black rock.",
+     "vi": "Tiếp theo, Lan thấy một hòn đá đen.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is full of little holes.",
+     "vi": "Nó đầy những lỗ nhỏ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh! It is light, like bread!\" says Lan.",
+     "vi": "\"Ơ! Nó nhẹ như bánh mì ấy!\" Lan nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It comes from a volcano,\" says Dr. Kim.",
+     "vi": "\"Nó từ núi lửa ra đấy,\" dì Kim nói.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hot lava has gas bubbles in it.\"",
+     "vi": "\"Dung nham nóng có nhiều bọt khí.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The lava gets cold and turns hard.\"",
+     "vi": "\"Dung nham nguội đi rồi cứng lại.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The bubbles leave holes in the rock.\"",
+     "vi": "\"Bọt khí để lại những cái lỗ trong đá.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A rock from fire!\" says Lan.",
+     "vi": "\"Đá sinh ra từ lửa!\" Lan reo.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Into the bag it goes!",
+     "vi": "Thế là nó chui tọt vào ba lô!",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🍰 〰️ 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then they see a wall with stripes.",
+     "vi": "Rồi hai dì cháu thấy một vách đá kẻ sọc.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Brown, yellow, brown, yellow!",
+     "vi": "Nâu, vàng, nâu, vàng!",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It looks like a layer cake,\" says Lan.",
+     "vi": "\"Trông như bánh nhiều tầng,\" Lan nói.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each layer is old sand or mud,\" says Dr. Kim.",
+     "vi": "\"Mỗi lớp là cát hoặc bùn xưa,\" dì Kim nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"New layers cover the old ones.\"",
+     "vi": "\"Lớp mới phủ lên lớp cũ.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"After a very long time, they turn into rock.\"",
+     "vi": "\"Qua thời gian rất dài, chúng hóa thành đá.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I eat this cake?\" asks Lan.",
+     "vi": "\"Cháu ăn bánh này được không ạ?\" Lan hỏi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only with very strong teeth!\" says Dr. Kim.",
+     "vi": "\"Nếu răng cháu cực khỏe!\" dì Kim đáp.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Into the bag it goes!",
+     "vi": "Thế là nó chui tọt vào ba lô!",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🐚 ⛰️ 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Near the top, Lan stops.",
+     "vi": "Gần tới đỉnh, Lan đứng sững lại.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is a shell inside a rock!",
+     "vi": "Trong đá có một cái vỏ sò!",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who takes a shell up a hill?\" asks Lan.",
+     "vi": "\"Ai lại mang vỏ sò lên đồi thế ạ?\" Lan hỏi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody,\" says Dr. Kim.",
+     "vi": "\"Chẳng ai cả,\" dì Kim nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long, long ago, this place was under the sea.\"",
+     "vi": "\"Ngày xửa ngày xưa, chỗ này nằm dưới biển.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The shell stays in the mud.\"",
+     "vi": "\"Vỏ sò nằm lại trong bùn.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The mud turns into rock, and the land goes up.\"",
+     "vi": "\"Bùn hóa đá, rồi đất được đẩy lên cao.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So I am walking in the sea!\" says Lan.",
+     "vi": "\"Vậy là cháu đang đi dưới biển!\" Lan nói.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "⚪ 🔥 🎒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dr. Kim shows Lan a shiny white rock.",
+     "vi": "Dì Kim cho Lan xem một hòn đá trắng bóng.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is marble,\" she says.",
+     "vi": "\"Đây là đá hoa,\" dì nói.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"At first, it is a different rock, called limestone.\"",
+     "vi": "\"Ban đầu nó là loại đá khác, gọi là đá vôi.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Deep in the earth, it gets very hot.\"",
+     "vi": "\"Sâu trong lòng đất, nó bị nung rất nóng.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Heavy rocks press on it for a long time.\"",
+     "vi": "\"Đá nặng đè ép nó trong thời gian dài.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Slowly, it changes into marble.\"",
+     "vi": "\"Dần dần nó biến thành đá hoa.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's bag is very heavy now.",
+     "vi": "Ba lô của Lan giờ nặng trịch.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Heavy rocks press on me too!\" says Lan.",
+     "vi": "\"Cháu cũng đang bị đá đè đây này!\" Lan than.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "💥 🍞 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Boom! Lan's bag falls off.",
+     "vi": "Boom! Ba lô của Lan tụt xuống.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rocks roll all over the grass.",
+     "vi": "Đá lăn lóc khắp bãi cỏ.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take only one home,\" says Dr. Kim.",
+     "vi": "\"Mang một hòn về thôi,\" dì Kim bảo.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looks and looks.",
+     "vi": "Lan ngắm đi ngắm lại.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She picks a round brown one with holes.",
+     "vi": "Bé chọn một hòn nâu, tròn, có lỗ.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My favourite!\" says Lan. \"What is its story?\"",
+     "vi": "\"Cháu thích nhất hòn này!\" Lan nói. \"Chuyện của nó là gì ạ?\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim looks, and her face turns red.",
+     "vi": "Dì Kim nhìn, rồi đỏ cả mặt.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is my old bread!\" she says.",
+     "vi": "\"Đó là bánh mì cũ của dì!\" dì nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bread tells a story too!\" says Lan.",
+     "vi": "\"Bánh mì cũng biết kể chuyện đấy ạ!\" Lan nói.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-rocks-q1",
+   "type": "choice",
+   "prompt": "Where does the black rock with holes come from?",
+   "promptVi": "Hòn đá đen nhiều lỗ từ đâu ra?",
+   "img": "🌋",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The sea shop"
+    },
+    {
+     "text": "A volcano"
+    },
+    {
+     "text": "A bakery"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-rocks-q2",
+   "type": "choice",
+   "prompt": "What turns into rock in layers?",
+   "promptVi": "Cái gì xếp lớp rồi hóa đá?",
+   "img": "🍰",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Sand and mud"
+    },
+    {
+     "text": "Grass and flowers"
+    },
+    {
+     "text": "Cake and milk"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-rocks-q3",
+   "type": "choice",
+   "prompt": "Why is there a shell on the hill?",
+   "promptVi": "Vì sao trên đồi có vỏ sò?",
+   "img": "🐚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The place was under the sea long ago."
+    },
+    {
+     "text": "A bird buys it."
+    },
+    {
+     "text": "Lan drops it there."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-rocks-q4",
+   "type": "choice",
+   "prompt": "What can change limestone into marble?",
+   "promptVi": "Cái gì biến đá vôi thành đá hoa?",
+   "img": "⚪",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Heat and pressing deep in the earth"
+    },
+    {
+     "text": "Cold rain on the grass"
+    },
+    {
+     "text": "Paint and water"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-rocks-q5",
+   "type": "choice",
+   "prompt": "What is Lan's favourite rock really?",
+   "promptVi": "Hòn đá Lan thích thật ra là gì?",
+   "img": "🍞",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A piece of marble"
+    },
+    {
+     "text": "Old bread"
+    },
+    {
+     "text": "A big shell"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "lib-so-feelings",
+  "strand": "A",
+  "level": "k",
+  "title": "How Do You Feel?",
+  "titleVi": "Con thấy thế nào?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-feelings",
+  "bytes": 361472,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 499,
+      "sha": "772e09f96eabda6a"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 19629,
+      "sha": "501076b8d9338211"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27981,
+      "sha": "8c7e0dc5ba452744"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 21645,
+      "sha": "58cf18d7556f4dd3"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23469,
+      "sha": "4bfe83583ace6443"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 24621,
+      "sha": "9f19a7aef575b593"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18381,
+      "sha": "f1d7917cf9cfc0d9"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 22413,
+      "sha": "d4271cb5c0f29cad"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14829,
+      "sha": "2080ff54bfe3b491"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14541,
+      "sha": "fa7d583c42fe5a79"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13197,
+      "sha": "64f62eeffebc59aa"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 8973,
+      "sha": "8bb161b1051a70f7"
+    },
+    {
+      "path": "audio/w-angry.mp3",
+      "bytes": 11180,
+      "sha": "fd84b6ea5d2c0311"
+    },
+    {
+      "path": "audio/w-feel.mp3",
+      "bytes": 10172,
+      "sha": "3e367a6aac121d93"
+    },
+    {
+      "path": "audio/w-happy.mp3",
+      "bytes": 10604,
+      "sha": "839a1f3921a2719a"
+    },
+    {
+      "path": "audio/w-hug.mp3",
+      "bytes": 9164,
+      "sha": "f43bcb8a13512a74"
+    },
+    {
+      "path": "audio/w-sad.mp3",
+      "bytes": 10604,
+      "sha": "275d4517b9fe9d61"
+    },
+    {
+      "path": "audio/w-scared.mp3",
+      "bytes": 10892,
+      "sha": "b726ae030fabe16a"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 22216,
+      "sha": "78f54cad11b6943c"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 7056,
+      "sha": "f69c129011c96a64"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 13198,
+      "sha": "876d7a0551f87e74"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 10504,
+      "sha": "ed415ede81f7ac4c"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 31880,
+      "sha": "759dd33fa0f0aacb"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3824,
+      "sha": "69db8e2bf359efa0"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

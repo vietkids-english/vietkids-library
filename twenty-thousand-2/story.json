@@ -1,0 +1,675 @@
+{
+ "id": "twenty-thousand-2",
+ "pack": "lib-twenty-thousand-2",
+ "title": "Twenty Thousand Leagues Under the Sea 2: The Forest Under the Sea",
+ "titleVi": "Hai vạn dặm dưới đáy biển 2: Khu rừng dưới đáy biển",
+ "emoji": "🤿",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1870)",
+ "originVi": "Tiểu thuyết của Jules Verne (1870) · Chương 2",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The greatest treasure is a kind heart that helps people in need.",
+  "vi": "Kho báu quý nhất là tấm lòng tốt biết giúp đỡ người gặp khó khăn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "electricity",
+   "vi": "điện",
+   "img": "⚡",
+   "audio": "audio/w-electricity.mp3"
+  },
+  {
+   "word": "diving suit",
+   "vi": "bộ đồ lặn",
+   "img": "🤿",
+   "audio": "audio/w-diving-suit.mp3"
+  },
+  {
+   "word": "helmet",
+   "vi": "mũ lặn",
+   "img": "⛑️",
+   "audio": "audio/w-helmet.mp3"
+  },
+  {
+   "word": "seaweed",
+   "vi": "rong biển",
+   "img": "🌿",
+   "audio": "audio/w-seaweed.mp3"
+  },
+  {
+   "word": "pearl",
+   "vi": "ngọc trai",
+   "img": "🦪",
+   "audio": "audio/w-pearl.mp3"
+  },
+  {
+   "word": "clam",
+   "vi": "con trai",
+   "img": "🐚",
+   "audio": "audio/w-clam.mp3"
+  },
+  {
+   "word": "shark",
+   "vi": "cá mập",
+   "img": "🦈",
+   "audio": "audio/w-shark.mp3"
+  },
+  {
+   "word": "diver",
+   "vi": "thợ lặn",
+   "img": "🏊",
+   "audio": "audio/w-diver.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "ship",
+   "art": "⚡ 🚢 🧑‍🔬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Captain Nemo did not let the three friends leave his secret submarine, the Nautilus.",
+     "vi": "Thuyền trưởng Nemo không cho ba người bạn rời khỏi chiếc tàu ngầm bí mật của ông, tàu Nautilus.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That same evening, he showed the professor around his ship.",
+     "vi": "Ngay tối hôm ấy, ông dẫn giáo sư đi xem khắp con tàu.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everything here works by electricity,\" he said. \"It gives us light, heat and power.",
+     "vi": "\"Mọi thứ ở đây đều chạy bằng điện,\" ông nói. \"Điện cho chúng ta ánh sáng, hơi ấm và sức mạnh.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It turns the big propeller, and it moves the ship through the water.\"",
+     "vi": "Nó làm quay chân vịt lớn và đẩy con tàu đi trong nước.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But where does your electricity come from?\" asked the professor.",
+     "vi": "\"Nhưng điện của ông lấy từ đâu ra?\" giáo sư hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"From the sea,\" said Nemo proudly. \"The sea gives me everything that I need.\"",
+     "vi": "\"Từ biển cả,\" Nemo tự hào đáp. \"Biển cho ta mọi thứ ta cần.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When Jules Verne wrote this story, no real submarine could do this. Today, many submarines use electric motors.",
+     "vi": "Khi Jules Verne viết câu chuyện này, chưa có chiếc tàu ngầm thật nào làm được như vậy. Ngày nay, nhiều tàu ngầm chạy bằng động cơ điện.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🍽️ 🧔 ~😖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At dinner, all the food came from the sea too.",
+     "vi": "Đến bữa tối, đồ ăn cũng toàn là từ biển mà ra.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was fish, a seaweed salad and even a sweet jam made from sea cucumbers.",
+     "vi": "Có cá, có nộm rong biển, lại còn có cả mứt ngọt làm từ hải sâm.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned looked at his plate sadly. \"I want a big piece of meat from a cow,\" he said.",
+     "vi": "Ned buồn rầu nhìn đĩa ăn. \"Tôi chỉ muốn một miếng thịt bò thật to,\" anh nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sea cucumbers are not vegetables, Ned,\" said Conseil. \"They are animals, like starfish.\"",
+     "vi": "\"Hải sâm không phải là rau đâu, anh Ned,\" Conseil nói. \"Chúng là động vật, giống như sao biển.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I do not care about their group,\" said Ned. \"I care about the taste!\"",
+     "vi": "\"Tôi chẳng quan tâm chúng thuộc nhóm nào,\" Ned nói. \"Tôi chỉ quan tâm ngon hay không thôi!\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Captain Nemo almost smiled. \"Tomorrow, we will visit my forest,\" he said. \"Perhaps you will like it better.\"",
+     "vi": "Thuyền trưởng Nemo suýt bật cười. \"Ngày mai, chúng ta sẽ đến thăm khu rừng của ta,\" ông nói. \"Biết đâu anh sẽ thích nó hơn.\"",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🤿 ⛑️ 🧑‍🔬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, the Nautilus stopped on the sea floor near a small island.",
+     "vi": "Sáng hôm sau, tàu Nautilus dừng lại dưới đáy biển gần một hòn đảo nhỏ.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Today we will walk outside,\" said Nemo. He showed them some heavy diving suits.",
+     "vi": "\"Hôm nay chúng ta sẽ đi bộ ra ngoài,\" Nemo nói. Ông chỉ cho họ mấy bộ đồ lặn nặng trịch.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each diving suit had a round metal helmet with small glass windows.",
+     "vi": "Mỗi bộ đồ lặn có một chiếc mũ lặn tròn bằng kim loại, gắn những ô kính nhỏ.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On their backs, they carried tanks full of air. Each man also had a small electric lamp.",
+     "vi": "Sau lưng, họ đeo những bình đầy không khí. Mỗi người còn có một ngọn đèn điện nhỏ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned looked at the suits and shook his head. \"No harpoon, no thank you. I will stay here.\"",
+     "vi": "Ned nhìn mấy bộ đồ lặn rồi lắc đầu. \"Không có lao móc thì thôi, cảm ơn. Tôi ở lại đây.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you coming, Conseil?\" asked the professor.",
+     "vi": "\"Anh có đi không, Conseil?\" giáo sư hỏi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where you go, I go, sir,\" said Conseil, and he put on his suit.",
+     "vi": "\"Ông đi đâu, tôi theo đó, thưa ông,\" Conseil đáp rồi mặc bộ đồ lặn vào.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🤿 🐠 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Water filled the little room, and a door opened to the sea. They stepped out onto soft sand.",
+     "vi": "Nước tràn vào căn phòng nhỏ, rồi một cánh cửa mở ra biển. Họ bước ra, đặt chân lên lớp cát mềm.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was very quiet. The professor could hear only the air in his helmet.",
+     "vi": "Xung quanh im ắng lạ thường. Giáo sư chỉ nghe thấy tiếng không khí trong mũ lặn của mình.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sunlight came down through the water, and everything looked blue.",
+     "vi": "Ánh nắng xuyên qua làn nước, và mọi thứ đều nhuốm màu xanh lam.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Why? Under water, red light disappears first. So red things look dark, and blue colours stay.",
+     "vi": "Vì sao vậy? Dưới nước, ánh sáng đỏ mất đi đầu tiên. Nên vật màu đỏ trông sẫm lại, còn màu xanh lam thì vẫn còn.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Conseil walked beside him like a happy child. He pointed at every fish and every shell.",
+     "vi": "Conseil đi bên cạnh ông, vui như một đứa trẻ. Anh chỉ trỏ vào từng con cá, từng vỏ ốc.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He could not speak inside his helmet. But his hands said, \"Look! Look!\"",
+     "vi": "Anh không nói được trong mũ lặn. Nhưng đôi tay anh như reo lên: \"Nhìn kìa! Nhìn kìa!\"",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🌿+ 🦀 🤿",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After a long walk, they came to a forest. But it was not a forest of trees.",
+     "vi": "Đi bộ một lúc lâu, họ đến một khu rừng. Nhưng đó không phải là rừng cây.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tall seaweed grew up from the rocks. Some of it was as tall as a house.",
+     "vi": "Những đám rong biển cao vút mọc lên từ đá. Có cây cao bằng cả một ngôi nhà.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All the seaweed grew straight up towards the light. There was no wind to make it bend.",
+     "vi": "Rong biển nào cũng mọc thẳng tắp hướng về phía ánh sáng. Ở đây chẳng có gió để làm nó nghiêng ngả.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Seaweed has no roots like trees on land. It holds onto rocks and takes what it needs from the water.",
+     "vi": "Rong biển không có rễ như cây trên cạn. Nó bám vào đá và lấy những gì nó cần từ nước biển.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little crabs walked between the stems, and bright starfish lay on the stones.",
+     "vi": "Những chú cua nhỏ bò giữa các thân rong, và những con sao biển rực rỡ nằm trên đá.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor touched a soft leaf. \"A forest under the sea,\" he thought. \"Ned will never believe me!\"",
+     "vi": "Giáo sư chạm vào một chiếc lá mềm. \"Một khu rừng dưới đáy biển,\" ông nghĩ. \"Ned sẽ chẳng bao giờ tin mình đâu!\"",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🦈 🤿 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, the water grew darker, so they turned on their lamps.",
+     "vi": "Lát sau, nước tối dần, nên họ bật đèn lên.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, Captain Nemo stopped. He pushed the professor down onto the sand and lay down beside him.",
+     "vi": "Bỗng thuyền trưởng Nemo dừng lại. Ông ấn giáo sư nằm xuống cát rồi nằm xuống bên cạnh.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A huge shark swam above them. Its eyes were cold, and its mouth was full of teeth.",
+     "vi": "Một con cá mập khổng lồ bơi phía trên họ. Mắt nó lạnh lùng, miệng nó đầy răng.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor did not move. His heart was beating like a drum.",
+     "vi": "Giáo sư nằm im không nhúc nhích. Tim ông đập thình thịch như trống.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The shark swam slowly over their heads. It did not see them, and it swam away into the dark.",
+     "vi": "Con cá mập chậm rãi bơi qua đầu họ. Nó không nhìn thấy họ, rồi bơi đi mất vào bóng tối.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When they stood up, Conseil shook the professor's hand in his heavy glove. They were safe!",
+     "vi": "Khi họ đứng dậy, Conseil nắm lấy tay giáo sư qua lớp găng dày. Họ đã an toàn!",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🦪 🧑‍🔬 👨‍✈️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Weeks went by, and the Nautilus sailed across many seas.",
+     "vi": "Nhiều tuần trôi qua, tàu Nautilus vượt qua biết bao vùng biển.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In January 1868, they reached the warm sea near Ceylon. Today, this island is called Sri Lanka.",
+     "vi": "Tháng Giêng năm 1868, họ đến vùng biển ấm gần đảo Ceylon. Ngày nay, hòn đảo ấy tên là Sri Lanka.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There are many pearls here,\" said Nemo. \"Do you know how a pearl grows, Conseil?\"",
+     "vi": "\"Ở đây có rất nhiều ngọc trai,\" Nemo nói. \"Anh có biết ngọc trai lớn lên thế nào không, Conseil?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Conseil knew, of course. \"Sometimes a tiny bit of something gets inside a shell,\" he said.",
+     "vi": "Tất nhiên là Conseil biết. \"Đôi khi có một mẩu gì đó rất nhỏ lọt vào trong vỏ,\" anh nói.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The animal cannot push it out. So it covers it with smooth, shiny layers, again and again.",
+     "vi": "\"Con vật không đẩy được nó ra. Thế là nó phủ lên đó những lớp mịn bóng, hết lớp này đến lớp khác.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After a long time, that tiny bit becomes a pearl!\"",
+     "vi": "Sau một thời gian dài, mẩu nhỏ ấy trở thành viên ngọc trai!\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very good,\" said Nemo. \"Tomorrow, I will show you my biggest pearl.\"",
+     "vi": "\"Giỏi lắm,\" Nemo nói. \"Ngày mai, ta sẽ cho các ông xem viên ngọc trai lớn nhất của ta.\"",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🐚+ 🦪 🤿",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Ned came too. They walked to a cave under the water.",
+     "vi": "Sáng hôm sau, Ned cũng đi cùng. Họ đi bộ đến một cái hang dưới nước.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the middle of the cave, there was a huge shell. It was a giant clam, as big as an armchair!",
+     "vi": "Giữa hang có một chiếc vỏ khổng lồ. Đó là một con trai tai tượng, to bằng cả chiếc ghế bành!",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nemo put his knife between the two halves and gently opened the clam a little.",
+     "vi": "Nemo lách con dao vào giữa hai mảnh vỏ rồi nhẹ nhàng hé con trai ra một chút.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside, there was a pearl as big as a coconut. It shone like the moon.",
+     "vi": "Bên trong có một viên ngọc trai to bằng quả dừa. Nó sáng lấp lánh như vầng trăng.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor wanted to touch it, but Nemo shook his head. He let the clam close again.",
+     "vi": "Giáo sư muốn chạm vào nó, nhưng Nemo lắc đầu. Ông để con trai khép vỏ lại.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Real giant clams live on warm coral reefs. They are the biggest clams in the world.",
+     "vi": "Trai tai tượng ngoài đời thật sống ở các rạn san hô vùng biển ấm. Chúng là loài trai lớn nhất thế giới.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🏊 🦈 🤿",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On their way back, they saw a poor pearl diver from a little boat.",
+     "vi": "Trên đường về, họ thấy một người thợ lặn mò ngọc trai nghèo từ một chiếc thuyền nhỏ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had no diving suit. He used a heavy stone to go down fast.",
+     "vi": "Anh không có đồ lặn. Anh dùng một hòn đá nặng để lặn xuống cho nhanh.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He held his breath and quickly filled his bag with shells.",
+     "vi": "Anh nín thở và nhanh tay nhặt vỏ trai đầy túi.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a shadow came over him. It was a big shark!",
+     "vi": "Rồi một cái bóng phủ lên người anh. Đó là một con cá mập lớn!",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The diver saw it and tried to swim up. But the shark was faster.",
+     "vi": "Người thợ lặn trông thấy nó và cố bơi lên. Nhưng con cá mập nhanh hơn.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Captain Nemo did not stop to think. He swam straight between the shark and the man.",
+     "vi": "Thuyền trưởng Nemo chẳng kịp nghĩ ngợi. Ông bơi thẳng vào giữa con cá mập và người thợ lặn.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The shark turned towards Nemo. Ned threw his harpoon, and the shark swam away into the deep blue sea.",
+     "vi": "Con cá mập quay sang Nemo. Ned phóng lao, và con cá mập bơi mất vào làn nước xanh thẳm.",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🏊 🛶 🦪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The poor diver was too tired and frightened to move.",
+     "vi": "Người thợ lặn tội nghiệp mệt lả và sợ đến mức không cử động nổi.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nemo carried him up to the top of the water and put him in his little boat.",
+     "vi": "Nemo đưa anh lên mặt nước và đặt anh vào chiếc thuyền nhỏ của mình.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Nemo did something very kind. He took a small bag of pearls and put it in the man's hand.",
+     "vi": "Rồi Nemo làm một việc rất tốt bụng. Ông lấy ra một túi ngọc trai nhỏ và đặt vào tay người thợ lặn.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The diver opened his eyes. He looked at the bag, then at the strange men with metal heads.",
+     "vi": "Người thợ lặn mở mắt. Anh nhìn cái túi, rồi nhìn mấy người lạ có cái đầu bằng kim loại.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "What did he think? We will never know!",
+     "vi": "Lúc ấy anh nghĩ gì nhỉ? Chúng ta sẽ chẳng bao giờ biết được!",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But now, he and his family had enough pearls for a long time.",
+     "vi": "Nhưng giờ đây, anh và gia đình đã có đủ ngọc trai để sống trong một thời gian dài.",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "👨‍✈️ 🧔 ❤️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back on the Nautilus, Nemo shook Ned's hand. \"Thank you, Ned Land,\" he said.",
+     "vi": "Về đến tàu Nautilus, Nemo bắt tay Ned. \"Cảm ơn anh, Ned Land,\" ông nói.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your men took us in from the sea, Captain,\" said Ned. \"Now I have paid you back.\"",
+     "vi": "\"Người của ông đã cứu chúng tôi khỏi biển, thưa thuyền trưởng,\" Ned nói. \"Giờ thì tôi trả ơn ông rồi.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why did you help that diver?\" asked the professor.",
+     "vi": "\"Vì sao ông lại giúp người thợ lặn ấy?\" giáo sư hỏi.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nemo looked at the sea. \"He is a poor man from a land with many troubles,\" he said.",
+     "vi": "Nemo nhìn ra biển. \"Anh ta là một người nghèo, ở một vùng đất có nhiều khổ cực,\" ông nói.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will always be on the side of people like him.\"",
+     "vi": "\"Ta sẽ luôn đứng về phía những người như anh ta.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, Ned whispered to his friends. \"Nemo has a good heart. But I still want to go home.\"",
+     "vi": "Đêm đó, Ned thì thầm với các bạn. \"Nemo có tấm lòng tốt. Nhưng tôi vẫn muốn về nhà.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next day, Nemo had news. \"Soon we will sail south, to the ice at the bottom of the world.\"",
+     "vi": "Hôm sau, Nemo báo tin. \"Sắp tới, chúng ta sẽ đi về phương nam, đến vùng băng giá tận cùng thế giới.\"",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "twenty-thousand-2-q1",
+   "type": "choice",
+   "prompt": "What gave the Nautilus its light and power?",
+   "promptVi": "Cái gì cho tàu Nautilus ánh sáng và sức mạnh?",
+   "img": "⚡",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Wind in the sails."
+    },
+    {
+     "text": "Electricity."
+    },
+    {
+     "text": "Wood fires."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "twenty-thousand-2-q2",
+   "type": "choice",
+   "prompt": "Why did everything look blue under the water?",
+   "promptVi": "Vì sao dưới nước mọi thứ đều có màu xanh lam?",
+   "img": "🔵",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The helmets had blue glass."
+    },
+    {
+     "text": "All the fish were blue."
+    },
+    {
+     "text": "Red light disappears first under water."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "twenty-thousand-2-q3",
+   "type": "choice",
+   "prompt": "How does a pearl grow?",
+   "promptVi": "Ngọc trai lớn lên như thế nào?",
+   "img": "🦪",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The animal covers a tiny bit with shiny layers."
+    },
+    {
+     "text": "Divers make it from stones."
+    },
+    {
+     "text": "It grows on seaweed like a fruit."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "twenty-thousand-2-q4",
+   "type": "choice",
+   "prompt": "Who threw a harpoon at the shark?",
+   "promptVi": "Ai đã phóng lao vào con cá mập?",
+   "img": "🔱",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Conseil."
+    },
+    {
+     "text": "Ned Land."
+    },
+    {
+     "text": "The pearl diver."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "twenty-thousand-2-q5",
+   "type": "choice",
+   "prompt": "Why did Nemo give the diver a bag of pearls?",
+   "promptVi": "Vì sao Nemo tặng người thợ lặn một túi ngọc trai?",
+   "img": "❤️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He wanted to help a poor man."
+    },
+    {
+     "text": "The pearls were too small for him."
+    },
+    {
+     "text": "He wanted to buy his boat."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

@@ -1,0 +1,729 @@
+{
+ "id": "wh-vaccines",
+ "pack": "lib-wh-vaccines",
+ "title": "How Do Vaccines Work?",
+ "titleVi": "Vắc-xin hoạt động như thế nào?",
+ "emoji": "💉",
+ "level": "g5",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A vaccine lets your body practise before the real fight. Being brave can protect you and others too.",
+  "vi": "Vắc-xin giúp cơ thể tập dượt trước trận đấu thật. Sự can đảm của em còn bảo vệ được cả người khác.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "vaccine",
+   "vi": "vắc-xin",
+   "img": "💉",
+   "audio": "audio/w-vaccine.mp3"
+  },
+  {
+   "word": "germ",
+   "vi": "mầm bệnh",
+   "img": "🦠",
+   "audio": "audio/w-germ.mp3"
+  },
+  {
+   "word": "nurse",
+   "vi": "y tá",
+   "img": "👩‍⚕️",
+   "audio": "audio/w-nurse.mp3"
+  },
+  {
+   "word": "guard",
+   "vi": "người lính gác",
+   "img": "💂",
+   "audio": "audio/w-guard.mp3"
+  },
+  {
+   "word": "antibody",
+   "vi": "kháng thể",
+   "img": "🔑",
+   "audio": "audio/w-antibody.mp3"
+  },
+  {
+   "word": "memory",
+   "vi": "trí nhớ",
+   "img": "🧠",
+   "audio": "audio/w-memory.mp3"
+  },
+  {
+   "word": "smallpox",
+   "vi": "bệnh đậu mùa",
+   "img": "🤒",
+   "audio": "audio/w-smallpox.mp3"
+  },
+  {
+   "word": "brave",
+   "vi": "can đảm",
+   "img": "🦁",
+   "audio": "audio/w-brave.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🏥 🙈 🔢 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Ten, nine, eight,\" Nam whispered behind a pillar at the health station. \"When I get to zero, I'll run.\"",
+     "vi": "\"Mười, chín, tám,\" Nam thì thầm sau cây cột ở trạm y tế. \"Đếm đến không là mình chạy.\"",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today was vaccine day. His mother was looking for him, with his baby sister in a carrier.",
+     "vi": "Hôm nay là ngày tiêm vắc-xin. Mẹ địu em bé đang đi tìm cậu.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three, two...\"",
+     "vi": "\"Ba, hai...\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One and a half,\" said a voice behind him. It was Nurse Hoa.",
+     "vi": "\"Một rưỡi,\" một giọng nói vang lên sau lưng. Đó là cô y tá Hoa.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam jumped. \"I'm not scared! I'm just checking this pillar. It's a very good pillar.\"",
+     "vi": "Nam giật bắn. \"Cháu có sợ đâu! Cháu đang kiểm tra cái cột này thôi. Cột tốt lắm ạ.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is excellent,\" she agreed, and sat down on the step.",
+     "vi": "\"Cột tuyệt vời,\" cô gật gù rồi ngồi xuống bậc thềm.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Would a pillar inspector like to hear a secret about his own body?\"",
+     "vi": "\"Thanh tra cột có muốn nghe một bí mật về chính cơ thể mình không?\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏙️ 💂 🩸 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Inside you,\" said Nurse Hoa, \"there is a city busier than any city you know.\"",
+     "vi": "\"Bên trong cháu,\" cô Hoa nói, \"có một thành phố đông đúc hơn mọi thành phố cháu biết.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"With motorbikes?\"",
+     "vi": "\"Có xe máy không ạ?\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No motorbikes. But it has busy red roads, and it has guards. They are called white blood cells.",
+     "vi": "\"Không xe máy. Nhưng có những con đường đỏ tấp nập, và có lính gác. Họ gọi là bạch cầu.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Day and night, they look for germs. Germs are tiny living things or viruses that can make you ill.\"",
+     "vi": "Ngày đêm họ đi tìm mầm bệnh. Đó là những vi khuẩn hay vi-rút tí xíu có thể làm cháu ốm.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam touched his tummy. \"Are the guards there now? While I'm talking?\"",
+     "vi": "Nam sờ bụng. \"Lính gác có ở đó ngay bây giờ không ạ? Cả lúc cháu đang nói?\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Right now. Remember when you cut your knee and it got better? They were working then, too.\"",
+     "vi": "\"Ngay bây giờ. Nhớ hồi cháu xước đầu gối rồi khỏi không? Lúc đó họ cũng đang làm việc.\"",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🦠 ❓ 🐌 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"If I have guards,\" said Nam, \"why do I ever get sick?\"",
+     "vi": "\"Cháu có lính gác rồi,\" Nam nói, \"sao thỉnh thoảng vẫn ốm ạ?\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good thinking. Imagine a stranger walks into the city. The guards have never seen this face.\"",
+     "vi": "\"Nghĩ hay đấy. Cứ tưởng tượng có kẻ lạ vào thành. Lính gác chưa từng thấy mặt này.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So they ask for his name?\"",
+     "vi": "\"Thế họ hỏi tên ạ?\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Germs are very rude. They don't give names. They just start making copies of themselves.\"",
+     "vi": "\"Mầm bệnh bất lịch sự lắm. Chúng chẳng xưng tên. Chúng cứ thế tự nhân lên.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She held up one finger, then two, then both hands.",
+     "vi": "Cô giơ một ngón tay, rồi hai ngón, rồi cả hai bàn tay.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The guards need several days to learn the new face and build the right weapons.",
+     "vi": "\"Lính gác phải mất mấy ngày mới nhớ được mặt lạ và chế đúng vũ khí.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "While they learn, the germ grows, and you may feel hot and weak.\"",
+     "vi": "Trong lúc họ còn học, mầm bệnh sinh sôi, và cháu có thể sốt, mệt.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam frowned. \"Slow guards.\"",
+     "vi": "Nam nhăn mặt. \"Lính chậm quá.\"",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🔑 🔒 🧠 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"They're slow only the first time,\" said Nurse Hoa. She took out her keys and a small lock.",
+     "vi": "\"Họ chỉ chậm ở lần đầu thôi,\" cô Hoa nói. Cô lấy chùm chìa khóa và một ổ khóa nhỏ ra.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Try the big key.\" Nam tried. It didn't fit. The little one did. Click!",
+     "vi": "\"Cháu thử chìa to xem.\" Nam thử. Không vừa. Chìa bé thì vừa. Tách!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your body makes tiny things called antibodies. Each antibody fits one shape on a germ, like this key.",
+     "vi": "\"Cơ thể cháu làm ra những thứ tí hon gọi là kháng thể. Mỗi kháng thể khớp với một hình dạng trên mầm bệnh, như cái chìa này.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They stick to the germ, stop it and mark it for the guards.\"",
+     "vi": "Chúng bám vào mầm bệnh, chặn nó lại và đánh dấu cho lính gác.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And after the fight?\"",
+     "vi": "\"Đánh xong thì sao ạ?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some guards stay. They are called memory cells. Sometimes they remember a germ for many years. Next time, they act fast.\"",
+     "vi": "\"Một số lính ở lại. Họ gọi là tế bào nhớ. Có khi họ nhớ một mầm bệnh suốt nhiều năm. Lần sau, họ ra tay rất nhanh.\"",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐄 🥛 🤒 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A vaccine is a practice lesson,\" she said.",
+     "vi": "\"Vắc-xin là một buổi tập dượt,\" cô nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It shows the guards a safe piece or a weak form of a germ, or instructions to make a piece.",
+     "vi": "\"Nó cho lính gác xem một mảnh vô hại hay dạng đã yếu của mầm bệnh, hoặc bản hướng dẫn để làm ra mảnh đó.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they learn without the real illness.\"",
+     "vi": "Thế là họ học được mà không cần mắc bệnh thật.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who thought of that?\"",
+     "vi": "\"Ai nghĩ ra thế ạ?\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The story has a cow in it.\" Nam stopped looking for a way to escape.",
+     "vi": "\"Chuyện này có một con bò.\" Nam thôi không tìm đường trốn nữa.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, people feared a disease called smallpox. It gave terrible spots, and many people died.",
+     "vi": "\"Ngày xưa, người ta rất sợ bệnh đậu mùa. Nó làm nổi đầy mụn đáng sợ, và nhiều người đã chết.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But country people noticed something. Some women who milked cows had caught a mild illness called cowpox.",
+     "vi": "Nhưng dân quê để ý một điều. Vài cô vắt sữa từng mắc một bệnh nhẹ gọi là đậu bò.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After that, they seemed safe from smallpox.\"",
+     "vi": "Sau đó, hình như họ không mắc đậu mùa nữa.\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👨‍⚕️ 👦 🐄 ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"In 1796, an English doctor called Edward Jenner tested the idea. A milkmaid, Sarah Nelmes, had cowpox from a cow named Blossom.\"",
+     "vi": "\"Năm 1796, một bác sĩ người Anh tên Edward Jenner đã thử ý đó. Cô vắt sữa Sarah Nelmes bị đậu bò do lây từ con bò tên Blossom.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Blossom!\" Nam grinned.",
+     "vi": "\"Blossom!\" Nam toét miệng cười.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Jenner took liquid from a sore on Sarah's hand.",
+     "vi": "\"Jenner lấy một chút dịch từ nốt đậu trên tay Sarah.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put it into small scratches on the arm of James Phipps, who was eight.",
+     "vi": "Ông đưa vào vài vết xước nhỏ trên tay James Phipps, cậu bé tám tuổi.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "James felt a bit ill and got better. Later, the doctor put smallpox material into his arm. James did not get sick.\"",
+     "vi": "James hơi mệt rồi khỏi. Sau đó, bác sĩ đưa chất chứa mầm đậu mùa vào tay cậu. James không hề mắc bệnh.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"On a kid?\" cried Nam.",
+     "vi": "\"Thử trên trẻ con ạ?\" Nam kêu lên.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, and it was risky. Today, no doctor may do that.",
+     "vi": "\"Đúng, và như thế rất nguy hiểm. Ngày nay không bác sĩ nào được làm vậy.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "New vaccines must pass strict rules and many careful tests.\"",
+     "vi": "Vắc-xin mới phải qua quy định chặt chẽ và rất nhiều lần thử cẩn thận.\"",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐮 💪 😂 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Do you know the word for cow in Latin, a very old language?\" asked Nurse Hoa. \"It is vacca.\"",
+     "vi": "\"Cháu biết tiếng Latinh, một thứ tiếng rất cổ, gọi con bò là gì không?\" cô Hoa hỏi. \"Là vacca.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam said it slowly. \"Vacca. Vacca. Vaccine!\"",
+     "vi": "Nam đọc chầm chậm. \"Vacca. Vacca. Vaccine!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You've got it. The word vaccine comes from the cow.\"",
+     "vi": "\"Trúng phóc. Chữ vaccine bắt nguồn từ con bò đấy.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looked at his arm, then at the door of the clinic. \"Wait. So I'm getting a cow in my arm?\"",
+     "vi": "Nam nhìn cánh tay mình, rồi nhìn cửa phòng tiêm. \"Khoan. Thế cháu sắp bị tiêm một con bò vào tay ạ?\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nurse Hoa laughed so much that her glasses fell and swung on their cord.",
+     "vi": "Cô Hoa cười đến mức kính tuột xuống, đung đưa trên sợi dây.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No cow! Not even a little moo. Today's vaccines are made in very clean factories.\"",
+     "vi": "\"Không có bò nào hết! Đến tiếng ụm bò cũng không. Vắc-xin ngày nay được làm trong nhà máy cực kỳ sạch sẽ.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Moo,\" said Nam, just in case.",
+     "vi": "\"Ụm bò,\" Nam vẫn kêu một tiếng cho chắc.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌍 🤝 🎉 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Did the guards beat smallpox?\" asked Nam.",
+     "vi": "\"Thế lính gác có thắng được đậu mùa không ạ?\" Nam hỏi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They had help from millions of people.",
+     "vi": "\"Họ được hàng triệu người giúp sức.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Doctors and nurses travelled to cities, villages, deserts and mountains. They vaccinated people in country after country.\"",
+     "vi": "Bác sĩ, y tá đến thành phố, làng quê, sa mạc, núi cao. Họ tiêm phòng ở hết nước này đến nước khác.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did they find every sick person?\"",
+     "vi": "\"Họ có tìm được hết người ốm không ạ?\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They searched very hard. When they found a case, they quickly vaccinated the people nearby. The germ had nowhere to go.",
+     "vi": "\"Họ lùng rất kỹ. Hễ thấy ca bệnh là tiêm ngay cho người xung quanh. Mầm bệnh hết đường lây.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1980, the World Health Organization said that smallpox was gone from the world.\"",
+     "vi": "Năm 1980, Tổ chức Y tế Thế giới tuyên bố đậu mùa đã biến mất khỏi thế giới.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Gone? For ever?\"",
+     "vi": "\"Biến mất? Hẳn luôn ạ?\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No one has caught it in nature since the late 1970s.\"",
+     "vi": "\"Từ cuối những năm 1970, không còn ai mắc nó ngoài tự nhiên nữa.\"",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👶 🛡️ ❤️ ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Just then, his mother found him. \"There you are!\" The baby was asleep on her chest.",
+     "vi": "Đúng lúc đó mẹ tìm thấy cậu. \"Con đây rồi!\" Em bé đang ngủ trước ngực mẹ.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nurse Hoa spoke softly. \"Your sister Mai is too young for some vaccines. Who protects her from those germs?\"",
+     "vi": "Cô Hoa nói khẽ. \"Em Mai còn bé quá, chưa tiêm được một số mũi. Thế ai che cho em khỏi những mầm bệnh ấy?\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam thought. \"Mum? Her blanket?\"",
+     "vi": "Nam nghĩ ngợi. \"Mẹ ạ? Hay cái chăn?\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum helps. You can help too. Many germs travel from person to person.",
+     "vi": "\"Mẹ có giúp. Cháu cũng giúp được. Nhiều mầm bệnh lây từ người này sang người khác.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When most people around a baby are protected, those germs find it hard to reach her. You are like a wall.\"",
+     "vi": "Khi phần lớn người quanh em đã được bảo vệ, mầm bệnh khó mà tới được em. Cháu giống một bức tường.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mai opened her hand and caught Nam's finger. He looked at her for a long time.",
+     "vi": "Bé Mai xòe tay nắm lấy ngón tay Nam. Cậu nhìn em rất lâu.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A wall is better than a pillar,\" he said.",
+     "vi": "\"Làm tường thì hơn làm cột,\" cậu nói.",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "town",
+   "art": "💪 🩹 🐜 ~😬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Inside, Nam sat on the chair. His legs wanted to run, but he told them to stay.",
+     "vi": "Vào phòng, Nam ngồi xuống ghế. Đôi chân muốn chạy, nhưng cậu bắt chúng ngồi yên.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take a deep breath,\" said Nurse Hoa. \"Now blow out slowly, like cooling hot soup.\"",
+     "vi": "\"Cháu hít thật sâu,\" cô Hoa bảo. \"Rồi thở ra từ từ, như thổi bát canh nóng.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam blew. He felt a sharp little pinch, like an ant bite.",
+     "vi": "Nam thổi. Cậu thấy nhói một cái, như kiến cắn.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it going to start?\"",
+     "vi": "\"Sắp bắt đầu chưa ạ?\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's finished.\" She pressed a small plaster on his arm.",
+     "vi": "\"Xong rồi.\" Cô dán miếng băng nhỏ lên tay cậu.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's all? I counted down for that?\"",
+     "vi": "\"Có thế thôi ạ? Cháu đếm ngược vì có thế thôi á?\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your arm may feel sore, and you may get a slight fever. It often means your guards are practising.",
+     "vi": "\"Tay cháu có thể hơi ê, cũng có thể sốt nhẹ. Thường là lính gác đang tập đấy.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If you feel very bad, tell an adult at once.\"",
+     "vi": "Nếu thấy mệt nhiều, phải báo người lớn ngay.\"",
+     "audio": "audio/l73.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👧 🐄 🤝 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Outside, Nam had to wait a while, so the nurses could check that he was all right.",
+     "vi": "Ra ngoài, Nam phải ngồi chờ một lúc để các cô theo dõi xem cậu có ổn không.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A very small girl was hiding behind the pillar. She was crying and counting.",
+     "vi": "Một cô bé tí xíu đang nấp sau cây cột. Em vừa khóc vừa đếm.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam sat down near her. \"That's an excellent pillar,\" he said. \"I checked it myself.\"",
+     "vi": "Nam ngồi xuống gần đó. \"Cột này tuyệt lắm,\" cậu nói. \"Anh kiểm tra rồi.\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sniffed. \"Does it hurt?\"",
+     "vi": "Em sụt sịt. \"Có đau không anh?\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A bit, like an ant. But it's quick. And do you want to hear about a cow called Blossom?\"",
+     "vi": "\"Đau tí, như kiến cắn. Nhưng nhanh lắm. Mà em có muốn nghe chuyện con bò tên Blossom không?\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The girl stopped crying. \"A cow?\"",
+     "vi": "Cô bé nín khóc. \"Bò ạ?\"",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nurse Hoa watched from the door and smiled. Her new helper was very brave, and he only mooed once.",
+     "vi": "Cô Hoa đứng ở cửa nhìn và mỉm cười. Phụ tá mới của cô rất can đảm, và chỉ kêu ụm bò có một lần.",
+     "audio": "audio/l80.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-vaccines-q1",
+   "type": "choice",
+   "prompt": "Where was Nam at the start?",
+   "promptVi": "Đầu truyện Nam ở đâu?",
+   "img": "🙈",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Behind a pillar at the health station."
+    },
+    {
+     "text": "Under his bed at home."
+    },
+    {
+     "text": "In a barn with a cow."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-vaccines-q2",
+   "type": "choice",
+   "prompt": "What do memory cells do?",
+   "promptVi": "Tế bào nhớ làm gì?",
+   "img": "🧠",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "They help Nam remember his lessons."
+    },
+    {
+     "text": "They remember a germ and help act fast next time."
+    },
+    {
+     "text": "They make germs grow faster."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-vaccines-q3",
+   "type": "choice",
+   "prompt": "Where does the word vaccine come from?",
+   "promptVi": "Chữ vaccine bắt nguồn từ đâu?",
+   "img": "🐄",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "From a Latin word for cow."
+    },
+    {
+     "text": "From the name of a doctor."
+    },
+    {
+     "text": "From a word for needle."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-vaccines-q4",
+   "type": "choice",
+   "prompt": "What happened to smallpox?",
+   "promptVi": "Bệnh đậu mùa về sau ra sao?",
+   "img": "🌍",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It became a very mild cold."
+    },
+    {
+     "text": "It was wiped out around the world."
+    },
+    {
+     "text": "It only stays in big cities."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-vaccines-q5",
+   "type": "choice",
+   "prompt": "Why does Nam's vaccine also help his baby sister?",
+   "promptVi": "Vì sao Nam tiêm thì cũng giúp được em gái?",
+   "img": "👶",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The vaccine goes into her body from his hand."
+    },
+    {
+     "text": "Germs find it harder to travel to her."
+    },
+    {
+     "text": "She can copy his brave face."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

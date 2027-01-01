@@ -1,0 +1,520 @@
+{
+ "id": "sch-new-class",
+ "pack": "lib-sch-new-class",
+ "title": "The New Girl in Class 3A",
+ "titleVi": "Bạn mới lớp 3A",
+ "emoji": "🎒",
+ "level": "g3",
+ "origin": "VietKids English School (original)",
+ "originVi": "Truyện học đường VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A smile and a drawing can start a friendship.",
+  "vi": "Một nụ cười và một bức vẽ có thể mở đầu tình bạn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sentence",
+   "vi": "câu nói",
+   "img": "💬",
+   "audio": "audio/w-sentence.mp3"
+  },
+  {
+   "word": "shy",
+   "vi": "ngại ngùng",
+   "img": "😊",
+   "audio": "audio/w-shy.mp3"
+  },
+  {
+   "word": "draw",
+   "vi": "vẽ",
+   "img": "🖍️",
+   "audio": "audio/w-draw.mp3"
+  },
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "🐱",
+   "audio": "audio/w-cat.mp3"
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3"
+  },
+  {
+   "word": "chopsticks",
+   "vi": "đôi đũa",
+   "img": "🥢",
+   "audio": "audio/w-chopsticks.mp3"
+  },
+  {
+   "word": "lunch",
+   "vi": "bữa trưa",
+   "img": "🍱",
+   "audio": "audio/w-lunch.mp3"
+  },
+  {
+   "word": "friend",
+   "vi": "bạn bè",
+   "img": "🤝",
+   "audio": "audio/w-friend.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🌙 💬 🏫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia is from Australia.",
+     "vi": "Mia đến từ nước Úc.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tomorrow is her first day at a school in Viet Nam.",
+     "vi": "Ngày mai là buổi học đầu tiên của bạn ở Việt Nam.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She wants to say one sentence in Vietnamese.",
+     "vi": "Bạn muốn nói một câu bằng tiếng Việt.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, my name is Mia.\"",
+     "vi": "\"Xin chào, mình tên là Mia.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She practises it all night long.",
+     "vi": "Bạn tập câu ấy suốt cả buổi tối.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She says it to her pillow.",
+     "vi": "Bạn nói với cái gối.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She says it to her toothbrush.",
+     "vi": "Bạn nói với bàn chải đánh răng.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At school, she opens her mouth. The words are gone!",
+     "vi": "Đến lớp, bạn mở miệng ra. Mấy chữ ấy bay sạch!",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏫 😳 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"This is Mia,\" says Miss Hoa.",
+     "vi": "\"Đây là bạn Mia,\" cô Hoa nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone looks at Mia.",
+     "vi": "Cả lớp nhìn Mia.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Um,\" says Mia. \"Um, um.\"",
+     "vi": "\"Ờ,\" Mia nói. \"Ờ, ờ.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Miss Hoa puts her next to a girl called Lan.",
+     "vi": "Cô Hoa xếp bạn ngồi cạnh một bạn gái tên Lan.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looks at Mia and turns red.",
+     "vi": "Lan nhìn Mia rồi đỏ mặt.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looks at Lan and turns red too.",
+     "vi": "Mia nhìn Lan cũng đỏ mặt luôn.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan wants to say hello in English.",
+     "vi": "Lan muốn chào bằng tiếng Anh.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Um,\" says Lan.",
+     "vi": "\"Ờ,\" Lan nói.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are both very shy, so they sit like two red tomatoes.",
+     "vi": "Hai bạn ngại quá, ngồi im như hai quả cà chua chín.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🖍️ 🐱 🐟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then it is art time.",
+     "vi": "Rồi đến giờ vẽ.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia draws a fat orange cat.",
+     "vi": "Mia vẽ một con mèo cam béo ú.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looks, and then she draws a little blue fish.",
+     "vi": "Lan ngó sang, rồi vẽ một con cá xanh bé xíu.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia gives her cat a big open mouth.",
+     "vi": "Mia vẽ cho mèo cái miệng há to.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan quickly gives her fish two long legs.",
+     "vi": "Lan vội vẽ thêm cho cá hai cái chân dài.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the fish can run away!",
+     "vi": "Giờ thì cá chạy trốn được rồi!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia draws running shoes on the cat.",
+     "vi": "Mia liền vẽ giày chạy cho mèo.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They do not say a word, but they talk and talk.",
+     "vi": "Hai bạn chẳng nói lời nào mà vẫn trò chuyện mãi.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🍱 🥢 🥤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At lunch, there are golden spring rolls.",
+     "vi": "Bữa trưa có món nem rán vàng ruộm.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia has two long chopsticks, but they are very new to her.",
+     "vi": "Mia cầm đôi đũa dài, thứ bạn còn lạ lắm.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She picks up one spring roll.",
+     "vi": "Bạn gắp một chiếc nem.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It goes up slowly. \"I can do it!\" she thinks.",
+     "vi": "Chiếc nem từ từ nhấc lên. \"Mình làm được!\" bạn nghĩ.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the spring roll flies!",
+     "vi": "Thế rồi chiếc nem bay vèo!",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! It lands in Lan's cup.",
+     "vi": "Tõm! Nó rơi tọt vào cốc của Lan.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looks at the roll, and then at the cup.",
+     "vi": "Lan nhìn chiếc nem, rồi nhìn cái cốc.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It swims like your fish!\" says Mia in English.",
+     "vi": "\"Nó biết bơi như cá của cậu kìa!\" Mia nói bằng tiếng Anh.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "😂 🤝 📣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan does not know all the words, but she laughs.",
+     "vi": "Lan không hiểu hết câu, nhưng bạn bật cười.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia laughs too. They cannot stop.",
+     "vi": "Mia cũng cười theo. Hai bạn cười không dừng được.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan points at the roll in her cup.",
+     "vi": "Lan chỉ chiếc nem trong cốc.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She says its name in Vietnamese. Mia says it too.",
+     "vi": "Lan nói tên món bằng tiếng Việt. Mia nói theo.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In English, it is a spring roll,\" says Mia.",
+     "vi": "\"Tiếng Anh gọi là spring roll,\" Mia nói.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Spring roll,\" says Lan.",
+     "vi": "\"Spring roll,\" Lan nói theo.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Next, they teach each other \"cat\" and \"fish\".",
+     "vi": "Tiếp đó, hai bạn dạy nhau từ \"mèo\" và \"cá\".",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Lan teaches Mia the word for \"friend\".",
+     "vi": "Rồi Lan dạy Mia từ \"bạn\".",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia says it again and again.",
+     "vi": "Mia nhắc đi nhắc lại mãi.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏠 👩 🖼️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Mum asks, \"How was school?\"",
+     "vi": "Về nhà, mẹ hỏi: \"Đi học thế nào con?\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia stands up very straight.",
+     "vi": "Mia đứng thật thẳng người.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She says two sentences in Vietnamese.",
+     "vi": "Bạn nói hẳn hai câu tiếng Việt.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, my name is Mia. I have a new friend!\"",
+     "vi": "\"Xin chào, mình tên là Mia. Mình có bạn mới!\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Not one word is gone!",
+     "vi": "Không rơi mất chữ nào!",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mum claps her hands. \"What is your friend like?\"",
+     "vi": "Mẹ vỗ tay. \"Bạn con thế nào?\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She is shy, like me,\" says Mia.",
+     "vi": "\"Bạn ấy nhút nhát, giống con,\" Mia đáp.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She shows Mum a drawing of a cat and a fish.",
+     "vi": "Bạn khoe mẹ bức vẽ con mèo và con cá.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are running together, and they are friends.",
+     "vi": "Mèo và cá đang chạy cùng nhau, thành bạn thân rồi.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "sch-new-class-q1",
+   "type": "choice",
+   "prompt": "What does Mia say all night?",
+   "promptVi": "Cả đêm Mia tập nói gì?",
+   "img": "🌙",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The name of a cat"
+    },
+    {
+     "text": "A song about a fish"
+    },
+    {
+     "text": "A sentence in Vietnamese"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-new-class-q2",
+   "type": "choice",
+   "prompt": "What do Mia and Lan do at first?",
+   "promptVi": "Lúc đầu Mia và Lan thế nào?",
+   "img": "😳",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "They have a fight."
+    },
+    {
+     "text": "They talk a lot."
+    },
+    {
+     "text": "They turn red and are shy."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-new-class-q3",
+   "type": "choice",
+   "prompt": "How do the girls talk in art time?",
+   "promptVi": "Trong giờ vẽ, hai bạn trò chuyện bằng gì?",
+   "img": "🖍️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "With a song"
+    },
+    {
+     "text": "With a phone"
+    },
+    {
+     "text": "With drawings"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-new-class-q4",
+   "type": "choice",
+   "prompt": "Where does the spring roll land?",
+   "promptVi": "Chiếc nem rơi vào đâu?",
+   "img": "🥤",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "In Mia's shoe"
+    },
+    {
+     "text": "On Miss Hoa's desk"
+    },
+    {
+     "text": "In Lan's cup"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-new-class-q5",
+   "type": "choice",
+   "prompt": "Why can Mia say her sentence at home?",
+   "promptVi": "Vì sao về nhà Mia nói được trọn câu?",
+   "img": "💬",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It is on her pillow."
+    },
+    {
+     "text": "She is happy and not shy now."
+    },
+    {
+     "text": "Mum says it for her."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "school"
+}

@@ -1,0 +1,178 @@
+{
+  "id": "lib-wh-moon",
+  "strand": "B",
+  "level": "g2",
+  "title": "Why Does the Moon Change Shape?",
+  "titleVi": "Vì sao Mặt Trăng đổi hình?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-moon",
+  "bytes": 562278,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 654,
+      "sha": "5210f727c9ff6594"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 37005,
+      "sha": "7e83d6cc7a9bd31e"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 28941,
+      "sha": "c2e88539b6d00fad"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 39789,
+      "sha": "f319c684f21b4078"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 37005,
+      "sha": "9fbb22da2546a6c8"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 29133,
+      "sha": "4e36459a24ab90cc"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25485,
+      "sha": "d56b565cc72a5e91"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 21741,
+      "sha": "394ee4a0cbac26c4"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 20205,
+      "sha": "b3cf02da5c88ea4a"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 18285,
+      "sha": "311a3481ea1095ff"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 16845,
+      "sha": "2024c653c53f1072"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 19629,
+      "sha": "8e8440ee3598ac36"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 36909,
+      "sha": "8bb6040d0e049f42"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14349,
+      "sha": "a952b21b94ea6bca"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 17901,
+      "sha": "98cab6d1b083307e"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 16365,
+      "sha": "38771cd947d320bb"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13389,
+      "sha": "7c101f81bf925f60"
+    },
+    {
+      "path": "audio/w-flashlight.mp3",
+      "bytes": 11756,
+      "sha": "d762ed7d446eedd0"
+    },
+    {
+      "path": "audio/w-full-moon.mp3",
+      "bytes": 12332,
+      "sha": "e559b90c4f044476"
+    },
+    {
+      "path": "audio/w-month.mp3",
+      "bytes": 9596,
+      "sha": "84a4f41bfd9ea51c"
+    },
+    {
+      "path": "audio/w-moon.mp3",
+      "bytes": 9596,
+      "sha": "78b8abc004091491"
+    },
+    {
+      "path": "audio/w-new-moon.mp3",
+      "bytes": 11756,
+      "sha": "166b492d26860ad9"
+    },
+    {
+      "path": "audio/w-shape.mp3",
+      "bytes": 9740,
+      "sha": "ad49b727578c0282"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 11544,
+      "sha": "8d58831d49632377"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19282,
+      "sha": "e93ec472347fbbaf"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 13172,
+      "sha": "d355cdf1bbeaeff5"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 3634,
+      "sha": "4117883c50f067c8"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 5272,
+      "sha": "f3c57c8ddeb42625"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 7356,
+      "sha": "81000681b66e2eaf"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 15832,
+      "sha": "30175e81516944ad"
+    },
+    {
+      "path": "img/v07.webp",
+      "bytes": 21998,
+      "sha": "566005c4a99fc5c6"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5782,
+      "sha": "df53c8b85174e806"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

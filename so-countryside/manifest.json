@@ -1,0 +1,153 @@
+{
+  "id": "lib-so-countryside",
+  "strand": "B",
+  "level": "g1",
+  "title": "A Trip to the Countryside",
+  "titleVi": "Về quê",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-countryside",
+  "bytes": 509059,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 541,
+      "sha": "95a981d07bb3ef9f"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 21549,
+      "sha": "fcf050583d80608d"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 17996,
+      "sha": "ba692fa30c94cc62"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15021,
+      "sha": "3acb7c22c3043b55"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 18957,
+      "sha": "1be341d7ce76f599"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 21549,
+      "sha": "b974ea15d252dbad"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 21741,
+      "sha": "f00f4c33b94ace0f"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 27597,
+      "sha": "600f9a4a30ae9bc8"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32589,
+      "sha": "c597a3eb3dd81059"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 16365,
+      "sha": "c79249b21465bd65"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 16461,
+      "sha": "c515112b21b3a294"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11853,
+      "sha": "e44b5463bec00ead"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13485,
+      "sha": "6f0fb911a19714ab"
+    },
+    {
+      "path": "audio/w-buffalo.mp3",
+      "bytes": 10172,
+      "sha": "96547efe5bdb9ba9"
+    },
+    {
+      "path": "audio/w-chicken.mp3",
+      "bytes": 9452,
+      "sha": "a0f0cd058af64b88"
+    },
+    {
+      "path": "audio/w-countryside.mp3",
+      "bytes": 9884,
+      "sha": "6f064a0be6eb42bf"
+    },
+    {
+      "path": "audio/w-farmer.mp3",
+      "bytes": 10892,
+      "sha": "06766dce722b24af"
+    },
+    {
+      "path": "audio/w-fresh.mp3",
+      "bytes": 10604,
+      "sha": "a9ee70ae80dee720"
+    },
+    {
+      "path": "audio/w-rice.mp3",
+      "bytes": 10604,
+      "sha": "c95dd02678d32908"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20694,
+      "sha": "1a546e55f9b47a36"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 23854,
+      "sha": "95760ba3e16555bc"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 32558,
+      "sha": "5f74aa5d7d12740d"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 22642,
+      "sha": "59af0d7861f820ff"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 40118,
+      "sha": "cb115dffc2e675e6"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 37386,
+      "sha": "1cada3ec95f699f9"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 30090,
+      "sha": "bb3a7b2f104e4f9e"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4405,
+      "sha": "389fff17e42e630c"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

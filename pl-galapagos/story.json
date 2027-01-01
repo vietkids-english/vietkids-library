@@ -1,0 +1,514 @@
+{
+ "id": "pl-galapagos",
+ "pack": "lib-pl-galapagos",
+ "title": "The Galapagos Islands",
+ "titleVi": "Quần đảo Galápagos",
+ "emoji": "🐢",
+ "level": "g3",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Look closely, and every animal has something special.",
+  "vi": "Nhìn thật kỹ, con vật nào cũng có điều đặc biệt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🌴",
+   "audio": "audio/w-island.mp3"
+  },
+  {
+   "word": "volcano",
+   "vi": "núi lửa",
+   "img": "🌋",
+   "audio": "audio/w-volcano.mp3"
+  },
+  {
+   "word": "tortoise",
+   "vi": "rùa cạn",
+   "img": "🐢",
+   "audio": "audio/w-tortoise.mp3"
+  },
+  {
+   "word": "iguana",
+   "vi": "cự đà",
+   "img": "🦎",
+   "audio": "audio/w-iguana.mp3"
+  },
+  {
+   "word": "sneeze",
+   "vi": "hắt hơi",
+   "img": "🤧",
+   "audio": "audio/w-sneeze.mp3"
+  },
+  {
+   "word": "beak",
+   "vi": "mỏ chim",
+   "img": "🐦",
+   "audio": "audio/w-beak.mp3"
+  },
+  {
+   "word": "sea lion",
+   "vi": "sư tử biển",
+   "img": "🌊",
+   "audio": "audio/w-sea-lion.mp3"
+  },
+  {
+   "word": "strange",
+   "vi": "lạ",
+   "img": "❓",
+   "audio": "audio/w-strange.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "island",
+   "art": "⛵ 🌋 🏆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia and Dad are on a boat.",
+     "vi": "Mia và bố đang đi thuyền.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are going to the Galapagos Islands.",
+     "vi": "Họ đang tới quần đảo Galapagos.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The islands are in the Pacific Ocean,\" says Dad.",
+     "vi": "\"Quần đảo nằm ở Thái Bình Dương,\" bố nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They belong to Ecuador.\"",
+     "vi": "\"Đảo thuộc nước Ecuador.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, volcanoes made them.\"",
+     "vi": "\"Xa xưa, núi lửa tạo nên các đảo này.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's play a game,\" says Mia.",
+     "vi": "\"Mình chơi trò này đi,\" Mia nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who can find the strangest animal?\"",
+     "vi": "\"Ai tìm được con vật lạ nhất nào?\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am good at this game,\" says Dad.",
+     "vi": "\"Trò này bố giỏi lắm,\" bố bảo.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The winner gets the last banana!\"",
+     "vi": "\"Ai thắng được quả chuối cuối cùng!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🐢 🌿 🐌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A big round rock starts to walk.",
+     "vi": "Một tảng đá tròn to bỗng bước đi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is not a rock. It is a giant tortoise!",
+     "vi": "Không phải đá. Là một cụ rùa khổng lồ!",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It can be over two hundred kilograms.",
+     "vi": "Rùa có thể nặng hơn hai trăm kilogram.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It can live for more than one hundred years.",
+     "vi": "Rùa có thể sống hơn một trăm năm.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tortoise walks very, very slowly.",
+     "vi": "Cụ rùa đi chậm, chậm ơi là chậm.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hurry up, Grandma Tortoise!\" says Mia.",
+     "vi": "\"Nhanh lên cụ rùa ơi!\" Mia nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tortoise eats one leaf for a long time.",
+     "vi": "Cụ nhai một chiếc lá mãi mới xong.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is my animal,\" says Dad.",
+     "vi": "\"Bố chọn con này,\" bố nói.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🦎 🤧 🧂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Look! A small black dragon!\" says Mia.",
+     "vi": "\"Nhìn kìa! Một con rồng đen tí hon!\" Mia reo.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a marine iguana, a big lizard.",
+     "vi": "Đó là cự đà biển, một loài thằn lằn to.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It can swim in the sea.",
+     "vi": "Nó biết bơi dưới biển.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It eats green sea plants on the rocks.",
+     "vi": "Nó ăn rong xanh bám trên đá.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad comes very near to look.",
+     "vi": "Bố ghé sát vào nhìn.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The iguana sneezes right at him!",
+     "vi": "Cự đà hắt hơi thẳng vào mặt bố!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It sneezes salt,\" says Mia. \"It gets salt from the sea.\"",
+     "vi": "\"Nó hắt ra muối đấy,\" Mia nói. \"Muối từ nước biển.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My animal is stranger,\" says Mia.",
+     "vi": "\"Con của con lạ hơn,\" Mia bảo.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🐦 💃 👣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, they see a bird with bright blue feet.",
+     "vi": "Tiếp theo, họ thấy chú chim có đôi chân xanh biếc.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It lifts one foot. Then it lifts the other.",
+     "vi": "Chim nhấc chân này. Rồi nhấc chân kia.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is dancing for a friend!",
+     "vi": "Nó đang nhảy múa gọi bạn!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia dances too. Left, right, left!",
+     "vi": "Mia cũng nhảy. Trái, phải, trái!",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Blue shoes!\" says Dad. \"I want blue shoes.\"",
+     "vi": "\"Giày xanh kìa!\" bố nói. \"Bố cũng muốn giày xanh.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are not shoes, Dad,\" says Mia.",
+     "vi": "\"Không phải giày đâu bố,\" Mia nói.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are his real feet.\"",
+     "vi": "\"Chân thật của nó đấy.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This one wins,\" says Dad.",
+     "vi": "\"Con này thắng rồi,\" bố nói.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "island",
+   "art": "📜 🐦 🌰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A man called Charles Darwin came here in 1835,\" says Dad.",
+     "vi": "\"Năm 1835, có người tên Charles Darwin đã tới đây,\" bố kể.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He looked at many small birds.\"",
+     "vi": "\"Ông ấy quan sát nhiều loài chim nhỏ.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Their beaks were not the same.\"",
+     "vi": "\"Mỏ của chúng không giống nhau.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thick beaks were good for hard seeds.\"",
+     "vi": "\"Mỏ dày hợp để ăn hạt cứng.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thin beaks were good for catching insects.\"",
+     "vi": "\"Mỏ mỏng hợp để bắt sâu bọ.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He thought about these birds for many years.\"",
+     "vi": "\"Ông nghĩ về những chú chim này suốt nhiều năm.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looks at two birds on a bush.",
+     "vi": "Mia nhìn hai chú chim trên bụi cây.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That thick beak is like your nose, Dad!\" says Mia.",
+     "vi": "\"Cái mỏ dày kia giống mũi bố quá!\" Mia nói.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🌊 😴 👃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back at the beach, a sea lion is sleeping.",
+     "vi": "Trở lại bãi biển, một chú sư tử biển đang ngủ.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is sleeping on Mia's chair!",
+     "vi": "Nó ngủ ngay trên ghế của Mia!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not touch it,\" says Dad. \"Stay back.\"",
+     "vi": "\"Đừng chạm vào nó,\" bố dặn. \"Đứng xa ra.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wild animals need their rest.\"",
+     "vi": "\"Thú hoang cũng cần nghỉ ngơi.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia sits on the sand and thinks.",
+     "vi": "Mia ngồi xuống cát và nghĩ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know the strangest animal,\" she says.",
+     "vi": "\"Con biết con vật lạ nhất rồi,\" bạn nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has a white hat and a red nose.\"",
+     "vi": "\"Nó đội mũ trắng và có cái mũi đỏ.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad touches his nose. It is very sunburnt.",
+     "vi": "Bố sờ mũi. Mũi cháy nắng đỏ ửng.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I win!\" says Dad, and eats the last banana.",
+     "vi": "\"Bố thắng!\" bố nói rồi ăn quả chuối cuối.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-galapagos-q1",
+   "type": "choice",
+   "prompt": "Where are the Galapagos Islands?",
+   "promptVi": "Quần đảo Galapagos ở đâu?",
+   "img": "🌴",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In a big river"
+    },
+    {
+     "text": "In the Pacific Ocean"
+    },
+    {
+     "text": "In the mountains of Nepal"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-galapagos-q2",
+   "type": "choice",
+   "prompt": "How does the giant tortoise walk?",
+   "promptVi": "Cụ rùa đi thế nào?",
+   "img": "🐢",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Very slowly"
+    },
+    {
+     "text": "On two feet"
+    },
+    {
+     "text": "Very fast"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-galapagos-q3",
+   "type": "choice",
+   "prompt": "What does the iguana sneeze out?",
+   "promptVi": "Cự đà hắt hơi ra gì?",
+   "img": "🤧",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Seeds"
+    },
+    {
+     "text": "Sand"
+    },
+    {
+     "text": "Salt"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-galapagos-q4",
+   "type": "choice",
+   "prompt": "Why are thick beaks useful?",
+   "promptVi": "Mỏ dày có ích gì?",
+   "img": "🐦",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They are good for hard seeds."
+    },
+    {
+     "text": "They are good for swimming."
+    },
+    {
+     "text": "They are good for dancing."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-galapagos-q5",
+   "type": "choice",
+   "prompt": "Why is Dad the strangest animal for Mia?",
+   "promptVi": "Vì sao bố là con vật lạ nhất?",
+   "img": "👃",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He sleeps on the chair."
+    },
+    {
+     "text": "He has a very red nose."
+    },
+    {
+     "text": "He has bright blue feet."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

@@ -1,0 +1,801 @@
+{
+ "id": "vn-trung-sisters",
+ "pack": "lib-vn-trung-sisters",
+ "title": "The Trung Sisters",
+ "titleVi": "Hai Bà Trưng",
+ "emoji": "🐘",
+ "level": "g5",
+ "origin": "Vietnamese history and legend \"Hai Ba Trung\"",
+ "originVi": "Lịch sử và truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Being brave does not mean having no fear. It means standing up for others.",
+  "vi": "Dũng cảm không phải là không biết sợ, mà là dám đứng lên vì mọi người.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "queen",
+   "vi": "nữ vương",
+   "img": "👑",
+   "audio": "audio/w-queen.mp3"
+  },
+  {
+   "word": "brave",
+   "vi": "dũng cảm",
+   "img": "🦁",
+   "audio": "audio/w-brave.mp3"
+  },
+  {
+   "word": "elephant",
+   "vi": "con voi",
+   "img": "🐘",
+   "audio": "audio/w-elephant.mp3"
+  },
+  {
+   "word": "drum",
+   "vi": "cái trống",
+   "img": "🥁",
+   "audio": "audio/w-drum.mp3"
+  },
+  {
+   "word": "armour",
+   "vi": "áo giáp",
+   "img": "🛡️",
+   "audio": "audio/w-armour.mp3"
+  },
+  {
+   "word": "oath",
+   "vi": "lời thề",
+   "img": "✋",
+   "audio": "audio/w-oath.mp3"
+  },
+  {
+   "word": "tax",
+   "vi": "thuế",
+   "img": "🪙",
+   "audio": "audio/w-tax.mp3"
+  },
+  {
+   "word": "temple",
+   "vi": "ngôi đền",
+   "img": "⛩️",
+   "audio": "audio/w-temple.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🐎 🏹 👧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Almost two thousand years ago, two sisters grew up in Me Linh.",
+     "vi": "Gần hai nghìn năm trước, có hai chị em lớn lên ở Mê Linh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The elder was Trung Trac, and the younger was Trung Nhi.",
+     "vi": "Chị là Trưng Trắc, em là Trưng Nhị.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their mother, Lady Man Thien, taught them to ride horses and shoot arrows.",
+     "vi": "Mẹ của hai chị em là bà Man Thiện đã dạy các con cưỡi ngựa, bắn cung.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I missed again!\" said Nhi one morning, and she threw down her bow.",
+     "vi": "\"Lại trượt rồi!\" một sáng nọ Nhị kêu lên, ném cây cung xuống.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then pick it up again,\" said her mother.",
+     "vi": "\"Thì nhặt lên mà bắn tiếp,\" mẹ bảo.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trac smiled. \"I will count your misses. You will count mine.\"",
+     "vi": "Trắc cười. \"Chị đếm phát trượt cho em, em đếm cho chị nhé.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sisters trained until the sun went down.",
+     "vi": "Hai chị em tập đến tận lúc mặt trời lặn.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One day we may need this,\" said their mother softly.",
+     "vi": "\"Sẽ có ngày các con cần đến,\" mẹ khẽ nói.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🪙 🦪 🐘 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In those days, a northern empire ruled the land.",
+     "vi": "Thuở ấy, đất nước bị một đế chế phương Bắc cai trị.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The governor, To Dinh, loved money more than anything.",
+     "vi": "Quan thái thú Tô Định mê tiền hơn hết thảy.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bring me pearls from the sea!\" he shouted. \"Bring me ivory from the forest!\"",
+     "vi": "\"Mang ngọc trai dưới biển lên cho ta!\" hắn quát. \"Mang ngà voi trên rừng về đây!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He even put a heavy tax on salt.",
+     "vi": "Hắn còn đánh thuế muối rất nặng.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir, we have nothing left,\" said an old farmer.",
+     "vi": "\"Bẩm quan, chúng tôi chẳng còn gì nữa,\" một bác nông dân già nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then pay me next week. Twice as much!\"",
+     "vi": "\"Thế thì tuần sau nộp. Nộp gấp đôi!\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trac saw all this from the road. She closed her hands tightly.",
+     "vi": "Trắc đứng ngoài đường thấy hết. Hai bàn tay nàng siết chặt.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This cannot go on,\" she said quietly to her sister.",
+     "vi": "\"Không thể để thế này mãi được,\" nàng khẽ bảo em.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know,\" said Nhi. \"I saw it too.\"",
+     "vi": "\"Em biết,\" Nhị đáp. \"Em cũng thấy cả rồi.\"",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💍 🕯️ 😢 ~💔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, Trac married Thi Sach, a good man from a nearby land.",
+     "vi": "Về sau, Trắc kết duyên cùng Thi Sách, một người tài đức ở vùng bên.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, they sat by the lamp and talked.",
+     "vi": "Đêm đêm, hai người ngồi bên đèn trò chuyện.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Our people are tired and hungry,\" said Sach.",
+     "vi": "\"Dân ta đói khổ quá rồi,\" Thi Sách nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then we must help them stand up,\" said Trac.",
+     "vi": "\"Vậy ta phải giúp dân đứng lên,\" Trắc đáp.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They began to talk with the leaders of the villages, secretly.",
+     "vi": "Họ bắt đầu bí mật bàn bạc với các thủ lĩnh trong làng.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But To Dinh heard about it, and he had Thi Sach killed.",
+     "vi": "Nhưng Tô Định hay tin, và hắn sai người giết Thi Sách.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trac sat in the dark for a long time. Nhi held her and did not say a word.",
+     "vi": "Trắc ngồi lặng trong bóng tối rất lâu. Nhị ôm chị, chẳng nói lời nào.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He wanted a free land,\" Trac said at last. \"I will finish our work.\"",
+     "vi": "\"Chàng muốn đất nước được tự do,\" cuối cùng Trắc nói. \"Ta sẽ làm nốt việc của hai người.\"",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🛡️ ✨ 👩 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell a famous story about the next morning.",
+     "vi": "Người đời truyền tụng một chuyện về buổi sáng hôm sau.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "By custom, Trac had to wear plain white clothes to show her sadness.",
+     "vi": "Theo tục lệ, Trắc phải mặc đồ tang trắng.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But she came out in bright bronze armour, with gold in her hair.",
+     "vi": "Vậy mà nàng bước ra trong bộ giáp đồng sáng rực, tóc cài trâm vàng.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone stared. \"My lady, what about your mourning clothes?\"",
+     "vi": "Ai cũng sững sờ. \"Thưa bà, còn áo tang đâu ạ?\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My heart is still crying,\" said Trac.",
+     "vi": "\"Lòng ta vẫn đang khóc,\" Trắc nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But if my soldiers see me sad and weak, they will lose hope.",
+     "vi": "\"Nhưng nếu quân sĩ thấy ta ủ rũ, yếu đuối, họ sẽ nản lòng.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today they need to see a leader.\"",
+     "vi": "Hôm nay họ cần thấy một người cầm quân.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her mother touched the armour. \"Go,\" she said. \"I am proud of you.\"",
+     "vi": "Mẹ nàng sờ lên áo giáp. \"Đi đi con,\" bà nói. \"Mẹ tự hào về con.\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "✋ 🌸 🚩 ~🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the spring of the year forty, the sisters stood by the river at Hat Mon.",
+     "vi": "Mùa xuân năm bốn mươi, hai chị em đứng bên bờ sông ở Hát Môn.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People came from everywhere: farmers, fishermen, mothers and young girls.",
+     "vi": "Người khắp nơi kéo về: nông dân, dân chài, các bà mẹ, các cô gái trẻ.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A woman called Le Chan arrived with people from the sea coast.",
+     "vi": "Bà Lê Chân dẫn người từ miền biển tới.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many other women came to lead the army too.",
+     "vi": "Còn nhiều phụ nữ khác cũng đến cầm quân.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trac lit the incense and raised her hand. She made an oath.",
+     "vi": "Trắc thắp hương, giơ tay lên và đọc lời thề.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old poem tells us her words.",
+     "vi": "Một áng thơ xưa đã chép lại lời bà.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"First, I will free our country,\" she said.",
+     "vi": "\"Một là rửa sạch nước thù,\" bà dõng dạc.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I will bring back the honour of our old kings.\"",
+     "vi": "\"Hai là đem lại nghiệp xưa họ Hùng.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We follow you!\" the crowd shouted, so loudly that birds flew up.",
+     "vi": "\"Chúng tôi xin theo!\" mọi người hô vang đến nỗi chim bay rào rào.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐘 🥁 🚩 ~💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Boom! Boom! Boom! The bronze drum called the army to march.",
+     "vi": "Tùng! Tùng! Tùng! Trống đồng giục quân lên đường.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The two sisters rode on great elephants at the front.",
+     "vi": "Hai Bà cưỡi voi lớn đi đầu.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nhi's young elephant liked to stop and eat bananas from people's gardens.",
+     "vi": "Con voi non của bà Nhị cứ thích dừng lại chén chuối trong vườn nhà người ta.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not now!\" said Nhi, and the soldiers laughed.",
+     "vi": "\"Chưa phải lúc đâu!\" bà Nhị nhắc, làm quân lính cười ồ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At each village, more people joined them.",
+     "vi": "Đến làng nào, người theo lại đông thêm.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where are you going?\" asked a farmer. \"To Luy Lau!\" \"Wait for me!\"",
+     "vi": "\"Các người đi đâu thế?\" một bác nông dân hỏi. \"Đến Luy Lâu!\" \"Chờ tôi với!\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Old women gave them rice balls. Boys carried water for the elephants.",
+     "vi": "Các bà cụ đưa cơm nắm. Đám trẻ trai gánh nước cho voi.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From Me Linh to Co Loa, the enemy's posts fell one after another.",
+     "vi": "Từ Mê Linh đến Cổ Loa, các đồn giặc lần lượt tan vỡ.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏯 ✂️ 🧔 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, the army reached Luy Lau, the governor's strong citadel.",
+     "vi": "Kế đó, đại quân đến Luy Lâu, tòa thành kiên cố của viên thái thú.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "To Dinh looked over the wall. He saw elephants, flags and thousands of angry people.",
+     "vi": "Tô Định ngó qua tường thành. Hắn thấy voi, cờ và hàng nghìn người đang phẫn nộ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His knees shook like leaves. \"Where are my guards?\" he cried. But his guards were already running.",
+     "vi": "Đầu gối hắn run như cầy sấy. \"Lính của ta đâu?\" hắn kêu. Nhưng lính đã chạy từ lâu.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The legend says that he cut his hair and shaved off his beard.",
+     "vi": "Truyền thuyết kể rằng hắn cắt tóc, cạo sạch râu.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he put on old clothes and slipped out in the dark.",
+     "vi": "Rồi hắn mặc bộ đồ cũ, lẻn đi trong đêm tối.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did you see the governor?\" a soldier asked a man at the gate.",
+     "vi": "\"Có thấy quan thái thú đâu không?\" một người lính hỏi một người ở cổng.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said To Dinh in a tiny voice, and he hurried away.",
+     "vi": "\"Không thấy,\" Tô Định lí nhí đáp, rồi ba chân bốn cẳng chuồn mất.",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "👑 🎉 🌾 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon sixty-five citadels were free.",
+     "vi": "Chẳng bao lâu, sáu mươi lăm thành đã được giải phóng.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The people asked Trung Trac to be their queen.",
+     "vi": "Nhân dân tôn bà Trưng Trắc làm vua.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She made Me Linh her capital. Nhi stood at her side.",
+     "vi": "Bà đóng đô ở Mê Linh. Bà Nhị sát cánh bên chị.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say that on her first day, an officer asked, \"How much should the people pay this year?\"",
+     "vi": "Người ta kể rằng ngay ngày đầu tiên, một viên quan hỏi: \"Năm nay dân phải nộp bao nhiêu ạ?\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nothing,\" said the queen.",
+     "vi": "\"Không phải nộp gì cả,\" nữ vương đáp.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The officer almost dropped his brush.",
+     "vi": "Viên quan suýt đánh rơi cả bút.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nothing, Your Majesty?\"",
+     "vi": "\"Không gì cả ư, tâu bệ hạ?\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They have paid enough. There will be no tax for two years.\"",
+     "vi": "\"Dân đóng góp đủ rồi. Miễn thuế hai năm.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the villages, people cooked sticky rice and sang until midnight.",
+     "vi": "Khắp các làng, người ta đồ xôi, hát mừng đến tận nửa đêm.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old man said he could not remember such a happy spring.",
+     "vi": "Một cụ già bảo cả đời chưa thấy mùa xuân nào vui thế.",
+     "audio": "audio/l67.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🧂 👧 💬 ~🥺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Let us imagine one quiet afternoon. A little girl came to the gate with a small bag.",
+     "vi": "Ta hãy thử tưởng tượng một buổi chiều yên ả. Có một cô bé xách chiếc túi nhỏ đến trước cổng.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is salt,\" she said. \"My mother sells it. Without the salt tax, we can buy rice again. Thank you!\"",
+     "vi": "\"Đây là muối ạ,\" em nói. \"Mẹ cháu bán muối. Hết thuế muối, nhà cháu lại mua được gạo rồi. Cháu cảm ơn!\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The queen knelt and took the bag with both hands.",
+     "vi": "Nữ vương quỳ xuống, hai tay đón lấy túi muối.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Were you ever afraid?\" asked the girl.",
+     "vi": "\"Bà có bao giờ sợ không ạ?\" cô bé hỏi.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very often,\" said Trac. \"My heart beat like a drum.\"",
+     "vi": "\"Sợ luôn ấy chứ,\" bà Trắc đáp. \"Tim ta đập như trống.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nhi laughed. \"I hid behind my elephant once.\"",
+     "vi": "Bà Nhị cười. \"Có lần ta còn nấp sau lưng voi.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then how were you so brave?\"",
+     "vi": "\"Thế sao hai bà lại dũng cảm được ạ?\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Brave people are afraid too,\" said the queen. \"They just do not leave their friends behind.\"",
+     "vi": "\"Người dũng cảm cũng biết sợ,\" nữ vương nói. \"Chỉ là họ không bỏ mặc bạn bè.\"",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⚔️ 🌊 🕯️ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the year forty-two, a famous general, Ma Vien, came with a huge army.",
+     "vi": "Năm bốn mươi hai, một viên tướng lừng danh là Mã Viện kéo đại quân sang.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sisters did not run.",
+     "vi": "Hai Bà không lui bước.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their soldiers fought bravely for many months, in rain and in mud.",
+     "vi": "Quân của Hai Bà chiến đấu quả cảm suốt nhiều tháng, trong mưa và trong bùn.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But there were too many enemies, and food ran low.",
+     "vi": "Nhưng giặc quá đông, lương thực lại cạn.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, Nhi asked, \"Sister, are you sorry that we started?\"",
+     "vi": "Một buổi tối, bà Nhị hỏi: \"Chị có hối hận vì ta đã khởi nghĩa không?\"",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Trac. \"Our people have seen that they can stand up.\"",
+     "vi": "\"Không,\" bà Trắc đáp. \"Dân ta đã thấy rằng mình có thể đứng lên.\"",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the year forty-three, the sisters died.",
+     "vi": "Năm bốn mươi ba, Hai Bà qua đời.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Legend says they stepped into the Hat River, and the water carried them away together.",
+     "vi": "Truyền thuyết kể Hai Bà gieo mình xuống sông Hát, và dòng nước đưa hai chị em đi cùng nhau.",
+     "audio": "audio/l83.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⛩️ 🌸 👵 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But the story did not end there.",
+     "vi": "Nhưng câu chuyện chưa dừng ở đó.",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, there is a temple for the two sisters at Hat Mon, and another at Me Linh.",
+     "vi": "Ngày nay, ở Hát Môn có đền thờ Hai Bà, ở Mê Linh cũng có.",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many towns have a Hai Ba Trung Street.",
+     "vi": "Nhiều thành phố có phố Hai Bà Trưng.",
+     "audio": "audio/l86.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every spring, there are festivals with flags and drum music.",
+     "vi": "Mùa xuân nào cũng có lễ hội rợp cờ và rộn tiếng trống.",
+     "audio": "audio/l87.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This year, a little girl goes to the temple with her grandmother.",
+     "vi": "Năm nay, một cô bé theo bà đi lễ đền.",
+     "audio": "audio/l88.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She puts down her flowers very carefully.",
+     "vi": "Em đặt bó hoa xuống thật nhẹ nhàng.",
+     "audio": "audio/l89.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma, were the two sisters giants?\"",
+     "vi": "\"Bà ơi, Hai Bà có to lớn như người khổng lồ không ạ?\"",
+     "audio": "audio/l90.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, just women,\" says Grandma, \"with very big hearts.\"",
+     "vi": "\"Không, cũng là phụ nữ thôi,\" bà đáp, \"nhưng tấm lòng thì lớn lắm.\"",
+     "audio": "audio/l91.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The girl thinks. \"Then tomorrow I will stand up for Lan at school.\"",
+     "vi": "Cô bé nghĩ ngợi. \"Thế thì mai ở lớp, cháu sẽ đứng ra bênh bạn Lan.\"",
+     "audio": "audio/l92.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-trung-sisters-q1",
+   "type": "choice",
+   "prompt": "Who taught the sisters to ride and shoot?",
+   "promptVi": "Ai dạy hai chị em cưỡi ngựa, bắn cung?",
+   "img": "🏹",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A soldier from the north."
+    },
+    {
+     "text": "The governor."
+    },
+    {
+     "text": "Their mother."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-trung-sisters-q2",
+   "type": "choice",
+   "prompt": "Why did Trung Trac wear bright armour after her husband died?",
+   "promptVi": "Vì sao bà Trưng Trắc mặc giáp sáng khi chồng mất?",
+   "img": "🛡️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "She was going to a party."
+    },
+    {
+     "text": "She wanted to give her soldiers hope."
+    },
+    {
+     "text": "She wanted to hide from the governor."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-trung-sisters-q3",
+   "type": "choice",
+   "prompt": "How did To Dinh get away?",
+   "promptVi": "Tô Định trốn bằng cách nào?",
+   "img": "✂️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He hid in a big drum."
+    },
+    {
+     "text": "He rode an elephant."
+    },
+    {
+     "text": "He cut his hair and wore old clothes."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-trung-sisters-q4",
+   "type": "choice",
+   "prompt": "What did the queen do about tax?",
+   "promptVi": "Nữ vương làm gì với thuế?",
+   "img": "🪙",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "She asked for pearls."
+    },
+    {
+     "text": "She stopped it for two years."
+    },
+    {
+     "text": "She made it twice as heavy."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-trung-sisters-q5",
+   "type": "choice",
+   "prompt": "What does the girl at the temple learn from the sisters?",
+   "promptVi": "Cô bé đi lễ đền học được điều gì ở Hai Bà?",
+   "img": "⛩️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "To stand up for other people."
+    },
+    {
+     "text": "Never to be afraid of anything."
+    },
+    {
+     "text": "To ride elephants to school."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

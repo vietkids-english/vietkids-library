@@ -1,0 +1,153 @@
+{
+  "id": "lib-s-frog-life",
+  "strand": "B",
+  "level": "g1",
+  "title": "From Tadpole to Frog",
+  "titleVi": "Từ nòng nọc thành ếch",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-frog-life",
+  "bytes": 392326,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 582,
+      "sha": "bae6af2617dc6d56"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 18189,
+      "sha": "174bca5f19c27f19"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16077,
+      "sha": "aaade54f63a38cbe"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23661,
+      "sha": "b4d8c967106e6df3"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25965,
+      "sha": "109b7c097cdccac0"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 14253,
+      "sha": "f18a43a48ba76cc8"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 14253,
+      "sha": "d839a5975b713acc"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 15213,
+      "sha": "90c5349f8a67b986"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 25101,
+      "sha": "583e319ea76eee72"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 14061,
+      "sha": "405e1aa158393289"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 17229,
+      "sha": "9c03e863d90207d4"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13581,
+      "sha": "18b50e8cb21adc70"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13484,
+      "sha": "8fe4069e790e744d"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13005,
+      "sha": "e53baa6f7aeb24dd"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13101,
+      "sha": "ad4a49be4c13ccf8"
+    },
+    {
+      "path": "audio/w-egg.mp3",
+      "bytes": 9164,
+      "sha": "c345943c47183651"
+    },
+    {
+      "path": "audio/w-frog.mp3",
+      "bytes": 10892,
+      "sha": "723deae0481dae9b"
+    },
+    {
+      "path": "audio/w-leg.mp3",
+      "bytes": 9596,
+      "sha": "c20c93e483669490"
+    },
+    {
+      "path": "audio/w-pond.mp3",
+      "bytes": 10748,
+      "sha": "02dfa0f28bf65ea5"
+    },
+    {
+      "path": "audio/w-tadpole.mp3",
+      "bytes": 11612,
+      "sha": "96804d85367facb7"
+    },
+    {
+      "path": "audio/w-tail.mp3",
+      "bytes": 9740,
+      "sha": "3f93771875d276f5"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 42366,
+      "sha": "a56a6aab5de5d8ce"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 7812,
+      "sha": "1285810d277fae86"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 6812,
+      "sha": "ea651f66c293d5a1"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 16604,
+      "sha": "a0e3b6ea0031cb23"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 14978,
+      "sha": "b60207bfd94627d6"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4247,
+      "sha": "12e52a9e426f16b6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

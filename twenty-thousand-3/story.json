@@ -1,0 +1,742 @@
+{
+ "id": "twenty-thousand-3",
+ "pack": "lib-twenty-thousand-3",
+ "title": "Twenty Thousand Leagues Under the Sea 3: The Long Way Home",
+ "titleVi": "Hai vạn dặm dưới đáy biển 3: Đường về nhà",
+ "emoji": "🧊",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1870)",
+ "originVi": "Tiểu thuyết của Jules Verne (1870) · Chương 3",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Good friends share what they have, even when they have very little.",
+  "vi": "Bạn tốt luôn biết sẻ chia, kể cả khi chính mình chẳng còn bao nhiêu.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "iceberg",
+   "vi": "núi băng trôi",
+   "img": "🧊",
+   "audio": "audio/w-iceberg.mp3"
+  },
+  {
+   "word": "South Pole",
+   "vi": "Nam Cực",
+   "img": "🐧",
+   "audio": "audio/w-south-pole.mp3"
+  },
+  {
+   "word": "trapped",
+   "vi": "bị mắc kẹt",
+   "img": "🔒",
+   "audio": "audio/w-trapped.mp3"
+  },
+  {
+   "word": "breathe",
+   "vi": "thở",
+   "img": "😮‍💨",
+   "audio": "audio/w-breathe.mp3"
+  },
+  {
+   "word": "squid",
+   "vi": "con mực",
+   "img": "🦑",
+   "audio": "audio/w-squid.mp3"
+  },
+  {
+   "word": "ink",
+   "vi": "mực",
+   "img": "🖤",
+   "audio": "audio/w-ink.mp3"
+  },
+  {
+   "word": "whirlpool",
+   "vi": "xoáy nước",
+   "img": "🌀",
+   "audio": "audio/w-whirlpool.mp3"
+  },
+  {
+   "word": "fisherman",
+   "vi": "ngư dân",
+   "img": "🎣",
+   "audio": "audio/w-fisherman.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "snow",
+   "art": "🧊+ 🐧 🚢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After the forest and the pearls, Captain Nemo turned the Nautilus towards the far south.",
+     "vi": "Sau khu rừng và những viên ngọc trai, thuyền trưởng Nemo cho tàu Nautilus hướng về tận phương nam xa xôi.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In March 1868, the sea became very cold. Huge white icebergs floated all around them.",
+     "vi": "Tháng Ba năm 1868, biển trở nên lạnh buốt. Những núi băng trôi trắng xóa khổng lồ nổi lềnh bềnh khắp xung quanh.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some were as big as mountains. They shone blue and green in the sun.",
+     "vi": "Có tảng to như cả quả núi. Chúng lấp lánh sắc xanh lam, xanh lục dưới nắng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Penguins stood on the ice and watched the strange black ship.",
+     "vi": "Những chú chim cánh cụt đứng trên băng ngắm nhìn con tàu đen kỳ lạ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Penguins are birds, sir, but they cannot fly,\" said Conseil. \"They swim instead.\"",
+     "vi": "\"Thưa ông, chim cánh cụt là loài chim, nhưng chúng không bay được,\" Conseil nói. \"Thay vào đó, chúng bơi.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned Land shivered. \"I am from Canada, and I know cold. But this cold is too much!\"",
+     "vi": "Ned Land run cầm cập. \"Tôi là người Canada, tôi biết thế nào là lạnh. Nhưng lạnh thế này thì quá lắm!\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a great wall of ice stood in front of them. There was no way through.",
+     "vi": "Rồi một bức tường băng khổng lồ chắn ngay trước mặt. Không còn đường nào đi qua.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "👨‍✈️ 🧊 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"We must go back,\" said the professor.",
+     "vi": "\"Chúng ta phải quay lại thôi,\" giáo sư nói.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Captain Nemo. \"We will go under the ice.\"",
+     "vi": "\"Không,\" thuyền trưởng Nemo đáp. \"Chúng ta sẽ đi xuống dưới lớp băng.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Under it?\" cried Ned. \"And what if we cannot come up again?\"",
+     "vi": "\"Xuống dưới ư?\" Ned kêu lên. \"Lỡ chúng ta không ngoi lên được nữa thì sao?\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Nautilus has air for a few days,\" said Nemo.",
+     "vi": "\"Tàu Nautilus có đủ không khí cho vài ngày,\" Nemo nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am going to the South Pole. And you are coming with me.\"",
+     "vi": "\"Ta sẽ đến Nam Cực. Và các ông sẽ đi cùng ta.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The submarine dived down, down, under the thick ice.",
+     "vi": "Chiếc tàu ngầm lặn xuống, xuống mãi, xuống dưới lớp băng dày.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For a long time, they saw only ice above them, like a white sky.",
+     "vi": "Suốt một hồi lâu, họ chỉ thấy băng ở phía trên, như một bầu trời trắng.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, the ice ended, and the Nautilus came up into open water.",
+     "vi": "Cuối cùng, lớp băng hết, và tàu Nautilus nổi lên giữa vùng nước thoáng.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "👨‍✈️ 🏴 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the twenty-first of March 1868, Captain Nemo climbed a high rock.",
+     "vi": "Ngày hai mươi mốt tháng Ba năm 1868, thuyền trưởng Nemo trèo lên một mỏm đá cao.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at the low sun at noon and said, \"We are at the South Pole!\"",
+     "vi": "Ông nhìn mặt trời thấp lè tè lúc giữa trưa rồi nói: \"Chúng ta đang ở Nam Cực!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put up his black flag. \"I am the first man here,\" he said proudly.",
+     "vi": "Ông cắm lá cờ đen của mình lên. \"Ta là người đầu tiên đến được nơi này,\" ông tự hào nói.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But that was only a story. In real life, no ship can sail to the South Pole.",
+     "vi": "Nhưng đó chỉ là chuyện trong truyện. Ngoài đời thật, không con tàu nào đi được đến Nam Cực.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is far from the sea, in the middle of a huge land under very thick ice.",
+     "vi": "Nam Cực ở rất xa biển, giữa một vùng đất mênh mông phủ lớp băng rất dày.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first real people reached it in 1911. They travelled with dogs and sledges.",
+     "vi": "Những người thật đầu tiên đến được đó vào năm 1911. Họ đi bằng chó kéo xe trượt tuyết.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🧊+ 💥 🚢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way back, there was a terrible noise. Crash! The Nautilus shook hard.",
+     "vi": "Trên đường quay về, bỗng có một tiếng động khủng khiếp. Rầm! Tàu Nautilus rung lên dữ dội.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A huge iceberg turned over in the water and pushed the submarine down.",
+     "vi": "Một núi băng trôi khổng lồ lật nhào dưới nước và đè chiếc tàu ngầm xuống.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the ship stopped, there was ice above it, ice below it and ice on both sides.",
+     "vi": "Khi con tàu dừng lại, phía trên là băng, phía dưới là băng, hai bên cũng toàn băng.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are trapped,\" said Captain Nemo quietly.",
+     "vi": "\"Chúng ta bị mắc kẹt rồi,\" thuyền trưởng Nemo khẽ nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How much air do we have?\" asked the professor.",
+     "vi": "\"Chúng ta còn bao nhiêu không khí?\" giáo sư hỏi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not enough for many days,\" said Nemo. \"We must cut through the ice quickly.\"",
+     "vi": "\"Không đủ cho nhiều ngày đâu,\" Nemo đáp. \"Chúng ta phải mau chóng đục thủng lớp băng.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned stood up at once. \"Give me a tool,\" he said. \"I am strong, and I want to help.\"",
+     "vi": "Ned đứng phắt dậy. \"Đưa tôi một dụng cụ,\" anh nói. \"Tôi khỏe, tôi muốn giúp một tay.\"",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "⛏️ 🤿 🧊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The men put on their diving suits and went out onto the ice under the ship.",
+     "vi": "Mọi người mặc đồ lặn rồi ra ngoài, đứng lên lớp băng bên dưới con tàu.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Day and night, they cut the ice with picks. Each team worked for two hours, then rested.",
+     "vi": "Ngày đêm, họ dùng cuốc chim đục băng. Mỗi tốp làm hai tiếng rồi nghỉ.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned worked harder than anyone. The professor worked too, and his arms ached.",
+     "vi": "Ned làm hăng hơn tất cả mọi người. Giáo sư cũng làm, và hai cánh tay ông đau nhức.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the sea was very cold, and the water began to freeze around the ship.",
+     "vi": "Nhưng biển lạnh quá, nước bắt đầu đóng băng quanh con tàu.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The walls are coming closer!\" cried Conseil.",
+     "vi": "\"Mấy bức tường băng đang khép lại gần hơn!\" Conseil kêu lên.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Captain Nemo had an idea. He sent very hot water out of the ship's pipes.",
+     "vi": "Thuyền trưởng Nemo nghĩ ra một cách. Ông cho phun nước thật nóng ra từ các đường ống của tàu.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The warm water stopped the sea from freezing. But inside the ship, the air was getting worse and worse.",
+     "vi": "Nước ấm giữ cho biển không đóng băng. Nhưng bên trong tàu, không khí mỗi lúc một ngột ngạt hơn.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "😮‍💨 ❤️ 🧑‍🔬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Day after day, the air got worse. Soon it was very hard to breathe. The professor could not stand up.",
+     "vi": "Ngày qua ngày, không khí mỗi lúc một tệ hơn. Chẳng mấy chốc, thở cũng thấy khó. Giáo sư không đứng dậy nổi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Here, sir,\" said Conseil. He held a tank of fresh air to the professor's mouth.",
+     "vi": "\"Ông đây ạ,\" Conseil nói. Anh đưa bình không khí sạch lên miệng giáo sư.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, Conseil, you need it too,\" whispered the professor.",
+     "vi": "\"Không, Conseil, anh cũng cần nó mà,\" giáo sư thì thào.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can wait, sir,\" said Conseil. Ned nodded. \"We can all wait.\"",
+     "vi": "\"Tôi chờ được, thưa ông,\" Conseil đáp. Ned gật đầu. \"Chúng tôi đều chờ được.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They needed air too, but they gave their air to their friend.",
+     "vi": "Họ cũng cần không khí, nhưng họ nhường phần của mình cho bạn.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor could not speak. But his eyes said, \"Thank you, my friends.\"",
+     "vi": "Giáo sư không nói được. Nhưng đôi mắt ông như muốn nói: \"Cảm ơn các bạn của tôi.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Outside, only a thin piece of ice was left under the ship.",
+     "vi": "Bên ngoài, dưới đáy tàu chỉ còn lại một lớp băng mỏng.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🚢 ⬆️ 🌬️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Captain Nemo filled the ship's tanks with water, so the Nautilus became very heavy.",
+     "vi": "Thuyền trưởng Nemo cho nước vào đầy các két của tàu, thế là tàu Nautilus trở nên rất nặng.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The heavy ship pushed down on the thin ice. Crack! The ice broke, and the Nautilus was free!",
+     "vi": "Con tàu nặng trịch đè lên lớp băng mỏng. Rắc! Băng vỡ, và tàu Nautilus được tự do!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It raced north under the ice, as fast as it could go.",
+     "vi": "Nó lao về phía bắc dưới lớp băng, nhanh hết mức có thể.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then it broke up through the ice into the open air, and the hatch opened.",
+     "vi": "Rồi nó phá băng trồi lên giữa không gian thoáng đãng, và cửa sập mở ra.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cold, fresh air came in. The professor breathed and breathed. It tasted better than any food!",
+     "vi": "Không khí trong lành, mát lạnh ùa vào. Giáo sư hít thở lấy hít thở. Nó còn ngon hơn bất cứ món ăn nào!",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Air!\" laughed Ned. \"I will never complain about anything again.\"",
+     "vi": "\"Không khí!\" Ned bật cười. \"Từ giờ tôi sẽ chẳng bao giờ phàn nàn gì nữa.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Conseil smiled. \"That is a promise, Ned. I will remember it.\"",
+     "vi": "Conseil mỉm cười. \"Anh hứa rồi đấy nhé, anh Ned. Tôi sẽ nhớ đấy.\"",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🦑+ 🚢 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In April, the Nautilus was in the warm Atlantic Ocean.",
+     "vi": "Tháng Tư, tàu Nautilus đã đến vùng biển ấm Đại Tây Dương.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Conseil looked out of the big window and jumped back.",
+     "vi": "Một hôm, Conseil nhìn ra cửa kính lớn rồi giật mình lùi lại.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A giant squid was looking at him! Its eyes were huge, and its long arms moved like snakes.",
+     "vi": "Một con mực khổng lồ đang nhìn anh! Mắt nó to tướng, những cánh tay dài của nó uốn lượn như rắn.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has eight arms and two longer ones,\" said Conseil. Even now, he wanted to count!",
+     "vi": "\"Nó có tám tay và hai cái tay dài hơn,\" Conseil nói. Ngay cả lúc này, anh vẫn muốn đếm!",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the ship stopped. The squid was holding the propeller in its arms!",
+     "vi": "Rồi con tàu dừng lại. Con mực đang quấn lấy chân vịt bằng những cánh tay của nó!",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We must go out and free the ship,\" said Captain Nemo.",
+     "vi": "\"Chúng ta phải ra ngoài gỡ con tàu ra,\" thuyền trưởng Nemo nói.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🧔 🔱 🦑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The submarine came up, and Nemo opened the hatch. Ned and the professor followed him out.",
+     "vi": "Chiếc tàu ngầm nổi lên, và Nemo mở cửa sập. Ned và giáo sư theo ông ra ngoài.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a long arm came up out of the water. It curled around Captain Nemo!",
+     "vi": "Bỗng một cánh tay dài trồi lên khỏi mặt nước. Nó quấn lấy thuyền trưởng Nemo!",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ned did not wait. He threw his harpoon at the arm.",
+     "vi": "Ned không chần chừ. Anh phóng lao vào cánh tay ấy.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The squid let Nemo go. It squirted a big cloud of black ink and swam away into the deep.",
+     "vi": "Con mực buông Nemo ra. Nó phun một đám mực đen kịt rồi bơi mất xuống đáy sâu.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nemo stood up. \"Thank you again, Ned Land,\" he said quietly.",
+     "vi": "Nemo đứng dậy. \"Một lần nữa cảm ơn anh, Ned Land,\" ông khẽ nói.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Giant squids are real. Scientists first took photos of a living one in 2004.",
+     "vi": "Mực khổng lồ là có thật. Năm 2004, các nhà khoa học lần đầu tiên chụp được ảnh một con còn sống.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🧔 🏠 🛶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But Ned was not happy. Every night, he dreamed of Canada.",
+     "vi": "Nhưng Ned không vui. Đêm nào anh cũng mơ về Canada.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want to see land again,\" he said. \"I want trees, and people, and the sky.\"",
+     "vi": "\"Tôi muốn được thấy đất liền,\" anh nói. \"Tôi muốn thấy cây cối, con người và bầu trời.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor asked Captain Nemo once more. But Nemo did not answer, and he walked away.",
+     "vi": "Giáo sư lại hỏi thuyền trưởng Nemo một lần nữa. Nhưng Nemo không trả lời mà bỏ đi.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then we must escape,\" whispered Ned. \"There is a small boat on top of the ship.",
+     "vi": "\"Vậy thì chúng ta phải trốn thôi,\" Ned thì thầm. \"Trên nóc tàu có một chiếc xuồng nhỏ.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When we are near land, we will take it.\"",
+     "vi": "Khi nào đến gần đất liền, chúng ta sẽ lấy nó mà đi.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In June, they were near the coast of Norway. \"Tonight,\" said Ned. \"We go tonight.\"",
+     "vi": "Tháng Sáu, họ đến gần bờ biển Na Uy. \"Đêm nay,\" Ned nói. \"Đêm nay chúng ta đi.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor felt sad. He loved the sea. But he loved his friends more.",
+     "vi": "Giáo sư thấy buồn. Ông yêu biển cả. Nhưng ông còn yêu các bạn mình hơn.",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🌀+ 🛶 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, the three friends climbed quietly into the little boat.",
+     "vi": "Đêm đó, ba người bạn khẽ khàng trèo vào chiếc xuồng nhỏ.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, they heard the sailors shout one word. \"Maelstrom! Maelstrom!\"",
+     "vi": "Đúng lúc ấy, họ nghe các thủy thủ hét lên một từ: \"Maelstrom! Maelstrom!\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Maelstrom is a real whirlpool near the coast of Norway. It is one of the strongest in the world.",
+     "vi": "Maelstrom là một xoáy nước có thật gần bờ biển Na Uy. Nó là một trong những xoáy nước mạnh nhất thế giới.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water turned round and round, faster and faster. The Nautilus was in the middle of it!",
+     "vi": "Nước cuộn tròn, mỗi lúc một nhanh hơn. Tàu Nautilus đang ở ngay giữa vòng xoáy!",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, their little boat broke away from the ship. It spun like a leaf in the wind.",
+     "vi": "Bỗng chiếc xuồng nhỏ của họ tách khỏi con tàu. Nó quay tít như chiếc lá trong gió.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The professor hit his head, and everything went dark.",
+     "vi": "Giáo sư bị va đầu, rồi mọi thứ tối sầm lại.",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🏠 🎣 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When he opened his eyes, he was in a small, warm house.",
+     "vi": "Khi mở mắt ra, ông thấy mình đang ở trong một ngôi nhà nhỏ ấm áp.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A kind fisherman had found them on the shore of an island.",
+     "vi": "Một bác ngư dân tốt bụng đã tìm thấy họ trên bờ một hòn đảo.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Conseil and Ned were there too, safe and well. \"We are home, sir,\" said Conseil. \"Well, almost home.\"",
+     "vi": "Conseil và Ned cũng ở đó, bình an vô sự. \"Chúng ta về nhà rồi, thưa ông,\" Conseil nói. \"À, gần về đến nhà rồi.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In less than ten months, they travelled twenty thousand leagues under the sea.",
+     "vi": "Trong chưa đầy mười tháng, họ đã đi hai vạn dặm dưới đáy biển.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A league was about four kilometres. So that is about eighty thousand kilometres, or twice around the Earth!",
+     "vi": "Mỗi dặm ấy dài khoảng bốn ki-lô-mét. Vậy là khoảng tám mươi nghìn ki-lô-mét, bằng hai vòng quanh Trái Đất!",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And Captain Nemo? Nobody knows what happened to him.",
+     "vi": "Còn thuyền trưởng Nemo thì sao? Không ai biết chuyện gì đã xảy ra với ông.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I hope he is safe,\" said the professor. \"And I hope he still loves the sea.\"",
+     "vi": "\"Tôi mong ông ấy bình an,\" giáo sư nói. \"Và tôi mong ông ấy vẫn yêu biển cả.\"",
+     "audio": "audio/l81.mp3"
+    }
+   ],
+   "img": "img/p12.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "twenty-thousand-3-q1",
+   "type": "choice",
+   "prompt": "Why was the Nautilus trapped under the ice?",
+   "promptVi": "Vì sao tàu Nautilus bị mắc kẹt dưới băng?",
+   "img": "🧊",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It had no more electricity."
+    },
+    {
+     "text": "The giant squid held it."
+    },
+    {
+     "text": "An iceberg turned over and pushed it down."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "twenty-thousand-3-q2",
+   "type": "choice",
+   "prompt": "How did Conseil and Ned help the professor?",
+   "promptVi": "Conseil và Ned đã giúp giáo sư như thế nào?",
+   "img": "😮‍💨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "They carried him outside."
+    },
+    {
+     "text": "They gave him their fresh air."
+    },
+    {
+     "text": "They gave him hot soup."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "twenty-thousand-3-q3",
+   "type": "choice",
+   "prompt": "What did the giant squid do when it let Nemo go?",
+   "promptVi": "Con mực khổng lồ làm gì khi buông Nemo ra?",
+   "img": "🦑",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It squirted black ink and swam away."
+    },
+    {
+     "text": "It climbed onto the ship."
+    },
+    {
+     "text": "It broke the big window."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "twenty-thousand-3-q4",
+   "type": "choice",
+   "prompt": "Why did Ned want to escape?",
+   "promptVi": "Vì sao Ned muốn trốn đi?",
+   "img": "🏠",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He was afraid of Captain Nemo."
+    },
+    {
+     "text": "He wanted to see land and home again."
+    },
+    {
+     "text": "He wanted to hunt the squid."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "twenty-thousand-3-q5",
+   "type": "choice",
+   "prompt": "What does this chapter show us about Conseil and Ned?",
+   "promptVi": "Chương này cho ta thấy điều gì về Conseil và Ned?",
+   "img": "❤️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They did not like the professor."
+    },
+    {
+     "text": "They were true friends."
+    },
+    {
+     "text": "They wanted to stay on the Nautilus forever."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

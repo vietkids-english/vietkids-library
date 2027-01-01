@@ -1,0 +1,699 @@
+{
+ "id": "odysseus",
+ "pack": "lib-odysseus",
+ "title": "Odysseus and the Cyclops",
+ "titleVi": "Odysseus và gã khổng lồ một mắt",
+ "emoji": "🏛️",
+ "level": "g5",
+ "origin": "Greek myth from Homer's Odyssey",
+ "originVi": "Thần thoại Hy Lạp, trường ca Odyssey của Homer",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Brains can beat strength. But boasting can bring new trouble, so stay humble.",
+  "vi": "Trí khôn có thể thắng sức mạnh. Nhưng khoe khoang có thể rước thêm họa, nên hãy khiêm tốn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hero",
+   "vi": "người anh hùng",
+   "img": "🦸",
+   "audio": "audio/w-hero.mp3"
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🏝️",
+   "audio": "audio/w-island.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🕳️",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "giant",
+   "vi": "người khổng lồ",
+   "img": "👹",
+   "audio": "audio/w-giant.mp3"
+  },
+  {
+   "word": "sheep",
+   "vi": "con cừu",
+   "img": "🐑",
+   "audio": "audio/w-sheep.mp3"
+  },
+  {
+   "word": "trick",
+   "vi": "mưu kế",
+   "img": "🧠",
+   "audio": "audio/w-trick.mp3"
+  },
+  {
+   "word": "escape",
+   "vi": "trốn thoát",
+   "img": "🏃",
+   "audio": "audio/w-escape.mp3"
+  },
+  {
+   "word": "boast",
+   "vi": "khoe khoang",
+   "img": "📢",
+   "audio": "audio/w-boast.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "island",
+   "art": "⛵ 🧔 🏝️ 🌅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Odysseus was a Greek hero, famous for his clever mind. The great war was over at last.",
+     "vi": "Odysseus là một người anh hùng Hy Lạp, nổi tiếng mưu trí. Cuộc chiến lớn cuối cùng đã kết thúc.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All he wanted was to sail home to his island, to his wife and his young son.",
+     "vi": "Ông chỉ muốn giong buồm về hòn đảo quê nhà, với vợ và cậu con trai nhỏ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the wind blew his ships far away, to places that were on no map.",
+     "vi": "Nhưng gió đã thổi đoàn thuyền đi thật xa, đến những nơi chẳng có trên bản đồ nào.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, they saw a wild green island. Smoke was rising from a hill.",
+     "vi": "Một chiều nọ, họ thấy một hòn đảo xanh hoang vu. Khói bốc lên từ một ngọn đồi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Somebody lives there,\" said Odysseus. \"I want to know who.\"",
+     "vi": "\"Có người sống ở đó,\" Odysseus nói. \"Ta muốn biết đó là ai.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do we have to know?\" asked Perimedes, a young sailor. \"We only need water!\"",
+     "vi": "\"Mình có cần biết không ạ?\" anh thủy thủ trẻ Perimedes hỏi. \"Mình chỉ cần nước thôi mà!\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Odysseus smiled, took a bag of strong wine, and chose twelve men.",
+     "vi": "Odysseus mỉm cười, xách theo một túi rượu mạnh, rồi chọn mười hai người.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🕳️ 🧀 🐑 🧔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They climbed up and found a cave as big as a palace. Nobody was at home.",
+     "vi": "Họ leo lên và tìm thấy một cái hang rộng như cung điện. Không có ai ở nhà.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cheeses filled the shelves. Little lambs cried behind a fence.",
+     "vi": "Pho mát chất đầy các giá. Lũ cừu non kêu be be sau hàng rào.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at this bowl of milk!\" said Perimedes. \"I could swim in it!\"",
+     "vi": "\"Nhìn bát sữa này!\" Perimedes nói. \"Tôi bơi trong đó được luôn!\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everything here is too big,\" said another man. \"Please, let's take some cheese and run.\"",
+     "vi": "\"Ở đây cái gì cũng to quá,\" một người khác nói. \"Xin ông, lấy ít pho mát rồi chạy thôi.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was good advice. But Odysseus was curious.",
+     "vi": "Đó là lời khuyên hay. Nhưng Odysseus lại tò mò.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A good host gives presents to his guests,\" he said. \"We will wait and meet him.\"",
+     "vi": "\"Chủ nhà tử tế thì sẽ tặng quà cho khách,\" ông nói. \"Ta sẽ đợi để gặp ông ấy.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So they lit a small fire, ate some cheese, and waited.",
+     "vi": "Thế là họ nhóm một đống lửa nhỏ, ăn chút pho mát và ngồi chờ.",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "island",
+   "art": "👹 🐑 🪨 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At sunset, the ground began to shake. Boom. Boom. Boom.",
+     "vi": "Lúc hoàng hôn, mặt đất bắt đầu rung. Ầm. Ầm. Ầm.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A flock of sheep ran into the cave, and behind them came their master.",
+     "vi": "Một đàn cừu chạy ùa vào hang, theo sau là ông chủ của chúng.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was Polyphemus, a Cyclops, a giant with only one eye in the middle of his forehead.",
+     "vi": "Đó là Polyphemus, một Cyclops, gã khổng lồ chỉ có một mắt giữa trán.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He picked up a rock as big as a house and closed the door with it.",
+     "vi": "Hắn nhấc tảng đá to bằng ngôi nhà và chặn cửa lại.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he lit his fire, and he saw them.",
+     "vi": "Rồi hắn nhóm lửa, và nhìn thấy họ.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Strangers!\" His voice was like thunder. \"Who are you?\"",
+     "vi": "\"Người lạ!\" Giọng hắn như sấm. \"Các ngươi là ai?\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are sailors,\" said Odysseus. \"We ask you to be kind to your guests.\"",
+     "vi": "\"Chúng tôi là thủy thủ,\" Odysseus nói. \"Xin ông rộng lòng với khách.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The giant laughed until the cheeses fell off the shelves.",
+     "vi": "Gã khổng lồ cười đến mức pho mát trên giá rơi lộp bộp.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "island",
+   "art": "👹 🧔 🧔 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I am not afraid of your gods,\" said Polyphemus. Then he grabbed two sailors and ate them for supper.",
+     "vi": "\"Ta chẳng sợ thần thánh nào của ngươi,\" Polyphemus nói. Rồi hắn tóm hai thủy thủ ăn làm bữa tối.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After that, he lay down among his sheep and began to snore.",
+     "vi": "Xong, hắn nằm xuống giữa đàn cừu và ngáy vang.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Perimedes was shaking. \"He is asleep,\" he whispered. \"Take your sword. Kill him now!\"",
+     "vi": "Perimedes run lẩy bẩy. \"Hắn ngủ rồi,\" anh thì thầm. \"Ông rút gươm ra. Giết hắn ngay đi!\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Odysseus put his hand on his sword. Then he looked at the door.",
+     "vi": "Odysseus đặt tay lên chuôi gươm. Rồi ông nhìn ra cửa.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And who will move that rock?\" he said. \"If he dies, we will stay here forever.\"",
+     "vi": "\"Thế ai sẽ dời tảng đá kia?\" ông nói. \"Hắn chết thì ta kẹt ở đây mãi mãi.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, nobody slept. Odysseus sat and thought about his trick.",
+     "vi": "Đêm đó không ai ngủ. Odysseus ngồi nghĩ mưu.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🪵 🧔 🔥 ~🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, Polyphemus led his sheep out and shut the men inside.",
+     "vi": "Sáng ra, Polyphemus lùa cừu đi ăn và nhốt đoàn người bên trong.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now work!\" said Odysseus. He had found the giant's walking stick, as long as a ship's mast.",
+     "vi": "\"Làm việc thôi!\" Odysseus nói. Ông đã tìm thấy cây gậy của gã khổng lồ, dài như cột buồm.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They cut it, made one end sharp, and hid it under the straw.",
+     "vi": "Họ chặt bớt, vót nhọn một đầu, rồi giấu dưới đống rơm.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What if he finds it?\" asked Perimedes.",
+     "vi": "\"Nhỡ hắn tìm thấy thì sao?\" Perimedes hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then we must be very polite,\" said Odysseus.",
+     "vi": "\"Thì ta phải thật lễ phép,\" Odysseus đáp.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Perimedes did not laugh. His knees were knocking together.",
+     "vi": "Perimedes không cười nổi. Hai đầu gối anh cứ va vào nhau.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Odysseus put a hand on his shoulder. \"I brought you into this cave. I will bring you out.\"",
+     "vi": "Odysseus đặt tay lên vai anh. \"Ta đã đưa anh vào hang này. Ta sẽ đưa anh ra.\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🍷 👹 🧔 ~🧠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the evening, the giant came home hungry again. Odysseus walked up to him with a bowl.",
+     "vi": "Buổi tối, gã khổng lồ về, lại đói meo. Odysseus bưng một cái bát tiến đến.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cyclops,\" he said, \"try this. It is the best wine from our ship.\"",
+     "vi": "\"Này Cyclops,\" ông nói, \"nếm thử đi. Đây là rượu ngon nhất trên thuyền chúng tôi.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Polyphemus drank it in one gulp. \"Delicious! More!\"",
+     "vi": "Polyphemus uống một hơi cạn sạch. \"Ngon quá! Thêm nữa!\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He drank three bowls, and his words became slow and soft.",
+     "vi": "Hắn uống ba bát, giọng bắt đầu lè nhè.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tell me your name, little man, and I will give you a present.\"",
+     "vi": "\"Cho ta biết tên đi, gã tí hon, ta sẽ tặng ngươi một món quà.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My name is Nobody,\" said Odysseus. \"All my friends call me Nobody.\"",
+     "vi": "\"Tên tôi là Không Ai,\" Odysseus nói. \"Bạn bè đều gọi tôi là Không Ai.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then here is your present, Nobody. I will eat you last!\"",
+     "vi": "\"Quà của ngươi đây, Không Ai. Ta sẽ ăn ngươi sau cùng!\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "island",
+   "art": "😴 👹 🪵 ~💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The giant laughed at his own joke, fell on his back and slept.",
+     "vi": "Gã khổng lồ cười khoái chí vì câu đùa của mình, rồi ngã ngửa ra ngủ.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Odysseus pushed the end of the pole into the fire until it smoked and glowed.",
+     "vi": "Odysseus dúi đầu cây gậy vào lửa cho đến khi nó bốc khói đỏ rực.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now!\" he whispered. Together, the men drove the hot pole at the giant's eye.",
+     "vi": "\"Ngay bây giờ!\" ông thì thào. Cả toán cùng thúc đầu gậy nóng vào mắt gã khổng lồ.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Polyphemus woke with a scream. He could not see anything at all.",
+     "vi": "Polyphemus choàng dậy, hét toáng lên. Hắn chẳng còn nhìn thấy gì nữa.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The other Cyclopes heard him and came running to the door. \"Who is hurting you?\" they shouted.",
+     "vi": "Các Cyclops khác nghe thấy liền chạy đến cửa. \"Ai đang làm hại ngươi?\" chúng hét.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody!\" cried Polyphemus. \"Nobody is hurting me!\"",
+     "vi": "\"Không Ai!\" Polyphemus gào. \"Không Ai đang làm hại ta!\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then stop making noise and go to sleep,\" they said, and walked home.",
+     "vi": "\"Thế thì đừng làm ồn nữa, ngủ đi,\" chúng nói rồi bỏ về.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🐑 🪢 🧔 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The danger was not over. The giant sat awake by the door, feeling for them with his long arms.",
+     "vi": "Nguy hiểm vẫn chưa hết. Gã khổng lồ ngồi thức bên cửa, quờ đôi tay dài tìm họ.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How can we escape now?\" whispered Perimedes. \"He cannot see, but he can feel.\"",
+     "vi": "\"Giờ mình trốn thoát kiểu gì?\" Perimedes thì thào. \"Hắn không thấy, nhưng hắn sờ được.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Odysseus looked at the big, fat sheep with their thick wool. Then he smiled.",
+     "vi": "Odysseus ngắm mấy con cừu to béo, lông dày. Rồi ông mỉm cười.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Very quietly, he tied the sheep together, three by three.",
+     "vi": "Thật khẽ, ông buộc cừu lại, cứ ba con một.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each man will travel under the middle one,\" he said.",
+     "vi": "\"Mỗi người sẽ đi dưới bụng con ở giữa,\" ông nói.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Under a sheep?\" said Perimedes. \"My mother must never hear about this.\"",
+     "vi": "\"Dưới bụng cừu á?\" Perimedes nói. \"Đừng ai kể chuyện này cho mẹ tôi nhé.\"",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🐑 🧔 👹 ~🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, the sheep wanted to eat grass. Polyphemus moved the rock and sat in the door.",
+     "vi": "Sáng đến, đàn cừu đòi ra ăn cỏ. Polyphemus lăn đá ra rồi ngồi chắn cửa.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You will not get past me, Nobody,\" he said, and he felt the back of every sheep.",
+     "vi": "\"Ngươi không qua được ta đâu, Không Ai,\" hắn nói, rồi sờ lưng từng con cừu.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the men were not on the backs. They were hanging under the bellies!",
+     "vi": "Nhưng người đâu có ở trên lưng. Họ đang treo dưới bụng cừu!",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Odysseus went last, under the biggest ram. He held the thick wool with both hands.",
+     "vi": "Odysseus ra sau cùng, dưới bụng con cừu đực to nhất. Ông bám chặt lớp len dày bằng cả hai tay.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The giant stopped that ram. \"My old friend,\" he said, \"why are you last today? Are you sad for my eye?\"",
+     "vi": "Gã khổng lồ chặn nó lại. \"Bạn già của ta,\" hắn nói, \"sao hôm nay mày ra cuối? Mày buồn vì mắt ta à?\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Odysseus did not breathe. At last, the huge hand let go.",
+     "vi": "Odysseus nín thở. Cuối cùng, bàn tay khổng lồ cũng buông ra.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "island",
+   "art": "⛵ 📢 👹 🌊 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They ran to the ship, pulled the sheep on board and rowed hard.",
+     "vi": "Họ chạy ra thuyền, đẩy cừu lên và chèo cật lực.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When they were far from the shore, Odysseus stood up. He was full of pride.",
+     "vi": "Khi đã xa bờ, Odysseus đứng dậy. Lòng ông đầy kiêu hãnh.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cyclops!\" he shouted.",
+     "vi": "\"Cyclops!\" ông hét.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Quiet!\" begged Perimedes. \"He will hear us!\"",
+     "vi": "\"Ông im đi!\" Perimedes van nài. \"Hắn nghe thấy mất!\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Odysseus wanted the whole world to know how clever he was.",
+     "vi": "Nhưng Odysseus muốn cả thế giới biết mình khôn ngoan đến thế nào.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This was his boast: \"If someone asks who beat you, say it was Odysseus of Ithaca!\"",
+     "vi": "Và đây là lời khoe của ông: \"Có ai hỏi kẻ nào thắng ngươi, hãy bảo đó là Odysseus xứ Ithaca!\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A giant rock flew through the air and splashed beside the ship. The wave nearly turned it over.",
+     "vi": "Một tảng đá khổng lồ bay vút qua, rơi ùm cạnh thuyền. Con sóng suýt lật úp thuyền.",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🌊 ⛈️ ⛵ 🧔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Polyphemus lifted his hands and cried, \"Father Poseidon, god of the sea, hear me!",
+     "vi": "Rồi Polyphemus giơ hai tay kêu: \"Cha Poseidon, thần biển cả, hãy nghe con!",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Do not let Odysseus reach home. Or let him come late, alone and very sad.\"",
+     "vi": "Đừng để Odysseus về được nhà. Hoặc nếu về, hãy để hắn về muộn, đơn độc và khổ sở.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Far below the waves, the god was listening.",
+     "vi": "Sâu dưới lòng biển, vị thần đang lắng nghe.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Storms came, one after another. Odysseus lost his ships and, in the end, all his friends.",
+     "vi": "Bão nối tiếp bão. Odysseus mất những con thuyền, và cuối cùng mất cả bạn bè.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It took him ten long years to see his home again.",
+     "vi": "Phải mười năm ròng ông mới được thấy lại quê nhà.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On dark nights, he often remembered that one proud shout.",
+     "vi": "Những đêm tối trời, ông thường nhớ tiếng hét kiêu ngạo ấy.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His clever trick had saved his men. His boast had cost them dearly.",
+     "vi": "Mưu khôn đã cứu người của ông. Lời khoe khoang đã khiến họ trả giá đắt.",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "odysseus-q1",
+   "type": "choice",
+   "prompt": "Why did Odysseus wait in the cave?",
+   "promptVi": "Vì sao Odysseus ở lại đợi trong hang?",
+   "img": "🕳️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He was curious and hoped for a present."
+    },
+    {
+     "text": "His ship was broken."
+    },
+    {
+     "text": "He was too tired to walk."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "odysseus-q2",
+   "type": "choice",
+   "prompt": "Why did he not kill the sleeping giant?",
+   "promptVi": "Vì sao ông không giết gã khổng lồ đang ngủ?",
+   "img": "🪨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Only the giant could move the rock."
+    },
+    {
+     "text": "He had no sword."
+    },
+    {
+     "text": "The giant was his friend."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "odysseus-q3",
+   "type": "choice",
+   "prompt": "What name did Odysseus give?",
+   "promptVi": "Odysseus xưng tên là gì?",
+   "img": "🧔",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Nobody."
+    },
+    {
+     "text": "Somebody."
+    },
+    {
+     "text": "Poseidon."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "odysseus-q4",
+   "type": "choice",
+   "prompt": "How did the men get out of the cave?",
+   "promptVi": "Họ ra khỏi hang bằng cách nào?",
+   "img": "🐑",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They held on under the sheep."
+    },
+    {
+     "text": "They hid in the cheese baskets."
+    },
+    {
+     "text": "They dug a tunnel."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "odysseus-q5",
+   "type": "choice",
+   "prompt": "What brought him new trouble?",
+   "promptVi": "Điều gì rước thêm họa cho ông?",
+   "img": "📢",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He rowed too slowly."
+    },
+    {
+     "text": "He took too much cheese."
+    },
+    {
+     "text": "He proudly shouted his real name."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "folk"
+}

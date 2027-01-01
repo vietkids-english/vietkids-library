@@ -1,0 +1,654 @@
+{
+ "id": "adv-cave",
+ "pack": "lib-adv-cave",
+ "title": "Lost in the Cave",
+ "titleVi": "Lạc trong hang động",
+ "emoji": "🦇",
+ "level": "g4",
+ "origin": "VietKids English Adventure (original)",
+ "originVi": "Truyện phiêu lưu VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Stay with your group. If you get lost, stay calm and stay still.",
+  "vi": "Hãy đi cùng đoàn. Nếu bị lạc, hãy bình tĩnh và đứng yên.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🕳️",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "guide",
+   "vi": "người dẫn đường",
+   "img": "🧭",
+   "audio": "audio/w-guide.mp3"
+  },
+  {
+   "word": "helmet",
+   "vi": "mũ bảo hộ",
+   "img": "⛑️",
+   "audio": "audio/w-helmet.mp3"
+  },
+  {
+   "word": "whistle",
+   "vi": "cái còi",
+   "img": "📣",
+   "audio": "audio/w-whistle.mp3"
+  },
+  {
+   "word": "echo",
+   "vi": "tiếng vọng",
+   "img": "🔊",
+   "audio": "audio/w-echo.mp3"
+  },
+  {
+   "word": "bat",
+   "vi": "con dơi",
+   "img": "🦇",
+   "audio": "audio/w-bat.mp3"
+  },
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "🦀",
+   "audio": "audio/w-crab.mp3"
+  },
+  {
+   "word": "lost",
+   "vi": "bị lạc",
+   "img": "❓",
+   "audio": "audio/w-lost.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "cave",
+   "art": "⛑️ 📣 ☝️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh and his friend Leo were going to Phong Nha Cave.",
+     "vi": "Minh và bạn là Leo được đi thăm động Phong Nha.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their guide was Uncle Tuan. He gave everybody a helmet with a lamp.",
+     "vi": "Người dẫn đường là chú Tuấn. Chú phát cho mỗi người một chiếc mũ có đèn.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he gave each child a small whistle.",
+     "vi": "Rồi chú phát cho mỗi bạn nhỏ một cái còi con.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Listen,\" said Uncle Tuan. \"I have two rules.\"",
+     "vi": "\"Nghe này,\" chú Tuấn nói. \"Chú có hai luật.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rule one,\" he said, \"stay with the group.\"",
+     "vi": "\"Luật một,\" chú nói, \"phải đi cùng đoàn.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rule two,\" he went on, \"if you are lost, stay still and blow three times.\"",
+     "vi": "\"Luật hai,\" chú nói tiếp, \"nếu bị lạc thì đứng yên, thổi còi ba tiếng.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Easy!\" said Leo. He blew his whistle. Tweet!",
+     "vi": "\"Dễ ợt!\" Leo nói rồi thổi còi luôn. Tuýt!",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not now!\" said everyone, with their hands over their ears.",
+     "vi": "\"Chưa phải lúc!\" mọi người bịt tai kêu lên.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Uncle Tuan counted everybody. Ten!",
+     "vi": "Chú Tuấn đếm người trong đoàn. Mười!",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🛶 🌊 🕳️ ~🔊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A small boat took them along the river into the mountain.",
+     "vi": "Chiếc thuyền nhỏ đưa họ theo dòng sông chui vào lòng núi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bright day became smaller and smaller behind them.",
+     "vi": "Ánh sáng ban ngày phía sau nhỏ dần, nhỏ dần.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside, the air was cool. The water was black and quiet.",
+     "vi": "Bên trong mát lạnh. Nước đen và lặng.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello!\" said Leo. \"Hello... hello... hello,\" said the cave.",
+     "vi": "\"Xin chào!\" Leo gọi. \"Chào... chào... chào,\" hang đáp lại.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"An echo!\" Leo cried, and he stood up to sing. The boat rocked.",
+     "vi": "\"Có tiếng vọng!\" Leo reo lên rồi đứng dậy hát. Thuyền chòng chành.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit down, singer!\" said Uncle Tuan.",
+     "vi": "\"Ngồi xuống đi, ca sĩ!\" chú Tuấn nhắc.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo sat down fast, but he finished his song.",
+     "vi": "Leo ngồi phắt xuống, nhưng vẫn hát nốt bài.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The cave sings better than you,\" said Minh.",
+     "vi": "\"Cái hang hát hay hơn cậu,\" Minh bảo.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Above them, the roof was as high as a house.",
+     "vi": "Trên đầu họ, vòm hang cao bằng cả ngôi nhà.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "⛰️ 💧 🐘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They left the boat and walked on a sandy path.",
+     "vi": "Họ rời thuyền, đi bộ trên lối cát.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tall stones hung from the roof. More stones grew up from the floor.",
+     "vi": "Đá dài rủ từ trần xuống. Đá khác lại mọc từ nền lên.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Drip! A drop of water fell on Minh's nose.",
+     "vi": "Tách! Một giọt nước rơi trúng mũi Minh.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Water carries a little bit of stone,\" said Uncle Tuan.",
+     "vi": "\"Nước mang theo một tí đá,\" chú Tuấn giảng.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Drop by drop, it builds these shapes,\" he went on. \"It takes thousands of years.\"",
+     "vi": "\"Từng giọt một, nó đắp nên những hình này,\" chú kể tiếp. \"Mất hàng nghìn năm đấy.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That one is an elephant,\" said Leo. \"An elephant wearing glasses!\"",
+     "vi": "\"Hòn kia là con voi,\" Leo nói. \"Voi đeo kính!\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh looked hard. \"I think it looks like your grandpa.\"",
+     "vi": "Minh nhìn kỹ. \"Tớ thấy giống ông cậu thì có.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No way,\" said Leo. \"My grandpa never stands so still!\"",
+     "vi": "\"Còn lâu,\" Leo đáp. \"Ông tớ có bao giờ đứng yên thế đâu!\"",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🦇 🤫 🦀 ~👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Farther inside, Uncle Tuan put a finger on his lips.",
+     "vi": "Vào sâu hơn, chú Tuấn đặt ngón tay lên môi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Whisper,\" he said. \"The bats are sleeping up there.\"",
+     "vi": "\"Nói khẽ thôi,\" chú bảo. \"Trên kia dơi đang ngủ.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Small dark bats hung upside down, like little bags.",
+     "vi": "Mấy chú dơi đen nhỏ treo ngược, như những cái túi con.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The group moved on slowly. But Leo saw something in a pool.",
+     "vi": "Cả đoàn chậm rãi đi tiếp. Nhưng Leo thấy có gì trong vũng nước.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a tiny white crab.",
+     "vi": "Một con cua trắng bé tí.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Minh, look!\" he whispered. \"It has no eyes!\"",
+     "vi": "\"Minh, nhìn này!\" cậu thì thầm. \"Nó không có mắt!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We must go,\" said Minh. \"Rule one!\"",
+     "vi": "\"Phải đi thôi,\" Minh nói. \"Luật một đấy!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just ten seconds,\" said Leo. The crab crawled behind a rock.",
+     "vi": "\"Mười giây thôi,\" Leo nói. Con cua bò ra sau tảng đá.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo followed it, and Minh followed Leo. Nobody saw them go.",
+     "vi": "Leo bám theo cua, Minh bám theo Leo. Chẳng ai trông thấy.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🌑 🔊 😨 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ten seconds became ten minutes.",
+     "vi": "Mười giây hoá thành mười phút.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh waited. He could not leave his friend alone.",
+     "vi": "Minh đứng đợi. Cậu không nỡ bỏ bạn một mình.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last Leo looked up. \"Where is everybody?\"",
+     "vi": "Mãi sau Leo mới ngẩng lên. \"Mọi người đâu hết rồi?\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were no other lamps and no voices. It was very dark.",
+     "vi": "Không còn ánh đèn nào khác, không một tiếng người. Tối om.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh's heart went bump, bump, bump.",
+     "vi": "Tim Minh đập thình thịch.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Uncle Tuan!\" shouted Leo. \"Tuan... Tuan... Tuan,\" said the echo.",
+     "vi": "\"Chú Tuấn ơi!\" Leo hét. \"Tuấn... Tuấn... Tuấn,\" tiếng vọng đáp.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are we lost?\" \"Lost... lost... lost,\" said the cave.",
+     "vi": "\"Mình bị lạc à?\" \"Lạc... lạc... lạc,\" hang nhắc lại.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo started to run, but Minh caught his jacket.",
+     "vi": "Leo định chạy, nhưng Minh túm áo phao giữ lại.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No! Rule two. We stay still.\"",
+     "vi": "\"Không được! Luật hai. Đứng yên.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But it is dark!\" \"The dark cannot bite,\" said Minh.",
+     "vi": "\"Nhưng tối lắm!\" \"Bóng tối có cắn đâu,\" Minh nói.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🔦 📣 💧 ~🤞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They sat on a flat rock.",
+     "vi": "Hai cậu ngồi xuống một tảng đá phẳng.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Turn off your lamp,\" said Minh. \"We can save it for later.\"",
+     "vi": "\"Tắt đèn của cậu đi,\" Minh bảo. \"Để dành pin lát nữa dùng.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they blew their whistles. Tweet! Tweet! Tweet! They waited. Nothing.",
+     "vi": "Rồi hai cậu thổi còi. Tuýt! Tuýt! Tuýt! Chờ mãi. Im phắc.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only the water answered: drip, drip, drip.",
+     "vi": "Chỉ có nước trả lời: tách, tách, tách.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo's lip shook. \"What if nobody hears us?\"",
+     "vi": "Môi Leo run run. \"Nhỡ chẳng ai nghe thấy thì sao?\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Uncle Tuan will count heads,\" said Minh. \"Let's count drops.\"",
+     "vi": "\"Chú Tuấn sẽ đếm đầu người,\" Minh nói. \"Còn mình đếm giọt nước.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After forty drops, they blew again. Then Leo asked a riddle.",
+     "vi": "Được bốn mươi giọt, họ lại thổi. Rồi Leo ra câu đố.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What can talk but has no mouth?\"",
+     "vi": "\"Cái gì không có miệng mà vẫn biết nói?\"",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "📣 💡 🤗 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"An echo!\" It was very easy, but Minh still laughed.",
+     "vi": "\"Tiếng vọng!\" Dễ ợt, thế mà Minh vẫn cười.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he stopped. \"Shh! Listen!\"",
+     "vi": "Rồi cậu im bặt. \"Suỵt! Nghe kìa!\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Far, far away: tweet, tweet, tweet!",
+     "vi": "Từ xa, xa lắm: tuýt, tuýt, tuýt!",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boys blew so hard that their faces turned red.",
+     "vi": "Hai cậu thổi lấy thổi để, đỏ cả mặt.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are here! We are here!\" \"Here... here... here!\"",
+     "vi": "\"Bọn cháu ở đây! Ở đây!\" \"Đây... đây... đây!\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A small light appeared. It grew bigger and bigger.",
+     "vi": "Một đốm sáng hiện ra, to dần, to dần.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Here they are!\" It was Uncle Tuan. He hugged them both.",
+     "vi": "\"Đây rồi!\" Chú Tuấn đây. Chú ôm chầm cả hai.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His hands were shaking a little.",
+     "vi": "Tay chú hơi run.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he counted. \"One, two. Good. I like that number.\"",
+     "vi": "Rồi chú đếm: \"Một, hai. Tốt. Chú ưng con số này.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at his shoes. \"It was my fault. I followed a crab.\"",
+     "vi": "Leo cúi nhìn mũi giày. \"Tại cháu ạ. Cháu đi theo một con cua.\"",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🦀 ☀️ 🌳 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"You sat still, and that was good,\" said Uncle Tuan. \"But remember rule one!\"",
+     "vi": "\"Các cháu ngồi yên là giỏi,\" chú Tuấn nói. \"Nhưng nhớ luật một đấy!\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the way back, Uncle Tuan showed everybody the little crab.",
+     "vi": "Trên đường về, chú Tuấn chỉ cho cả đoàn xem chú cua nhỏ.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In the dark, eyes are not much use,\" he said.",
+     "vi": "\"Trong bóng tối thì mắt chẳng mấy khi được việc,\" chú nói.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This crab feels its way with its legs,\" he explained.",
+     "vi": "\"Con cua này dùng chân dò đường,\" chú giải thích.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long, long ago, its family had eyes. Very slowly, the eyes disappeared.\"",
+     "vi": "\"Xa xưa lắm, tổ tiên nhà nó có mắt. Rồi qua rất nhiều đời, mắt mất dần.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Outside, the sun was warm. Leo had never seen such green trees.",
+     "vi": "Ra ngoài, nắng ấm. Leo chưa bao giờ thấy cây xanh đến thế.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have a new rule,\" he said. \"Rule three!\"",
+     "vi": "\"Cháu có luật mới,\" cậu nói. \"Luật ba!\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If you want to see a crab, tell everybody first!\"",
+     "vi": "\"Muốn xem cua thì phải báo cho mọi người trước!\"",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "adv-cave-q1",
+   "type": "choice",
+   "prompt": "What did Uncle Tuan give each child?",
+   "promptVi": "Chú Tuấn phát gì cho mỗi bạn nhỏ?",
+   "img": "📣",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A phone."
+    },
+    {
+     "text": "A whistle."
+    },
+    {
+     "text": "A rope."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "adv-cave-q2",
+   "type": "choice",
+   "prompt": "What did Leo follow?",
+   "promptVi": "Leo đi theo con gì?",
+   "img": "🦀",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A small fish."
+    },
+    {
+     "text": "A white crab."
+    },
+    {
+     "text": "A black bat."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "adv-cave-q3",
+   "type": "choice",
+   "prompt": "How many times must you blow if you are lost?",
+   "promptVi": "Bị lạc thì phải thổi mấy tiếng?",
+   "img": "🔢",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Two times."
+    },
+    {
+     "text": "Ten times."
+    },
+    {
+     "text": "Three times."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "adv-cave-q4",
+   "type": "choice",
+   "prompt": "Why did Minh turn off one lamp?",
+   "promptVi": "Vì sao Minh bảo tắt một đèn?",
+   "img": "🔦",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "To wake the bats."
+    },
+    {
+     "text": "To save it for later."
+    },
+    {
+     "text": "To hide from Uncle Tuan."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "adv-cave-q5",
+   "type": "choice",
+   "prompt": "Why does the cave crab have no eyes?",
+   "promptVi": "Vì sao cua trong hang không có mắt?",
+   "img": "👀",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It is still a baby."
+    },
+    {
+     "text": "Eyes do not help much in the dark."
+    },
+    {
+     "text": "The bats took them."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

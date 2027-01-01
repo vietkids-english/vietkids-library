@@ -1,0 +1,158 @@
+{
+  "id": "lib-fox-grapes",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Fox and the Grapes",
+  "titleVi": "Cáo và chùm nho",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Ngụ ngôn Aesop (Hy Lạp) (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/fox-grapes",
+  "bytes": 436880,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 641,
+      "sha": "c77305240dec93e3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 12909,
+      "sha": "4c8cb3c2b0b2bb1d"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 15213,
+      "sha": "c171197ab16f965e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15309,
+      "sha": "bef61151514cbf53"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 21549,
+      "sha": "7fc6e7450ee5ec81"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 18477,
+      "sha": "bf1a87f23286ae8f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 21261,
+      "sha": "0f4f29e7bc11f5e7"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 23661,
+      "sha": "5d56b96503c46339"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 23565,
+      "sha": "b539ac52f077bc66"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 22797,
+      "sha": "6ed5121799e0e8a0"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 18573,
+      "sha": "8327358262329b7c"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 32301,
+      "sha": "9e5b8bb239472c4a"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 20397,
+      "sha": "4911a490913edab2"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11565,
+      "sha": "162f9c693472a713"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13485,
+      "sha": "68c22ebb9b0d6b3f"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 16461,
+      "sha": "92dada73981a9d55"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12045,
+      "sha": "0e49cccc93e6225f"
+    },
+    {
+      "path": "audio/w-fox.mp3",
+      "bytes": 10604,
+      "sha": "285e3c4d4cbdc085"
+    },
+    {
+      "path": "audio/w-grapes.mp3",
+      "bytes": 10028,
+      "sha": "169999884b1d11d4"
+    },
+    {
+      "path": "audio/w-hungry.mp3",
+      "bytes": 11612,
+      "sha": "8a262a3cf2015fa9"
+    },
+    {
+      "path": "audio/w-jump.mp3",
+      "bytes": 9596,
+      "sha": "268ec7350a16b4ce"
+    },
+    {
+      "path": "audio/w-sour.mp3",
+      "bytes": 10316,
+      "sha": "133d2d0c80274a31"
+    },
+    {
+      "path": "audio/w-sweet.mp3",
+      "bytes": 10316,
+      "sha": "5af02b8bafa45d6d"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12238,
+      "sha": "a9adce45e85557e9"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 23792,
+      "sha": "4bb0829da4fd93f7"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21668,
+      "sha": "14511bc269d2141c"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12020,
+      "sha": "ea32747cd107f1ab"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4481,
+      "sha": "3fed0871f4107150"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

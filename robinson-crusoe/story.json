@@ -1,0 +1,528 @@
+{
+ "id": "robinson-crusoe",
+ "pack": "lib-robinson-crusoe",
+ "title": "Robinson Crusoe 1: The Shipwreck",
+ "titleVi": "Rô-bin-xơn Cru-xô 1: Con tàu đắm",
+ "emoji": "🏝️",
+ "level": "g4",
+ "origin": "Daniel Defoe's novel (1719)",
+ "originVi": "Tiểu thuyết của Daniel Defoe (1719) · Chương 1",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When things go wrong, do not give up. Look at what you still have.",
+  "vi": "Khi gặp chuyện không may, đừng bỏ cuộc. Hãy nhìn vào những gì mình vẫn còn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sailor",
+   "vi": "thủy thủ",
+   "img": "🧑‍✈️",
+   "audio": "audio/w-sailor.mp3"
+  },
+  {
+   "word": "storm",
+   "vi": "cơn bão",
+   "img": "⛈️",
+   "audio": "audio/w-storm.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "con sóng",
+   "img": "🌊",
+   "audio": "audio/w-wave.mp3"
+  },
+  {
+   "word": "shipwreck",
+   "vi": "vụ đắm tàu",
+   "img": "🚢",
+   "audio": "audio/w-shipwreck.mp3"
+  },
+  {
+   "word": "rope",
+   "vi": "dây thừng",
+   "img": "🪢",
+   "audio": "audio/w-rope.mp3"
+  },
+  {
+   "word": "raft",
+   "vi": "chiếc bè",
+   "img": "🪵",
+   "audio": "audio/w-raft.mp3"
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🏝️",
+   "audio": "audio/w-island.mp3"
+  },
+  {
+   "word": "alone",
+   "vi": "một mình",
+   "img": "🧍",
+   "audio": "audio/w-alone.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🏠 👨 ~😟 ⛵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Robinson Crusoe lived in York, in England. Since he was a small boy, he dreamed about the sea.",
+     "vi": "Rô-bin-xơn Cru-xô sống ở thành phố York, nước Anh. Từ khi còn bé, anh đã mơ về biển cả.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please stay at home, my son,\" said his father. \"The sea is dangerous.\"",
+     "vi": "\"Con ở nhà đi con,\" cha anh nói. \"Biển nguy hiểm lắm.\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But I want to see the world!\" said Robinson.",
+     "vi": "\"Nhưng con muốn đi khắp thế giới!\" Rô-bin-xơn đáp.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not listen to his father. He became a sailor and went on many long trips.",
+     "vi": "Anh không nghe lời cha. Anh trở thành thủy thủ và đi nhiều chuyến biển xa.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Years later, in 1659, he joined a ship in Brazil. It was going to Africa.",
+     "vi": "Nhiều năm sau, vào năm 1659, anh lên một con tàu ở Bra-xin. Con tàu đi sang châu Phi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This will be my best adventure,\" he said. He did not know how right he was!",
+     "vi": "\"Đây sẽ là chuyến phiêu lưu tuyệt nhất của mình,\" anh nói. Anh đâu biết mình nói đúng đến thế!",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "⛵ 🌊+ ⛈️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "For twelve days, the sky was black. A terrible storm hit the ship.",
+     "vi": "Suốt mười hai ngày, bầu trời tối đen. Một cơn bão khủng khiếp ập vào con tàu.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wind screamed, and the rain fell like stones.",
+     "vi": "Gió gào rít, mưa rơi như ném đá.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The waves were as high as mountains. Water came onto the deck again and again.",
+     "vi": "Sóng cao như núi. Nước tràn lên boong hết lần này đến lần khác.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hold on to the ropes!\" shouted the captain.",
+     "vi": "\"Bám chặt lấy dây!\" thuyền trưởng hét.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Robinson held a rope with both hands. He was cold, wet and very afraid.",
+     "vi": "Rô-bin-xơn bám sợi dây bằng cả hai tay. Anh lạnh, ướt và vô cùng sợ hãi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Father was right,\" he thought. \"The sea is dangerous.\"",
+     "vi": "\"Cha nói đúng,\" anh nghĩ. \"Biển nguy hiểm thật.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, with a terrible noise, the ship hit the sand. It stopped and could not move.",
+     "vi": "Rồi một tiếng động khủng khiếp vang lên, con tàu mắc cạn trên cát. Nó dừng lại, không nhúc nhích được nữa.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🚣 🌊+ ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sailors jumped into a small boat. They rowed hard towards the land.",
+     "vi": "Các thủy thủ nhảy xuống một chiếc thuyền nhỏ. Họ ra sức chèo vào bờ.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a giant wave came, as big as a hill. It turned the boat over!",
+     "vi": "Rồi một con sóng khổng lồ ập tới, to như quả đồi. Nó lật úp chiếc thuyền!",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Robinson went down, down into the dark water.",
+     "vi": "Rô-bin-xơn chìm xuống, chìm sâu vào làn nước tối.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He kicked and swam with all his power. Wave after wave pushed him towards the shore.",
+     "vi": "Anh đạp nước và bơi bằng hết sức mình. Hết con sóng này đến con sóng khác đẩy anh vào bờ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, he held on to a big rock. Then he crawled up onto the sand.",
+     "vi": "Cuối cùng, anh bám được vào một tảng đá lớn. Rồi anh bò lên bãi cát.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am alive!\" he cried. \"I am alive!\"",
+     "vi": "\"Mình còn sống!\" anh kêu lên. \"Mình còn sống!\"",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🧔 ~😢 🌳 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Robinson looked up and down the beach. \"Hello! Is anybody there?\" he shouted.",
+     "vi": "Rô-bin-xơn nhìn dọc bờ biển. \"Có ai không? Có ai ở đó không?\" anh hét lên.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody answered. He found only three hats and two shoes.",
+     "vi": "Không ai trả lời. Anh chỉ tìm thấy ba cái mũ và hai chiếc giày.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And the two shoes were not even a pair!",
+     "vi": "Mà hai chiếc giày ấy còn chẳng phải một đôi!",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Robinson sat down and cried. All his friends were gone.",
+     "vi": "Rô-bin-xơn ngồi xuống và khóc. Tất cả bạn bè của anh đã không còn nữa.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was the only one who survived the shipwreck.",
+     "vi": "Anh là người duy nhất sống sót sau vụ đắm tàu.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Night came. He was hungry, thirsty and afraid of wild animals.",
+     "vi": "Đêm xuống. Anh vừa đói, vừa khát, lại sợ thú dữ.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He drank fresh water from a little stream. Then he climbed a tall tree and slept there.",
+     "vi": "Anh uống nước ngọt ở một con suối nhỏ. Rồi anh trèo lên một cái cây cao và ngủ trên đó.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🚢 🐕 🐈 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, the sea was calm and blue. Robinson could not believe his eyes.",
+     "vi": "Sáng hôm sau, biển xanh và lặng. Rô-bin-xơn không tin nổi vào mắt mình.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ship was still there! It was stuck on the sand, not far from the beach.",
+     "vi": "Con tàu vẫn còn đó! Nó mắc cạn trên cát, cách bờ không xa.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He swam to it and climbed up a rope.",
+     "vi": "Anh bơi ra và leo lên theo một sợi dây thừng.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Woof! Woof!\" The ship's dog ran to him, and two cats came out too.",
+     "vi": "\"Gâu! Gâu!\" Con chó của tàu chạy đến bên anh, rồi hai con mèo cũng chui ra.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are alive too!\" laughed Robinson, and he hugged the dog.",
+     "vi": "\"Các cậu cũng còn sống!\" Rô-bin-xơn bật cười và ôm chầm lấy con chó.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He found bread, rice and cheese in the kitchen. He ate like a hungry wolf.",
+     "vi": "Anh tìm thấy bánh mì, gạo và pho mát trong bếp. Anh ăn như một con sói đói.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🪵 📦 🐕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But how could he take things to the island? He had no boat.",
+     "vi": "Nhưng làm sao chở đồ vào đảo đây? Anh không có thuyền.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Robinson thought hard. Then he had an idea.",
+     "vi": "Rô-bin-xơn nghĩ mãi. Rồi anh nảy ra một ý.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tied some long pieces of wood together with rope. Now he had a raft!",
+     "vi": "Anh lấy dây buộc mấy khúc gỗ dài lại với nhau. Thế là anh có một chiếc bè!",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put boxes of food on it. He added tools, nails, a saw and an old sail.",
+     "vi": "Anh xếp mấy thùng thức ăn lên bè. Anh thêm dụng cụ, đinh, một cái cưa và một tấm buồm cũ.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dog jumped on the raft too. \"Are you coming with me?\" asked Robinson.",
+     "vi": "Con chó cũng nhảy lên bè. \"Cậu cũng đi với tớ hả?\" Rô-bin-xơn hỏi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly and carefully, he pushed the raft to the shore.",
+     "vi": "Chầm chậm và cẩn thận, anh đẩy chiếc bè vào bờ.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "📦 🌊 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every day, Robinson went back to the ship. He made eleven trips on his raft.",
+     "vi": "Ngày nào Rô-bin-xơn cũng quay lại con tàu. Anh đi bè mười một chuyến.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took clothes, blankets, knives and even a pair of scissors.",
+     "vi": "Anh lấy quần áo, chăn, dao, thậm chí cả một chiếc kéo.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He found a bag of gold coins too. He laughed sadly.",
+     "vi": "Anh còn tìm thấy một túi tiền vàng. Anh cười buồn.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What can I buy with gold here? A knife is worth more!\"",
+     "vi": "\"Ở đây thì vàng mua được gì? Một con dao còn quý hơn!\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the thirteenth night, a big wind blew. In the morning, the ship was gone.",
+     "vi": "Đêm thứ mười ba, gió lớn nổi lên. Sáng ra, con tàu đã biến mất.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It does not matter,\" said Robinson. \"I have the most important things.\"",
+     "vi": "\"Không sao,\" Rô-bin-xơn nói. \"Mình đã có những thứ quan trọng nhất rồi.\"",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏝️ 🧔 🐕 🌅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, Robinson climbed the highest hill. He wanted to know where he was.",
+     "vi": "Tiếp đó, Rô-bin-xơn trèo lên ngọn đồi cao nhất. Anh muốn biết mình đang ở đâu.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the top, he looked all around. There was sea everywhere.",
+     "vi": "Lên đến đỉnh, anh nhìn khắp bốn phía. Đâu đâu cũng là biển.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He saw no houses, no smoke and no boats. He was on an island, and he was alone.",
+     "vi": "Không nhà cửa, không khói bếp, không thuyền bè. Anh đang ở trên một hòn đảo, và anh chỉ có một mình.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For a long time, Robinson did not say a word. Then the dog licked his hand.",
+     "vi": "Hồi lâu, Rô-bin-xơn không nói một lời. Rồi con chó liếm tay anh.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well, my friend, we have work to do,\" he said. \"Tomorrow, we will build a home.\"",
+     "vi": "\"Nào, anh bạn, chúng ta có việc phải làm rồi,\" anh nói. \"Ngày mai, ta sẽ dựng một ngôi nhà.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, he heard a strange sound in the dark. \"Meh-eh-eh!\" What was it?",
+     "vi": "Đêm đó, anh nghe thấy một âm thanh lạ trong bóng tối. \"Be-e-e!\" Cái gì thế nhỉ?",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "robinson-crusoe-q1",
+   "type": "choice",
+   "prompt": "What did Robinson's father want?",
+   "promptVi": "Cha của Rô-bin-xơn muốn gì?",
+   "img": "👨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He wanted Robinson to live in Brazil."
+    },
+    {
+     "text": "He wanted Robinson to be a captain."
+    },
+    {
+     "text": "He wanted Robinson to stay at home."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "robinson-crusoe-q2",
+   "type": "choice",
+   "prompt": "What happened to the small boat?",
+   "promptVi": "Chuyện gì xảy ra với chiếc thuyền nhỏ?",
+   "img": "🌊",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It sailed back to the ship."
+    },
+    {
+     "text": "A giant wave turned it over."
+    },
+    {
+     "text": "It hit a big rock."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "robinson-crusoe-q3",
+   "type": "choice",
+   "prompt": "Who was waiting on the broken ship?",
+   "promptVi": "Ai đang chờ trên con tàu vỡ?",
+   "img": "🚢",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A green parrot"
+    },
+    {
+     "text": "The captain"
+    },
+    {
+     "text": "A dog and two cats"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "robinson-crusoe-q4",
+   "type": "choice",
+   "prompt": "How did Robinson take things to the island?",
+   "promptVi": "Rô-bin-xơn chở đồ vào đảo bằng cách nào?",
+   "img": "📦",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He made a raft."
+    },
+    {
+     "text": "He found a small boat."
+    },
+    {
+     "text": "He swam with the boxes."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "robinson-crusoe-q5",
+   "type": "choice",
+   "prompt": "Why was a knife worth more than gold on the island?",
+   "promptVi": "Vì sao trên đảo một con dao quý hơn vàng?",
+   "img": "🔪",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The gold coins were too small."
+    },
+    {
+     "text": "There was nothing to buy, but a knife was useful."
+    },
+    {
+     "text": "Robinson wanted to cut the gold."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

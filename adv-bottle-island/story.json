@@ -1,0 +1,508 @@
+{
+ "id": "adv-bottle-island",
+ "pack": "lib-adv-bottle-island",
+ "title": "The Message in a Bottle",
+ "titleVi": "Lá thư trong chai",
+ "emoji": "🍾",
+ "level": "g3",
+ "origin": "VietKids English Adventure (original)",
+ "originVi": "Truyện phiêu lưu VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A kind hello can make someone very happy.",
+  "vi": "Một lời chào ân cần có thể làm ai đó rất vui.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bottle",
+   "vi": "cái chai",
+   "img": "🍾",
+   "audio": "audio/w-bottle.mp3"
+  },
+  {
+   "word": "beach",
+   "vi": "bãi biển",
+   "img": "🏖️",
+   "audio": "audio/w-beach.mp3"
+  },
+  {
+   "word": "lighthouse",
+   "vi": "ngọn hải đăng",
+   "img": "🗼",
+   "audio": "audio/w-lighthouse.mp3"
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🏝️",
+   "audio": "audio/w-island.mp3"
+  },
+  {
+   "word": "boat",
+   "vi": "chiếc thuyền",
+   "img": "⛵",
+   "audio": "audio/w-boat.mp3"
+  },
+  {
+   "word": "lamp",
+   "vi": "cái đèn",
+   "img": "💡",
+   "audio": "audio/w-lamp.mp3"
+  },
+  {
+   "word": "sick",
+   "vi": "buồn nôn",
+   "img": "🤢",
+   "audio": "audio/w-sick.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "con sóng",
+   "img": "🌊",
+   "audio": "audio/w-wave.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "🏖️ 🍾 📜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan and her brother Minh are at Grandpa Ba's house.",
+     "vi": "Lan và em trai Minh ở chơi nhà ông Ba.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His house is by the sea.",
+     "vi": "Nhà ông ở sát biển.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning on the beach, a wave brings something green.",
+     "vi": "Một buổi sáng trên bãi biển, sóng đưa vào một vật màu xanh.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! It hits Minh's foot.",
+     "vi": "Cộp! Nó đụng vào chân Minh.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A fish made of glass!\" says Minh.",
+     "vi": "\"Cá bằng thủy tinh!\" Minh kêu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a bottle,\" says Lan.",
+     "vi": "\"Cái chai đấy em,\" Lan nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is some old paper inside it.",
+     "vi": "Trong chai có một tờ giấy cũ.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan pulls and pulls. Out it comes!",
+     "vi": "Lan kéo mãi, kéo mãi. Ra rồi!",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🗺️ 🗼 ❗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is a map with a little lighthouse on it.",
+     "vi": "Đó là tấm bản đồ có vẽ ngọn hải đăng nhỏ.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan reads the words aloud, \"Come and say hello!\"",
+     "vi": "Lan đọc to dòng chữ: \"Hãy đến chào tôi nhé!\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who says that?\" asks Minh.",
+     "vi": "\"Ai nói thế ạ?\" Minh hỏi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba looks at the map for a long time.",
+     "vi": "Ông Ba ngắm bản đồ một lúc lâu.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know that lighthouse,\" he says.",
+     "vi": "\"Ông biết ngọn hải đăng này,\" ông bảo.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is on a small island near here.\"",
+     "vi": "\"Nó ở trên một đảo nhỏ gần đây.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can we go and say hello?\" asks Lan.",
+     "vi": "\"Mình đến chào được không ông?\" Lan hỏi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come and say hello!\" shouts Minh. \"Yes, please!\"",
+     "vi": "\"Đến chào tôi nhé!\" Minh reo. \"Đi ông ơi!\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "⛵ 🤢 🐟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They put on their life jackets and get in the boat.",
+     "vi": "Ba ông cháu mặc áo phao rồi lên thuyền.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Up goes the boat. Down goes the boat.",
+     "vi": "Thuyền chồm lên. Thuyền hụp xuống.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh's face turns green.",
+     "vi": "Mặt Minh xanh lè.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My breakfast wants to go home,\" he says.",
+     "vi": "\"Bữa sáng của em đòi về nhà,\" bé nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look far away, not at your feet,\" says Grandpa Ba.",
+     "vi": "\"Nhìn ra xa, đừng nhìn xuống chân,\" ông Ba dặn.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh looks. A fish flies out of the water!",
+     "vi": "Minh nhìn. Một con cá bay vọt khỏi mặt nước!",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then ten more fish fly past.",
+     "vi": "Rồi cả chục con nữa bay vèo qua.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh forgets all about being sick.",
+     "vi": "Minh quên béng cả say sóng.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🏝️ 🗼 👵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The island is small and green.",
+     "vi": "Hòn đảo bé nhỏ, xanh um.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A tall white lighthouse stands on the rocks.",
+     "vi": "Ngọn hải đăng trắng cao vút đứng trên ghềnh đá.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Knock, knock! An old woman opens the door.",
+     "vi": "Cốc, cốc! Một bà cụ ra mở cửa.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She is Mrs. Sen.",
+     "vi": "Đó là bà Sen.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello!\" says Lan, and she holds up the bottle.",
+     "vi": "\"Cháu chào bà!\" Lan nói, tay giơ cái chai.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are here to say hello!\" says Minh.",
+     "vi": "\"Chúng cháu đến chào bà ạ!\" Minh nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mrs. Sen looks at the bottle.",
+     "vi": "Bà Sen nhìn cái chai.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She puts her hands on her cheeks.",
+     "vi": "Bà đưa hai tay ôm má.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🍾 📅 💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Every year, I put one bottle in the sea,\" she says.",
+     "vi": "\"Năm nào bà cũng thả một cái chai xuống biển,\" bà kể.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And every year, I wait.\"",
+     "vi": "\"Và năm nào bà cũng đợi.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Does anyone come?\" asks Lan.",
+     "vi": "\"Có ai đến không ạ?\" Lan hỏi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are the first!\" says Mrs. Sen.",
+     "vi": "\"Các cháu là người đầu tiên đấy!\" bà Sen nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She takes them up many, many stairs.",
+     "vi": "Bà dẫn hai chị em leo bao nhiêu là bậc thang.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the top, there is a very big lamp.",
+     "vi": "Trên đỉnh có một cái đèn to ơi là to.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh helps her turn it on.",
+     "vi": "Minh giúp bà bật đèn.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lamp shines over the sea. \"Hello, sea!\" says Minh.",
+     "vi": "Đèn tỏa sáng khắp mặt biển. \"Chào biển nhé!\" Minh reo.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🌊 🦶 📆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before they go, they find a new bottle.",
+     "vi": "Trước khi về, hai chị em tìm một cái chai mới.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan puts a letter in it.",
+     "vi": "Lan bỏ vào đó một lá thư.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come and say hello!\" she says as she writes.",
+     "vi": "\"Hãy đến chào tôi nhé!\" bạn vừa viết vừa đọc.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh throws it far. Splash!",
+     "vi": "Minh ném thật xa. Tủm!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Goodbye, bottle! Find a new friend!\"",
+     "vi": "\"Tạm biệt chai nhé! Đi tìm bạn mới đi!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A wave comes back. Bump!",
+     "vi": "Một con sóng quay lại. Cộp!",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bottle hits Minh's foot again.",
+     "vi": "Cái chai lại đụng vào chân Minh.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Keep it for next year,\" says Mrs. Sen.",
+     "vi": "\"Cất đó sang năm nhé,\" bà Sen bảo.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And come and say hello!\"",
+     "vi": "\"Và nhớ đến chào bà!\"",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "adv-bottle-island-q1",
+   "type": "choice",
+   "prompt": "What hits Minh's foot?",
+   "promptVi": "Cái gì đụng vào chân Minh?",
+   "img": "🍾",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A flying fish"
+    },
+    {
+     "text": "A green bottle"
+    },
+    {
+     "text": "A small boat"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "adv-bottle-island-q2",
+   "type": "choice",
+   "prompt": "What is on the map?",
+   "promptVi": "Trên bản đồ có gì?",
+   "img": "🗼",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A castle"
+    },
+    {
+     "text": "A school"
+    },
+    {
+     "text": "A lighthouse"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "adv-bottle-island-q3",
+   "type": "choice",
+   "prompt": "What makes Minh forget being sick?",
+   "promptVi": "Điều gì làm Minh quên say sóng?",
+   "img": "🐟",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A long sleep"
+    },
+    {
+     "text": "A big lunch"
+    },
+    {
+     "text": "Flying fish"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "adv-bottle-island-q4",
+   "type": "choice",
+   "prompt": "Why is Mrs. Sen so surprised?",
+   "promptVi": "Vì sao bà Sen ngạc nhiên đến thế?",
+   "img": "👵",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The bottle is broken."
+    },
+    {
+     "text": "Minh can fly."
+    },
+    {
+     "text": "Nobody has come before."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "adv-bottle-island-q5",
+   "type": "choice",
+   "prompt": "What happens to the new bottle?",
+   "promptVi": "Cái chai mới ra sao?",
+   "img": "🌊",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It goes into the lamp."
+    },
+    {
+     "text": "A fish eats it."
+    },
+    {
+     "text": "It comes back to Minh's foot."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

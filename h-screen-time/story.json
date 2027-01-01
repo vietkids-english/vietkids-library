@@ -1,0 +1,693 @@
+{
+ "id": "h-screen-time",
+ "pack": "lib-h-screen-time",
+ "title": "Mia and the Tablet",
+ "titleVi": "Mia và chiếc máy tính bảng",
+ "emoji": "📱",
+ "level": "g5",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Screens are fun, but you should be the boss. Good rules work best when the whole family keeps them.",
+  "vi": "Màn hình rất vui, nhưng con mới phải là người làm chủ. Quy tắc tốt nhất khi cả nhà cùng giữ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "tablet",
+   "vi": "máy tính bảng",
+   "img": "📱",
+   "audio": "audio/w-tablet.mp3"
+  },
+  {
+   "word": "level",
+   "vi": "màn chơi",
+   "img": "🎮",
+   "audio": "audio/w-level.mp3"
+  },
+  {
+   "word": "minutes",
+   "vi": "phút",
+   "img": "⏰",
+   "audio": "audio/w-minutes.mp3"
+  },
+  {
+   "word": "detective",
+   "vi": "thám tử",
+   "img": "🔍",
+   "audio": "audio/w-detective.mp3"
+  },
+  {
+   "word": "rule",
+   "vi": "quy tắc",
+   "img": "📋",
+   "audio": "audio/w-rule.mp3"
+  },
+  {
+   "word": "blink",
+   "vi": "chớp mắt",
+   "img": "👀",
+   "audio": "audio/w-blink.mp3"
+  },
+  {
+   "word": "yawn",
+   "vi": "ngáp",
+   "img": "😪",
+   "audio": "audio/w-yawn.mp3"
+  },
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "🎏",
+   "audio": "audio/w-kite.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🎂 📱 🎁 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On her tenth birthday, Mia opened a flat box and screamed. It was a tablet!",
+     "vi": "Sinh nhật lên mười, Mia mở chiếc hộp dẹt rồi hét toáng lên. Là máy tính bảng!",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My own tablet! Thank you, Mum! Thank you, Dad!\" she shouted, and she jumped around the table.",
+     "vi": "\"Máy tính bảng của riêng con! Con cảm ơn mẹ! Cảm ơn bố!\" bạn reo lên, nhảy quanh bàn.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Use it well,\" said Mum. \"Now come and cut your birthday cake.\"",
+     "vi": "\"Con dùng cho tốt nhé,\" mẹ nói. \"Giờ ra cắt bánh sinh nhật nào.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just five minutes,\" said Mia. She had found a game called Jelly Jump.",
+     "vi": "\"Năm phút nữa thôi ạ,\" Mia đáp. Bạn vừa tìm thấy trò chơi tên Jelly Jump.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the game, a pink jelly jumped over spoons. It was silly, and it was wonderful.",
+     "vi": "Trong game, miếng thạch hồng nhảy qua mấy cái thìa. Trò ấy ngớ ngẩn, mà hay kinh khủng.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When she finally looked up, the candles were short and the cake was leaning sideways.",
+     "vi": "Lúc bạn ngẩng lên, nến đã cháy ngắn tũn còn bánh thì nghiêng sang một bên.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🍚 🌶️ 📱 ~🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After that day, five minutes grew longer and longer. Mia's five minutes could last one whole hour.",
+     "vi": "Từ hôm đó, năm phút cứ dài ra mãi. Năm phút của Mia có khi dài cả tiếng đồng hồ.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She played after school. She played in the bathroom. She even played at dinner.",
+     "vi": "Bạn chơi sau giờ học. Chơi trong nhà tắm. Đến bữa tối cũng chơi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mia, eat your vegetables,\" said Dad.",
+     "vi": "\"Mia, ăn rau đi con,\" bố nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am eating,\" said Mia, and her eyes stayed on the screen.",
+     "vi": "\"Con đang ăn đây ạ,\" Mia đáp, mắt vẫn dán vào màn hình.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her chopsticks went to the plate, took something long and red, and put it in her mouth.",
+     "vi": "Đôi đũa của bạn gắp một thứ dài dài, đo đỏ trên đĩa rồi đưa thẳng vào miệng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was not a carrot.",
+     "vi": "Đó không phải là cà rốt.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hot! Hot! Water!\" cried Mia. Dad passed her a glass, trying very hard not to laugh.",
+     "vi": "\"Cay! Cay quá! Nước!\" Mia kêu. Bố đưa cho bạn cốc nước, cố nhịn cười.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌙 🛏️ 📱 ~😪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At nine o'clock, Mum turned off the light. \"Good night,\" she said. \"Sweet dreams.\"",
+     "vi": "Chín giờ, mẹ tắt đèn. \"Chúc con ngủ ngon,\" mẹ nói. \"Mơ đẹp nhé.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good night,\" said Mia in her sleepiest voice. She waited until the door was closed.",
+     "vi": "\"Chúc mẹ ngủ ngon,\" Mia đáp bằng giọng buồn ngủ nhất. Bạn đợi cửa đóng hẳn.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she pulled the tablet under her blanket. It made a little blue tent.",
+     "vi": "Rồi bạn kéo máy vào trong chăn. Chăn thành một cái lều nhỏ màu xanh.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only one level,\" she whispered.",
+     "vi": "\"Chơi đúng một màn thôi,\" bạn thì thầm.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After level six came level seven. Level seven had a golden spoon, so she had to try level eight.",
+     "vi": "Hết màn sáu đến màn bảy. Màn bảy có chiếc thìa vàng, thế là phải thử màn tám.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her eyes felt dry. Her neck hurt. She did not stop.",
+     "vi": "Mắt bạn khô rát. Cổ bạn mỏi nhừ. Bạn vẫn không dừng.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The clock in the living room struck eleven. Mia did not hear a single sound.",
+     "vi": "Đồng hồ ngoài phòng khách điểm mười một tiếng. Mia chẳng nghe thấy tiếng nào.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🏫 😴 😂 ~😳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Mia's head was as heavy as a watermelon.",
+     "vi": "Sáng hôm sau, đầu Mia nặng như quả dưa hấu.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In English class, Miss Hoa talked about animals. Mia gave a big yawn. Then she gave another one.",
+     "vi": "Trong giờ tiếng Anh, cô Hoa giảng về các con vật. Mia ngáp một cái rõ to. Rồi ngáp thêm cái nữa.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her chin went down, down, down. Soon she was dreaming about golden spoons.",
+     "vi": "Cằm bạn trễ xuống, xuống mãi. Chẳng mấy chốc bạn đã mơ thấy những chiếc thìa vàng.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mia,\" said Miss Hoa. \"How many legs does a spider have?\"",
+     "vi": "\"Mia,\" cô Hoa gọi. \"Con nhện có mấy chân?\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia jumped up so fast that her chair fell over. \"Level nine!\" she shouted.",
+     "vi": "Mia bật dậy nhanh đến mức đổ cả ghế. \"Màn chín ạ!\" bạn hô to.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The whole class laughed. Leo laughed so much that he had to hold his desk.",
+     "vi": "Cả lớp cười ồ. Leo cười đến mức phải bám lấy bàn.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Miss Hoa did not laugh. \"Are you sleeping enough, Mia?\" she asked gently.",
+     "vi": "Cô Hoa không cười. \"Em có ngủ đủ không, Mia?\" cô nhẹ nhàng hỏi.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎏 👦 📱 ~😕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Saturday, Leo came to her door with a red kite. It had a long paper tail.",
+     "vi": "Thứ Bảy, Leo đến trước cửa, tay cầm con diều đỏ. Diều có cái đuôi giấy thật dài.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The wind is perfect!\" he said. \"Come to the field with me.\"",
+     "vi": "\"Gió đẹp lắm!\" cậu nói. \"Ra bãi cỏ với tớ đi.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't,\" said Mia. \"I'm on level twenty.\"",
+     "vi": "\"Tớ chịu thôi,\" Mia đáp. \"Tớ đang ở màn hai mươi.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You were busy yesterday too. And on Monday.\"",
+     "vi": "\"Hôm qua cậu cũng bận. Hôm thứ Hai cũng thế.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Next time,\" said Mia. Her thumbs kept moving.",
+     "vi": "\"Để lần sau,\" Mia nói. Hai ngón cái vẫn bấm liên hồi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo waited for a moment. \"We always flew kites together,\" he said in a small voice.",
+     "vi": "Leo đứng đợi một lúc. \"Trước giờ mình toàn thả diều cùng nhau mà,\" cậu nói khẽ.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia did not answer, because a giant fork was chasing her jelly. When she looked up, Leo was gone.",
+     "vi": "Mia không trả lời, vì có cái dĩa khổng lồ đang đuổi miếng thạch. Lúc bạn ngẩng lên, Leo đã đi mất.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🔍 📓 👩 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, Mum sat down next to her. Mia waited for angry words, but none came.",
+     "vi": "Tối hôm đó, mẹ ngồi xuống bên bạn. Mia chờ bị mắng, nhưng chẳng có lời mắng nào.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have a job for you,\" said Mum. \"I need a time detective.\"",
+     "vi": "\"Mẹ có việc này cho con,\" mẹ nói. \"Mẹ cần một thám tử thời gian.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A what?\" asked Mia.",
+     "vi": "\"Thám tử gì cơ ạ?\" Mia hỏi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Someone who finds out where the hours go. You write down what you do, every hour, for three days.\"",
+     "vi": "\"Người đi tìm xem thời giờ biến đâu mất. Con ghi lại mỗi giờ mình làm gì, trong ba ngày.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia loved mysteries, so she took a small notebook. She wrote everything down honestly.",
+     "vi": "Mia vốn mê phá án, nên lấy ngay cuốn sổ nhỏ. Bạn ghi mọi thứ thật trung thực.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the third night, she added up the game time. Then she added it again.",
+     "vi": "Tối ngày thứ ba, bạn cộng số giờ chơi game. Rồi cộng lại lần nữa.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Eleven hours!\" she said. \"That can't be right!\"",
+     "vi": "\"Mười một tiếng!\" bạn thốt lên. \"Không thể nào đúng được!\"",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👀 🧠 📱 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why is it so hard to stop?\" asked Mia. \"I always want to stop. I just don't.\"",
+     "vi": "\"Sao dừng lại khó thế ạ?\" Mia hỏi. \"Lúc nào con cũng muốn dừng. Mà con không dừng được.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many games are made like that,\" said Mum. \"There is always one more prize, very near.\"",
+     "vi": "\"Nhiều trò chơi được làm ra như thế đấy,\" mẹ nói. \"Lúc nào cũng có thêm một phần thưởng, ngay trước mắt.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Like the golden spoon,\" said Mia.",
+     "vi": "\"Như cái thìa vàng ạ,\" Mia nói.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Exactly. And when we stare at a screen, we blink less, so our eyes get dry and tired.\"",
+     "vi": "\"Đúng thế. Còn khi nhìn chằm chằm vào màn hình, ta chớp mắt ít hơn, nên mắt khô và mỏi.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia tried to blink a hundred times to help her eyes. Mum joined her, and they looked very strange.",
+     "vi": "Mia thử chớp mắt một trăm cái để cứu đôi mắt. Mẹ chớp theo, trông hai mẹ con buồn cười hết sức.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Playing late also steals your sleep,\" said Mum. \"A busy, bright screen tells your brain to stay awake.\"",
+     "vi": "\"Chơi khuya còn lấy mất giấc ngủ,\" mẹ nói. \"Màn hình sáng và nhộn nhịp khiến não con cứ tỉnh.\"",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "📋 👨 📱 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They made the rules together. Mia wrote them on a big sheet of paper for the fridge.",
+     "vi": "Cả nhà cùng đặt quy tắc. Mia viết vào tờ giấy to để dán lên tủ lạnh.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rule one was one hour of games, after homework. Rule two was no screens at the table.",
+     "vi": "Quy tắc một: chơi một tiếng, sau khi làm bài. Quy tắc hai: không xem màn hình ở bàn ăn.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rule three was no screens in the bedroom. Rule four was to look far away every twenty minutes.",
+     "vi": "Quy tắc ba: không mang máy vào phòng ngủ. Quy tắc bốn: cứ hai mươi phút lại nhìn ra xa.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These rules are for everybody,\" said Mia. \"Mum and Dad too.\"",
+     "vi": "\"Quy tắc này cho cả nhà,\" Mia nói. \"Cả bố mẹ nữa.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Of course,\" said Dad proudly.",
+     "vi": "\"Tất nhiên rồi,\" bố nói đầy tự hào.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At dinner, he was very quiet. Mia looked under the table. Dad was reading football news!",
+     "vi": "Trong bữa tối, bố im lặng lạ thường. Mia ngó xuống gầm bàn. Bố đang đọc tin bóng đá!",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Caught you!\" she cried. Dad had to wash all the dishes.",
+     "vi": "\"Bắt được rồi nhé!\" bạn reo lên. Bố phải rửa toàn bộ bát đĩa.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "home",
+   "art": "✋ 🎍 ✂️ ~😐",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The first day was terrible. Mia's hand kept looking for the tablet by itself.",
+     "vi": "Ngày đầu tiên thật khủng khiếp. Tay Mia cứ tự mò đi tìm máy.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It looked on the sofa. It looked under the pillow. Once it picked up the TV remote and tapped it.",
+     "vi": "Nó tìm trên ghế. Nó tìm dưới gối. Có lần nó vớ lấy cái điều khiển ti vi rồi bấm bấm.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm bored,\" said Mia at four o'clock.",
+     "vi": "\"Con chán quá,\" Mia than lúc bốn giờ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" said Mum. \"Sometimes new ideas come when we are bored.\"",
+     "vi": "\"Tốt,\" mẹ nói. \"Đôi khi ý hay đến đúng lúc ta đang chán.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia lay on the floor and counted flies. Then she remembered Leo's face and the red kite.",
+     "vi": "Mia nằm dài trên sàn đếm ruồi. Rồi bạn nhớ đến gương mặt Leo và con diều đỏ.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She found thin bamboo sticks, paper, string and glue. Her first kite looked like a tired fish.",
+     "vi": "Bạn kiếm nan tre mỏng, giấy, dây và hồ dán. Con diều đầu tiên trông như con cá mệt lử.",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎏 🌬️ 🌾 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She took the fish kite to Leo's house. \"I'm sorry I never came,\" she said.",
+     "vi": "Bạn mang con diều cá sang nhà Leo. \"Tớ xin lỗi vì cứ từ chối cậu,\" bạn nói.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at her, and then at the kite. \"What is that?\"",
+     "vi": "Leo nhìn bạn, rồi nhìn con diều. \"Cái gì thế kia?\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's a kite. Can you help it?\"",
+     "vi": "\"Diều đấy. Cậu cứu nó được không?\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo smiled for the first time in weeks. He fixed the tail, and they ran to the field.",
+     "vi": "Lần đầu tiên sau mấy tuần, Leo mỉm cười. Cậu sửa lại đuôi diều, rồi hai đứa chạy ra bãi.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The kite went up, turned around twice and crashed into a bush.",
+     "vi": "Diều bay lên, quay hai vòng rồi đâm sầm vào bụi cây.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now it had a big hole. \"Your fish has a mouth now!\" said Leo.",
+     "vi": "Giờ nó thủng một lỗ to. \"Cá của cậu có mồm rồi kìa!\" Leo nói.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They laughed until their stomachs hurt. On the next try, the fish flew high above them.",
+     "vi": "Hai đứa cười đến đau cả bụng. Lần thử sau, con cá bay vút trên đầu.",
+     "audio": "audio/l67.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "home",
+   "art": "📹 👵 🎏 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia's grandma lived far away in a village. Long ago, she taught Mia's dad to fly kites.",
+     "vi": "Bà của Mia sống ở quê xa. Ngày xưa chính bà dạy bố Mia thả diều.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So Mia took out her tablet and filmed the fish dancing in the orange sky for Grandma.",
+     "vi": "Thế là Mia lấy máy tính bảng ra, quay chú cá đang múa trên nền trời màu cam để gửi bà.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, Grandma called. Her eyes were wet. \"What a beautiful, ugly fish!\" she said.",
+     "vi": "Tối đó bà gọi điện. Mắt bà rơm rớm. \"Con cá gì mà vừa xấu vừa đẹp thế!\" bà nói.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I made it myself. When you visit, we can make another one.\"",
+     "vi": "\"Cháu tự làm đấy ạ. Bà lên chơi, bà cháu mình làm con nữa nhé.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, Dad asked, \"So, is the tablet bad?\"",
+     "vi": "Sau đó, bố hỏi: \"Thế máy tính bảng có xấu không con?\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia thought about it. \"No. It can do good things. But I am the boss now.\"",
+     "vi": "Mia nghĩ một lát. \"Không ạ. Nó làm được nhiều việc hay. Nhưng giờ con là người làm chủ.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she put it on the shelf and went to bed.",
+     "vi": "Nói rồi bạn cất máy lên kệ và đi ngủ.",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-screen-time-q1",
+   "type": "choice",
+   "prompt": "What did Mia eat by mistake at dinner?",
+   "promptVi": "Bữa tối Mia ăn nhầm gì?",
+   "img": "🌶️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A candle."
+    },
+    {
+     "text": "A chilli."
+    },
+    {
+     "text": "A spoon."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-screen-time-q2",
+   "type": "choice",
+   "prompt": "Why did Mia shout \"Level nine!\" in class?",
+   "promptVi": "Vì sao Mia hô \"Màn chín ạ!\" trong lớp?",
+   "img": "😴",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Leo told her to say it."
+    },
+    {
+     "text": "The spider had nine legs."
+    },
+    {
+     "text": "She woke up from a dream about her game."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-screen-time-q3",
+   "type": "choice",
+   "prompt": "What did the time detective find out?",
+   "promptVi": "Thám tử thời gian phát hiện ra điều gì?",
+   "img": "🔍",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Her tablet was broken."
+    },
+    {
+     "text": "Leo had her notebook."
+    },
+    {
+     "text": "She played for eleven hours in three days."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-screen-time-q4",
+   "type": "choice",
+   "prompt": "What did Dad have to do after he was caught?",
+   "promptVi": "Bị bắt quả tang, bố phải làm gì?",
+   "img": "🍽️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Sleep on the sofa."
+    },
+    {
+     "text": "Make a kite."
+    },
+    {
+     "text": "Wash all the dishes."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-screen-time-q5",
+   "type": "choice",
+   "prompt": "Why did Mia say \"I am the boss now\"?",
+   "promptVi": "Vì sao Mia nói \"Giờ con là người làm chủ\"?",
+   "img": "📱",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She decides when to use the tablet."
+    },
+    {
+     "text": "She gives Dad orders."
+    },
+    {
+     "text": "She never touches the tablet again."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "values"
+}

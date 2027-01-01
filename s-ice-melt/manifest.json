@@ -1,0 +1,133 @@
+{
+  "id": "lib-s-ice-melt",
+  "strand": "A",
+  "level": "k",
+  "title": "The Melting Ice",
+  "titleVi": "Viên đá tan",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-ice-melt",
+  "bytes": 319161,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 499,
+      "sha": "8226989bc9a52d23"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25773,
+      "sha": "11843cdd59edff72"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13197,
+      "sha": "48535eda17e587b2"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 25965,
+      "sha": "3481ecea5f01a67d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 9645,
+      "sha": "35754140f51f1b7c"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15981,
+      "sha": "6fe7696b3403a81f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 23469,
+      "sha": "63fb2d5d9a425fec"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 18381,
+      "sha": "417e249de1906410"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13677,
+      "sha": "b3ca4cf42e82f6d7"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12909,
+      "sha": "27a39346c4af14cf"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12141,
+      "sha": "fc1af1d8ee7de85b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13484,
+      "sha": "de79c85c0dd7e9da"
+    },
+    {
+      "path": "audio/w-cold.mp3",
+      "bytes": 10892,
+      "sha": "37ad9b2ff8d5e638"
+    },
+    {
+      "path": "audio/w-freezer.mp3",
+      "bytes": 11324,
+      "sha": "e21ddd56ef3973be"
+    },
+    {
+      "path": "audio/w-ice.mp3",
+      "bytes": 10460,
+      "sha": "3295801e96832eb3"
+    },
+    {
+      "path": "audio/w-melt.mp3",
+      "bytes": 9884,
+      "sha": "7c1060e60b2261ae"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9452,
+      "sha": "793c9fc75c5398ca"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10748,
+      "sha": "94b0c3b859ffaf22"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 19110,
+      "sha": "c1c59c8bad591bc5"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19156,
+      "sha": "817c94b717bf17f6"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 13136,
+      "sha": "836c919124f5f6ce"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 16382,
+      "sha": "ae20f6cf8cc433a3"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3496,
+      "sha": "ee7d4e4c362c53aa"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

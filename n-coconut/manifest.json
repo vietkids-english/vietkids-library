@@ -1,0 +1,153 @@
+{
+  "id": "lib-n-coconut",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Coconut Tree",
+  "titleVi": "Cây dừa",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-coconut",
+  "bytes": 479976,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 530,
+      "sha": "a90a8c7c0f895704"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 34029,
+      "sha": "df5768bfe4bb2f17"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16845,
+      "sha": "b973f96af063a46b"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 28749,
+      "sha": "53fd53458432ba35"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 19245,
+      "sha": "4d1ded5b0bbba8a2"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 17133,
+      "sha": "a3408e1233a3f6ff"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 16269,
+      "sha": "07a1ccf5381ce0d9"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 20877,
+      "sha": "ef6bfb069a446959"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30669,
+      "sha": "a3f152615c349c52"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13773,
+      "sha": "f119d1cf1ce859c8"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11181,
+      "sha": "ddd6566cb8e2c0a1"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15501,
+      "sha": "da9db54345e17908"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14780,
+      "sha": "e3389b6839deb0b9"
+    },
+    {
+      "path": "audio/w-coconut.mp3",
+      "bytes": 9308,
+      "sha": "de86580131f3b7cf"
+    },
+    {
+      "path": "audio/w-juice.mp3",
+      "bytes": 10316,
+      "sha": "aabac6c202cd61fa"
+    },
+    {
+      "path": "audio/w-leaf.mp3",
+      "bytes": 9884,
+      "sha": "4aac0bfe99bbcab5"
+    },
+    {
+      "path": "audio/w-shade.mp3",
+      "bytes": 10172,
+      "sha": "84a7677457f81529"
+    },
+    {
+      "path": "audio/w-tall.mp3",
+      "bytes": 9452,
+      "sha": "5cfdce66d8f6697b"
+    },
+    {
+      "path": "audio/w-tree.mp3",
+      "bytes": 9884,
+      "sha": "152c8270b4fcd1dd"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 32616,
+      "sha": "2dcb51da29e703da"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 29354,
+      "sha": "21dfdb04ced4e3dd"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19272,
+      "sha": "302f6dc6692f57c7"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14422,
+      "sha": "bc0dbe1f184319af"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 30726,
+      "sha": "76fba653cd691296"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 34082,
+      "sha": "98d79dfe0aae7e53"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 16590,
+      "sha": "465cea6ea7fa4f63"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4317,
+      "sha": "f30dce42d43c93ca"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

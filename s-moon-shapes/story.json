@@ -1,0 +1,633 @@
+{
+ "id": "s-moon-shapes",
+ "pack": "lib-s-moon-shapes",
+ "title": "Why Does the Moon Change?",
+ "titleVi": "Vì sao trăng thay đổi hình dạng?",
+ "emoji": "🌔",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The Moon does not change its shape. We just see different parts of its sunny half.",
+  "vi": "Mặt Trăng không hề đổi hình dạng. Ta chỉ nhìn thấy những phần khác nhau của nửa được Mặt Trời chiếu sáng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "Moon",
+   "vi": "Mặt Trăng",
+   "img": "🌙",
+   "audio": "audio/w-moon.mp3"
+  },
+  {
+   "word": "crescent",
+   "vi": "trăng lưỡi liềm",
+   "img": "🌙",
+   "audio": "audio/w-crescent.mp3"
+  },
+  {
+   "word": "full moon",
+   "vi": "trăng tròn",
+   "img": "🌕",
+   "audio": "audio/w-full-moon.mp3"
+  },
+  {
+   "word": "new moon",
+   "vi": "trăng mới (không nhìn thấy)",
+   "img": "🌑",
+   "audio": "audio/w-new-moon.mp3"
+  },
+  {
+   "word": "shadow",
+   "vi": "cái bóng",
+   "img": "👤",
+   "audio": "audio/w-shadow.mp3"
+  },
+  {
+   "word": "orbit",
+   "vi": "bay vòng quanh",
+   "img": "🔄",
+   "audio": "audio/w-orbit.mp3"
+  },
+  {
+   "word": "reflect",
+   "vi": "phản chiếu",
+   "img": "💡",
+   "audio": "audio/w-reflect.mp3"
+  },
+  {
+   "word": "diary",
+   "vi": "nhật ký",
+   "img": "📔",
+   "audio": "audio/w-diary.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "night",
+   "art": "🌙 👧 📔 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the fourth night of the seventh lunar month, Mia started a Moon diary at Grandma's house.",
+     "vi": "Tối mùng bốn tháng Bảy âm lịch, Mia bắt đầu viết nhật ký trăng ở nhà bà.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sat in the yard with a pencil and waited. When the Moon appeared, she almost dropped her notebook.",
+     "vi": "Cô bé cầm bút chì ngồi ngoài sân chờ. Khi Mặt Trăng hiện ra, cô suýt đánh rơi cuốn sổ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma!\" she shouted. \"Who ate the Moon? There's only a tiny bit left!\"",
+     "vi": "\"Bà ơi!\" cô hét lên. \"Ai ăn mất trăng rồi? Còn có một tí tẹo thôi!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma looked up calmly. \"It's not my fault. I only had rice and fish for dinner.\"",
+     "vi": "Bà điềm nhiên ngẩng lên. \"Không phải tại bà đâu. Tối nay bà chỉ ăn cơm với cá.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia drew the thin crescent. It looked like a silver banana skin. Under it she wrote, \"Suspect: unknown.\"",
+     "vi": "Mia vẽ vầng trăng lưỡi liềm mảnh. Trông nó như một cái vỏ chuối bằng bạc. Bên dưới, cô ghi: \"Thủ phạm: chưa rõ.\"",
+     "audio": "audio/l05.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🌳 👴 🌙 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Look carefully,\" said Grandma. \"Uncle Cuoi lives up there with his banyan tree.\"",
+     "vi": "\"Cháu nhìn kỹ xem,\" bà nói. \"Chú Cuội ở trên ấy với cây đa đấy.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She told Mia the old story. Cuoi had a magic tree. Its leaves could heal sick people.",
+     "vi": "Bà kể cho Mia nghe chuyện xưa. Cuội có một cây thần. Lá của nó chữa được người ốm.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day the tree flew up into the sky. Cuoi held on to a root, and up he went!",
+     "vi": "Một hôm cây bay lên trời. Cuội níu lấy một cái rễ, thế là bay theo luôn!",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Poor Cuoi,\" said Mia. \"Did he take his toothbrush?\" Grandma laughed so much that her chair squeaked.",
+     "vi": "\"Tội chú Cuội,\" Mia nói. \"Chú có kịp mang bàn chải đánh răng không bà?\" Bà cười đến nỗi cái ghế kêu cọt kẹt.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I love that story,\" Mia said. \"But I also want to know what really happens to the Moon.\"",
+     "vi": "\"Cháu thích chuyện này lắm,\" Mia nói. \"Nhưng cháu cũng muốn biết Mặt Trăng thật ra bị làm sao.\"",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "night",
+   "art": "💡 🍊 ✏️ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Uncle Nam was a science teacher, and he was visiting that summer. He loved questions more than sleep.",
+     "vi": "Chú Nam là giáo viên khoa học, mùa hè ấy chú về chơi. Chú mê câu hỏi hơn mê ngủ.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He closed the windows, turned off the big light and switched on one small lamp.",
+     "vi": "Chú đóng cửa sổ, tắt đèn lớn và bật một bóng đèn nhỏ.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This lamp is the Sun,\" he said. Then he pushed a pencil into an orange. \"This is the Moon.\"",
+     "vi": "\"Bóng đèn này là Mặt Trời,\" chú nói. Rồi chú cắm cây bút chì vào một quả cam. \"Còn đây là Mặt Trăng.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And who is the Earth?\" asked Mia.",
+     "vi": "\"Thế ai làm Trái Đất ạ?\" Mia hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your head.\"",
+     "vi": "\"Cái đầu của cháu.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My head is the whole Earth? Then nobody may touch my hair. There are millions of people living in it!\"",
+     "vi": "\"Đầu cháu là cả Trái Đất ạ? Thế thì không ai được đụng vào tóc cháu. Có hàng triệu người đang sống trong đó!\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🍊 💡 🌗 ~🤯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Hold the Moon high and face the Sun,\" said Uncle Nam. Mia saw only the dark side of the orange.",
+     "vi": "\"Giơ Mặt Trăng lên cao, quay mặt về phía Mặt Trời,\" chú Nam bảo. Mia chỉ thấy phía tối của quả cam.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's the new moon,\" he said. \"Now turn left, slowly.\"",
+     "vi": "\"Đó là trăng mới,\" chú nói. \"Giờ cháu xoay sang trái, từ từ thôi.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A thin bright edge appeared. \"My crescent!\" cried Mia. She turned more and saw half.",
+     "vi": "Một viền sáng mảnh hiện ra. \"Trăng lưỡi liềm của cháu!\" Mia reo lên. Cô xoay thêm và thấy sáng một nửa.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the lamp was behind her, the whole side facing her was bright. \"Full moon!\"",
+     "vi": "Khi bóng đèn ở sau lưng, cả mặt cam hướng về cô đều sáng. \"Trăng tròn!\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did the lamp ever light more of the orange?\" asked Uncle Nam.",
+     "vi": "\"Thế có lúc nào đèn chiếu vào quả cam nhiều hơn không?\" chú Nam hỏi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia thought hard. \"No. It always lights half. I just see a different piece of that half.\"",
+     "vi": "Mia nghĩ kỹ. \"Không ạ. Lúc nào đèn cũng chiếu một nửa. Chỉ là cháu nhìn thấy những phần khác nhau của nửa đó.\"",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🌍 👤 🌕 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia frowned. \"I know! The Earth's shadow covers the Moon. That makes the crescent.\"",
+     "vi": "Mia nhíu mày. \"Cháu biết rồi! Bóng Trái Đất che Mặt Trăng. Thế là thành trăng lưỡi liềm.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lots of grown-ups think so too,\" said Uncle Nam. \"But it's not true. Lower your orange.\"",
+     "vi": "\"Nhiều người lớn cũng nghĩ thế,\" chú Nam nói. \"Nhưng không đúng đâu. Cháu hạ quả cam xuống.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With the lamp behind her, Mia brought the orange down. The shadow of her big round head swallowed it.",
+     "vi": "Quay lưng về đèn, Mia hạ quả cam xuống. Cái bóng từ quả đầu tròn vo của cô nuốt chửng nó.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is an eclipse of the Moon,\" he said. \"It only happens at full moon, and not every month.\"",
+     "vi": "\"Đó là nguyệt thực,\" chú nói. \"Nó chỉ xảy ra vào lúc trăng tròn, và không phải tháng nào cũng có.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the everyday shapes aren't the Earth's shadow?\" asked Mia.",
+     "vi": "\"Vậy các hình dạng hằng ngày không phải do bóng Trái Đất ạ?\" Mia hỏi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" he said. \"The Moon has a bright side and a dark side, and we see them from different angles.\"",
+     "vi": "\"Không,\" chú nói. \"Mặt Trăng có nửa sáng và nửa tối, còn ta nhìn chúng từ những góc khác nhau.\"",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "night",
+   "art": "📔 🔄 📅 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The Moon makes no light,\" said Uncle Nam. \"It can only reflect sunlight, like your orange.\"",
+     "vi": "\"Mặt Trăng không tự phát sáng,\" chú Nam nói. \"Nó chỉ phản chiếu ánh nắng, như quả cam của cháu.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He drew a circle in the air. \"It goes around us in an orbit, so the shapes change.\"",
+     "vi": "Chú vẽ một vòng tròn trong không khí. \"Nó bay vòng quanh ta theo một đường gọi là quỹ đạo, nên hình dạng thay đổi.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"From one new moon to the next,\" he added, \"takes about twenty-nine and a half days.\"",
+     "vi": "\"Từ kỳ trăng mới này đến kỳ sau mất khoảng hai mươi chín ngày rưỡi.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma clapped her hands. \"That's my calendar! In the lunar month, day one has no Moon. Around day fifteen, it's full.\"",
+     "vi": "Bà vỗ tay. \"Thế là lịch của bà đấy! Theo âm lịch, mồng một không có trăng. Quanh ngày rằm thì trăng tròn.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia stared at her. \"Grandma, you knew the answer all the time!\"",
+     "vi": "Mia tròn mắt nhìn bà. \"Bà ơi, thế là bà biết đáp án từ đầu!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I knew when,\" said Grandma. \"Your uncle knows why.\"",
+     "vi": "\"Bà biết khi nào,\" bà đáp. \"Còn chú cháu biết tại sao.\"",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "night",
+   "art": "☀️ 🌗 👧 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Two weeks passed. The full moon came and went, and Mia drew it every clear night.",
+     "vi": "Hai tuần trôi qua. Trăng tròn đến rồi đi, đêm nào trời quang Mia cũng vẽ lại.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the Moon began to rise so late that she fell asleep before she saw it.",
+     "vi": "Rồi trăng bắt đầu mọc muộn đến mức cô ngủ mất trước khi kịp thấy.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, she was brushing her teeth in the yard. She looked up and nearly swallowed the toothpaste.",
+     "vi": "Một buổi sáng, cô đang đánh răng ngoài sân. Cô ngước lên và suýt nuốt cả kem đánh răng.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A pale Moon was hanging in the blue sky!",
+     "vi": "Một vầng trăng nhàn nhạt đang treo trên nền trời xanh!",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Uncle Nam! The Moon forgot to go home!\"",
+     "vi": "\"Chú Nam ơi! Trăng quên về nhà rồi!\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He came out, yawning. \"It isn't lost. The Moon is often up in the daytime. You just didn't expect to see it.\"",
+     "vi": "Chú vừa ngáp vừa bước ra. \"Nó không lạc đâu. Ban ngày trăng vẫn hay ở trên trời. Chỉ là cháu không ngờ sẽ thấy nó thôi.\"",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🌝 👵 🔄 ~😵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Here's a strange thing,\" said Uncle Nam. \"We always see the same side of the Moon.\"",
+     "vi": "\"Có chuyện này lạ lắm,\" chú Nam nói. \"Ta luôn chỉ thấy đúng một mặt của Mặt Trăng.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pointed at the stool. \"Walk around Grandma, and keep your face toward her.\"",
+     "vi": "Chú chỉ vào cái ghế đẩu. \"Cháu đi vòng quanh bà đi. Lúc nào cũng phải quay mặt về phía bà.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia stepped sideways around the stool. She saw the gate behind Grandma, then the well, then the kitchen.",
+     "vi": "Mia bước ngang quanh ghế đẩu. Cô thấy phía sau bà là cái cổng, rồi cái giếng, rồi gian bếp.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You turned around once while you went around once,\" said Uncle Nam. \"The Moon does that too.\"",
+     "vi": "\"Cháu đi một vòng thì người cũng xoay đúng một vòng,\" chú Nam nói. \"Mặt Trăng cũng làm y như thế.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Again!\" said Grandma. Mia circled her five more times, fell on her bottom and shouted, \"This Moon is broken!\"",
+     "vi": "\"Nữa đi!\" bà bảo. Mia đi thêm năm vòng, ngã phịch xuống đất và kêu to: \"Mặt Trăng này hỏng rồi!\"",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🛰️ 🌑 🚀 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Then what's on the back?\" asked Mia, still lying on the ground.",
+     "vi": "\"Thế mặt sau có gì hả chú?\" Mia hỏi, vẫn nằm dưới đất.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody knew until 1959. Then a Soviet spacecraft, Luna 3, took the first photos of it.\"",
+     "vi": "\"Mãi đến năm 1959 mới có người biết. Tàu vũ trụ Luna 3 của Liên Xô đã chụp những bức ảnh đầu tiên.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Were there any monsters or space rabbits?\"",
+     "vi": "\"Có quái vật hay thỏ vũ trụ không ạ?\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No monsters and no rabbits. Just rocks and lots of round holes, called craters.\"",
+     "vi": "\"Chẳng có quái vật, cũng chẳng có thỏ. Chỉ có đá và rất nhiều hố tròn, gọi là hố va chạm.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Uncle Nam added, \"In 2019, China's Chang'e 4 made the first soft landing there.\"",
+     "vi": "Chú Nam nói thêm: \"Năm 2019, tàu Hằng Nga 4 của Trung Quốc lần đầu hạ cánh nhẹ nhàng xuống đó.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia sat up. \"So the back is dark?\"",
+     "vi": "Mia ngồi dậy. \"Vậy mặt sau lúc nào cũng tối ạ?\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. It gets sunshine too. We just can't see it from home.\"",
+     "vi": "\"Không. Nó cũng được nắng chiếu. Chỉ là ở nhà mình thì không thấy được.\"",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🥮 🏮 🌕 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last it was the Mid-Autumn Festival, the fifteenth night of the eighth month.",
+     "vi": "Cuối cùng cũng đến Tết Trung thu, đêm rằm tháng Tám.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children marched through the village with star lanterns, and drums went boom, boom. The Moon was huge and round.",
+     "vi": "Trẻ con rước đèn ông sao đi khắp làng, tiếng trống tùng tùng. Mặt Trăng to và tròn vành vạnh.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A little boy asked, \"What will eat it this time?\"",
+     "vi": "Một cậu nhóc hỏi: \"Lần này ai sẽ ăn trăng?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia picked up a mooncake. \"Nobody will eat it! Look, the side facing the lamp is bright.\"",
+     "vi": "Mia cầm một cái bánh nướng lên. \"Chẳng ai ăn được trăng đâu! Nhìn này, mặt bánh quay về phía đèn thì sáng.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She wanted to show a crescent, so she took a bite, then another, and another.",
+     "vi": "Muốn cho các em thấy hình lưỡi liềm, cô cắn một miếng, rồi miếng nữa, rồi miếng nữa.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The real Moon isn't bitten,\" she said with her mouth full. \"But this one tastes great!\"",
+     "vi": "\"Trăng thật không bị cắn đâu,\" cô nói, miệng đầy bánh. \"Nhưng trăng này ngon lắm!\"",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "night",
+   "art": "📔 🌏 🙃 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A few nights later, Mia filled the last page of her diary. She had drawn a whole circle of Moon shapes.",
+     "vi": "Vài hôm sau, Mia viết kín trang cuối cuốn nhật ký. Cô đã vẽ đủ một vòng các hình dạng của trăng.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then her friend Ben called from Australia. \"Look at my Moon!\" he said.",
+     "vi": "Rồi Ben, bạn của cô, gọi video từ Úc. \"Xem trăng của tớ này!\" cậu nói.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked and looked. \"Ben, your Moon is upside down!\"",
+     "vi": "Mia ngắm đi ngắm lại. \"Ben ơi, trăng của cậu lộn ngược!\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, yours is!\"",
+     "vi": "\"Không, trăng của cậu mới ngược!\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Uncle Nam smiled. \"You live up north, and Ben lives down south. You see one Moon different ways up.\"",
+     "vi": "Chú Nam cười. \"Cháu ở nửa phía bắc Trái Đất, Ben ở nửa phía nam. Hai đứa ngắm cùng một Mặt Trăng theo hai chiều khác nhau.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia wrote one final line: \"Suspect found. Nobody ate the Moon.\" Then she added, \"Ask Ben to stand on his head.\"",
+     "vi": "Mia ghi dòng cuối: \"Đã phá án. Không ai ăn trăng cả.\" Rồi cô viết thêm: \"Nhờ Ben trồng cây chuối.\"",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-moon-shapes-q1",
+   "type": "choice",
+   "prompt": "What did Uncle Nam use as the Sun?",
+   "promptVi": "Chú Nam dùng gì làm Mặt Trời?",
+   "img": "💡",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Grandma's torch."
+    },
+    {
+     "text": "An orange."
+    },
+    {
+     "text": "A small lamp."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-moon-shapes-q2",
+   "type": "choice",
+   "prompt": "Why does the Moon seem to change its shape?",
+   "promptVi": "Vì sao Mặt Trăng trông như đổi hình dạng?",
+   "img": "🌙",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Clouds cut pieces off it."
+    },
+    {
+     "text": "The Earth's shadow covers it every night."
+    },
+    {
+     "text": "We see different parts of its sunny half."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-moon-shapes-q3",
+   "type": "choice",
+   "prompt": "When did Mia see the Moon in the blue sky?",
+   "promptVi": "Mia thấy trăng trên trời xanh lúc nào?",
+   "img": "☀️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "During the lantern parade."
+    },
+    {
+     "text": "In the morning while brushing her teeth."
+    },
+    {
+     "text": "At noon on the way to school."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-moon-shapes-q4",
+   "type": "choice",
+   "prompt": "What did Luna 3 do?",
+   "promptVi": "Tàu Luna 3 đã làm gì?",
+   "img": "🚀",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It carried people to the Moon."
+    },
+    {
+     "text": "It landed on the far side."
+    },
+    {
+     "text": "It took the first photos of the far side."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-moon-shapes-q5",
+   "type": "choice",
+   "prompt": "Why did Ben's Moon look upside down to Mia?",
+   "promptVi": "Vì sao Mia thấy trăng của Ben bị lộn ngược?",
+   "img": "🌏",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The Moon turns over in Australia."
+    },
+    {
+     "text": "They live in different halves of the world."
+    },
+    {
+     "text": "Ben was looking at another moon."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

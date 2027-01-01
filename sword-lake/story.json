@@ -1,0 +1,675 @@
+{
+ "id": "sword-lake",
+ "pack": "lib-sword-lake",
+ "title": "The Lake of the Returned Sword",
+ "titleVi": "Sự tích Hồ Gươm",
+ "emoji": "🗡️",
+ "level": "g5",
+ "origin": "Vietnamese legend \"Ho Guom\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "We must take good care of peace, and always say thank you to those who help us.",
+  "vi": "Phải biết gìn giữ hòa bình và luôn nhớ ơn những ai đã giúp mình.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "sword",
+   "vi": "thanh gươm",
+   "img": "🗡️",
+   "audio": "audio/w-sword.mp3"
+  },
+  {
+   "word": "turtle",
+   "vi": "con rùa",
+   "img": "🐢",
+   "audio": "audio/w-turtle.mp3"
+  },
+  {
+   "word": "lake",
+   "vi": "cái hồ",
+   "img": "🏞️",
+   "audio": "audio/w-lake.mp3"
+  },
+  {
+   "word": "fisherman",
+   "vi": "người đánh cá",
+   "img": "🎣",
+   "audio": "audio/w-fisherman.mp3"
+  },
+  {
+   "word": "metal",
+   "vi": "kim loại, sắt",
+   "img": "🔩",
+   "audio": "audio/w-metal.mp3"
+  },
+  {
+   "word": "handle",
+   "vi": "chuôi gươm",
+   "img": "✋",
+   "audio": "audio/w-handle.mp3"
+  },
+  {
+   "word": "army",
+   "vi": "đội quân",
+   "img": "⚔️",
+   "audio": "audio/w-army.mp3"
+  },
+  {
+   "word": "peace",
+   "vi": "hòa bình",
+   "img": "🕊️",
+   "audio": "audio/w-peace.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "⚔️ 🏚️ 👨 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "About six hundred years ago, the Ming army came from the north and took our land.",
+     "vi": "Khoảng sáu trăm năm trước, quân Minh từ phương Bắc sang chiếm nước ta.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The soldiers took the rice. They made people dig for gold and dive for pearls.",
+     "vi": "Lính giặc cướp lúa gạo. Chúng bắt dân đào vàng, mò ngọc trai.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the mountains of Lam Son, a man called Le Loi could not bear it any longer.",
+     "vi": "Ở vùng núi Lam Sơn, có người tên Lê Lợi không thể chịu đựng thêm.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is our country,\" he said to his friends. \"Who will stand up with me?\"",
+     "vi": "\"Đây là đất nước của ta,\" ông nói với bạn bè. \"Ai sẽ cùng ta đứng lên?\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Farmers, hunters and fishermen came. But they had few weapons and little food.",
+     "vi": "Nông dân, thợ săn, người đánh cá kéo đến. Nhưng họ ít vũ khí, thiếu lương thực.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Again and again, they had to run and hide in the forest.",
+     "vi": "Hết lần này đến lần khác, họ phải chạy trốn vào rừng.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🎣 🌙 🕸️ ~😕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One night, far away, a fisherman named Le Than threw his net into the river.",
+     "vi": "Một đêm, ở một nơi xa, người đánh cá tên Lê Thận quăng lưới xuống sông.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The net felt heavy. \"A big fish!\" he thought happily.",
+     "vi": "Lưới nặng trĩu. \"Cá to rồi!\" chàng mừng thầm.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was only a long, black piece of metal.",
+     "vi": "Hóa ra chỉ là một thanh sắt dài đen sì.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He threw it back into the water and rowed to another place.",
+     "vi": "Chàng ném nó xuống nước rồi chèo sang chỗ khác.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He threw the net again, and it was heavy again. It was the same piece of metal!",
+     "vi": "Chàng lại quăng lưới, lưới lại nặng. Vẫn là thanh sắt ấy!",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go away!\" said Than, and he threw it far behind him.",
+     "vi": "\"Đi đi!\" Thận nói, rồi quẳng nó thật xa về phía sau.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The third time, there it was again, lying in his net as if it was waiting for him.",
+     "vi": "Đến lần thứ ba, nó lại nằm trong lưới, như đang đợi chàng.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🗡️ 🕯️ 🎣 🛖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Le Than brought his little lamp closer. The metal was not a stick.",
+     "vi": "Lê Thận đưa ngọn đèn lại gần. Thanh sắt ấy không phải que sắt thường.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is the blade of a sword,\" he said slowly.",
+     "vi": "\"Đây là một lưỡi gươm,\" chàng chậm rãi nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fisherman does not need a sword. But he could not throw it away a fourth time.",
+     "vi": "Người đánh cá đâu cần gươm. Nhưng chàng không nỡ vứt nó lần thứ tư.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took it home and put it in a dark corner of his hut.",
+     "vi": "Chàng mang về, dựng ở góc tối trong lều.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some time later, Le Than left his nets and joined Le Loi's army. He was brave and cheerful.",
+     "vi": "Ít lâu sau, Lê Thận bỏ lưới, gia nhập nghĩa quân Lê Lợi. Chàng dũng cảm và vui tính.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He left the blade at home. \"It is old and dirty,\" he thought. \"Who would want it?\"",
+     "vi": "Chàng để lưỡi gươm ở nhà. \"Nó cũ và bẩn,\" chàng nghĩ. \"Ai thèm lấy?\"",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "✨ 🗡️ 🧔 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, Le Loi visited the fisherman's house with a few men.",
+     "vi": "Một hôm, Lê Lợi cùng mấy người ghé thăm nhà chàng đánh cá.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry, my lord,\" said Than. \"I have only sweet potatoes and river shrimp.\"",
+     "vi": "\"Xin chủ tướng bỏ qua,\" Thận nói. \"Nhà tôi chỉ có khoai lang và tép sông.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is a feast,\" said Le Loi, smiling.",
+     "vi": "\"Thế là đại tiệc rồi,\" Lê Lợi cười.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a bright light shone from the dark corner. Everyone stopped eating.",
+     "vi": "Bỗng từ góc tối lóe lên một vệt sáng. Ai nấy đều ngừng ăn.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Le Loi picked up the old blade. Two words shone on it: Thuan Thien.",
+     "vi": "Lê Lợi cầm lưỡi gươm cũ lên. Trên đó sáng rõ hai chữ: Thuận Thiên.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Follow the will of Heaven,\" he read.",
+     "vi": "\"Thuận theo ý trời,\" ông đọc.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But a blade with no handle cannot fight. Le Loi put it back and thought about it for a long time.",
+     "vi": "Nhưng lưỡi gươm không chuôi thì đánh sao được. Lê Lợi đặt lại, nghĩ ngợi mãi.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌳 ✨ 🧔 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Weeks later, the enemy chased Le Loi and his men deep into a forest.",
+     "vi": "Mấy tuần sau, giặc đuổi Lê Lợi và quân lính vào tận rừng sâu.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were tired and hungry. Some men said quietly, \"We cannot win.\"",
+     "vi": "Họ mệt lả và đói. Có người khẽ nói: \"Ta không thắng nổi đâu.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Le Loi walked alone under the trees. Then he saw something bright high up in an old banyan.",
+     "vi": "Lê Lợi đi một mình dưới tán cây. Rồi ông thấy vật gì sáng tít trên ngọn một cây đa cổ thụ.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it a firefly?\" he wondered. \"No, it is much too big.\"",
+     "vi": "\"Đom đóm chăng?\" ông thầm hỏi. \"Không, to thế này thì không phải.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He climbed up, branch by branch. There he found the handle of a sword, set with green jade.",
+     "vi": "Ông trèo lên, hết cành này sang cành khác. Trên đó có một chuôi gươm nạm ngọc xanh.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He remembered the blade in the fisherman's hut, and he put the handle inside his shirt.",
+     "vi": "Ông nhớ đến lưỡi gươm trong lều người đánh cá, bèn giấu chuôi gươm vào trong áo.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🗡️ ✨ 👨 🤲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Three days later, he showed the handle to Le Than. They put the two pieces together.",
+     "vi": "Ba ngày sau, ông đưa chuôi gươm cho Lê Thận xem. Họ ghép hai phần lại.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Click! They fitted perfectly, as if they were never apart.",
+     "vi": "Cách! Vừa như in, cứ như chưa từng rời nhau.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Le Than knelt and lifted the sword above his head with both hands.",
+     "vi": "Lê Thận quỳ xuống, hai tay nâng gươm lên quá đầu.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The blade came from the water, and the handle came from the forest,\" he said.",
+     "vi": "\"Lưỡi từ dưới nước lên, chuôi từ trên rừng xuống,\" chàng nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Heaven is giving you a great job. We will follow you anywhere.\"",
+     "vi": "\"Trời trao cho ngài việc lớn. Ngài đi đâu chúng tôi cũng theo.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Le Loi held the sword for a long time. \"Then I must not fail you,\" he said.",
+     "vi": "Lê Lợi cầm gươm rất lâu. \"Vậy thì ta không được phụ lòng các người,\" ông nói.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⚔️ 🐘 🚩 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "From that day, the army was not the same.",
+     "vi": "Từ hôm ấy, nghĩa quân khác hẳn.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When Le Loi raised the sword, its light ran along the hills. His men stood tall.",
+     "vi": "Mỗi khi Lê Lợi giơ gươm, ánh sáng chạy dọc núi đồi. Quân sĩ đứng thẳng hiên ngang.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People in every village heard about it. They sent rice, and their sons and daughters came to help.",
+     "vi": "Dân khắp làng nghe tin. Họ gửi gạo, con trai con gái kéo đến giúp sức.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They no longer hid in the forest. They marched out to meet the enemy.",
+     "vi": "Họ không còn trốn trong rừng. Họ tiến ra đón đánh giặc.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was not easy. The fight lasted ten long years.",
+     "vi": "Đâu có dễ. Cuộc chiến kéo dài mười năm ròng.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, the Ming army asked to go home. Le Loi gave them boats and horses and let them leave.",
+     "vi": "Cuối cùng, quân Minh xin về nước. Lê Lợi cấp cho thuyền, ngựa và để chúng ra đi.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🍃 🐜 👨 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People also tell a funny story from those years.",
+     "vi": "Người ta còn kể một chuyện thú vị hồi ấy.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One of Le Loi's wise friends was Nguyen Trai. He had a clever idea.",
+     "vi": "Một người bạn đa mưu của Lê Lợi là Nguyễn Trãi. Ông nghĩ ra một kế hay.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He painted words with honey on many leaves. Hungry ants came and ate the honey.",
+     "vi": "Ông dùng mật viết chữ lên lá cây. Kiến đói bò đến đục theo nét mật.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the leaves floated down the streams to the villages.",
+     "vi": "Rồi lá trôi theo suối xuống các làng.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People picked them up and could not believe their eyes.",
+     "vi": "Dân làng vớt lên và không tin vào mắt mình.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The words were eaten into the green leaves: \"Le Loi will be king, and Nguyen Trai will help him.\"",
+     "vi": "Chữ hiện rõ trên lá xanh: \"Lê Lợi làm vua, Nguyễn Trãi làm tôi.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Even the ants are on our side!\" said the villagers, and more of them joined the army.",
+     "vi": "\"Đến kiến cũng theo phe ta!\" dân làng bảo nhau, và thêm nhiều người gia nhập nghĩa quân.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "river",
+   "art": "👑 🏯 🎉 🧔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The country was free. The people asked Le Loi to be their king.",
+     "vi": "Đất nước được tự do. Nhân dân tôn Lê Lợi lên làm vua.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Buffaloes walked in the fields again. Children could sleep through the night.",
+     "vi": "Trâu lại đi cày trên đồng. Trẻ con được ngủ ngon suốt đêm.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The new king still wore the sword at his side.",
+     "vi": "Vua mới vẫn đeo thanh gươm bên mình.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your Majesty,\" joked Than, \"a sword is not very useful for eating shrimp.\"",
+     "vi": "\"Tâu bệ hạ,\" Thận nói đùa, \"gươm thì ăn tép không tiện lắm đâu ạ.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king laughed, but then he looked at the sword for a long moment.",
+     "vi": "Vua cười, nhưng rồi ngắm thanh gươm hồi lâu.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are right, old friend,\" he said quietly. \"The time for fighting is over.\"",
+     "vi": "\"Bạn cũ nói phải,\" vua khẽ bảo. \"Thời đánh giặc đã qua rồi.\"",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🛶 🐢 🧔 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One spring day, the king went out in a boat on Ta Vong Lake, in his capital.",
+     "vi": "Một ngày xuân, vua ngự thuyền dạo trên hồ Tả Vọng giữa kinh thành.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water was green and very still.",
+     "vi": "Nước hồ xanh biếc, lặng như gương.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, the boat rocked. A huge Golden Turtle rose up and swam straight to the king.",
+     "vi": "Bỗng thuyền chòng chành. Một con Rùa Vàng khổng lồ nổi lên, bơi thẳng về phía vua.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sword at his side began to move by itself.",
+     "vi": "Thanh gươm bên mình vua tự động rung lên.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your Majesty,\" said the turtle, \"the Dragon King lent you his sword.",
+     "vi": "\"Tâu bệ hạ,\" Rùa Vàng nói, \"Đức Long Quân đã cho bệ hạ mượn gươm.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now there is peace in the land. Please give it back.\"",
+     "vi": "Nay đất nước đã thái bình. Xin bệ hạ hoàn gươm lại cho Long Quân.\"",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🗡️ 🐢 ✨ 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Some of the guards reached for their bows. \"Stop,\" said the king.",
+     "vi": "Mấy người lính vội với lấy cung. \"Dừng lại,\" vua nói.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He understood. He took off the sword and held it out with both hands.",
+     "vi": "Vua đã hiểu. Ông tháo gươm, hai tay nâng ra.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you,\" he said. \"Without this, we could not be free.\"",
+     "vi": "\"Xin đa tạ,\" ông nói. \"Không có gươm này, chúng tôi đã chẳng được tự do.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The turtle took the sword gently in its mouth and dived.",
+     "vi": "Rùa Vàng nhẹ nhàng ngậm lấy gươm rồi lặn xuống.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For a while, a light moved under the green water. Then it was gone.",
+     "vi": "Một lúc lâu, vẫn thấy vệt sáng di chuyển dưới làn nước xanh. Rồi tắt hẳn.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king stood in his boat for a long time, looking at the quiet water.",
+     "vi": "Vua đứng trên thuyền hồi lâu, nhìn mặt nước lặng yên.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From that day, the lake was called Hoan Kiem, the Lake of the Returned Sword.",
+     "vi": "Từ đó, hồ có tên là Hoàn Kiếm, nghĩa là hồ Trả Gươm.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You can still see it in the heart of Ha Noi.",
+     "vi": "Ngày nay em vẫn có thể thấy hồ ở ngay giữa lòng Hà Nội.",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "sword-lake-q1",
+   "type": "choice",
+   "prompt": "How many times did the metal come into the net?",
+   "promptVi": "Thanh sắt mắc vào lưới mấy lần?",
+   "img": "🎣",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Once."
+    },
+    {
+     "text": "Ten times."
+    },
+    {
+     "text": "Three times."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sword-lake-q2",
+   "type": "choice",
+   "prompt": "Where did Le Loi find the handle?",
+   "promptVi": "Lê Lợi tìm thấy chuôi gươm ở đâu?",
+   "img": "🌳",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In the lake."
+    },
+    {
+     "text": "In a tall old tree."
+    },
+    {
+     "text": "In the fisherman's hut."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "sword-lake-q3",
+   "type": "choice",
+   "prompt": "What happened when the two pieces met?",
+   "promptVi": "Chuyện gì xảy ra khi ghép hai phần lại?",
+   "img": "🗡️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They turned into gold."
+    },
+    {
+     "text": "They fitted perfectly."
+    },
+    {
+     "text": "They broke."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "sword-lake-q4",
+   "type": "choice",
+   "prompt": "Why did the turtle ask for the sword?",
+   "promptVi": "Vì sao Rùa Vàng đòi lại gươm?",
+   "img": "🐢",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The land was at peace again."
+    },
+    {
+     "text": "The sword was broken."
+    },
+    {
+     "text": "The king lost a game."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "sword-lake-q5",
+   "type": "choice",
+   "prompt": "Why is the lake called Hoan Kiem?",
+   "promptVi": "Vì sao hồ có tên Hoàn Kiếm?",
+   "img": "🏞️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The king gave the sword back there."
+    },
+    {
+     "text": "The king was born there."
+    },
+    {
+     "text": "A fisherman lived there."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

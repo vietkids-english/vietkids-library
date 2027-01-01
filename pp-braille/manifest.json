@@ -1,0 +1,133 @@
+{
+  "id": "lib-pp-braille",
+  "strand": "B",
+  "level": "g1",
+  "title": "Louis Braille's Dots",
+  "titleVi": "Những dấu chấm của Louis Braille",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-braille",
+  "bytes": 391835,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 472,
+      "sha": "7a552e989eeafdf9"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 37677,
+      "sha": "25e0cbe6e74dd5ed"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 41229,
+      "sha": "913e3c25b71580bb"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 28269,
+      "sha": "fc878942a46a3f17"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15213,
+      "sha": "e78121d4c2323330"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22221,
+      "sha": "b2cd0e04cbead013"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32589,
+      "sha": "a471e1488fcefdd1"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12237,
+      "sha": "893357da2c953da6"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13293,
+      "sha": "6d3a734daea983b7"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11565,
+      "sha": "bf738a7649e85b78"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15788,
+      "sha": "ca262b97cfe4e112"
+    },
+    {
+      "path": "audio/w-blind.mp3",
+      "bytes": 10172,
+      "sha": "fa8f46b02357f8f3"
+    },
+    {
+      "path": "audio/w-book.mp3",
+      "bytes": 9596,
+      "sha": "6bce4bee794d8446"
+    },
+    {
+      "path": "audio/w-dot.mp3",
+      "bytes": 10172,
+      "sha": "69915476c96cf81b"
+    },
+    {
+      "path": "audio/w-finger.mp3",
+      "bytes": 10892,
+      "sha": "d92e511a83445589"
+    },
+    {
+      "path": "audio/w-read.mp3",
+      "bytes": 10172,
+      "sha": "017ee820235451e4"
+    },
+    {
+      "path": "audio/w-touch.mp3",
+      "bytes": 9452,
+      "sha": "6e3ad06177b03307"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 23758,
+      "sha": "2dd29d9e0105ada2"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22240,
+      "sha": "66c6d02261cfdd78"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 13838,
+      "sha": "72cdd3c5188f1b73"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 20740,
+      "sha": "cbf45038e077f8f7"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16248,
+      "sha": "f5442dfffef35e78"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4002,
+      "sha": "eca0b06503eaa2e2"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

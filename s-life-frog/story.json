@@ -1,0 +1,575 @@
+{
+ "id": "s-life-frog",
+ "pack": "lib-s-life-frog",
+ "title": "Jelly With Black Dots",
+ "titleVi": "Thạch chấm đen",
+ "emoji": "🐸",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A frog's life goes round in a circle: egg, tadpole, little frog, big frog, and then eggs again.",
+  "vi": "Đời ếch đi một vòng tròn: trứng, nòng nọc, ếch con, ếch lớn, rồi lại đến trứng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "pond",
+   "vi": "cái ao",
+   "img": "💧",
+   "audio": "audio/w-pond.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "tadpole",
+   "vi": "con nòng nọc",
+   "img": "🐟",
+   "audio": "audio/w-tadpole.mp3"
+  },
+  {
+   "word": "tail",
+   "vi": "cái đuôi",
+   "img": "🐾",
+   "audio": "audio/w-tail.mp3"
+  },
+  {
+   "word": "leg",
+   "vi": "cái chân",
+   "img": "🦵",
+   "audio": "audio/w-leg.mp3"
+  },
+  {
+   "word": "lung",
+   "vi": "lá phổi",
+   "img": "🌬️",
+   "audio": "audio/w-lung.mp3"
+  },
+  {
+   "word": "insect",
+   "vi": "côn trùng",
+   "img": "🐜",
+   "audio": "audio/w-insect.mp3"
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "🐸",
+   "audio": "audio/w-frog.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "💧 ⚫ 🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tuan looks into the pond behind his house.",
+     "vi": "Tuan nhìn xuống cái ao sau nhà.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Something strange floats near the grass.",
+     "vi": "Có vật gì lạ nổi gần đám cỏ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It looks like clear jelly with black dots.",
+     "vi": "Nó giống như thạch trong có chấm đen.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who dropped dessert in the water?\" he asks.",
+     "vi": "\"Ai làm rơi món tráng miệng xuống ao thế?\" bạn hỏi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wants to poke it with a stick.",
+     "vi": "Bạn muốn lấy que chọc thử.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then one black dot moves a little.",
+     "vi": "Bỗng một chấm đen khẽ cựa quậy.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dessert does not move!\" says Tuan.",
+     "vi": "\"Món tráng miệng đâu có biết cựa!\" Tuan nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts the stick down and waits.",
+     "vi": "Bạn đặt que xuống và chờ.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "These are not sweets. Each one is an egg!",
+     "vi": "Đây không phải bánh kẹo. Mỗi chấm là một quả trứng đấy!",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐟 🌿 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After some days, the jelly is almost empty.",
+     "vi": "Vài ngày sau, đám thạch gần như trống rỗng.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tiny black babies hang on the water plants.",
+     "vi": "Những em bé đen tí xíu bám trên cây thủy sinh.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They have big heads and long tails.",
+     "vi": "Chúng có đầu to và đuôi dài.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Little fish!\" says Tuan. \"But where are the fins?\"",
+     "vi": "\"Cá con!\" Tuan nói. \"Nhưng vây đâu nhỉ?\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are not fish at all.",
+     "vi": "Chúng chẳng phải cá đâu.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are tadpoles, the babies of a frog.",
+     "vi": "Chúng là nòng nọc, con của ếch.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They breathe under water with gills.",
+     "vi": "Chúng thở dưới nước bằng mang.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tuan does not take them home.",
+     "vi": "Tuan không bắt chúng về nhà.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stay here,\" he says. \"This is your home.\"",
+     "vi": "\"Ở đây nhé,\" bạn nói. \"Nhà của các cậu mà.\"",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐟 🌿 🍽️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The tadpoles are always hungry.",
+     "vi": "Lũ nòng nọc lúc nào cũng đói.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They eat soft green plants on the stones.",
+     "vi": "Chúng ăn rong rêu xanh mềm bám trên đá.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nibble, nibble, nibble, all day long.",
+     "vi": "Rỉa, rỉa, rỉa, suốt cả ngày.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They grow bigger and bigger.",
+     "vi": "Chúng lớn dần, lớn dần.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their tails get long and strong.",
+     "vi": "Đuôi chúng dài ra và khỏe lên.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Swish! One tadpole shoots across the pond.",
+     "vi": "Vút! Một chú nòng nọc phóng qua ao.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You swim better than me!\" says Tuan.",
+     "vi": "\"Cậu bơi giỏi hơn tớ đấy!\" Tuan nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He calls the biggest one Blob.",
+     "vi": "Bạn đặt tên con to nhất là Tròn Ủm.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐟 🦵 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Many weeks pass.",
+     "vi": "Nhiều tuần trôi qua.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Tuan sees something new on Blob.",
+     "vi": "Một hôm, Tuan thấy Tròn Ủm có gì mới.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two little legs stick out near the tail.",
+     "vi": "Hai cái chân bé xíu thò ra gần đuôi.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Legs?\" says Tuan. \"A fish with legs!\"",
+     "vi": "\"Chân á?\" Tuan nói. \"Cá mà có chân!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He rubs his eyes and looks again.",
+     "vi": "Bạn dụi mắt rồi nhìn lại.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Yes, two back legs!",
+     "vi": "Đúng rồi, hai chân sau!",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Blob kicks each little leg in the water.",
+     "vi": "Tròn Ủm đạp đạp từng cái chân nhỏ trong nước.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What will you grow next?\" asks Tuan.",
+     "vi": "\"Tiếp theo cậu mọc gì nữa?\" Tuan hỏi.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐸 💧 🌬️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon two front legs come out too.",
+     "vi": "Chẳng bao lâu, hai chân trước cũng mọc ra.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now Blob has four legs and a tail.",
+     "vi": "Giờ Tròn Ủm có bốn chân và một cái đuôi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside its body, lungs are growing.",
+     "vi": "Bên trong cơ thể, phổi đang hình thành.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Blob swims up to the top.",
+     "vi": "Tròn Ủm bơi lên mặt nước.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its nose comes out of the water.",
+     "vi": "Mũi nó nhô lên khỏi mặt ao.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It takes a breath of air.",
+     "vi": "Nó hít một hơi không khí.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you a fish or a frog?\"",
+     "vi": "\"Cậu là cá hay là ếch đấy?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Blob does not answer. It is busy.",
+     "vi": "Tròn Ủm không đáp. Nó đang bận lắm.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐸 🌿 🐜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Day by day, the tail gets shorter.",
+     "vi": "Ngày qua ngày, cái đuôi ngắn dần.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It does not fall off.",
+     "vi": "Nó không hề rụng.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The body slowly takes it back.",
+     "vi": "Cơ thể từ từ thu nó lại.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a tiny frog climbs onto the grass.",
+     "vi": "Rồi một chú ếch con bò lên bờ cỏ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is as small as Tuan's fingernail.",
+     "vi": "Nó bé bằng móng tay của Tuan.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Snap! It catches a little insect.",
+     "vi": "Tách! Nó đớp được một con côn trùng nhỏ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No more green plants?\" asks Tuan.",
+     "vi": "\"Không ăn rong rêu nữa à?\" Tuan hỏi.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now you eat meat, like a tiger!\"",
+     "vi": "\"Giờ cậu ăn thịt, như hổ ấy nhỉ!\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hop! Blob jumps into the tall grass.",
+     "vi": "Phốc! Tròn Ủm nhảy vào đám cỏ cao.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐸 🌧️ 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After a long time, Blob is a big frog.",
+     "vi": "Rất lâu sau, Tròn Ủm thành một chú ếch to.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One rainy night, Tuan hears a loud song.",
+     "vi": "Một đêm mưa, Tuan nghe tiếng hát vang.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Croak! Croak! Croak!\"",
+     "vi": "\"Ộp! Ộp! Ộp!\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Too loud!\" says Tuan under his blanket.",
+     "vi": "\"Ồn quá!\" Tuan kêu trong chăn.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, he runs to the pond.",
+     "vi": "Sáng ra, bạn chạy ngay ra ao.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Clear jelly with black dots floats there again.",
+     "vi": "Đám thạch trong có chấm đen lại nổi đó.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know you!\" he says. \"You are not dessert!\"",
+     "vi": "\"Tớ biết cậu rồi!\" bạn nói. \"Cậu đâu phải thạch!\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, new little Blobs!\"",
+     "vi": "\"Chào các Tròn Ủm mới nhé!\"",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-life-frog-q1",
+   "type": "choice",
+   "prompt": "What is the clear jelly with black dots?",
+   "promptVi": "Đám thạch trong có chấm đen là gì?",
+   "img": "🥚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A sweet dessert"
+    },
+    {
+     "text": "Fish food"
+    },
+    {
+     "text": "Frog eggs"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-life-frog-q2",
+   "type": "choice",
+   "prompt": "How do tadpoles breathe at first?",
+   "promptVi": "Lúc đầu nòng nọc thở bằng gì?",
+   "img": "🐟",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "With their tails"
+    },
+    {
+     "text": "With gills"
+    },
+    {
+     "text": "With their legs"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-frog-q3",
+   "type": "choice",
+   "prompt": "Which legs does Blob grow first?",
+   "promptVi": "Tròn Ủm mọc chân nào trước?",
+   "img": "🦵",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "All four together"
+    },
+    {
+     "text": "The back legs"
+    },
+    {
+     "text": "The front legs"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-frog-q4",
+   "type": "choice",
+   "prompt": "What happens to Blob's tail?",
+   "promptVi": "Đuôi của Tròn Ủm ra sao?",
+   "img": "🐸",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The body slowly takes it back."
+    },
+    {
+     "text": "It falls off in the grass."
+    },
+    {
+     "text": "A fish bites it off."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-life-frog-q5",
+   "type": "choice",
+   "prompt": "Why can the little frog live on the grass?",
+   "promptVi": "Vì sao ếch con sống được trên cỏ?",
+   "img": "🌿",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It has a long tail."
+    },
+    {
+     "text": "It still needs water to breathe."
+    },
+    {
+     "text": "It can breathe air and hop."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

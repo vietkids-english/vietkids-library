@@ -1,0 +1,777 @@
+{
+ "id": "vn-mac-dinh-chi",
+ "pack": "lib-vn-mac-dinh-chi",
+ "title": "Mac Dinh Chi, Top Scholar of Two Countries",
+ "titleVi": "Mạc Đĩnh Chi – Lưỡng quốc Trạng nguyên",
+ "emoji": "📜",
+ "level": "g5",
+ "origin": "Vietnamese history and folk stories about Mac Dinh Chi",
+ "originVi": "Giai thoại lịch sử Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Do not judge people by how they look. A clear mind and an honest heart matter more.",
+  "vi": "Đừng đánh giá người qua vẻ ngoài. Trí sáng và lòng ngay thẳng mới đáng quý.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "scholar",
+   "vi": "trạng nguyên",
+   "img": "🎓",
+   "audio": "audio/w-scholar.mp3"
+  },
+  {
+   "word": "firefly",
+   "vi": "đom đóm",
+   "img": "✨",
+   "audio": "audio/w-firefly.mp3"
+  },
+  {
+   "word": "lotus",
+   "vi": "hoa sen",
+   "img": "🌸",
+   "audio": "audio/w-lotus.mp3"
+  },
+  {
+   "word": "gate",
+   "vi": "cổng",
+   "img": "🚪",
+   "audio": "audio/w-gate.mp3"
+  },
+  {
+   "word": "sparrow",
+   "vi": "chim sẻ",
+   "img": "🐦",
+   "audio": "audio/w-sparrow.mp3"
+  },
+  {
+   "word": "bamboo",
+   "vi": "cây tre, trúc",
+   "img": "🎋",
+   "audio": "audio/w-bamboo.mp3"
+  },
+  {
+   "word": "fan",
+   "vi": "cái quạt",
+   "img": "🍃",
+   "audio": "audio/w-fan.mp3"
+  },
+  {
+   "word": "coin",
+   "vi": "đồng tiền",
+   "img": "💰",
+   "audio": "audio/w-coin.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "🌲 👩 👦 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "More than seven hundred years ago, in Lung Dong village in Hai Duong, lived Mac Dinh Chi.",
+     "vi": "Hơn bảy trăm năm trước, ở làng Lũng Động, xứ Hải Dương, có cậu bé Mạc Đĩnh Chi.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was small and dark, and people said he was not handsome.",
+     "vi": "Cậu loắt choắt, đen nhẻm, người ta chê là xấu xí.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His family was poor, so every day he helped his mother collect firewood.",
+     "vi": "Nhà nghèo, ngày nào cậu cũng theo mẹ đi nhặt củi.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look!\" shouted some children. \"A pile of wood is walking by itself!\"",
+     "vi": "\"Xem kìa!\" lũ trẻ hét. \"Có đống củi biết đi!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chi put down the wood. \"Yes,\" he said, \"and this wood can talk too.\"",
+     "vi": "Chi đặt bó củi xuống. \"Ừ,\" cậu nói, \"củi này còn biết nói nữa đấy.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The children stopped laughing, but Chi's mother saw that his ears were red.",
+     "vi": "Lũ trẻ tắt cười, nhưng mẹ thấy hai tai con đỏ bừng.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You cannot choose your face,\" she said. \"But you can choose what goes into your head.\"",
+     "vi": "\"Mặt mũi thì con không chọn được,\" mẹ bảo. \"Nhưng trong đầu chứa gì là do con chọn.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "📖 ✨ 🌙 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Chi could not pay for school, so he stood outside the classroom and listened.",
+     "vi": "Không có tiền đi học, Chi đứng ngoài cửa lớp nghe lỏm.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One rainy day, the teacher asked a hard question, and nobody inside could answer.",
+     "vi": "Một ngày mưa, thầy đồ hỏi một câu khó, cả lớp ngồi im thin thít.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a small voice answered from the window. It was Chi, soaking wet.",
+     "vi": "Bỗng ngoài cửa sổ có tiếng trả lời nho nhỏ. Đó là Chi, người ướt như chuột lột.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is that?\" asked the teacher. \"Come in before you catch a cold!\"",
+     "vi": "\"Ai đấy?\" thầy hỏi. \"Vào đây ngay kẻo cảm lạnh!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From that day, Chi could study. But at night, his house had no lamp oil.",
+     "vi": "Từ hôm ấy Chi được đi học. Nhưng tối đến, nhà chẳng có dầu thắp đèn.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say he put every firefly he caught into an eggshell, to make a lamp.",
+     "vi": "Người ta kể rằng cậu bắt được con đom đóm nào là bỏ vào vỏ trứng, làm đèn.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stay with me one more page,\" he told them. \"Then you can go home.\"",
+     "vi": "\"Ở lại với tớ thêm một trang nhé,\" cậu bảo lũ đom đóm. \"Xong tớ thả về.\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🎓 👑 😟 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Years passed. Chi was still short, but his mind had grown very big.",
+     "vi": "Năm tháng trôi qua. Chi vẫn thấp bé, nhưng trí tuệ thì lớn lắm rồi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1304, he went to the capital for the great exam.",
+     "vi": "Năm 1304, chàng lên kinh đô dự khoa thi lớn.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the results came, his name was first on the list!",
+     "vi": "Đến ngày xướng tên, chàng đứng đầu bảng!",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The best student of the exam was called the Top Scholar.",
+     "vi": "Người đỗ đầu khoa thi ấy được gọi là Trạng nguyên.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "King Tran Anh Tong wanted to meet this brilliant young man.",
+     "vi": "Vua Trần Anh Tông muốn gặp chàng trai tài giỏi ấy.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The story says Chi bowed, and the king looked at him, then behind him.",
+     "vi": "Chuyện kể rằng Chi vái lạy, vua nhìn chàng, rồi lại nhìn ra phía sau.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is the Top Scholar?\" he asked. \"Here, Your Majesty,\" said Chi.",
+     "vi": "\"Trạng nguyên đâu?\" vua hỏi. \"Tâu bệ hạ, thần đây ạ,\" Chi đáp.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king was silent. Could such a small, plain man stand for the whole country?",
+     "vi": "Vua lặng thinh. Người bé nhỏ, xấu xí thế này liệu có thay mặt cả nước được không?",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌸 🖌️ 🌙 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Chi understood the silence, but he did not get angry.",
+     "vi": "Chi hiểu sự im lặng ấy, nhưng chàng không giận.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, he lit a lamp and wrote a long poem about a lotus.",
+     "vi": "Đêm đó, chàng thắp đèn viết một bài phú dài về hoa sen.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was called \"The Lotus in the Jade Well\".",
+     "vi": "Bài phú tên là \"Hoa sen trong giếng ngọc\".",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This lotus was special, he wrote. It grew in a jade well on a faraway mountain.",
+     "vi": "Chàng viết: sen này không giống hoa thường. Nó mọc trong giếng ngọc trên ngọn núi xa.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Few people saw it, but it was pure and its smell was sweet.",
+     "vi": "Ít người trông thấy, nhưng hoa tinh khiết và thơm ngát.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, the king read the poem twice.",
+     "vi": "Sáng ra, vua đọc bài phú những hai lần.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I looked only at your face,\" said the king, \"and I did not see the flower.\"",
+     "vi": "\"Trẫm chỉ nhìn mặt khanh,\" vua nói, \"mà không thấy đóa sen.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gave Chi the title of Top Scholar with all his heart.",
+     "vi": "Vua vui lòng ban cho Chi danh hiệu Trạng nguyên.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌧️ 🚪 🧳 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1308, the king sent Chi north to China as an envoy.",
+     "vi": "Năm 1308, vua cử Chi đi sứ sang phương bắc.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say that rain made him late, and the border gate was closed.",
+     "vi": "Người ta kể rằng mưa gió làm ông đến muộn, cửa ải đã đóng mất rồi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please open!\" called Chi, and an officer looked down from the wall.",
+     "vi": "\"Xin mở cổng cho!\" Chi gọi. Viên quan giữ ải ngó xuống.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are late,\" said the officer. \"Answer my line of poetry, and I will open.\"",
+     "vi": "\"Các ông đến muộn,\" viên quan nói. \"Đối được vế của ta thì ta mở cổng.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a word game: his line was very tricky, and Chi had to match it.",
+     "vi": "Đó là trò đối chữ: vế ra hóc búa vô cùng, mà Chi phải đối cho chỉnh.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chi thought, with rain on his nose.",
+     "vi": "Chi nghĩ ngợi, nước mưa nhỏ giọt trên mũi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Giving a line is easy, matching it is hard,\" he said. \"So please, sir, go first!\"",
+     "vi": "\"Ra đối thì dễ, đối lại mới khó,\" chàng nói. \"Vậy xin ngài đối trước cho!\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That answer was a matching line! The officer laughed and opened up.",
+     "vi": "Câu trả lời ấy lại chính là một vế đối! Viên quan bật cười, mở cổng.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🐦 🎋 😂 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Another story says the chief minister of China invited Chi home.",
+     "vi": "Lại có chuyện kể rằng quan Tể tướng nhà Nguyên mời Chi đến nhà.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On a silk curtain, a little sparrow sat on a branch of bamboo.",
+     "vi": "Trên bức rèm lụa có con chim sẻ nhỏ đậu trên cành trúc.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It looked so real that Chi reached out to catch it.",
+     "vi": "Trông nó thật đến mức Chi đưa tay ra bắt.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His hand touched only silk. Everyone burst out laughing.",
+     "vi": "Tay chàng chỉ chạm vào lụa. Cả phòng cười ồ.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He has never seen a curtain!\" whispered one man.",
+     "vi": "\"Ông này chưa thấy cái rèm bao giờ!\" một người thì thầm.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chi's ears turned red. Then he pulled the curtain down!",
+     "vi": "Tai Chi lại đỏ bừng. Rồi chàng giật phắt bức rèm xuống!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bamboo is a noble man and a sparrow is a mean one,\" he said. \"It must not sit on top!\"",
+     "vi": "\"Trúc là người quân tử, sẻ là kẻ tiểu nhân,\" chàng nói. \"Không thể để nó ngồi trên đầu!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody laughed this time.",
+     "vi": "Lần này thì không ai cười nữa.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🍃 📜 👑 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People say that one hot day, envoys stood before the emperor.",
+     "vi": "Người ta kể rằng một ngày nóng nực, sứ thần các nước vào chầu hoàng đế.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One envoy brought him a beautiful fan. \"Write me a poem about it,\" said the emperor.",
+     "vi": "Một sứ thần dâng chiếc quạt đẹp. \"Hãy làm thơ về cái quạt này,\" hoàng đế phán.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The envoy from Korea started first, and his brush flew.",
+     "vi": "Sứ thần Cao Ly viết trước, ngọn bút lướt như bay.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chi had not written a single word. His friends looked worried.",
+     "vi": "Chi vẫn chưa viết được chữ nào. Người đi cùng lo sốt vó.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hurry!\" one whispered. \"He is almost finished!\"",
+     "vi": "\"Nhanh lên!\" một người giục khẽ. \"Người ta sắp xong rồi kìa!\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chi closed his eyes. What is a fan?",
+     "vi": "Chi nhắm mắt. Cái quạt là gì nhỉ?",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In summer, everyone holds it like a dear friend. In winter, it lies forgotten in a box.",
+     "vi": "Mùa hè, ai cũng cầm nó như bạn thân. Mùa đông, nó nằm trong hòm chẳng ai nhớ.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some people are treated the same way, he thought. Then he began to write.",
+     "vi": "Có những người cũng bị đối xử như vậy, chàng nghĩ. Rồi chàng hạ bút.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🎉 🎓 🌏 ~🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The emperor read the poem about the fan. He read it to the end without moving.",
+     "vi": "Hoàng đế đọc bài thơ vịnh quạt. Ngài đọc một mạch đến hết, không nhúc nhích.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who wrote this?\" he asked. Chi stepped forward.",
+     "vi": "\"Bài này của ai?\" ngài hỏi. Chi bước ra.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some people had to stretch their necks to see him.",
+     "vi": "Có người phải rướn cổ lên mới trông thấy chàng.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are small,\" said the emperor, \"but your words are not.\"",
+     "vi": "\"Người thì nhỏ,\" hoàng đế nói, \"mà chữ nghĩa thì chẳng nhỏ chút nào.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say that he praised Chi and named him a Top Scholar too.",
+     "vi": "Người ta kể rằng ngài hết lời khen và cũng phong Chi làm Trạng nguyên.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That is why Vietnamese people call him the Top Scholar of Two Countries.",
+     "vi": "Vì thế người Việt gọi ông là Lưỡng quốc Trạng nguyên, nghĩa là Trạng nguyên của hai nước.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the way home, his friends could not stop talking about it.",
+     "vi": "Trên đường về, mọi người cứ nhắc mãi chuyện ấy.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "We can imagine Chi only asking, \"Is there any rice left? I am very hungry.\"",
+     "vi": "Còn Chi, có lẽ ông chỉ hỏi: \"Còn cơm không nhỉ? Tôi đói quá.\"",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏠 🍚 🥬 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Chi served his country for many years, under more than one king.",
+     "vi": "Ông làm quan giúp nước nhiều năm, trải hơn một đời vua.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He held high positions, but he never used them to get rich.",
+     "vi": "Ông giữ chức cao, nhưng chẳng bao giờ dựa vào đó để làm giàu.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His house was small, and his dinner was often just rice and vegetables.",
+     "vi": "Nhà ông nhỏ, bữa ăn thường chỉ có cơm với rau.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His old robe had lost almost all its colour.",
+     "vi": "Chiếc áo cũ của ông đã bạc gần hết màu.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir,\" said a visitor, \"an important man like you should have a bigger house.\"",
+     "vi": "\"Thưa ngài,\" một người khách nói, \"quan to như ngài phải ở nhà rộng hơn chứ.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why?\" asked Chi. \"I am not getting any bigger.\"",
+     "vi": "\"Để làm gì?\" ông hỏi. \"Tôi có to thêm được nữa đâu.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The new king, Tran Minh Tong, wanted to help him.",
+     "vi": "Vua mới là Trần Minh Tông muốn giúp ông.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But he will never take a present,\" said the king.",
+     "vi": "\"Nhưng ta có cho, ông ấy cũng chẳng nhận,\" vua nói.",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "💰 🌅 🚪 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The story says the king secretly had coins left at Chi's door.",
+     "vi": "Truyện kể rằng một đêm, vua lén sai người đem tiền đặt trước cửa nhà ông.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, Chi opened the door and nearly stepped on them.",
+     "vi": "Sáng ra, ông mở cửa, suýt giẫm phải.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he called loudly, \"Who lost this money?\"",
+     "vi": "Ông gọi to: \"Ai đánh rơi tiền đây?\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only a chicken answered.",
+     "vi": "Chỉ có con gà \"cục tác\" đáp lời.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chi picked up the coins and went straight to the palace.",
+     "vi": "Ông nhặt tiền, đi thẳng vào cung.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your Majesty, someone left this at my door. Please find the owner.\"",
+     "vi": "\"Tâu bệ hạ, có người bỏ quên tiền trước cửa nhà thần. Xin tìm người mất mà trả.\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king said, \"If nobody comes for it, you may keep it.\"",
+     "vi": "Vua bảo: \"Nếu không ai đến nhận thì khanh cứ giữ lấy.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But the owner must be so worried!\" said Chi.",
+     "vi": "\"Nhưng người mất chắc đang lo lắm ạ!\" ông nói.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He will not come,\" said the king, trying not to smile. \"I know him very well.\"",
+     "vi": "\"Người ấy không đến đâu,\" vua cố nhịn cười. \"Trẫm biết người ấy rõ lắm.\"",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chi looked at the king. The king looked at the ceiling.",
+     "vi": "Chi nhìn vua. Vua nhìn lên trần nhà.",
+     "audio": "audio/l80.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌸 🏯 👦 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today there is a temple for him near his old village, now in Hai Phong.",
+     "vi": "Ngày nay, gần làng cũ của ông, nay thuộc Hải Phòng, có đền thờ ông.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One summer, a boy named Minh visited it with his father.",
+     "vi": "Một mùa hè, bé Minh cùng bố đến thăm đền.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh was the shortest boy in his class, and he did not like it.",
+     "vi": "Minh thấp nhất lớp, và cậu chẳng thích thế tí nào.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was he really small?\" he asked. \"Very small,\" said his father.",
+     "vi": "\"Cụ Trạng bé thật hả bố?\" cậu hỏi. \"Bé lắm,\" bố đáp.",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did people laugh at him?\" \"Many times.\"",
+     "vi": "\"Người ta có cười cụ không ạ?\" \"Cười nhiều lần.\"",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh walked to the pond. One lotus stood in the middle, far from everyone.",
+     "vi": "Minh ra bờ ao. Giữa ao có một bông sen đứng xa mọi người.",
+     "audio": "audio/l86.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at it for a long time. Then he stood up a little straighter.",
+     "vi": "Cậu ngắm bông sen hồi lâu. Rồi cậu đứng thẳng lưng lên một chút.",
+     "audio": "audio/l87.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dad,\" he said, \"can we buy a book on the way home?\"",
+     "vi": "\"Bố ơi,\" cậu nói, \"lúc về mình mua một quyển sách nhé?\"",
+     "audio": "audio/l88.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-mac-dinh-chi-q1",
+   "type": "choice",
+   "prompt": "What did Chi use as a lamp?",
+   "promptVi": "Chi dùng gì làm đèn?",
+   "img": "✨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Fireflies in an eggshell."
+    },
+    {
+     "text": "The light of the moon."
+    },
+    {
+     "text": "A candle from the teacher."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-mac-dinh-chi-q2",
+   "type": "choice",
+   "prompt": "What flower did Chi write about for the king?",
+   "promptVi": "Chi viết về hoa gì dâng vua?",
+   "img": "🌸",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A peach flower."
+    },
+    {
+     "text": "A rose."
+    },
+    {
+     "text": "A lotus."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-mac-dinh-chi-q3",
+   "type": "choice",
+   "prompt": "What did Chi try to catch in the rich house?",
+   "promptVi": "Ở nhà quan, Chi định bắt con gì?",
+   "img": "🐦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A firefly in a jar."
+    },
+    {
+     "text": "A chicken by the door."
+    },
+    {
+     "text": "A sparrow on a curtain."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-mac-dinh-chi-q4",
+   "type": "choice",
+   "prompt": "What did Chi do with the coins at his door?",
+   "promptVi": "Chi làm gì với số tiền trước cửa?",
+   "img": "💰",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He gave them to the officer."
+    },
+    {
+     "text": "He took them to the king."
+    },
+    {
+     "text": "He bought a bigger house."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-mac-dinh-chi-q5",
+   "type": "choice",
+   "prompt": "Why did Minh stand up straighter at the end?",
+   "promptVi": "Vì sao cuối truyện Minh đứng thẳng lên?",
+   "img": "👦",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He had grown taller that day."
+    },
+    {
+     "text": "He saw that being small cannot stop him."
+    },
+    {
+     "text": "His back was tired from the trip."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

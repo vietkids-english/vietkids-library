@@ -1,0 +1,702 @@
+{
+ "id": "s-mangroves",
+ "pack": "lib-s-mangroves",
+ "title": "The Mangrove Forest",
+ "titleVi": "Rừng ngập mặn",
+ "emoji": "🌳",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Mangrove forests protect the land and are home to many animals. We must look after them.",
+  "vi": "Rừng ngập mặn che chở đất liền và là nhà của bao loài vật. Ta phải gìn giữ rừng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mangrove",
+   "vi": "cây ngập mặn",
+   "img": "🌳",
+   "audio": "audio/w-mangrove.mp3"
+  },
+  {
+   "word": "root",
+   "vi": "rễ cây",
+   "img": "🌿",
+   "audio": "audio/w-root.mp3"
+  },
+  {
+   "word": "mud",
+   "vi": "bùn",
+   "img": "👣",
+   "audio": "audio/w-mud.mp3"
+  },
+  {
+   "word": "salty",
+   "vi": "mặn",
+   "img": "🧂",
+   "audio": "audio/w-salty.mp3"
+  },
+  {
+   "word": "tide",
+   "vi": "thủy triều",
+   "img": "🌊",
+   "audio": "audio/w-tide.mp3"
+  },
+  {
+   "word": "sandal",
+   "vi": "dép quai",
+   "img": "👡",
+   "audio": "audio/w-sandal.mp3"
+  },
+  {
+   "word": "shrimp",
+   "vi": "con tôm",
+   "img": "🦐",
+   "audio": "audio/w-shrimp.mp3"
+  },
+  {
+   "word": "storm",
+   "vi": "cơn bão",
+   "img": "⛈️",
+   "audio": "audio/w-storm.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "🚤 🌳 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dr. Kim took Minh and Mia by boat into the Can Gio forest.",
+     "vi": "Tiến sĩ Kim đưa Minh và Mia đi thuyền vào rừng Cần Giờ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trees stood right in the water on long, curved legs.",
+     "vi": "Cây đứng ngay dưới nước trên những cái chân dài cong cong.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These trees are walking!\" shouted Mia.",
+     "vi": "\"Cây đang đi bộ kìa!\" Mia hét lên.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shh,\" said Minh. \"They will hear you and run away.\"",
+     "vi": "\"Suỵt,\" Minh nói. \"Nó nghe thấy là chạy mất đấy.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim laughed. \"These are mangrove trees.\"",
+     "vi": "Tiến sĩ Kim cười. \"Đây là cây ngập mặn.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The river meets the sea here, so the water is salty.\"",
+     "vi": "\"Ở đây sông gặp biển, nên nước mặn.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Most trees can't live in it. Mangroves can.\"",
+     "vi": "\"Đa số cây không sống nổi. Cây ngập mặn thì được.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh stood up, and the boat rocked.",
+     "vi": "Minh đứng dậy, con thuyền tròng trành.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit down!\" said Dr. Kim and Mia together.",
+     "vi": "\"Ngồi xuống!\" tiến sĩ Kim và Mia cùng kêu.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "👡 👣 😫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They stopped beside a wooden path.",
+     "vi": "Thuyền dừng bên một lối đi lát gỗ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh was wearing new blue sandals.",
+     "vi": "Minh đang đi đôi dép xanh mới tinh.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stay on the path,\" said Dr. Kim.",
+     "vi": "\"Đi trên lối gỗ thôi nhé,\" tiến sĩ Kim dặn.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh saw a red crab and took just one little step off it.",
+     "vi": "Minh thấy con cua đỏ, bèn bước ra ngoài đúng một bước bé tí.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Squelch! His leg went into the mud up to the knee.",
+     "vi": "Phụp! Cả chân bạn lún vào bùn đến đầu gối.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Help! The forest is eating me!\"",
+     "vi": "\"Cứu! Rừng đang nuốt con!\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim pulled. Mia pulled Dr. Kim.",
+     "vi": "Tiến sĩ Kim kéo. Mia kéo tiến sĩ Kim.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Pop! Out came Minh's leg, black and shiny.",
+     "vi": "Phốc! Chân Minh chui ra, đen bóng.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sandal stayed inside.",
+     "vi": "Còn chiếc dép thì ở lại.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum bought it on Saturday!\" said Minh.",
+     "vi": "\"Mẹ vừa mua hôm thứ Bảy!\" Minh mếu.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mud made a bubble, like a full tummy.",
+     "vi": "Bùn sủi một cái bong bóng, như vừa ăn no.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌿 🍃 🧂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why didn't the trees sink like your sandal?\" asked Dr. Kim.",
+     "vi": "\"Sao cây không lún xuống như chiếc dép nhỉ?\" tiến sĩ Kim hỏi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Long roots grew from the trunks down into the mud.",
+     "vi": "Những cái rễ dài mọc từ thân cây cắm xuống bùn.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are like stilts. They hold the tree up.\"",
+     "vi": "\"Chúng giống cà kheo, chống cho cây đứng vững.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They also catch the mud, so the river can't take it away.\"",
+     "vi": "\"Chúng còn giữ bùn lại, để sông không cuốn đi mất.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she showed them another mangrove leaf.",
+     "vi": "Rồi cô chỉ cho hai bạn lá của một loại cây ngập mặn khác.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tiny white grains shone on it.",
+     "vi": "Trên lá lấp lánh những hạt trắng li ti.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is that sugar?\" asked Mia.",
+     "vi": "\"Đường ạ?\" Mia hỏi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, it is salt,\" said Dr. Kim.",
+     "vi": "\"Không, muối đấy,\" tiến sĩ Kim đáp.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This tree pushes extra salt out of its leaves.\"",
+     "vi": "\"Loại cây này đẩy muối thừa ra ngoài qua lá.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just look. Some plants here can make you very ill.\"",
+     "vi": "\"Chỉ nhìn thôi nhé. Ở đây có cây độc, dễ ốm nặng lắm.\"",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌊 ✏️ ⏳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They had lunch on the path.",
+     "vi": "Họ ăn trưa ngay trên lối gỗ.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When Mia looked down again, the water had gone much lower.",
+     "vi": "Lúc Mia nhìn xuống, nước đã rút đi nhiều.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who pulled out the plug?\" she asked.",
+     "vi": "\"Ai rút nút bồn thế ạ?\" bạn hỏi.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is the tide,\" said Dr. Kim.",
+     "vi": "\"Thủy triều đấy,\" tiến sĩ Kim đáp.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Here the water comes up and goes down twice a day.\"",
+     "vi": "\"Ở đây mỗi ngày nước lên xuống hai lần.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now thin, pointed things covered the mud.",
+     "vi": "Giờ trên bùn lô nhô những thứ nhỏ và nhọn.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They looked like hundreds of pencils.",
+     "vi": "Trông như hàng trăm cây bút chì.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those are roots too,\" said Dr. Kim.",
+     "vi": "\"Đó cũng là rễ đấy,\" tiến sĩ Kim nói.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mud has little air, so they come up to breathe.\"",
+     "vi": "\"Bùn ít không khí, nên rễ ngoi lên để thở.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Trees with snorkels!\" said Mia.",
+     "vi": "\"Cây đeo ống thở!\" Mia bảo.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh was not looking at the roots. He was looking for something blue.",
+     "vi": "Minh chẳng nhìn rễ. Bạn đang tìm một thứ màu xanh.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐟 👡 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"There it is!\" shouted Minh.",
+     "vi": "\"Nó kia rồi!\" Minh hét.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His sandal lay on the mud. But someone was sitting in it.",
+     "vi": "Chiếc dép nằm trên bùn. Nhưng đã có đứa ngồi trong đó.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a brown fish with big eyes.",
+     "vi": "Đó là một con cá nâu, mắt to lồi.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A mudskipper,\" said Dr. Kim.",
+     "vi": "\"Cá thòi lòi đấy,\" tiến sĩ Kim nói.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It can live out of water if its skin stays wet.\"",
+     "vi": "\"Da còn ướt là nó sống được trên cạn.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A second mudskipper jumped up to the sandal.",
+     "vi": "Một con thòi lòi khác nhảy tới bên chiếc dép.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first one opened its mouth very wide.",
+     "vi": "Con đầu tiên há miệng thật to.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They pushed, flipped and splashed.",
+     "vi": "Hai đứa húc nhau, lật nhào, bắn bùn tung tóe.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are fighting for a new house,\" said Mia.",
+     "vi": "\"Chúng đang giành nhà mới đấy,\" Mia nói.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is not a house! It is my sandal!\"",
+     "vi": "\"Nhà đâu mà nhà! Dép của tớ!\"",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🦐 🦀 🐠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Dr. Kim pointed into a clear pool.",
+     "vi": "Rồi tiến sĩ Kim chỉ xuống một vũng nước trong.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Between the roots, something tiny moved. Then something else moved.",
+     "vi": "Giữa đám rễ có cái gì bé xíu động đậy. Rồi thêm cái nữa.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were baby shrimp, as thin as grains of rice.",
+     "vi": "Có những con tôm con mảnh như hạt gạo.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were silver fish and very small crabs.",
+     "vi": "Có cá con lấp lánh bạc và cua bé xíu.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is a nursery,\" said Dr. Kim.",
+     "vi": "\"Đây là nhà trẻ đấy,\" tiến sĩ Kim nói.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big fish can't swim easily between the roots.\"",
+     "vi": "\"Cá to khó mà luồn vào giữa đám rễ.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the babies can hide here and grow.\"",
+     "vi": "\"Nên lũ tí hon trốn ở đây mà lớn.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did my dinner go to this nursery?\" asked Minh.",
+     "vi": "\"Con tôm bữa tối của con từng đi nhà trẻ này ạ?\" Minh hỏi.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe,\" said Dr. Kim.",
+     "vi": "\"Biết đâu đấy,\" tiến sĩ Kim đáp.",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⛈️ 🌳 🌱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way back, a strong wind came.",
+     "vi": "Trên đường về, gió nổi lên rất mạnh.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But inside the forest, the waves were small.",
+     "vi": "Nhưng trong rừng, sóng vẫn nhỏ.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The trees break the waves,\" said Dr. Kim.",
+     "vi": "\"Cây đỡ sóng cho đấy,\" tiến sĩ Kim nói.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In a storm, they protect the homes behind them.\"",
+     "vi": "\"Khi có bão, chúng che chở nhà cửa phía sau.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, during the war, most of this forest died.\"",
+     "vi": "\"Ngày trước, trong chiến tranh, rừng này chết gần hết.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There was only bare mud.\"",
+     "vi": "\"Chỉ còn bùn trơ trụi.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 1978, people began to plant it again, tree by tree.\"",
+     "vi": "\"Năm 1978, người ta bắt đầu trồng lại, từng cây một.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All of this?\" asked Mia.",
+     "vi": "\"Tất cả chỗ này ạ?\" Mia hỏi.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Much of it. Now the world knows this forest.\"",
+     "vi": "\"Phần nhiều là trồng đấy. Giờ cả thế giới biết đến rừng này.\"",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌱 👡 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before they left, a forest worker gave them some young plants.",
+     "vi": "Trước khi về, một cô giữ rừng đưa cho hai bạn mấy cây non.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh and Mia pushed them into the soft mud.",
+     "vi": "Minh và Mia cắm chúng xuống bùn mềm.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grow up strong,\" said Mia.",
+     "vi": "\"Lớn cho khỏe nhé,\" Mia nói.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Dr. Kim used a long net to get the sandal.",
+     "vi": "Rồi tiến sĩ Kim dùng cái vợt cán dài vớt chiếc dép.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can the fish keep it?\" asked Mia.",
+     "vi": "\"Để lại cho con cá không được ạ?\" Mia hỏi.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. Plastic does not belong in the forest.\"",
+     "vi": "\"Không được. Đồ nhựa không phải thứ của rừng.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh held his smelly sandal carefully.",
+     "vi": "Minh nâng niu chiếc dép hôi rình.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mudskipper watched him sadly from a root.",
+     "vi": "Con thòi lòi ngồi trên rễ cây, buồn thiu nhìn theo.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't look at me like that,\" said Minh. \"Your mud house is better.\"",
+     "vi": "\"Đừng nhìn tớ thế,\" Minh bảo. \"Nhà bùn của cậu thích hơn mà.\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fish turned its back on him.",
+     "vi": "Con cá quay phắt lưng lại.",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-mangroves-q1",
+   "type": "choice",
+   "prompt": "Why can mangrove trees stand in soft mud?",
+   "promptVi": "Vì sao cây ngập mặn đứng được trên bùn mềm?",
+   "img": "🌿",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Their roots hold them up like stilts."
+    },
+    {
+     "text": "They have no leaves."
+    },
+    {
+     "text": "The mud is as hard as stone."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-mangroves-q2",
+   "type": "choice",
+   "prompt": "Why do some roots stick up from the mud?",
+   "promptVi": "Vì sao có những rễ chĩa lên khỏi bùn?",
+   "img": "✏️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To get air."
+    },
+    {
+     "text": "To write on the water."
+    },
+    {
+     "text": "To catch fish."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-mangroves-q3",
+   "type": "choice",
+   "prompt": "Who sat in Minh's sandal?",
+   "promptVi": "Con gì ngồi trong dép của Minh?",
+   "img": "🐟",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A mudskipper."
+    },
+    {
+     "text": "A crab."
+    },
+    {
+     "text": "A shrimp."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-mangroves-q4",
+   "type": "choice",
+   "prompt": "Why is the forest good for baby shrimp and fish?",
+   "promptVi": "Vì sao rừng tốt cho tôm cá con?",
+   "img": "🦐",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "People feed them there."
+    },
+    {
+     "text": "They can hide between the roots from big fish."
+    },
+    {
+     "text": "The water there is not salty."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-mangroves-q5",
+   "type": "choice",
+   "prompt": "Why did they take the sandal home?",
+   "promptVi": "Vì sao họ mang dép về?",
+   "img": "👡",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Dr. Kim wanted to wear it."
+    },
+    {
+     "text": "The fish did not like blue."
+    },
+    {
+     "text": "Plastic should not stay in the forest."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

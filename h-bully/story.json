@@ -1,0 +1,699 @@
+{
+ "id": "h-bully",
+ "pack": "lib-h-bully",
+ "title": "The New Boy",
+ "titleVi": "Cậu bạn mới",
+ "emoji": "🤝",
+ "level": "g5",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Keeping quiet is also a choice. Stand next to the one who is alone, speak up and tell an adult.",
+  "vi": "Im lặng cũng là một lựa chọn. Hãy đứng cạnh người đang một mình, lên tiếng và báo người lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "village",
+   "vi": "bản làng",
+   "img": "🏡",
+   "audio": "audio/w-village.mp3"
+  },
+  {
+   "word": "laugh at",
+   "vi": "chê cười",
+   "img": "😆",
+   "audio": "audio/w-laugh-at.mp3"
+  },
+  {
+   "word": "bamboo",
+   "vi": "tre",
+   "img": "🎍",
+   "audio": "audio/w-bamboo.mp3"
+  },
+  {
+   "word": "brave",
+   "vi": "dũng cảm",
+   "img": "🦁",
+   "audio": "audio/w-brave.mp3"
+  },
+  {
+   "word": "teacher",
+   "vi": "thầy cô",
+   "img": "👩‍🏫",
+   "audio": "audio/w-teacher.mp3"
+  },
+  {
+   "word": "safe",
+   "vi": "an toàn",
+   "img": "💛",
+   "audio": "audio/w-safe.mp3"
+  },
+  {
+   "word": "slippery",
+   "vi": "trơn trượt",
+   "img": "🌧️",
+   "audio": "audio/w-slippery.mp3"
+  },
+  {
+   "word": "sew",
+   "vi": "khâu",
+   "img": "✂️",
+   "audio": "audio/w-sew.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🏫 👦 🎒 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One Monday in October, Miss Hoa walked into class with a new boy behind her.",
+     "vi": "Một sáng thứ Hai tháng Mười, cô Hoa bước vào lớp, theo sau là một cậu bạn mới.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is Nam,\" she said. \"He comes from a village high in the mountains. Please help him.\"",
+     "vi": "\"Đây là bạn Nam,\" cô nói. \"Bạn đến từ một bản trên núi cao. Các em giúp bạn nhé.\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam held a cloth bag with both hands. His sandals were old, and one strap was tied with string.",
+     "vi": "Nam hai tay giữ chiếc túi vải. Đôi dép đã cũ, một quai buộc bằng dây.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello,\" he said. His voice was very small, and his words sounded different.",
+     "vi": "\"Chào các bạn,\" cậu nói. Giọng cậu rất nhỏ, cách nói cũng khác.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the back of the room, Hung whispered to Tung. Both boys laughed behind their hands.",
+     "vi": "Cuối lớp, Hung thì thầm với Tùng. Hai cậu che miệng cười.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan saw it. She also saw Nam's ears turn red. Then the lesson began, and she looked away.",
+     "vi": "Lan thấy hết. Bạn cũng thấy tai Nam đỏ lên. Rồi vào bài, và bạn quay đi.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎒 😆 👧 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At break time, Hung took Nam's bag. \"What's in here? Mountain food?\" he shouted.",
+     "vi": "Giờ ra chơi, Hung giật túi của Nam. \"Trong này có gì? Đồ ăn trên núi à?\" cậu hét.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give it back, please,\" said Nam.",
+     "vi": "\"Cậu trả tớ đi,\" Nam nói.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give it back, pleeease,\" said Tung, copying his voice. He threw the bag to Hung.",
+     "vi": "\"Trả tớ điii,\" Tùng nhại giọng. Cậu ném cái túi cho Hung.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bag flew high, hit the ground and tore at one side. Nam's books fell into the dust.",
+     "vi": "Cái túi bay vèo, rơi xuống đất và toạc một bên. Sách vở của Nam văng ra bụi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan was only a few steps away. She wanted to say something, but her mouth did not open.",
+     "vi": "Lan chỉ đứng cách vài bước. Bạn muốn nói gì đó, nhưng miệng không mở ra được.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, she could not sleep. Again and again, she saw Nam picking up his books alone.",
+     "vi": "Đêm đó, bạn không ngủ được. Hết lần này đến lần khác, bạn thấy Nam một mình nhặt sách.",
+     "audio": "audio/l12.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌙 👵 👧 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma was peeling a pomelo in the kitchen. \"You should be asleep,\" she said.",
+     "vi": "Bà đang bóc bưởi trong bếp. \"Giờ này cháu phải ngủ rồi chứ,\" bà nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan sat down and told her everything. \"But I didn't do anything bad,\" she said at the end.",
+     "vi": "Lan ngồi xuống kể hết cho bà. \"Nhưng cháu có làm gì xấu đâu ạ,\" cuối cùng bạn nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Grandma. \"But keeping quiet is also something we do. What did Nam hear from you?\"",
+     "vi": "\"Đúng,\" bà nói. \"Nhưng im lặng cũng là một việc ta làm. Nam nghe được gì từ cháu?\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looked at the floor. \"Nothing.\"",
+     "vi": "Lan cúi nhìn nền nhà. \"Không gì cả ạ.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm scared of Hung,\" she added. \"He's so big.\"",
+     "vi": "\"Cháu sợ Hung,\" bạn nói thêm. \"Bạn ấy to lắm.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma held up three fingers. \"You don't need to fight. Stand next to him. Say clearly that it's wrong. Tell an adult.\"",
+     "vi": "Bà giơ ba ngón tay. \"Cháu không cần đánh nhau. Đứng cạnh bạn. Nói rõ là sai. Báo người lớn.\"",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌽 🐦 🎍 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, Nam was sitting alone under the big tree. Lan took a deep breath and sat down beside him.",
+     "vi": "Hôm sau, Nam ngồi một mình dưới gốc cây to. Lan hít sâu rồi ngồi xuống bên cạnh.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked surprised. Then he broke his grilled corn in two and gave her the bigger half.",
+     "vi": "Cậu có vẻ ngạc nhiên. Rồi cậu bẻ đôi bắp ngô nướng, đưa bạn nửa to hơn.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My mother cooked it this morning,\" he said. \"Is it good?\"",
+     "vi": "\"Mẹ tớ nướng sáng nay,\" cậu nói. \"Ngon không?\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's the best corn in the world,\" said Lan with her mouth full.",
+     "vi": "\"Ngon nhất trên đời,\" Lan đáp, miệng đầy ngô.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After that, he took out a small knife and a piece of bamboo from his craft lesson box.",
+     "vi": "Sau đó, cậu lấy con dao nhỏ và khúc tre trong hộp đồ học thủ công.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His fingers moved fast. In ten minutes, there was a little bird with open wings.",
+     "vi": "Ngón tay cậu thoăn thoắt. Mười phút sau, đã có một chú chim nhỏ xòe cánh.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa taught me,\" he said.",
+     "vi": "\"Ông tớ dạy đấy,\" cậu nói.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "✋ 🦁 👦 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Friday, Hung saw the bamboo bird. \"Look! Baby toys from the mountains!\" He grabbed it from Nam's hand.",
+     "vi": "Thứ Sáu, Hung thấy con chim tre. \"Nhìn này! Đồ chơi em bé miền núi!\" Cậu giật nó khỏi tay Nam.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's knees were shaking. Her heart was beating like a drum. She stood up anyway.",
+     "vi": "Đầu gối Lan run lẩy bẩy. Tim đập như đánh trống. Bạn vẫn đứng lên.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop,\" she said. \"That isn't funny. Give it back to him.\"",
+     "vi": "\"Dừng lại,\" bạn nói. \"Chẳng vui đâu. Trả cho bạn ấy đi.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And if I don't?\" asked Hung.",
+     "vi": "\"Tớ không trả thì sao?\" Hung hỏi.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo, her good friend, stood beside her. \"Then we will stand here all day!\" he said bravely.",
+     "vi": "Leo, bạn thân của Lan, đến đứng cạnh bạn. \"Thì bọn tớ đứng đây cả ngày!\" cậu dũng cảm nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But his voice broke and came out very high, like a little mouse. Even Nam had to smile.",
+     "vi": "Nhưng giọng cậu vỡ ra, the thé như chuột nhắt. Đến Nam cũng phải phì cười.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Others turned to look. Hung dropped the bird and walked away.",
+     "vi": "Các bạn khác quay lại nhìn. Hung thả con chim xuống rồi bỏ đi.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫 👧 👦 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Let's tell Miss Hoa,\" said Lan.",
+     "vi": "\"Mình đi báo cô Hoa đi,\" Lan nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo stopped. \"No way! They'll call us tell-tales.\"",
+     "vi": "Leo khựng lại. \"Thôi đi! Các bạn sẽ bảo bọn mình mách lẻo.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan was not sure, so she asked Miss Hoa that question first.",
+     "vi": "Lan cũng chưa chắc, nên bạn hỏi cô Hoa câu đó trước.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Telling tales means you want someone to get into trouble,\" said the teacher.",
+     "vi": "\"Mách lẻo là khi em muốn ai đó bị phạt,\" cô giáo nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Reporting means you want someone to be safe. Which one is this?\"",
+     "vi": "\"Còn báo cho cô là khi em muốn ai đó được an toàn. Chuyện này là loại nào?\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We want Nam to be safe,\" said Leo at once.",
+     "vi": "\"Bọn em muốn Nam được an toàn ạ,\" Leo đáp ngay.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they told her about the bag, the voice and the bird. Miss Hoa listened to every word.",
+     "vi": "Rồi hai bạn kể chuyện cái túi, chuyện nhại giọng và con chim. Cô Hoa nghe không sót chữ nào.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you,\" she said. \"You did the right thing. Now it's my job.\"",
+     "vi": "\"Cô cảm ơn,\" cô nói. \"Các em làm đúng lắm. Giờ là việc của cô.\"",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "💬 👩‍🏫 👦 ~😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After school, Miss Hoa talked to the two boys, one at a time. She did not shout.",
+     "vi": "Tan học, cô Hoa nói chuyện riêng với từng cậu. Cô không quát.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hung said it was only a joke. \"Was Nam laughing?\" she asked. Hung had no answer.",
+     "vi": "Hung bảo chỉ đùa thôi. \"Thế Nam có cười không?\" cô hỏi. Hung không trả lời được.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tung was silent for a long time. Then he said, \"At my old school, big boys threw my bag too.\"",
+     "vi": "Tùng im lặng hồi lâu. Rồi cậu nói: \"Ở trường cũ, mấy anh lớn cũng ném cặp của em.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How did you feel?\"",
+     "vi": "\"Lúc đó em thấy thế nào?\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Terrible. I thought that here, if I laughed first, nobody would laugh at me.\"",
+     "vi": "\"Khổ lắm ạ. Em nghĩ sang đây, nếu em cười người khác trước thì không ai cười em.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm sorry that happened to you,\" said Miss Hoa. \"It doesn't make this right. You know how it hurts.\"",
+     "vi": "\"Cô rất tiếc vì em từng bị thế,\" cô nói. \"Nhưng điều đó không làm việc này thành đúng. Em biết nó đau mà.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tung nodded and wiped his nose.",
+     "vi": "Tùng gật đầu, quệt mũi.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌧️ 🥾 🤝 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Two weeks later, the class went on a picnic in the hills. On the way back, it rained hard.",
+     "vi": "Hai tuần sau, lớp đi dã ngoại trên đồi. Trên đường về, trời mưa to.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On a slippery slope, the path turned into brown soup.",
+     "vi": "Đến một con dốc trơn, đường mòn biến thành nồi súp nâu.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Walk sideways,\" said Nam. \"Put your feet near the grass. Don't step on the shiny red mud.\"",
+     "vi": "\"Đi ngang người nhé,\" Nam nói. \"Đặt chân sát đám cỏ. Đừng giẫm lên chỗ đất đỏ bóng.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His voice was not small now. Everyone listened.",
+     "vi": "Giờ giọng cậu không còn nhỏ nữa. Ai cũng lắng nghe.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tung was in a hurry. He stepped right on the shiny mud, and down he went.",
+     "vi": "Tùng vội vàng. Cậu giẫm ngay lên chỗ bóng nhẫy, và ngã oạch.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam held a tree with one hand and reached out with the other.",
+     "vi": "Nam một tay bám thân cây, tay kia chìa ra.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tung looked at the hand for a moment. Then he took it.",
+     "vi": "Tùng nhìn bàn tay ấy một lúc. Rồi cậu nắm lấy.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "school",
+   "art": "✂️ 🎒 😅 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Monday, Tung came to the big tree. He stood there, opening and closing his mouth.",
+     "vi": "Sáng thứ Hai, Tùng đến gốc cây to. Cậu đứng đó, mở miệng ra rồi lại ngậm vào.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm... the bag... I mean, your voice is fine,\" he said. \"I'm sorry.\"",
+     "vi": "\"Tớ... cái túi... ý tớ là giọng cậu chẳng sao cả,\" cậu nói. \"Tớ xin lỗi.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he asked for the torn bag. He wanted to sew it himself.",
+     "vi": "Rồi cậu xin cái túi rách. Cậu muốn tự tay khâu lại.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next day, he brought it back. The stitches went up and down like a mountain road.",
+     "vi": "Hôm sau, cậu mang trả. Đường chỉ lên xuống ngoằn ngoèo như đường đèo.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, he even sewed the bag to his own shirt!",
+     "vi": "Lúc đầu, cậu còn khâu dính luôn cái túi vào áo mình!",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looked at it very seriously. \"It's the best sewing I have ever seen,\" he said.",
+     "vi": "Nam ngắm thật nghiêm trang. \"Tớ chưa thấy ai khâu đẹp thế này,\" cậu nói.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They both burst out laughing. This time, nobody was hurt by it.",
+     "vi": "Cả hai phá lên cười. Lần này tiếng cười không làm ai đau.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎍 🐦 🎵 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In November, Miss Hoa asked Nam to teach the class something from home.",
+     "vi": "Tháng Mười Một, cô Hoa nhờ Nam dạy cả lớp một món của quê mình.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He showed them how to make whistles from leaves and birds from bamboo. She helped with the cutting.",
+     "vi": "Cậu chỉ cách thổi còi lá và làm chim tre. Cô giúp phần cắt gọt.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the yard was full of strange noises. Leo's whistle sounded like a sick duck.",
+     "vi": "Chẳng mấy chốc sân trường đầy những tiếng lạ. Cái còi lá của Leo kêu như vịt ốm.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hung sat alone for a long time. At last, he held up a bird with one huge wing.",
+     "vi": "Hung ngồi một mình rất lâu. Cuối cùng, cậu giơ lên con chim có một bên cánh to đùng.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is mine wrong?\" he asked.",
+     "vi": "\"Con của tớ sai rồi à?\" cậu hỏi.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam could easily laugh at him now. Instead, he moved over to make room.",
+     "vi": "Giờ Nam thừa sức cười lại Hung. Nhưng cậu nhích sang để nhường chỗ.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit here,\" he said. \"The first one is always hard. My first one had no head.\"",
+     "vi": "\"Ngồi đây này,\" cậu nói. \"Con đầu tiên bao giờ cũng khó. Con đầu tiên của tớ còn chẳng có đầu.\"",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚪 👧 👦 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One morning after the New Year, the classroom door opened again. A new girl stood there.",
+     "vi": "Một sáng sau Tết Dương lịch, cửa lớp lại mở. Một bạn gái mới đứng đó.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She held her bag very tightly and looked only at the floor.",
+     "vi": "Bạn ôm chặt cặp, mắt chỉ nhìn xuống đất.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is Linh,\" said Miss Hoa. \"Who can help her today?\"",
+     "vi": "\"Đây là bạn Linh,\" cô Hoa nói. \"Hôm nay ai giúp bạn nào?\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan began to stand up. But someone was already on his feet.",
+     "vi": "Lan vừa định đứng lên. Nhưng đã có người đứng dậy trước.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Nam. He walked to the door and smiled at her.",
+     "vi": "Đó là Nam. Cậu bước ra cửa, mỉm cười với bạn mới.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can sit with us,\" he said. \"At break, we eat under the big tree. I have corn.\"",
+     "vi": "\"Cậu ngồi với bọn tớ nhé,\" cậu nói. \"Ra chơi bọn tớ ăn dưới gốc cây to. Tớ có ngô.\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan watched them and felt warm inside. Then she moved her chair to make one more place.",
+     "vi": "Lan nhìn theo, lòng ấm áp. Rồi bạn kéo ghế để thêm một chỗ ngồi.",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-bully-q1",
+   "type": "choice",
+   "prompt": "What did Lan do the first time Nam's bag was thrown?",
+   "promptVi": "Lần đầu túi của Nam bị ném, Lan làm gì?",
+   "img": "🎒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "She shouted at Hung."
+    },
+    {
+     "text": "She stood still and said nothing."
+    },
+    {
+     "text": "She ran to tell Miss Hoa."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-bully-q2",
+   "type": "choice",
+   "prompt": "What did Grandma say about keeping quiet?",
+   "promptVi": "Bà nói gì về sự im lặng?",
+   "img": "👵",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It is only for shy children."
+    },
+    {
+     "text": "It is also something we do."
+    },
+    {
+     "text": "It is always the best way."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-bully-q3",
+   "type": "choice",
+   "prompt": "How is reporting different from telling tales?",
+   "promptVi": "Báo cô khác mách lẻo thế nào?",
+   "img": "👩‍🏫",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It is to get someone into trouble."
+    },
+    {
+     "text": "It is done after school."
+    },
+    {
+     "text": "It is to keep someone safe."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-bully-q4",
+   "type": "choice",
+   "prompt": "How did Nam help the class on the picnic?",
+   "promptVi": "Đi dã ngoại, Nam giúp lớp thế nào?",
+   "img": "🌧️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He carried everyone's bags."
+    },
+    {
+     "text": "He showed them how to walk down the slope."
+    },
+    {
+     "text": "He made the rain stop."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-bully-q5",
+   "type": "choice",
+   "prompt": "Why did Nam stand up first for the new girl?",
+   "promptVi": "Vì sao Nam đứng dậy trước để giúp bạn mới?",
+   "img": "🚪",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He remembered how it felt to be new and alone."
+    },
+    {
+     "text": "He wanted to leave the lesson."
+    },
+    {
+     "text": "He knew her from his village."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "values"
+}

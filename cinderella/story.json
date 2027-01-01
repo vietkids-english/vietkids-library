@@ -1,0 +1,861 @@
+{
+ "id": "cinderella",
+ "pack": "lib-cinderella",
+ "title": "Cinderella",
+ "titleVi": "Cô bé Lọ Lem",
+ "emoji": "👠",
+ "level": "g5",
+ "origin": "Fairy tale by Charles Perrault (1697)",
+ "originVi": "Truyện cổ Perrault (Pháp, 1697)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A kind heart and honest words are more beautiful than any dress.",
+  "vi": "Tấm lòng nhân hậu và lời nói thật lòng đẹp hơn mọi bộ váy áo.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ashes",
+   "vi": "tro bếp",
+   "img": "🔥",
+   "audio": "audio/w-ashes.mp3"
+  },
+  {
+   "word": "invitation",
+   "vi": "thiệp mời",
+   "img": "💌",
+   "audio": "audio/w-invitation.mp3"
+  },
+  {
+   "word": "godmother",
+   "vi": "mẹ đỡ đầu",
+   "img": "🧚",
+   "audio": "audio/w-godmother.mp3"
+  },
+  {
+   "word": "pumpkin",
+   "vi": "quả bí ngô",
+   "img": "🎃",
+   "audio": "audio/w-pumpkin.mp3"
+  },
+  {
+   "word": "midnight",
+   "vi": "nửa đêm",
+   "img": "🕛",
+   "audio": "audio/w-midnight.mp3"
+  },
+  {
+   "word": "prince",
+   "vi": "hoàng tử",
+   "img": "🤴",
+   "audio": "audio/w-prince.mp3"
+  },
+  {
+   "word": "slipper",
+   "vi": "chiếc giày",
+   "img": "👠",
+   "audio": "audio/w-slipper.mp3"
+  },
+  {
+   "word": "forgive",
+   "vi": "tha thứ",
+   "img": "🤝",
+   "audio": "audio/w-forgive.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👧 🐈 🔥 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ella's mother died when she was little, and her father often travelled far away.",
+     "vi": "Mẹ Ella mất khi cô còn bé, còn cha thì thường đi xa biền biệt.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So her stepmother and two stepsisters ruled the house. Ella did all the work.",
+     "vi": "Thế là dì ghẻ và hai cô chị làm chủ trong nhà. Mọi việc đến tay Ella.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She scrubbed floors, washed socks and cooked three meals a day.",
+     "vi": "Em cọ sàn, giặt tất, nấu đủ ba bữa một ngày.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, she sat by the warm ashes, so her sisters called her Cinderella.",
+     "vi": "Tối đến, em ngồi bên đống tro ấm, nên hai chị gọi em là Cinderella, cô bé Lọ Lem.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You have a black nose,\" they laughed.",
+     "vi": "\"Mũi mày đen thui kìa,\" họ cười.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It matches my cat,\" said Cinderella, and she smiled.",
+     "vi": "\"Cho hợp với con mèo của em,\" Lọ Lem mỉm cười đáp.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her cat, Pepper, climbed onto her knees.",
+     "vi": "Con mèo tên Tiêu trèo lên đầu gối em.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pepper,\" she whispered, \"one day we will eat cake for breakfast.\"",
+     "vi": "\"Tiêu ơi,\" em thì thầm, \"sẽ có ngày chị em mình ăn bánh ngọt thay bữa sáng.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Pepper yawned. He did not believe it.",
+     "vi": "Tiêu ngáp một cái. Nó chẳng tin.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "💌 👗 🎀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One morning, a golden invitation arrived. The king was giving a grand ball for his son.",
+     "vi": "Một sáng nọ, tấm thiệp mời mạ vàng được đưa tới. Nhà vua mở dạ hội lớn cho hoàng tử.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sisters screamed so loudly that Pepper jumped into a bucket.",
+     "vi": "Hai cô chị hét to đến nỗi Tiêu nhảy tọt vào xô nước.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My red dress!\" cried the big one. \"No, the yellow one! Both!\"",
+     "vi": "\"Váy đỏ của tôi!\" cô cả kêu. \"Không, cái vàng! Cả hai!\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cinderella sewed buttons and brushed hair for two days.",
+     "vi": "Suốt hai ngày, Lọ Lem đơm khuy, chải tóc cho các chị.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do I look like a queen?\" asked the small one, under five tall feathers.",
+     "vi": "\"Trông chị giống hoàng hậu chưa?\" cô hai hỏi, đầu cắm năm cái lông chim cao ngất.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take out four,\" said Cinderella kindly. \"Then people can see your eyes.\"",
+     "vi": "\"Chị bỏ bớt bốn cái đi,\" Lọ Lem ân cần nói. \"Để người ta còn thấy đôi mắt chị.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Would you like to go?\" the big one asked, with a nasty smile.",
+     "vi": "\"Thế mày cũng muốn đi à?\" cô cả hỏi, cười khẩy.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said Cinderella.",
+     "vi": "\"Vâng ạ,\" Lọ Lem đáp.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A kitchen girl!\" They laughed until a button flew off.",
+     "vi": "\"Đứa rửa bát mà đòi đi!\" Họ cười đến bung cả một cái khuy.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "😢 🌿 🧚 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The coach rolled away. The house became very quiet.",
+     "vi": "Cỗ xe lăn bánh đi xa. Căn nhà bỗng im ắng.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cinderella ran into the garden, sat down and cried.",
+     "vi": "Lọ Lem chạy ra vườn, ngồi xuống và khóc.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh dear, oh dear,\" said a small voice. \"Where are my spectacles?\"",
+     "vi": "\"Ôi chao, ôi chao,\" một giọng nhỏ cất lên. \"Kính của ta đâu rồi?\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A tiny old woman was searching under a cabbage.",
+     "vi": "Một bà lão bé xíu đang lục tìm dưới cây bắp cải.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are on your nose,\" said Cinderella.",
+     "vi": "\"Kính ở trên mũi bà kìa,\" Lọ Lem nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So they are! I am your fairy godmother. I meant to come on your birthday.\"",
+     "vi": "\"Ừ nhỉ! Ta là mẹ đỡ đầu của con, một bà tiên. Đáng lẽ ta đến hôm sinh nhật con.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That was five months ago.\"",
+     "vi": "\"Sinh nhật con qua năm tháng rồi ạ.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was it? Never mind. You want to go to the ball?\"",
+     "vi": "\"Thế à? Thôi kệ. Con muốn đi dạ hội đúng không?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cinderella nodded hard. The old woman rubbed her hands.",
+     "vi": "Lọ Lem gật đầu lia lịa. Bà lão xoa hai tay vào nhau.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good. Now, have you got a pumpkin?\"",
+     "vi": "\"Tốt. Thế con có quả bí ngô nào không?\"",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎃 🐭 🐀 🦎 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Cinderella rolled the biggest pumpkin to the gate. The fairy tapped it once.",
+     "vi": "Lọ Lem lăn quả bí to nhất ra cổng. Bà tiên gõ nhẹ một cái.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It grew and grew into a golden coach with round windows.",
+     "vi": "Nó phình to, phình to, thành một cỗ xe vàng có cửa sổ tròn.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Six mice from the trap became six grey horses.",
+     "vi": "Sáu chú chuột nhắt trong bẫy hóa thành sáu con ngựa xám.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fat rat became a coachman with very long whiskers.",
+     "vi": "Một con chuột cống béo hóa thành bác đánh xe có bộ ria dài thượt.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some lizards became footmen in green coats. One still liked to catch flies.",
+     "vi": "Mấy con thằn lằn hóa thành người hầu áo xanh. Một anh vẫn thích đớp ruồi.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My old dress!\" said Cinderella. The fairy touched it, and it shone like the moon.",
+     "vi": "\"Còn váy cũ của con!\" Lọ Lem nói. Bà tiên chạm đũa, váy liền sáng như trăng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Last, she gave Cinderella two little glass slippers.",
+     "vi": "Cuối cùng, bà trao cho em đôi giày thủy tinh xinh xắn.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Listen! Come home before midnight. After twelve, everything changes back.\"",
+     "vi": "\"Nghe này! Phải về trước nửa đêm. Quá mười hai giờ, mọi thứ trở lại như cũ.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Even the pumpkin?\"",
+     "vi": "\"Cả quả bí ạ?\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Especially the pumpkin.\"",
+     "vi": "\"Nhất là quả bí.\"",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🏰 🤴 💃 🍊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When Cinderella walked into the palace, the music stopped.",
+     "vi": "Khi Lọ Lem bước vào hoàng cung, tiếng nhạc bỗng ngừng bặt.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is she?\" people whispered. One old lord dropped his soup spoon.",
+     "vi": "\"Ai thế nhỉ?\" người ta thì thầm. Một vị quan già đánh rơi cả thìa súp.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The prince came down the hall and bowed.",
+     "vi": "Hoàng tử bước tới và cúi chào.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will you dance with me?\"",
+     "vi": "\"Nàng nhảy với ta một điệu nhé?\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They danced three times, and Cinderella only stepped on his foot once.",
+     "vi": "Họ nhảy ba điệu liền, và Lọ Lem chỉ giẫm lên chân chàng đúng một lần.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she saw her sisters, sitting alone beside the wall.",
+     "vi": "Rồi em trông thấy hai chị đang ngồi trơ trọi bên tường.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She took them two sweet oranges from the prince's table.",
+     "vi": "Em lấy hai quả cam ngọt trên bàn hoàng tử đem tặng họ.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a lovely princess!\" said the big one. \"She chose us!\"",
+     "vi": "\"Công chúa đáng yêu quá!\" cô cả nói. \"Nàng chọn chị em mình đấy!\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your hair looks very nice tonight,\" said Cinderella. They did not know her at all.",
+     "vi": "\"Tối nay tóc chị đẹp lắm,\" Lọ Lem nói. Họ không hề nhận ra em.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌙 👧 🤴 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, the prince and Cinderella walked out to the balcony.",
+     "vi": "Lát sau, hoàng tử và Lọ Lem ra ngoài ban công.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everyone tells me the food is wonderful,\" he said. \"What do you think?\"",
+     "vi": "\"Ai cũng khen thức ăn tuyệt ngon,\" chàng nói. \"Nàng thấy sao?\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is. But did the cooks get any?\"",
+     "vi": "\"Ngon thật. Nhưng các bác đầu bếp đã được ăn chưa ạ?\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The prince blinked. \"The cooks?\"",
+     "vi": "Hoàng tử chớp mắt. \"Đầu bếp ư?\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They have been working since morning. Their feet hurt and they are hungry.\"",
+     "vi": "\"Họ làm từ sáng đến giờ. Chân thì mỏi mà bụng thì đói.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How do you know?\"",
+     "vi": "\"Sao nàng biết?\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know kitchens,\" said Cinderella quietly.",
+     "vi": "\"Em rành chuyện bếp núc lắm,\" Lọ Lem khẽ đáp.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was silent for a long time. Nobody had ever asked him that.",
+     "vi": "Chàng lặng đi hồi lâu. Chưa ai hỏi chàng câu ấy bao giờ.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All evening, people have told me about their jewels,\" he said. \"You think about others.\"",
+     "vi": "\"Cả tối nay, ai cũng khoe châu báu với ta,\" chàng nói. \"Còn nàng thì nghĩ cho người khác.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please tell me your name.\"",
+     "vi": "\"Xin cho ta biết tên nàng.\"",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🕛 👠 🎃 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bong! The great clock began to strike twelve.",
+     "vi": "Boong! Đồng hồ lớn bắt đầu điểm mười hai tiếng.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no!\" Cinderella ran. \"Wait!\" cried the prince.",
+     "vi": "\"Chết rồi!\" Lọ Lem chạy. \"Đợi đã!\" hoàng tử gọi.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bong! Down the stairs! Bong! One glass slipper fell off, but she could not stop.",
+     "vi": "Boong! Xuống cầu thang! Boong! Một chiếc giày tuột ra, mà em không dừng được.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the last bong, her gown became the old grey dress again.",
+     "vi": "Đến tiếng cuối, bộ váy dạ hội lại thành chiếc áo xám cũ.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The coach was a pumpkin, rolling slowly down the road. Mice ran in all directions.",
+     "vi": "Cỗ xe lại là quả bí, lăn lông lốc trên đường. Lũ chuột chạy tứ tung.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The prince rushed to the gate. \"Did a princess pass here?\"",
+     "vi": "Hoàng tử lao ra cổng. \"Có nàng công chúa nào vừa đi qua không?\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The guard scratched his head. \"No, sir. Only a girl in an old dress.\"",
+     "vi": "Lính gác gãi đầu. \"Dạ không. Chỉ có một cô bé mặc áo cũ.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Anything else?\"",
+     "vi": "\"Còn gì nữa không?\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A pumpkin, sir. It seemed to be in a hurry.\"",
+     "vi": "\"Dạ còn một quả bí ngô. Trông nó có vẻ đang vội.\"",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "☕ 👭 👠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, the sisters talked and talked over breakfast.",
+     "vi": "Sáng hôm sau, hai cô chị vừa ăn sáng vừa kể chuyện không ngớt.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There was a strange princess,\" said the small one. \"She was as bright as a star!\"",
+     "vi": "\"Có một nàng công chúa lạ lắm,\" cô hai nói. \"Sáng rực như ngôi sao!\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And she gave us oranges, because we are so charming.\"",
+     "vi": "\"Nàng còn tặng cam cho hai chị, vì hai chị duyên dáng quá mà.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was she nice?\" asked Cinderella, pouring the milk.",
+     "vi": "\"Nàng ấy có tốt không ạ?\" Lọ Lem vừa rót sữa vừa hỏi.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very nice. Much nicer than you!\"",
+     "vi": "\"Tốt lắm. Hơn đứt mày!\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cinderella turned to the fire and smiled. Pepper looked at her and winked.",
+     "vi": "Lọ Lem quay vào bếp lửa, mỉm cười. Tiêu nhìn em, nháy mắt một cái.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, they heard a trumpet in the street.",
+     "vi": "Đúng lúc ấy, ngoài phố vang lên tiếng kèn.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hear this!\" a man shouted. \"The prince will marry the girl who can wear the glass slipper!\"",
+     "vi": "\"Nghe đây!\" một người hô to. \"Hoàng tử sẽ cưới cô gái nào đi vừa chiếc giày thủy tinh!\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big sister dropped her bread into her tea.",
+     "vi": "Cô cả đánh rơi luôn miếng bánh vào chén trà.",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👠 🦶 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The messenger went to every house with the slipper on a red cushion.",
+     "vi": "Sứ giả đặt chiếc giày lên gối đỏ, mang đi từng nhà.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, he knocked on their door.",
+     "vi": "Cuối cùng, ông ta gõ cửa nhà họ.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big sister tried first. Her heel stayed outside.",
+     "vi": "Cô cả thử trước. Cái gót cứ thò ra ngoài.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My foot is only tired,\" she said. \"Push, Mother!\"",
+     "vi": "\"Tại chân con mỏi thôi,\" cô nói. \"Mẹ đẩy đi!\"",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her mother pushed. The sister curled her toes like little sausages.",
+     "vi": "Bà mẹ ra sức đẩy. Cô co quắp các ngón chân như mấy cái xúc xích con.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It fits!\" she cried, and stood up. Then she hopped, yelled and sat down.",
+     "vi": "\"Vừa rồi!\" cô reo lên, đứng dậy. Rồi cô nhảy lò cò, la oai oái và ngồi phịch xuống.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The younger sister put butter on her foot first.",
+     "vi": "Cô hai thì bôi bơ lên chân trước đã.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The slipper shot across the room, and the messenger caught it just in time.",
+     "vi": "Chiếc giày phóng vèo qua phòng, sứ giả chộp được vừa kịp.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is there any other girl here?\" he asked, wiping butter from his nose.",
+     "vi": "\"Trong nhà còn cô gái nào nữa không?\" ông hỏi, tay chùi bơ trên mũi.",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👧 👠 ✨ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"No,\" said the stepmother quickly.",
+     "vi": "\"Không còn ai,\" bà dì vội đáp.",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"May I try, please?\" Cinderella stood at the kitchen door, holding a broom.",
+     "vi": "\"Cho cháu thử được không ạ?\" Lọ Lem đứng ở cửa bếp, tay cầm chổi.",
+     "audio": "audio/l86.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The stepmother laughed. \"You? Look at your dirty apron!\"",
+     "vi": "Bà dì cười phá lên. \"Mày ấy à? Nhìn cái tạp dề lem luốc của mày kìa!\"",
+     "audio": "audio/l87.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The prince said every girl,\" said the messenger. \"Sit down, miss.\"",
+     "vi": "\"Hoàng tử dặn là mọi cô gái,\" sứ giả nói. \"Mời cô ngồi.\"",
+     "audio": "audio/l88.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cinderella's heart was beating fast. What if her foot had grown?",
+     "vi": "Tim Lọ Lem đập thình thịch. Nhỡ đâu chân em to ra thì sao?",
+     "audio": "audio/l89.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She lifted her foot. The slipper slid on easily and fitted perfectly.",
+     "vi": "Em nhấc chân lên. Chiếc giày trượt vào êm ru, vừa như in.",
+     "audio": "audio/l90.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody said a word.",
+     "vi": "Chẳng ai thốt được lời nào.",
+     "audio": "audio/l91.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she put her hand into her apron pocket and took out the other slipper.",
+     "vi": "Rồi em thò tay vào túi tạp dề, lấy ra chiếc giày còn lại.",
+     "audio": "audio/l92.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The stepmother sat down so fast that she nearly squashed the cat.",
+     "vi": "Bà dì ngồi phịch xuống, suýt đè bẹp con mèo.",
+     "audio": "audio/l93.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "home",
+   "art": "💒 🤝 🍲 🐈 🎃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sisters fell on their knees. \"We are sorry. We didn't know!\"",
+     "vi": "Hai cô chị quỳ sụp xuống. \"Bọn chị xin lỗi. Bọn chị đâu có biết!\"",
+     "audio": "audio/l94.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But you knew it was me in the kitchen,\" said Cinderella.",
+     "vi": "\"Nhưng ở trong bếp thì các chị biết là em mà,\" Lọ Lem nói.",
+     "audio": "audio/l95.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your words made me very sad, many times.\"",
+     "vi": "\"Bao nhiêu lần lời các chị nói làm em buồn lắm.\"",
+     "audio": "audio/l96.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big sister turned red.",
+     "vi": "Cô cả đỏ bừng mặt.",
+     "audio": "audio/l97.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I forgive you,\" said Cinderella, and she helped them up. \"Please be kind now.\"",
+     "vi": "\"Em tha thứ cho các chị,\" Lọ Lem nói và đỡ họ dậy. \"Từ nay hãy tử tế nhé.\"",
+     "audio": "audio/l98.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon there was a wedding with a very tall cake.",
+     "vi": "Chẳng bao lâu, đám cưới được tổ chức, bánh cưới cao ngất.",
+     "audio": "audio/l99.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the new princess opened the palace kitchen to poor families.",
+     "vi": "Sau đó, công chúa mới mở cửa bếp hoàng cung đón các gia đình nghèo.",
+     "audio": "audio/l100.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They ate at one table with the cooks, and the prince served the soup.",
+     "vi": "Họ ngồi ăn chung bàn với các bác đầu bếp, còn hoàng tử múc súp.",
+     "audio": "audio/l101.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And Pepper? He ate cake for breakfast, then slept on a pumpkin.",
+     "vi": "Còn Tiêu? Nó xơi bánh ngọt bữa sáng, rồi nằm ngủ trên quả bí ngô.",
+     "audio": "audio/l102.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "cinderella-q1",
+   "type": "choice",
+   "prompt": "How did the girl get the name Cinderella?",
+   "promptVi": "Vì sao cô bé có tên Cinderella?",
+   "img": "🔥",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Her mother chose the name."
+    },
+    {
+     "text": "She sat by the ashes at night."
+    },
+    {
+     "text": "She liked to wear grey dresses."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "cinderella-q2",
+   "type": "choice",
+   "prompt": "What must happen before midnight?",
+   "promptVi": "Trước nửa đêm phải làm gì?",
+   "img": "🕛",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The prince must choose a wife."
+    },
+    {
+     "text": "The sisters must leave the ball."
+    },
+    {
+     "text": "Cinderella must go home."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "cinderella-q3",
+   "type": "choice",
+   "prompt": "Why did the prince like Cinderella so much?",
+   "promptVi": "Vì sao hoàng tử quý Cinderella đến thế?",
+   "img": "🤴",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "She thought about other people."
+    },
+    {
+     "text": "She had the most jewels."
+    },
+    {
+     "text": "She talked about her gown."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cinderella-q4",
+   "type": "choice",
+   "prompt": "What did Cinderella take out of her pocket?",
+   "promptVi": "Cinderella lấy gì trong túi ra?",
+   "img": "👠",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The other glass slipper."
+    },
+    {
+     "text": "A sweet orange."
+    },
+    {
+     "text": "A golden invitation."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cinderella-q5",
+   "type": "choice",
+   "prompt": "What did Cinderella do when her sisters said sorry?",
+   "promptVi": "Khi hai chị xin lỗi, Cinderella làm gì?",
+   "img": "🤝",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She forgave them and told them how she felt."
+    },
+    {
+     "text": "She said they had never hurt her."
+    },
+    {
+     "text": "She sent them out of the house."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

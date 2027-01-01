@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-toad-sky",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Toad Sues the Sky",
+  "titleVi": "Cóc kiện trời",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-toad-sky",
+  "bytes": 551012,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 522,
+      "sha": "48a08b1f2aed15bf"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 40365,
+      "sha": "47e6e16bb1ab00e3"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 30669,
+      "sha": "ef307704442f0bb3"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 32013,
+      "sha": "d3ef74797cda43bb"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 35085,
+      "sha": "39f497e477072aba"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 49581,
+      "sha": "c6ed384eca7f69f6"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 45837,
+      "sha": "dfac0f20c09910ab"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 43629,
+      "sha": "a3c4732abb9943cf"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29037,
+      "sha": "0d639505f6373ae6"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15309,
+      "sha": "3e38a33172ba8f76"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9549,
+      "sha": "e88a6434cb325ea8"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14349,
+      "sha": "ce55ced9dab13420"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13197,
+      "sha": "8b28fd5eeefa854b"
+    },
+    {
+      "path": "audio/w-bee.mp3",
+      "bytes": 9884,
+      "sha": "62d029dffed25451"
+    },
+    {
+      "path": "audio/w-drum.mp3",
+      "bytes": 10028,
+      "sha": "3351540663b28680"
+    },
+    {
+      "path": "audio/w-dry.mp3",
+      "bytes": 9884,
+      "sha": "02baa177cb317042"
+    },
+    {
+      "path": "audio/w-fox.mp3",
+      "bytes": 10748,
+      "sha": "b779f546b125734a"
+    },
+    {
+      "path": "audio/w-rain.mp3",
+      "bytes": 9740,
+      "sha": "f36f41ad4c8a3411"
+    },
+    {
+      "path": "audio/w-toad.mp3",
+      "bytes": 9740,
+      "sha": "06ec978136506b3a"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20812,
+      "sha": "4b7a971274b68416"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13930,
+      "sha": "49144e92a9c877aa"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 26580,
+      "sha": "7ccb8ee6c3adaba6"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12932,
+      "sha": "8584a746ba5fa3a9"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 25324,
+      "sha": "f33f05d8117a950a"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 11556,
+      "sha": "c1bbf2cf1a704722"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 16168,
+      "sha": "90f12c52cab346de"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4544,
+      "sha": "e5591a10281b6c88"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "lib-ph-red-hen",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Red Hen",
+  "titleVi": "Chú gà mái đỏ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc phonics VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/ph-red-hen",
+  "bytes": 315826,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 519,
+      "sha": "5ecae8754253fd78"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 12908,
+      "sha": "5ed649903daa4297"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 9261,
+      "sha": "7178fbeb446f0e8c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15212,
+      "sha": "411c3a3d5481a2f6"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 10413,
+      "sha": "3bc11b34ba16b979"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 8109,
+      "sha": "44046bf9508b3efb"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 11085,
+      "sha": "8058c18a2a49474e"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 15501,
+      "sha": "04559d18540c8112"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 17613,
+      "sha": "e566070b0d5a3793"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12813,
+      "sha": "cdf9f1d49227e3d4"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11469,
+      "sha": "9147ba454c521e53"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 9549,
+      "sha": "801fe39233d1254a"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11900,
+      "sha": "366ca1df3e7d30b3"
+    },
+    {
+      "path": "audio/w-bug.mp3",
+      "bytes": 7580,
+      "sha": "60f50577a1570b88"
+    },
+    {
+      "path": "audio/w-hen.mp3",
+      "bytes": 9596,
+      "sha": "8d2cabf328fe6af0"
+    },
+    {
+      "path": "audio/w-hug.mp3",
+      "bytes": 8012,
+      "sha": "7fe4fe21bb848a69"
+    },
+    {
+      "path": "audio/w-red.mp3",
+      "bytes": 9164,
+      "sha": "09bc2b2ee72563ed"
+    },
+    {
+      "path": "audio/w-rug.mp3",
+      "bytes": 9020,
+      "sha": "ecbeb0b82098e4e7"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9596,
+      "sha": "5b17bcb1557b71f1"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17634,
+      "sha": "562dbc287d8b99f9"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17082,
+      "sha": "4e4818159df40b3f"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 11072,
+      "sha": "2ea1aa1bfdc645ee"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26974,
+      "sha": "ef720f3c135d1e06"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 9634,
+      "sha": "80bd171b24558ae1"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 8080,
+      "sha": "b096bb7834520989"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 22290,
+      "sha": "2ba9c7780dfe92bb"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3740,
+      "sha": "0ec9c4228c4317b4"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

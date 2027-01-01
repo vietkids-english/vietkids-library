@@ -1,0 +1,581 @@
+{
+ "id": "s-life-butterfly",
+ "pack": "lib-s-life-butterfly",
+ "title": "Who Is Eating My Plant?",
+ "titleVi": "Ai ăn cây của tớ thế?",
+ "emoji": "🦋",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A butterfly's life goes round in a circle: egg, caterpillar, chrysalis, butterfly, and then an egg again.",
+  "vi": "Đời bướm đi một vòng tròn: trứng, sâu, nhộng, bướm, rồi lại đến trứng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "caterpillar",
+   "vi": "con sâu bướm",
+   "img": "🐛",
+   "audio": "audio/w-caterpillar.mp3"
+  },
+  {
+   "word": "stripe",
+   "vi": "sọc, vằn",
+   "img": "🦓",
+   "audio": "audio/w-stripe.mp3"
+  },
+  {
+   "word": "skin",
+   "vi": "lớp da",
+   "img": "🐍",
+   "audio": "audio/w-skin.mp3"
+  },
+  {
+   "word": "chrysalis",
+   "vi": "con nhộng",
+   "img": "🌰",
+   "audio": "audio/w-chrysalis.mp3"
+  },
+  {
+   "word": "wing",
+   "vi": "cánh",
+   "img": "🦋",
+   "audio": "audio/w-wing.mp3"
+  },
+  {
+   "word": "butterfly",
+   "vi": "con bướm",
+   "img": "🦋",
+   "audio": "audio/w-butterfly.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🍃 🔍 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mai has a milkweed plant on the balcony.",
+     "vi": "Mai có một chậu cây bông tai ngoài ban công.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It has long leaves and red and orange flowers.",
+     "vi": "Cây có lá dài, hoa màu đỏ và cam.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, she sees a tiny white dot under a leaf.",
+     "vi": "Một buổi sáng, bạn thấy một chấm trắng bé xíu dưới mặt lá.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it dust?\" she asks.",
+     "vi": "\"Bụi à?\" bạn hỏi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad looks too. \"No, it is an egg!\"",
+     "vi": "Bố cũng nhìn. \"Không, trứng đấy!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Whose egg?\" asks Mai.",
+     "vi": "\"Trứng của ai ạ?\" Mai hỏi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait and see,\" says Dad.",
+     "vi": "\"Cứ chờ rồi biết,\" bố nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Three days later, the egg is gone.",
+     "vi": "Ba ngày sau, quả trứng biến mất.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And there is a hole in the leaf!",
+     "vi": "Mà trên lá lại có một cái lỗ!",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐛 🍃 😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Who is eating my plant?\" asks Mai.",
+     "vi": "\"Ai ăn cây của con thế?\" Mai hỏi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looks and looks.",
+     "vi": "Bạn tìm mãi, tìm mãi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she finds a very small caterpillar.",
+     "vi": "Rồi bạn thấy một con sâu bé tí.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is thinner than a grain of rice.",
+     "vi": "Nó còn mảnh hơn cả hạt gạo.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It came out of the egg,\" says Dad.",
+     "vi": "\"Nó chui ra từ quả trứng đấy,\" bố nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Its first meal was the egg shell!\"",
+     "vi": "\"Bữa đầu tiên của nó là cái vỏ trứng!\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then it started on my leaf,\" says Mai.",
+     "vi": "\"Rồi nó ăn sang lá của con,\" Mai nói.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well, good morning, little thief!\"",
+     "vi": "\"Chào buổi sáng nhé, tên trộm tí hon!\"",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐛 🍃 🍽️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The caterpillar eats all day. Munch, munch, munch!",
+     "vi": "Sâu ăn suốt ngày. Nhồm nhoàm, nhồm nhoàm!",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It gets longer and fatter.",
+     "vi": "Nó dài ra, béo ra.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now it has black, white and yellow stripes.",
+     "vi": "Giờ nó có những cái sọc đen, trắng, vàng.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mai calls it Stripe.",
+     "vi": "Mai đặt tên nó là Vằn.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But its skin does not grow.",
+     "vi": "Nhưng lớp da thì không lớn theo.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the old skin opens, and Stripe walks out in a new one.",
+     "vi": "Thế là da cũ nứt ra, Vằn bò ra với lớp da mới.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It does this four times.",
+     "vi": "Nó thay da bốn lần như thế.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want new clothes four times too!\" says Mai.",
+     "vi": "\"Con cũng muốn có quần áo mới bốn lần!\" Mai nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon Stripe is as long as her little finger.",
+     "vi": "Chẳng mấy chốc, Vằn dài bằng ngón tay út của bạn.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The poor plant has only five leaves now.",
+     "vi": "Cái cây tội nghiệp giờ chỉ còn năm lá.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐛 🌿 😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One evening, Stripe stops eating.",
+     "vi": "Một buổi tối, Vằn thôi không ăn nữa.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It climbs up and hangs upside down from a stem.",
+     "vi": "Nó leo lên cao rồi treo ngược mình trên cành.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It does not move.",
+     "vi": "Nó chẳng động đậy.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is Stripe sick?\" asks Mai.",
+     "vi": "\"Vằn ốm ạ?\" Mai hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" says Dad. \"It is getting ready.\"",
+     "vi": "\"Không,\" bố nói. \"Nó đang chuẩn bị đấy.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ready for what?\"",
+     "vi": "\"Chuẩn bị gì ạ?\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad only smiles. \"Good night, Stripe.\"",
+     "vi": "Bố chỉ cười. \"Ngủ ngon nhé, Vằn.\"",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌰 🌿 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, Stripe is not there.",
+     "vi": "Sáng ra, Vằn không còn ở đó.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A little green thing hangs in its place.",
+     "vi": "Chỗ ấy treo một vật nhỏ màu xanh.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is a chrysalis,\" says Dad. \"Stripe is inside.\"",
+     "vi": "\"Đây là con nhộng,\" bố nói. \"Vằn ở bên trong.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it sleeping?\" asks Mai.",
+     "vi": "\"Nó ngủ ạ?\" Mai hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, it is very busy. It is making a new body.\"",
+     "vi": "\"Không, nó bận lắm. Nó đang làm một cơ thể mới.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mai wants to touch it, but she puts her hands behind her back.",
+     "vi": "Mai muốn sờ lắm, nhưng bạn giấu hai tay ra sau lưng.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, two days, five days...",
+     "vi": "Một ngày, hai ngày, năm ngày...",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the green skin gets clear like glass.",
+     "vi": "Rồi lớp vỏ xanh trong dần như thủy tinh.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mai can see something orange!",
+     "vi": "Mai thấy có gì màu cam!",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🦋 🌿 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, the chrysalis opens.",
+     "vi": "Sáng hôm sau, vỏ nhộng mở ra.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thin black legs come out, then a wet body.",
+     "vi": "Mấy cái chân đen mảnh thò ra, rồi đến thân mình ướt nhẹp.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A butterfly!\" says Mai. \"But its wings are so small!\"",
+     "vi": "\"Bướm!\" Mai reo. \"Nhưng cánh nó bé quá!\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wings are soft, like wet paper.",
+     "vi": "Đôi cánh mềm oặt như giấy ướt.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can we help?\" asks Mai.",
+     "vi": "\"Mình giúp nó được không ạ?\" Mai hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, our hands can break them,\" says Dad.",
+     "vi": "\"Không, tay mình làm rách cánh nó mất,\" bố nói.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So they wait. Slowly, the wings get big and dry.",
+     "vi": "Thế là hai bố con chờ. Đôi cánh từ từ to ra và khô lại.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are orange, black and white.",
+     "vi": "Cánh có màu cam, đen và trắng.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🦋 🌺 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Open, close. Open, close.",
+     "vi": "Mở ra, khép lại. Mở ra, khép lại.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Stripe flies up into the sun!",
+     "vi": "Rồi Vằn bay vút lên trong nắng!",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Goodbye, Stripe!\" calls Mai.",
+     "vi": "\"Tạm biệt Vằn!\" Mai gọi.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After a few weeks, the plant has many new leaves.",
+     "vi": "Vài tuần sau, cây lại ra nhiều lá mới.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An orange butterfly stops on one of them.",
+     "vi": "Một con bướm màu cam đậu lên một chiếc lá.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It stays for a moment, then it flies away.",
+     "vi": "Nó đậu một lát rồi bay đi.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mai looks under the leaf.",
+     "vi": "Mai nhìn xuống dưới mặt lá.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is a tiny white dot.",
+     "vi": "Có một chấm trắng bé xíu.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dad!\" she shouts. \"Somebody wants to eat my plant again!\"",
+     "vi": "\"Bố ơi!\" bạn hét. \"Lại có người muốn ăn cây của con này!\"",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-life-butterfly-q1",
+   "type": "choice",
+   "prompt": "What is the tiny white dot under the leaf?",
+   "promptVi": "Chấm trắng bé xíu dưới mặt lá là gì?",
+   "img": "🥚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Some dust"
+    },
+    {
+     "text": "An egg"
+    },
+    {
+     "text": "A flower"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-butterfly-q2",
+   "type": "choice",
+   "prompt": "Why does Stripe need a new skin?",
+   "promptVi": "Vì sao Vằn cần lớp da mới?",
+   "img": "🐛",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Its old skin is dirty."
+    },
+    {
+     "text": "Its body grows, but its skin does not."
+    },
+    {
+     "text": "It feels very cold."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-butterfly-q3",
+   "type": "choice",
+   "prompt": "What does Stripe do before it becomes a chrysalis?",
+   "promptVi": "Trước khi thành nhộng, Vằn làm gì?",
+   "img": "🌿",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It eats five more leaves."
+    },
+    {
+     "text": "It hides under the pot."
+    },
+    {
+     "text": "It hangs upside down."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-life-butterfly-q4",
+   "type": "choice",
+   "prompt": "What are the butterfly's wings like at first?",
+   "promptVi": "Lúc đầu cánh bướm như thế nào?",
+   "img": "🦋",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Green and hard"
+    },
+    {
+     "text": "Big and dry"
+    },
+    {
+     "text": "Small and soft"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-life-butterfly-q5",
+   "type": "choice",
+   "prompt": "What will happen next on Mai's plant?",
+   "promptVi": "Tiếp theo trên cây của Mai sẽ có chuyện gì?",
+   "img": "🍃",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A new caterpillar will eat the leaves."
+    },
+    {
+     "text": "A bird will build a nest."
+    },
+    {
+     "text": "The flowers will turn blue."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-pets",
+  "strand": "A",
+  "level": "k",
+  "title": "My Pets",
+  "titleVi": "Thú cưng của em",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-pets",
+  "bytes": 302854,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 496,
+      "sha": "2dd9d0d5c8f0ae79"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 8685,
+      "sha": "a8273ce6a673b393"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 8493,
+      "sha": "6fe43605f8cc8d86"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 8589,
+      "sha": "b0f56b06fd13ec84"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 8589,
+      "sha": "eb75643ab06efd70"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 8877,
+      "sha": "92cbc3736810f9e0"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 9741,
+      "sha": "b292a3ff105124c6"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 22029,
+      "sha": "0f942642a708bd41"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13485,
+      "sha": "847f02150b820404"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12141,
+      "sha": "27c175098c805ff8"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 9741,
+      "sha": "9d9a0a531b4da153"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11468,
+      "sha": "70f6b114d9c22acb"
+    },
+    {
+      "path": "audio/w-bird.mp3",
+      "bytes": 10748,
+      "sha": "53e4daf9cd0c8e95"
+    },
+    {
+      "path": "audio/w-cat.mp3",
+      "bytes": 10028,
+      "sha": "eb819337aa6af091"
+    },
+    {
+      "path": "audio/w-dog.mp3",
+      "bytes": 10460,
+      "sha": "65884091eb25a7e5"
+    },
+    {
+      "path": "audio/w-fish.mp3",
+      "bytes": 9452,
+      "sha": "03b0ae7a62a421d0"
+    },
+    {
+      "path": "audio/w-pet.mp3",
+      "bytes": 10028,
+      "sha": "75cdb2b81ad71291"
+    },
+    {
+      "path": "audio/w-rabbit.mp3",
+      "bytes": 11036,
+      "sha": "3ee033e92b9d5b1b"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 27764,
+      "sha": "66b03bf92d497a76"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17510,
+      "sha": "f7cbe49c31344144"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 14154,
+      "sha": "3ef0d873187751b5"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12162,
+      "sha": "8d4641028e8840e9"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21070,
+      "sha": "7a37279135051e56"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 22650,
+      "sha": "cc87f9e8adb69497"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3458,
+      "sha": "160a856237d2974b"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

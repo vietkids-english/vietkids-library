@@ -1,0 +1,158 @@
+{
+  "id": "lib-s-butterfly",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Butterfly's Life",
+  "titleVi": "Cuộc đời con bướm",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-butterfly",
+  "bytes": 457958,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 573,
+      "sha": "419512eded272550"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 15597,
+      "sha": "b0a945ffafe990e7"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 24909,
+      "sha": "ff23b4a6986162b6"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24237,
+      "sha": "ce4b960023674cf7"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 28941,
+      "sha": "bcda705eff43d254"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 12141,
+      "sha": "b2e7fa3c3339eec9"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18285,
+      "sha": "724c68688374662c"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 34893,
+      "sha": "c8d51d39d82ade12"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 18957,
+      "sha": "2b8d26a9287111ca"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 48717,
+      "sha": "a202cc80c96091e8"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11853,
+      "sha": "acca1ba725619813"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13197,
+      "sha": "96316f860145f112"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13485,
+      "sha": "05544d0eac925d0b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15500,
+      "sha": "bd89ec79be5253c9"
+    },
+    {
+      "path": "audio/w-butterfly.mp3",
+      "bytes": 12332,
+      "sha": "3b182430cc30d051"
+    },
+    {
+      "path": "audio/w-caterpillar.mp3",
+      "bytes": 12620,
+      "sha": "33dbfb8eaa58203d"
+    },
+    {
+      "path": "audio/w-change.mp3",
+      "bytes": 9884,
+      "sha": "186cf859b7f03f07"
+    },
+    {
+      "path": "audio/w-chrysalis.mp3",
+      "bytes": 11900,
+      "sha": "59db47f082bfda51"
+    },
+    {
+      "path": "audio/w-leaf.mp3",
+      "bytes": 9740,
+      "sha": "37066ec46639d618"
+    },
+    {
+      "path": "audio/w-wings.mp3",
+      "bytes": 10892,
+      "sha": "ace9d6eee2e685c4"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12216,
+      "sha": "d54133940b3b6f94"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 14638,
+      "sha": "da48f92d4e583f65"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 11316,
+      "sha": "3c4f70b2a15826f3"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 4574,
+      "sha": "d135f3050c0e8afd"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21100,
+      "sha": "8c3b72cd81072c89"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 23100,
+      "sha": "82f8ecee61453e24"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 17904,
+      "sha": "ec0531b7ff630e8c"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4457,
+      "sha": "d81ae54faf03f00d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,714 @@
+{
+ "id": "watermelon",
+ "pack": "lib-watermelon",
+ "title": "The Watermelon Island",
+ "titleVi": "Sự tích quả dưa hấu",
+ "emoji": "🍉",
+ "level": "g4",
+ "origin": "Vietnamese legend of Mai An Tiem",
+ "originVi": "Truyền thuyết Việt Nam (Mai An Tiêm)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "With our own two hands and a brave heart, we can make a good life anywhere.",
+  "vi": "Với đôi bàn tay và lòng can đảm, ở đâu ta cũng dựng được cuộc sống tốt đẹp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "gift",
+   "vi": "món quà",
+   "img": "🎁",
+   "audio": "audio/w-gift.mp3"
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🏝️",
+   "audio": "audio/w-island.mp3"
+  },
+  {
+   "word": "hut",
+   "vi": "túp lều",
+   "img": "🛖",
+   "audio": "audio/w-hut.mp3"
+  },
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "🐦",
+   "audio": "audio/w-bird.mp3"
+  },
+  {
+   "word": "seed",
+   "vi": "hạt giống",
+   "img": "🌱",
+   "audio": "audio/w-seed.mp3"
+  },
+  {
+   "word": "watermelon",
+   "vi": "quả dưa hấu",
+   "img": "🍉",
+   "audio": "audio/w-watermelon.mp3"
+  },
+  {
+   "word": "sweet",
+   "vi": "ngọt",
+   "img": "🍯",
+   "audio": "audio/w-sweet.mp3"
+  },
+  {
+   "word": "boat",
+   "vi": "con thuyền",
+   "img": "⛵",
+   "audio": "audio/w-boat.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "island",
+   "art": "👑 🎁 👨 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, King Hung had an adopted son.",
+     "vi": "Ngày xưa, vua Hùng có một người con nuôi.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His name was Mai An Tiem.",
+     "vi": "Tên chàng là Mai An Tiêm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was clever, strong and never lazy.",
+     "vi": "Chàng thông minh, khỏe mạnh và chẳng bao giờ lười.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king loved him and gave him a fine house.",
+     "vi": "Vua yêu quý, ban cho chàng nhà cao cửa rộng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had rice, clothes and many servants.",
+     "vi": "Chàng có đủ thóc gạo, áo quần và người hầu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, the king gave him a rich gift.",
+     "vi": "Một hôm, vua lại ban một món quà quý.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An Tiem bowed and said thank you.",
+     "vi": "An Tiêm cúi lạy tạ ơn.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, he told his friends, \"A gift can bring worry.",
+     "vi": "Sau đó, chàng bảo bạn bè: \"Của biếu là của lo.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "What my own hands make is truly mine.\"",
+     "vi": "Cái gì tự tay ta làm ra mới thật là của ta.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One man heard this and smiled a cold smile.",
+     "vi": "Một kẻ nghe được, liền cười khẩy.",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "island",
+   "art": "👂 😠 ⛵ ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That man was jealous of An Tiem.",
+     "vi": "Kẻ ấy vốn ghen ghét An Tiêm.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He ran to the king.",
+     "vi": "Hắn chạy đến tâu với vua.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He made the story sound much worse.",
+     "vi": "Chuyện bé, hắn xé ra to.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My king, An Tiem does not need your gifts!\"",
+     "vi": "\"Tâu bệ hạ, An Tiêm chẳng cần quà của ngài đâu!\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king's face turned red.",
+     "vi": "Mặt vua đỏ bừng.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is that so?\" he shouted. \"Then he will have nothing!",
+     "vi": "\"Thế ư?\" ngài quát. \"Vậy thì nó sẽ chẳng có gì!",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Send him and his family to a far island.\"",
+     "vi": "Đày cả nhà nó ra đảo xa.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His wife Ba and two children went too.",
+     "vi": "Vợ chàng là nàng Ba cùng hai con cũng phải đi theo.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They could take only a little food and a knife.",
+     "vi": "Họ chỉ được mang theo ít lương thực và một con dao.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boat left them on the sand and sailed away.",
+     "vi": "Thuyền bỏ họ lại trên bãi cát rồi giong buồm đi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The children watched it until it was very small.",
+     "vi": "Hai đứa trẻ nhìn theo đến khi thuyền chỉ còn là một chấm nhỏ.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🏝️ 🛖 🐟 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There were no houses and no people.",
+     "vi": "Đảo không một nóc nhà, không một bóng người.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was only sand, wind and the sea.",
+     "vi": "Chỉ có cát, gió và biển.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The night was coming fast.",
+     "vi": "Trời đang tối rất nhanh.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ba held her two children close.",
+     "vi": "Nàng Ba ôm chặt hai đứa con.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What will we eat?\" she asked.",
+     "vi": "\"Rồi mẹ con thiếp ăn gì đây?\" nàng hỏi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An Tiem held up his hands.",
+     "vi": "An Tiêm giơ hai bàn tay ra.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We have these,\" he said.",
+     "vi": "\"Ta còn đôi tay này,\" chàng nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He built a hut with branches and grass.",
+     "vi": "Chàng lấy cành cây và cỏ dựng một túp lều.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He caught fish, and he found fresh water under a rock.",
+     "vi": "Chàng bắt cá, lại tìm được nước ngọt dưới khe đá.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, the children said the hut was a palace.",
+     "vi": "Đêm ấy, lũ trẻ bảo túp lều đẹp như cung điện.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their mother laughed for the first time.",
+     "vi": "Lần đầu tiên, mẹ chúng bật cười.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🐦 ⚫ 🌱 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One morning, the little boy shouted, \"Father, look!\"",
+     "vi": "Một sáng nọ, cậu bé reo lên: \"Cha ơi, nhìn kìa!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A big white bird flew in from the west.",
+     "vi": "Một con chim lớn lông trắng bay đến từ phương tây.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It sat on the sand and dropped some black seeds.",
+     "vi": "Nó đậu xuống cát, nhả ra mấy hạt đen.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can we eat them?\" asked the boy.",
+     "vi": "\"Mình ăn được không cha?\" cậu bé hỏi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said his father. \"We will plant them.\"",
+     "vi": "\"Đừng,\" cha đáp. \"Ta sẽ đem gieo.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They had very little food, but they did not give up.",
+     "vi": "Cái ăn chẳng còn bao nhiêu, nhưng họ không nản.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every day, the family carried water to the seeds.",
+     "vi": "Ngày nào cả nhà cũng gánh nước tưới.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every day, they saw only sand.",
+     "vi": "Ngày nào cũng chỉ thấy cát là cát.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then one day, a tiny green leaf appeared.",
+     "vi": "Rồi một hôm, một chiếc lá xanh tí xíu nhú lên.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is alive!\" the boy shouted, and everyone ran to see.",
+     "vi": "\"Nó sống rồi!\" cậu bé hét lên, cả nhà ùa lại xem.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🌿 🍉 🔪 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long green vines ran over the sand.",
+     "vi": "Dây leo xanh bò lan khắp bãi cát.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon big round fruits lay under the leaves.",
+     "vi": "Chẳng bao lâu, những quả tròn to nằm dưới tán lá.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it safe to eat?\" Ba asked.",
+     "vi": "\"Liệu có độc không chàng?\" nàng Ba hỏi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, the white bird pecked one and sang happily.",
+     "vi": "Đúng lúc ấy, chim trắng mổ một quả rồi hót líu lo.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An Tiem cut the fruit with his knife.",
+     "vi": "An Tiêm lấy dao bổ quả.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside, it was bright red!",
+     "vi": "Bên trong đỏ tươi!",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tasted it first, and waited a moment.",
+     "vi": "Chàng nếm trước, rồi chờ một lát.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cool and sweet!\" he cried.",
+     "vi": "\"Vừa mát vừa ngọt!\" chàng kêu lên.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon every face was red and sticky.",
+     "vi": "Thoắt cái, mặt ai cũng đỏ lem, dính nhoe nhoét.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little girl even had seeds on her nose.",
+     "vi": "Cô con gái nhỏ còn dính cả hạt trên mũi.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That was the first watermelon.",
+     "vi": "Đó chính là quả dưa hấu đầu tiên.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "island",
+   "art": "✍️ 🍉 🌊 ~🤞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"If only people knew about this fruit,\" said Ba.",
+     "vi": "\"Giá mà người ta biết đến thứ quả này,\" nàng Ba nói.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An Tiem had an idea.",
+     "vi": "An Tiêm nảy ra một ý.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He cut his name into some watermelons.",
+     "vi": "Chàng khắc tên mình lên mấy quả dưa.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he put them into the sea.",
+     "vi": "Rồi chàng thả chúng xuống biển.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go and find a friend,\" said the boy.",
+     "vi": "\"Đi tìm bạn về đây nhé,\" cậu bé dặn dưa.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They waited one week. No one came.",
+     "vi": "Họ chờ một tuần. Chẳng ai đến.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They waited one month.",
+     "vi": "Họ chờ một tháng.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every evening, the boy looked at the sea.",
+     "vi": "Chiều nào cậu bé cũng ngóng ra biển.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The fish ate them all,\" said the boy sadly.",
+     "vi": "\"Cá ăn mất hết rồi,\" cậu bé buồn thiu.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then we will send some more,\" said his father.",
+     "vi": "\"Thì ta lại thả thêm,\" cha cậu nói.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "island",
+   "art": "⛵ 🍚 🏘️ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, a boat came over the waves.",
+     "vi": "Một hôm, một con thuyền rẽ sóng đi tới.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A trader held up a watermelon with a name on it.",
+     "vi": "Một người lái buôn giơ cao quả dưa có khắc tên.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you An Tiem?\" he called. \"I want more!\"",
+     "vi": "\"Anh là An Tiêm phải không?\" ông gọi. \"Tôi muốn mua thêm!\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy danced on the sand.",
+     "vi": "Cậu bé nhảy cẫng trên cát.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The trader gave them rice, clothes and tools for the fruit.",
+     "vi": "Người lái buôn đổi gạo, quần áo và nông cụ lấy dưa.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon more boats came.",
+     "vi": "Ít lâu sau, thuyền đến nhiều hơn.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some people stayed and built houses.",
+     "vi": "Có người ở lại dựng nhà.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The empty island became a happy little village.",
+     "vi": "Hòn đảo hoang hóa thành một xóm nhỏ vui vẻ.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children ran on the beach where only wind had been.",
+     "vi": "Nơi trước kia chỉ có gió, giờ trẻ con chạy đùa rộn rã.",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "island",
+   "art": "👑 🍉 🏠 ~🥹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, a watermelon came to the king's table.",
+     "vi": "Cuối cùng, dưa hấu cũng được dâng lên bàn vua.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So sweet! Who grew this?\" he asked.",
+     "vi": "\"Ngọt quá! Ai trồng thứ này?\" ngài hỏi.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mai An Tiem, on the far island,\" said a servant.",
+     "vi": "\"Tâu bệ hạ, Mai An Tiêm trồng ở ngoài đảo xa ạ,\" một người hầu thưa.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king was quiet for a long time.",
+     "vi": "Vua lặng đi hồi lâu.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was angry, and I was wrong,\" he said.",
+     "vi": "\"Ta nóng giận, ta sai rồi,\" ngài nói.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sent a boat to bring the family home.",
+     "vi": "Ngài cho thuyền ra đón cả nhà về.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come back, my son,\" said the king at the door.",
+     "vi": "\"Về đi con,\" vua đón ở cửa và nói.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An Tiem gave seeds to all the people.",
+     "vi": "An Tiêm chia hạt giống cho khắp dân.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, many families still enjoy watermelon at Tet.",
+     "vi": "Ngày nay, Tết đến nhiều nhà vẫn thích bày dưa hấu.",
+     "audio": "audio/l81.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "watermelon-q1",
+   "type": "choice",
+   "prompt": "Why was the king angry?",
+   "promptVi": "Vì sao vua nổi giận?",
+   "img": "😠",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "An Tiem took his boat."
+    },
+    {
+     "text": "An Tiem ate his fruit."
+    },
+    {
+     "text": "He heard that An Tiem did not need his gifts."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "watermelon-q2",
+   "type": "choice",
+   "prompt": "Where did the family have to go?",
+   "promptVi": "Cả nhà phải đi đâu?",
+   "img": "🏝️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To a far island."
+    },
+    {
+     "text": "To another palace."
+    },
+    {
+     "text": "To a high mountain."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "watermelon-q3",
+   "type": "choice",
+   "prompt": "Who brought the black seeds?",
+   "promptVi": "Ai mang hạt đen đến?",
+   "img": "🐦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A trader."
+    },
+    {
+     "text": "A white bird."
+    },
+    {
+     "text": "The king."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "watermelon-q4",
+   "type": "choice",
+   "prompt": "How did the trader find An Tiem?",
+   "promptVi": "Người lái buôn tìm ra An Tiêm nhờ đâu?",
+   "img": "🍉",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He followed the bird."
+    },
+    {
+     "text": "He saw a name on a watermelon."
+    },
+    {
+     "text": "The king showed him the way."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "watermelon-q5",
+   "type": "choice",
+   "prompt": "What helped the family most on the island?",
+   "promptVi": "Điều gì giúp cả nhà nhiều nhất trên đảo?",
+   "img": "✋",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Many servants."
+    },
+    {
+     "text": "Their own hands and hard work."
+    },
+    {
+     "text": "A box of gold."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

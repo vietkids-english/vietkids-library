@@ -1,0 +1,143 @@
+{
+  "id": "lib-so-my-family-home",
+  "strand": "A",
+  "level": "k",
+  "title": "My Home, My Street",
+  "titleVi": "Nhà em, phố em",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-my-family-home",
+  "bytes": 412462,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 503,
+      "sha": "85ba8b3beb549dea"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 22989,
+      "sha": "04c1ae84dd2d27f4"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 23565,
+      "sha": "0aa0fae0e73dbc4e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17805,
+      "sha": "cf007e149b0f78a5"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25485,
+      "sha": "7ff6ed755545a395"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25005,
+      "sha": "eff80a6e25d1f806"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 17709,
+      "sha": "df025f24797a67c7"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 28461,
+      "sha": "ecfa39f969c6addd"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12237,
+      "sha": "84f4165fcb0f0321"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11853,
+      "sha": "ea6e47e468ee8d9a"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12333,
+      "sha": "b22977e62b5d9752"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12621,
+      "sha": "ed965012bf1b8c16"
+    },
+    {
+      "path": "audio/w-bus.mp3",
+      "bytes": 9452,
+      "sha": "c3d3e9f7fdf9e720"
+    },
+    {
+      "path": "audio/w-house.mp3",
+      "bytes": 10748,
+      "sha": "c0f61bdc122a7e17"
+    },
+    {
+      "path": "audio/w-neighbor.mp3",
+      "bytes": 11036,
+      "sha": "6d3ed2da2f8eb697"
+    },
+    {
+      "path": "audio/w-park.mp3",
+      "bytes": 10460,
+      "sha": "463320107d796060"
+    },
+    {
+      "path": "audio/w-shop.mp3",
+      "bytes": 9740,
+      "sha": "fe1b3adf8e97f046"
+    },
+    {
+      "path": "audio/w-street.mp3",
+      "bytes": 11036,
+      "sha": "18a1548e12faa9b8"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 31414,
+      "sha": "0aac8bc87e9d53a3"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 25564,
+      "sha": "577d7f48ea5e3fea"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20944,
+      "sha": "5c233b990d693c8b"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 11162,
+      "sha": "8c7f53db4df58614"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 25252,
+      "sha": "7313949532599a8d"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 21258,
+      "sha": "39534b2afe69babb"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3830,
+      "sha": "8607f36e8d71d892"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

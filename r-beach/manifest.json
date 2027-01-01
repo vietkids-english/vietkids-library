@@ -1,0 +1,153 @@
+{
+  "id": "lib-r-beach",
+  "strand": "B",
+  "level": "g2",
+  "title": "A Day at the Beach",
+  "titleVi": "Một ngày ở biển",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/r-beach",
+  "bytes": 381450,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 533,
+      "sha": "3a491ae205186ab9"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 29037,
+      "sha": "e717bc4a12fa671c"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 12333,
+      "sha": "464d4f23ecab28b9"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 14637,
+      "sha": "361909ce3e5bbbba"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23757,
+      "sha": "3c3541c9439d8c14"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 28653,
+      "sha": "f3ee8bc79ffa47d7"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 13484,
+      "sha": "d262c982df029f62"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 32877,
+      "sha": "d88f303ef46f416b"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 25197,
+      "sha": "7f809fd6e870503e"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 9549,
+      "sha": "51c3d116e813631e"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11277,
+      "sha": "6111864cb09baa42"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13965,
+      "sha": "3185b32c0f0cfe60"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 8973,
+      "sha": "cf5dbd7f310932de"
+    },
+    {
+      "path": "audio/w-beach.mp3",
+      "bytes": 9596,
+      "sha": "1876028969b7e977"
+    },
+    {
+      "path": "audio/w-crab.mp3",
+      "bytes": 10460,
+      "sha": "5f1e745d3c36fc7a"
+    },
+    {
+      "path": "audio/w-sand.mp3",
+      "bytes": 10604,
+      "sha": "2ade9fac6eee771e"
+    },
+    {
+      "path": "audio/w-sandcastle.mp3",
+      "bytes": 12764,
+      "sha": "ad910df40d13b1de"
+    },
+    {
+      "path": "audio/w-shell.mp3",
+      "bytes": 9740,
+      "sha": "2bf0fe7f17191e8a"
+    },
+    {
+      "path": "audio/w-wave.mp3",
+      "bytes": 10316,
+      "sha": "ac7309462ae85af1"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 15834,
+      "sha": "db2e81dec9d720c6"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13998,
+      "sha": "ef087fbbbfd14547"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 11112,
+      "sha": "2c640bfddc2846bc"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12602,
+      "sha": "d4c1d0c44276e55c"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 10110,
+      "sha": "e2db6066aeb41669"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12632,
+      "sha": "fa5e0a90d6cffede"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 13258,
+      "sha": "ab39fb1874b016f0"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4152,
+      "sha": "68e71120895d0ed6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

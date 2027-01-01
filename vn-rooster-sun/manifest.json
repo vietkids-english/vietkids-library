@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-rooster-sun",
+  "strand": "A",
+  "level": "k",
+  "title": "The Rooster Calls the Sun",
+  "titleVi": "Gà trống gọi Mặt Trời",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (dân tộc Mông) (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-rooster-sun",
+  "bytes": 460786,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 527,
+      "sha": "4d5576d8283cc8b3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 35373,
+      "sha": "2bea75aa1f000b61"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27597,
+      "sha": "96e59b99e18ddf93"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 21453,
+      "sha": "07b99eb0334cbcfe"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27789,
+      "sha": "01585e01ad916ec9"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 29997,
+      "sha": "335d06f8796e6772"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26157,
+      "sha": "8ca8e60db178db42"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 23757,
+      "sha": "1e5b4fcf505836e7"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 23853,
+      "sha": "60c74c4ebfc151da"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12429,
+      "sha": "55b8f02de2a7a3bb"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12717,
+      "sha": "1d501220a795c7d8"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15021,
+      "sha": "4ada2c74a3f36dd7"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11757,
+      "sha": "64c220e9037045f9"
+    },
+    {
+      "path": "audio/w-call.mp3",
+      "bytes": 8876,
+      "sha": "ccbcfede08a756b5"
+    },
+    {
+      "path": "audio/w-crow.mp3",
+      "bytes": 10748,
+      "sha": "2554e4892b079f2a"
+    },
+    {
+      "path": "audio/w-dark.mp3",
+      "bytes": 10460,
+      "sha": "64836b3c807f8b7c"
+    },
+    {
+      "path": "audio/w-hide.mp3",
+      "bytes": 9884,
+      "sha": "c8ec4c574e47634b"
+    },
+    {
+      "path": "audio/w-rooster.mp3",
+      "bytes": 11612,
+      "sha": "abe5244c01aa7ef2"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9452,
+      "sha": "793c9fc75c5398ca"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 19026,
+      "sha": "a04e21ea25510aa1"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 7188,
+      "sha": "9892e6483daee9dc"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20116,
+      "sha": "56e177b3693f893a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 29764,
+      "sha": "30ceef63e62cab95"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 18612,
+      "sha": "51fbe981c29fd33c"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12830,
+      "sha": "6929758f237e592e"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 19360,
+      "sha": "7fd1fd298c6f17c8"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4431,
+      "sha": "d230ef77c4bfd30d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

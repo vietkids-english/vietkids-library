@@ -1,0 +1,711 @@
+{
+ "id": "sch-big-match",
+ "pack": "lib-sch-big-match",
+ "title": "The Big Match",
+ "titleVi": "Trận đấu lớn",
+ "emoji": "⚽",
+ "level": "g5",
+ "origin": "VietKids English School (original)",
+ "originVi": "Truyện học đường VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Winning is fun, but playing fair and respecting others matters more.",
+  "vi": "Chiến thắng thì vui, nhưng chơi đẹp và tôn trọng người khác quan trọng hơn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "team",
+   "vi": "đội",
+   "img": "👥",
+   "audio": "audio/w-team.mp3"
+  },
+  {
+   "word": "match",
+   "vi": "trận đấu",
+   "img": "⚽",
+   "audio": "audio/w-match.mp3"
+  },
+  {
+   "word": "captain",
+   "vi": "đội trưởng",
+   "img": "💪",
+   "audio": "audio/w-captain.mp3"
+  },
+  {
+   "word": "referee",
+   "vi": "trọng tài",
+   "img": "👩",
+   "audio": "audio/w-referee.mp3"
+  },
+  {
+   "word": "foul",
+   "vi": "phạm lỗi",
+   "img": "🚫",
+   "audio": "audio/w-foul.mp3"
+  },
+  {
+   "word": "penalty",
+   "vi": "phạt đền",
+   "img": "🥅",
+   "audio": "audio/w-penalty.mp3"
+  },
+  {
+   "word": "goalkeeper",
+   "vi": "thủ môn",
+   "img": "🧤",
+   "audio": "audio/w-goalkeeper.mp3"
+  },
+  {
+   "word": "honest",
+   "vi": "trung thực",
+   "img": "🤝",
+   "audio": "audio/w-honest.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "⚽ 👦 👧 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo was the captain of the Class 5A football team. This year, his team had reached the school final.",
+     "vi": "Leo là đội trưởng đội bóng lớp 5A. Năm nay, đội của cậu đã vào chung kết của trường.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia was the only girl on the team, and she was their fastest player.",
+     "vi": "Mia là bạn gái duy nhất trong đội, và là cầu thủ chạy nhanh nhất.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At practice, she ran past Leo three times. The third time, she even stopped to wait for him.",
+     "vi": "Lúc tập, cô chạy vượt Leo ba lần. Đến lần thứ ba, cô còn dừng lại chờ cậu.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you walking, Captain?\" she asked.",
+     "vi": "\"Đội trưởng đang đi bộ đấy à?\" cô hỏi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm saving my energy!\" said Leo, with a very red face.",
+     "vi": "\"Tớ đang để dành sức!\" Leo nói, mặt đỏ gay.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"For what? Next year?\" asked Mia.",
+     "vi": "\"Để làm gì? Để sang năm à?\" Mia hỏi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben, the goalkeeper, laughed so hard that the ball rolled slowly between his legs.",
+     "vi": "Thủ môn Ben cười đến mức để quả bóng lăn từ từ qua giữa hai chân.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🧤 🥅 😂 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Tuesday, the team practised penalties. Ben stood in goal and ate the last bite of a banana.",
+     "vi": "Thứ Ba, cả đội tập sút phạt đền. Ben đứng trong khung thành, ngoạm nốt miếng chuối.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nothing gets past me,\" he said.",
+     "vi": "\"Đừng hòng quả nào lọt qua tớ,\" cậu nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam kicked first. Ben jumped left. The ball went right.",
+     "vi": "Nam sút đầu tiên. Ben bay sang trái. Bóng đi sang phải.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo kicked next. The ball flew over the goal and landed in the headmaster's flower pots.",
+     "vi": "Đến lượt Leo. Bóng bay vọt qua xà, hạ cánh xuống mấy chậu hoa của thầy hiệu trưởng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Mia put the ball down. Ben spread his arms wide. She tapped it into one corner. He dived into the other.",
+     "vi": "Rồi Mia đặt bóng. Ben dang tay thật rộng. Cô đá nhẹ vào một góc, còn cậu đổ người sang góc kia.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was testing the grass,\" Ben said from the ground. \"It's very good grass.\"",
+     "vi": "\"Tớ đang kiểm tra cỏ,\" Ben nằm dưới đất nói. \"Cỏ tốt lắm.\"",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "😠 🗣️ 👥 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Who takes our last penalty in the final?\" asked Leo.",
+     "vi": "\"Chung kết thì ai sút quả cuối đây?\" Leo hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me,\" said Nam at once. \"I kick the hardest.\"",
+     "vi": "\"Tớ,\" Nam đáp ngay. \"Tớ sút mạnh nhất.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You kick the hardest into the trees,\" said Ben.",
+     "vi": "\"Cậu sút mạnh nhất lên ngọn cây thì có,\" Ben nói.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at his notebook. Mia had scored every penalty that week. \"I choose Mia.\"",
+     "vi": "Leo xem sổ. Cả tuần đó quả phạt đền nào Mia cũng sút vào. \"Tớ chọn Mia.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam's ears turned pink. \"A girl? In the final? Everyone will laugh at us!\"",
+     "vi": "Tai Nam đỏ lên. \"Con gái á? Đá quả cuối chung kết? Người ta cười cho mà xem!\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia picked up her bag. \"Fine. Win without me,\" she said, and she walked away.",
+     "vi": "Mia xách túi lên. \"Được thôi. Các cậu tự thắng đi,\" cô nói rồi bỏ đi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody kicked a ball again that afternoon.",
+     "vi": "Cả buổi chiều hôm đó không ai đá thêm quả nào.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏠 🍡 🤝 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, Leo knocked on Nam's door. \"We can't win with half a team,\" he said.",
+     "vi": "Tối đó, Leo gõ cửa nhà Nam. \"Đội mất một nửa thì không thắng được đâu,\" cậu nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She's one person, not half a team,\" said Nam.",
+     "vi": "\"Nó có một người, đâu phải nửa đội,\" Nam nói.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Have you seen our team without her?\" asked Leo.",
+     "vi": "\"Cậu không thấy đội mình lúc vắng bạn ấy à?\" Leo hỏi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam thought about it for a long time. Then he took a bag of sticky rice cakes from the kitchen.",
+     "vi": "Nam ngẫm nghĩ hồi lâu. Rồi cậu vào bếp lấy một túi bánh nếp.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At Mia's gate, he stared at his sandals. \"I said a silly thing. Sorry.\"",
+     "vi": "Đến cổng nhà Mia, cậu cứ nhìn chằm chằm đôi dép. \"Tớ nói linh tinh. Xin lỗi cậu.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A very silly thing,\" said Mia.",
+     "vi": "\"Linh tinh hết chỗ nói,\" Mia bảo.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A very, very silly thing,\" said Nam. \"Will you come back?\"",
+     "vi": "\"Linh tinh ơi là linh tinh,\" Nam nhận. \"Cậu quay lại đội nhé?\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looked in the bag. \"Five cakes? All right. But you carry the water.\"",
+     "vi": "Cô ngó vào túi. \"Năm cái bánh à? Thôi được. Nhưng cậu phải xách nước.\"",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏟️ 👕 📣 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Saturday was hot and bright. Class 5A wore orange shirts, and Class 5B wore blue.",
+     "vi": "Thứ Bảy trời nắng gắt. Lớp 5A mặc áo cam, lớp 5B mặc áo xanh.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children sat on the steps and banged empty bottles together. Miss Lan, the referee, checked her whistle.",
+     "vi": "Các bạn ngồi trên bậc thềm, gõ vỏ chai vào nhau bôm bốp. Cô Lan, trọng tài, thử lại cái còi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom, the captain of 5B, saw Mia and grinned.",
+     "vi": "Tom, đội trưởng 5B, thấy Mia thì cười nhăn nhở.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A team with a girl?\" he said to his friends. \"This will be easy!\"",
+     "vi": "\"Đội có con gái à?\" cậu ta nói với đám bạn. \"Dễ thắng thôi!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam stepped forward. His fists were tight. Leo held his shirt.",
+     "vi": "Nam sấn lên, tay nắm chặt. Leo túm áo cậu giữ lại.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia said nothing. She just tied her boots very tightly.",
+     "vi": "Mia không nói gì. Cô chỉ buộc thật chặt dây giày.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Aren't you angry?\" whispered Leo.",
+     "vi": "\"Cậu không tức à?\" Leo thì thầm.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm saving it,\" said Mia.",
+     "vi": "\"Tớ đang để dành,\" Mia đáp.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⚽ 🥅 😲 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The whistle blew. For ten minutes, 5B attacked and attacked. Then Tom scored. One nil.",
+     "vi": "Còi vang lên. Suốt mười phút, 5B tấn công tới tấp. Rồi Tom ghi bàn. Một không.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Easy!\" shouted a boy in blue.",
+     "vi": "\"Dễ ợt!\" một cậu áo xanh hét.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben picked the ball out of the net. \"That one doesn't count,\" he said. \"I had an itchy nose.\" Sadly, it counted.",
+     "vi": "Ben nhặt bóng từ lưới ra. \"Quả này không tính,\" cậu nói. \"Tại tớ đang ngứa mũi.\" Tiếc thay, vẫn tính.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the second half, Nam won the ball and kicked it long. Mia raced down the side like a motorbike.",
+     "vi": "Sang hiệp hai, Nam cướp được bóng và phất dài. Mia lao dọc biên như xe máy.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom ran after her, but he only saw her ponytail. She passed across the goal.",
+     "vi": "Tom đuổi theo mà chỉ thấy cái đuôi tóc. Cô chuyền ngang khung thành.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo only had to touch it. Goal! One all!",
+     "vi": "Leo chỉ việc chạm chân. Vào! Một đều!",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🥅 😬 👩 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There were two minutes left. Leo ran into the penalty area with the ball. Tom ran beside him.",
+     "vi": "Còn hai phút. Leo dẫn bóng vào vòng cấm. Tom chạy kèm bên cạnh.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, Leo flew forward and landed on his stomach. Miss Lan blew her whistle.",
+     "vi": "Bỗng Leo bay người về trước, đáp xuống bằng bụng. Cô Lan thổi còi.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Foul! Penalty to 5A!\" she shouted.",
+     "vi": "\"Phạm lỗi! Phạt đền cho 5A!\" cô hô.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I didn't touch him!\" cried Tom.",
+     "vi": "\"Em có chạm vào bạn ấy đâu!\" Tom kêu lên.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The orange team jumped and screamed. Nam hugged Ben. Ben had run all the way from his goal for that hug.",
+     "vi": "Đội áo cam nhảy cẫng, hò hét. Nam ôm chầm lấy Ben. Ben chạy từ tận khung thành lên để được ôm.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo got up slowly. There was grass in his mouth. He knew the truth: no one had touched him.",
+     "vi": "Leo từ từ đứng dậy, miệng dính đầy cỏ. Cậu biết sự thật: chẳng ai chạm vào mình.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His own feet had met each other, and down he went.",
+     "vi": "Hai chân cậu tự vấp vào nhau, thế là ngã oạch.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🤔 👩 🤝 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One easy kick could win the match. Leo looked at Mia, and then at Tom's sad face.",
+     "vi": "Chỉ một cú sút dễ dàng là thắng. Leo nhìn Mia, rồi nhìn khuôn mặt buồn thiu của Tom.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His heart was beating like a drum. He walked to the referee.",
+     "vi": "Tim cậu đập như đánh trống. Cậu bước tới chỗ trọng tài.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Excuse me, Miss Lan. It wasn't a foul. I slipped. It shouldn't be a penalty.\"",
+     "vi": "\"Em thưa cô Lan, không phải lỗi đâu ạ. Em bị trượt chân. Cô đừng cho phạt đền ạ.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you sure?\" she asked.",
+     "vi": "\"Em chắc không?\" cô hỏi.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said Leo. \"I tripped over my own feet.\"",
+     "vi": "\"Chắc ạ,\" Leo đáp. \"Em vấp vào chân mình.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Miss Lan looked at him for a moment, smiled, and changed her decision. No penalty.",
+     "vi": "Cô Lan nhìn cậu một lúc, mỉm cười và đổi quyết định. Không phạt đền.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why did you say that?\" shouted Nam. \"We could have won!\"",
+     "vi": "\"Sao cậu lại nói thế?\" Nam gào lên. \"Mình thắng được rồi còn gì!\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not really,\" said Leo quietly. \"Not like that.\"",
+     "vi": "\"Không hẳn đâu,\" Leo nói khẽ. \"Thắng kiểu đó thì không.\"",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🥅 🧤 😱 ~😬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The match ended one to one. Now there was a penalty shootout.",
+     "vi": "Trận đấu kết thúc một đều. Giờ phải đá luân lưu.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "5B kicked first each time. After four kicks each, it was three to three.",
+     "vi": "Lượt nào 5B cũng sút trước. Sau bốn lượt mỗi đội, tỉ số là ba đều.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo had scored. Even Nam had scored, and nobody was more surprised than Nam.",
+     "vi": "Leo đã sút vào. Cả Nam cũng sút vào, và người ngạc nhiên nhất chính là Nam.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now Tom took the last kick for 5B. Ben bit his glove.",
+     "vi": "Giờ Tom sút quả cuối cho 5B. Ben cắn cắn chiếc găng.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia called, \"Don't test the grass, Ben!\"",
+     "vi": "Mia gọi to: \"Đừng kiểm tra cỏ nữa nhé, Ben!\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom ran and kicked hard. Ben didn't guess. He watched the ball, jumped to the right and pushed it away!",
+     "vi": "Tom chạy đà, sút thật căng. Ben không đoán mò. Cậu nhìn bóng, bay sang phải và đẩy ra!",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I saved it!\" Ben shouted. \"Did everybody see? Somebody tell my mum!\"",
+     "vi": "\"Tớ bắt được rồi!\" Ben hét. \"Mọi người thấy chưa? Ai đi kể với mẹ tớ đi!\"",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⚽ 👧 🎯 ~🤞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The last kick for 5A was Mia's. If she scored, 5A would win.",
+     "vi": "Quả cuối của 5A là của Mia. Cô mà sút vào thì 5A thắng.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bottles stopped banging. Leo could hear a bird somewhere.",
+     "vi": "Tiếng gõ chai im bặt. Leo nghe được cả tiếng một con chim ở đâu đó.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam brought her a bottle of water. \"Remember, I carry the water,\" he said.",
+     "vi": "Nam đem chai nước tới. \"Nhớ nhé, tớ là chân xách nước,\" cậu nói.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She took a small drink. \"And if I miss?\"",
+     "vi": "Cô nhấp một ngụm. \"Nhỡ tớ sút trượt thì sao?\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then you miss,\" said Nam. \"You're still our best.\"",
+     "vi": "\"Thì trượt thôi,\" Nam nói. \"Cậu vẫn là số một của đội.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia put the ball on the spot. She looked at the left corner. Then she kicked it high to the right.",
+     "vi": "Mia đặt bóng vào chấm. Mắt cô nhìn góc trái. Rồi cô sút bóng bay vào góc cao bên phải.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The net shook. Class 5A were the champions!",
+     "vi": "Lưới rung lên. Lớp 5A vô địch!",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏆 🤝 🎉 ~🥳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tom walked over and held out his hand. \"That was a great goal, Mia. I'm sorry for what I said.\"",
+     "vi": "Tom đi tới, chìa tay ra. \"Bàn thắng tuyệt lắm, Mia. Xin lỗi vì những gì tớ đã nói.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia shook it. \"Next year, try to run faster.\"",
+     "vi": "Mia bắt tay. \"Sang năm nhớ chạy nhanh hơn nhé.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the ceremony, the headmaster gave 5A the cup. Then he picked up a second prize.",
+     "vi": "Ở lễ trao giải, thầy hiệu trưởng trao cúp cho 5A. Rồi thầy cầm thêm một phần thưởng nữa.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Fair Play Prize goes to Leo,\" he said. \"A goal is good. An honest player is better.\"",
+     "vi": "\"Giải Chơi đẹp thuộc về Leo,\" thầy nói. \"Ghi bàn là giỏi. Một cầu thủ trung thực còn đáng quý hơn.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam clapped the loudest. He clapped until his hands hurt.",
+     "vi": "Nam vỗ tay to nhất. Cậu vỗ đến đau cả tay.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the headmaster added, \"And will the captain please fix my flower pots?\"",
+     "vi": "Rồi thầy nói thêm: \"Còn phiền đội trưởng sửa lại mấy chậu hoa cho thầy nhé.\"",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "sch-big-match-q1",
+   "type": "choice",
+   "prompt": "Why did Leo choose Mia for the last penalty?",
+   "promptVi": "Vì sao Leo chọn Mia sút quả cuối?",
+   "img": "🥅",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "She brought him rice cakes."
+    },
+    {
+     "text": "She had scored every penalty that week."
+    },
+    {
+     "text": "She was the captain."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "sch-big-match-q2",
+   "type": "choice",
+   "prompt": "Why did Leo really fall in the match?",
+   "promptVi": "Trong trận, thật ra vì sao Leo ngã?",
+   "img": "😬",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The ball hit his leg."
+    },
+    {
+     "text": "Tom pushed him."
+    },
+    {
+     "text": "He tripped over his own feet."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-big-match-q3",
+   "type": "choice",
+   "prompt": "Who saved Tom's last kick?",
+   "promptVi": "Ai cản được quả sút cuối của Tom?",
+   "img": "🧤",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Miss Lan."
+    },
+    {
+     "text": "Nam."
+    },
+    {
+     "text": "Ben."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-big-match-q4",
+   "type": "choice",
+   "prompt": "Why did Nam clap so loudly for Leo at the end?",
+   "promptVi": "Vì sao cuối truyện Nam vỗ tay cho Leo to thế?",
+   "img": "👏",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He was glad the match was a draw."
+    },
+    {
+     "text": "He now understood that Leo had done the right thing."
+    },
+    {
+     "text": "He wanted the second prize himself."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "sch-big-match-q5",
+   "type": "choice",
+   "prompt": "What prize did Leo get?",
+   "promptVi": "Leo nhận giải gì?",
+   "img": "🏆",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The Fair Play Prize."
+    },
+    {
+     "text": "The Best Goal Prize."
+    },
+    {
+     "text": "The Fastest Player Prize."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "school"
+}

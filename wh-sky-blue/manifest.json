@@ -1,0 +1,143 @@
+{
+  "id": "lib-wh-sky-blue",
+  "strand": "A",
+  "level": "k",
+  "title": "Why Is the Sky Blue?",
+  "titleVi": "Vì sao bầu trời màu xanh?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-sky-blue",
+  "bytes": 341202,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 503,
+      "sha": "dab74d1496b0741d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16557,
+      "sha": "276087caefb8a6ce"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 15789,
+      "sha": "560a3122defbfd5f"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 19149,
+      "sha": "d7069ffff4cf0c25"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 26829,
+      "sha": "80de8a66913dee84"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 23469,
+      "sha": "458c38feb16138eb"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 35181,
+      "sha": "cb23425994c50b55"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 18669,
+      "sha": "acae7f27c842b5d6"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15597,
+      "sha": "06fb3f449a1acf91"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 16173,
+      "sha": "234d7b8f48d8c8a1"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12621,
+      "sha": "8163955ab7d0de5c"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13101,
+      "sha": "eae6f6d2ce1fe4bc"
+    },
+    {
+      "path": "audio/w-blue.mp3",
+      "bytes": 10460,
+      "sha": "dcd06a4a8bca0efc"
+    },
+    {
+      "path": "audio/w-cloud.mp3",
+      "bytes": 10892,
+      "sha": "6dff4dc2defa5bce"
+    },
+    {
+      "path": "audio/w-dark.mp3",
+      "bytes": 10460,
+      "sha": "5f981b1def0cafe1"
+    },
+    {
+      "path": "audio/w-sky.mp3",
+      "bytes": 10604,
+      "sha": "598c1f29542644f8"
+    },
+    {
+      "path": "audio/w-sunlight.mp3",
+      "bytes": 11612,
+      "sha": "ee221040b6b72ed6"
+    },
+    {
+      "path": "audio/w-sunset.mp3",
+      "bytes": 12044,
+      "sha": "973c02e27ae46d97"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12046,
+      "sha": "d554cda41d3148c2"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10258,
+      "sha": "24b063f1ef3695f4"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 9364,
+      "sha": "a879f9d918f59b5d"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 7412,
+      "sha": "e6605a6cf584b51b"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 4122,
+      "sha": "9ddd540177c83d0f"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 14202,
+      "sha": "0eb3b47f32001b63"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4088,
+      "sha": "bafa82a697dee0d3"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

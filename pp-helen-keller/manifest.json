@@ -1,0 +1,168 @@
+{
+  "id": "lib-pp-helen-keller",
+  "strand": "B",
+  "level": "g2",
+  "title": "Helen Keller Learns a Word",
+  "titleVi": "Helen Keller học chữ đầu tiên",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-helen-keller",
+  "bytes": 511368,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 643,
+      "sha": "4778a15c9bb523d7"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 26349,
+      "sha": "02e866883a7f2d68"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 22605,
+      "sha": "5fd3a12240e64833"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 29421,
+      "sha": "1c740566ca48d5e8"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 16749,
+      "sha": "b34d9e3eb4791c5b"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 24813,
+      "sha": "39cf7df13e5dc6de"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 30477,
+      "sha": "93eaff3f60006ec2"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 20205,
+      "sha": "97c05d46b876e860"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 24813,
+      "sha": "ac55323a1a87459a"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 24333,
+      "sha": "384e0940c7864bc0"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 18189,
+      "sha": "5ebf2c30428e0862"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 20301,
+      "sha": "260d9b4f59b022da"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29037,
+      "sha": "73e69ec6dfda2d06"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12237,
+      "sha": "ecd8aa1b74e13b1b"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11757,
+      "sha": "8c747616ca5bd607"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14445,
+      "sha": "0390831b6a44a44c"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12621,
+      "sha": "c54349327aeb914d"
+    },
+    {
+      "path": "audio/w-blind.mp3",
+      "bytes": 10028,
+      "sha": "c7f630d89657d1ac"
+    },
+    {
+      "path": "audio/w-deaf.mp3",
+      "bytes": 9020,
+      "sha": "b2e2d50d92f62429"
+    },
+    {
+      "path": "audio/w-hand.mp3",
+      "bytes": 10172,
+      "sha": "f5b19ec2cf9239a1"
+    },
+    {
+      "path": "audio/w-spell.mp3",
+      "bytes": 10316,
+      "sha": "6d6a2888a2159d52"
+    },
+    {
+      "path": "audio/w-teacher.mp3",
+      "bytes": 10028,
+      "sha": "8a4c9e57dc7575c6"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10028,
+      "sha": "2b84a430961259e3"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 10886,
+      "sha": "1b994683eba64879"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15694,
+      "sha": "59dcc68b263543dd"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17700,
+      "sha": "e979e625e4ed4493"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26688,
+      "sha": "6f28f1de2ac8f777"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11078,
+      "sha": "48d3417bf2fbf175"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 25428,
+      "sha": "4595235dee2c0fd0"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5307,
+      "sha": "6121b7041571d2b0"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

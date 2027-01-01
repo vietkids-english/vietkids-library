@@ -1,0 +1,680 @@
+{
+ "id": "pl-mariana",
+ "pack": "lib-pl-mariana",
+ "title": "The Deepest Place on Earth",
+ "titleVi": "Nơi sâu nhất Trái Đất",
+ "emoji": "🌊",
+ "level": "g5",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "There is still so much we don't know about our own planet. Curiosity and careful science help us explore it, and we must keep it clean.",
+  "vi": "Còn rất nhiều điều ta chưa biết về chính hành tinh của mình. Sự tò mò và khoa học cẩn trọng giúp ta khám phá, và ta phải giữ nó sạch.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "trench",
+   "vi": "rãnh biển sâu",
+   "img": "🕳️",
+   "audio": "audio/w-trench.mp3"
+  },
+  {
+   "word": "pressure",
+   "vi": "áp suất",
+   "img": "⬇️",
+   "audio": "audio/w-pressure.mp3"
+  },
+  {
+   "word": "submarine",
+   "vi": "tàu ngầm",
+   "img": "🚢",
+   "audio": "audio/w-submarine.mp3"
+  },
+  {
+   "word": "explore",
+   "vi": "thám hiểm",
+   "img": "🧭",
+   "audio": "audio/w-explore.mp3"
+  },
+  {
+   "word": "creature",
+   "vi": "sinh vật",
+   "img": "🦑",
+   "audio": "audio/w-creature.mp3"
+  },
+  {
+   "word": "glow",
+   "vi": "phát sáng",
+   "img": "✨",
+   "audio": "audio/w-glow.mp3"
+  },
+  {
+   "word": "steel",
+   "vi": "thép",
+   "img": "⚙️",
+   "audio": "audio/w-steel.mp3"
+  },
+  {
+   "word": "bottom",
+   "vi": "đáy",
+   "img": "🔻",
+   "audio": "audio/w-bottom.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "ocean",
+   "art": "👧 👴 🌊 🚣 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Grandpa, how deep is the sea?\" asked Vy. She was looking over the side of the little boat.",
+     "vi": "\"Ông ơi, biển sâu bao nhiêu ạ?\" Vy hỏi. Em đang nhoài người nhìn qua mạn chiếc thuyền nhỏ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Here? About as deep as a tall house,\" said Grandpa. He had fished for forty years.",
+     "vi": "\"Chỗ này à? Sâu cỡ một ngôi nhà cao,\" ông nói. Ông đã đi biển bốn mươi năm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, I mean the deepest place in the whole world.\"",
+     "vi": "\"Không, cháu hỏi chỗ sâu nhất cả thế giới cơ.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa put down his net. \"That is far away, in the Pacific Ocean, near the island of Guam.",
+     "vi": "Ông đặt tấm lưới xuống. \"Chỗ đó xa lắm, ở Thái Bình Dương, gần đảo Guam.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is a long, deep cut in the sea floor. People call it the Mariana Trench.",
+     "vi": "Ở đó đáy biển có một vết cắt vừa dài vừa sâu. Người ta gọi là rãnh Mariana.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its deepest point is called the Challenger Deep. It is almost eleven kilometres down.\"",
+     "vi": "Điểm sâu nhất của nó gọi là vực Challenger. Nó sâu gần mười một ki-lô-mét.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🏔️ 🌊 📏 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Vy tried to think of eleven kilometres. It was farther than her walk to school and back, many times.",
+     "vi": "Vy cố hình dung mười một ki-lô-mét. Xa hơn quãng đường em đi học cả đi lẫn về nhiều lần.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you know the highest mountain in the world?\" asked Grandpa.",
+     "vi": "\"Cháu biết ngọn núi cao nhất thế giới không?\" ông hỏi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everest!\" said Vy.",
+     "vi": "\"Everest ạ!\" Vy đáp.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good. Now pick up Everest and put it at the bottom of the trench. What can you see?\"",
+     "vi": "\"Giỏi. Giờ cháu nhấc đỉnh Everest đặt xuống đáy rãnh. Cháu thấy gì?\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Its top, sticking out of the water like a little island?\"",
+     "vi": "\"Đỉnh núi nhô lên khỏi mặt nước như hòn đảo nhỏ ạ?\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa shook his head. \"You see nothing. The top is still about two kilometres under the waves.\"",
+     "vi": "Ông lắc đầu. \"Chẳng thấy gì hết. Đỉnh núi vẫn còn chìm dưới sóng khoảng hai ki-lô-mét.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vy stared at the dark water. Suddenly the little boat felt very small.",
+     "vi": "Vy nhìn chằm chằm làn nước sẫm. Bỗng con thuyền trở nên bé tí.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🚗 👍 ⬇️ ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can a person swim down there?\" asked Vy.",
+     "vi": "\"Người ta bơi xuống đó được không ạ?\" Vy hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never,\" said Grandpa. \"When you dive in a pool, do your ears hurt?\"",
+     "vi": "\"Không bao giờ,\" ông nói. \"Lặn trong bể bơi, cháu có đau tai không?\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A little. Something pushes on them.\"",
+     "vi": "\"Hơi đau ạ. Có cái gì ép vào tai.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is the water. The deeper you go, the more water sits on top of you. We call that push pressure.\"",
+     "vi": "\"Đó là nước đấy. Càng xuống sâu, nước đè trên mình càng nhiều. Sức đè đó gọi là áp suất.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa took her hand and touched her thumbnail. \"At the bottom of the trench, imagine a small car standing here.\"",
+     "vi": "Ông cầm tay em, chạm vào móng ngón cái. \"Ở đáy rãnh, cháu cứ tưởng tượng một chiếc ô tô nhỏ đứng trên chỗ này.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A whole car?\" cried Vy. \"On my thumbnail?\"",
+     "vi": "\"Cả cái ô tô ạ?\" Vy kêu lên. \"Trên móng tay cháu?\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"About a thousand kilos on that tiny space. And on every other tiny space of your body too.\"",
+     "vi": "\"Khoảng một tấn trên chỗ bé xíu ấy. Mà chỗ bé xíu nào trên người cũng bị đè như thế.\"",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🚢 ⚙️ 🌊 🕘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Then nobody has ever been there,\" said Vy.",
+     "vi": "\"Thế thì chưa ai xuống đó bao giờ,\" Vy nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Two men did, on the twenty-third of January, 1960. Their names were Jacques Piccard and Don Walsh.\"",
+     "vi": "\"Có hai người xuống rồi đấy, ngày hai mươi ba tháng Một năm 1960. Họ là Jacques Piccard và Don Walsh.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their diving machine was called the Trieste. It was not like a submarine in films.",
+     "vi": "Cỗ máy lặn của họ tên là Trieste. Nó không giống tàu ngầm trong phim.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On top was a huge tank full of petrol, because petrol is lighter than water.",
+     "vi": "Phía trên là một thùng khổng lồ chứa đầy xăng, vì xăng nhẹ hơn nước.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Under the tank hung a small ball made of very thick steel. The two men sat inside it.",
+     "vi": "Dưới thùng treo một quả cầu nhỏ bằng thép rất dày. Hai người ngồi trong đó.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Heavy iron pieces pulled them down. To come up again, they had to drop the iron.",
+     "vi": "Những viên sắt nặng kéo họ xuống. Muốn nổi lên, họ phải thả sắt đi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What if the iron did not drop?\" asked Vy. Grandpa did not answer at once.",
+     "vi": "\"Nhỡ sắt không rơi ra thì sao ạ?\" Vy hỏi. Ông không trả lời ngay.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "💥 🪟 😰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Trieste sank and sank. After a while, the sunlight was gone. The little ball became cold.",
+     "vi": "Trieste cứ chìm, chìm mãi. Một lúc sau thì ánh nắng tắt hẳn. Quả cầu nhỏ lạnh dần.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hour after hour, the two men watched their instruments and looked into the black water.",
+     "vi": "Hết giờ này sang giờ khác, hai người theo dõi máy đo và nhìn vào làn nước đen.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were more than nine kilometres down when it happened. Crack!",
+     "vi": "Khi đã xuống sâu hơn chín ki-lô-mét thì chuyện xảy ra. Rắc!",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The whole machine shook. Something was broken.",
+     "vi": "Cả cỗ máy rung lên. Có thứ gì đó đã vỡ.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ball!\" cried Vy, holding the side of the boat.",
+     "vi": "\"Quả cầu!\" Vy kêu lên, bám chặt mạn thuyền.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Grandpa. \"It was one of the outer windows. The thick ball was still safe.\"",
+     "vi": "\"Không,\" ông nói. \"Đó là một ô kính phía ngoài. Quả cầu dày vẫn an toàn.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did they go back up?\" asked Vy.",
+     "vi": "\"Họ có quay lên không ạ?\" Vy hỏi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They checked carefully. Then they went on down.\"",
+     "vi": "\"Họ kiểm tra cẩn thận. Rồi họ lặn tiếp.\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🔻 🌫️ 🕛 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After nearly five hours, the Trieste gently reached the bottom.",
+     "vi": "Sau gần năm tiếng, Trieste nhẹ nhàng chạm đáy.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No human had ever been so deep. The two men shook hands.",
+     "vi": "Chưa từng có ai xuống sâu đến thế. Hai người bắt tay nhau.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Outside, their lamp lit a pale, soft floor, like fine powder.",
+     "vi": "Bên ngoài, đèn của họ soi xuống một lớp đáy nhạt màu, mềm như bột mịn.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What did they see?\" asked Vy. \"Tell me there were monsters!\"",
+     "vi": "\"Họ thấy gì ạ?\" Vy hỏi. \"Ông bảo là có quái vật đi!\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No monsters. Their landing lifted a great cloud of mud, and soon they could see very little.\"",
+     "vi": "\"Chẳng có quái vật nào. Lúc đáp xuống, họ làm bùn bốc lên mù mịt, chẳng mấy chốc gần như không thấy gì.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They stayed only about twenty minutes. Then they dropped the iron, and it fell away.",
+     "vi": "Họ chỉ ở lại khoảng hai mươi phút. Rồi họ thả sắt, và những viên sắt rơi ra.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vy let out a long breath. About three hours later, the two explorers saw the sky again.",
+     "vi": "Vy thở phào. Khoảng ba tiếng sau, hai nhà thám hiểm lại được thấy bầu trời.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🟢 🚢 🎬 🧍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Did other people explore it after them?\" asked Vy.",
+     "vi": "\"Sau đó có ai xuống thám hiểm nữa không ạ?\" Vy hỏi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not for a very long time. The next dive with people came fifty-two years later.\"",
+     "vi": "\"Lâu lắm không ai xuống. Năm mươi hai năm sau mới có người lặn xuống lần nữa.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 2012, James Cameron went down. He was the man who made the film Titanic.",
+     "vi": "Năm 2012, James Cameron lặn xuống. Ông là người làm ra bộ phim Titanic.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, he went alone, in a tall green submarine.",
+     "vi": "Lần này ông đi một mình, trong một chiếc tàu ngầm cao màu xanh lá.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The space inside was so small that he could not stretch his arms.",
+     "vi": "Bên trong chật đến mức ông không duỗi thẳng tay được.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He reached the bottom in about two and a half hours and explored it for about three hours.",
+     "vi": "Ông xuống đến đáy sau khoảng hai tiếng rưỡi và thám hiểm ở đó chừng ba tiếng.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He filmed it and brought back some mud for scientists.",
+     "vi": "Ông quay phim và mang một ít bùn về cho các nhà khoa học.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Alone, in the dark, under all that water,\" said Vy quietly. \"I would want my mum.\"",
+     "vi": "\"Một mình, trong bóng tối, dưới bao nhiêu là nước,\" Vy nói khẽ. \"Cháu thì cháu đòi mẹ mất.\"",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🦑 🐟 ✨ 🦐",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can anything live there?\" asked Vy.",
+     "vi": "\"Ở đó có con gì sống nổi không ạ?\" Vy hỏi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, and that surprised many people. It is black, nearly freezing, and there is little food.\"",
+     "vi": "\"Có chứ, và điều đó làm nhiều người ngạc nhiên. Ở đó tối đen, lạnh gần đóng băng, lại ít thức ăn.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the way down, some creatures glow. One fish even carries its own little lamp to catch dinner.",
+     "vi": "Trên đường xuống, có những sinh vật phát sáng. Có loài cá còn đeo cả đèn riêng để bắt mồi.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Deeper in the trench lives a snailfish. It is pale and soft, and it has no scales.",
+     "vi": "Sâu hơn trong rãnh có loài cá ốc. Nó nhợt nhạt, mềm nhũn và không có vảy.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the very bottom, there are sea cucumbers and little animals like shrimps.",
+     "vi": "Tận dưới đáy có hải sâm và những con vật bé nhỏ giống con tôm.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why doesn't the pressure crush them?\" asked Vy.",
+     "vi": "\"Sao áp suất không ép bẹp chúng ạ?\" Vy hỏi.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Their bodies are full of water, not big pockets of air. The push inside matches the push outside.",
+     "vi": "\"Cơ thể chúng toàn nước, không có túi khí lớn. Sức đẩy bên trong cân bằng với sức đè bên ngoài.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When food falls from above, they hurry to share it.\"",
+     "vi": "Có thức ăn rơi từ trên xuống là chúng xúm lại chia nhau.\"",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🛍️ 🌊 😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa was quiet for a while. He pulled a wet plastic bag out of his net.",
+     "vi": "Ông im lặng một lúc. Ông gỡ từ lưới ra một chiếc túi ni lông ướt sũng.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There is one more thing they found down there,\" he said.",
+     "vi": "\"Người ta còn tìm thấy một thứ nữa ở dưới đó,\" ông nói.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Treasure?\"",
+     "vi": "\"Kho báu ạ?\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He held up the bag. \"This.\"",
+     "vi": "Ông giơ chiếc túi lên. \"Cái này này.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Scientists looked at old videos from the trench. In one of them, almost eleven kilometres down, there was a plastic bag.",
+     "vi": "Các nhà khoa học xem lại những đoạn phim cũ quay ở rãnh. Trong một đoạn, ở độ sâu gần mười một ki-lô-mét, có một chiếc túi ni lông.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tiny pieces of plastic have been found inside the little animals there, too.",
+     "vi": "Người ta cũng tìm thấy những mảnh nhựa li ti trong bụng các con vật nhỏ ở đó.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But almost nobody has been there,\" said Vy. \"How did our rubbish get there?\"",
+     "vi": "\"Nhưng gần như chưa ai đến đó cơ mà,\" Vy nói. \"Sao rác của mình lại xuống tận đó ạ?\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rivers carry it, the sea moves it, and slowly it sinks,\" said Grandpa.",
+     "vi": "\"Sông cuốn nó đi, biển đẩy nó ra, rồi nó từ từ chìm xuống,\" ông nói.",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🚣 ♻️ 🌅 👧 👴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Vy took the bag from his hand. She folded it and put it in the fish basket.",
+     "vi": "Vy đón chiếc túi từ tay ông. Em gấp lại rồi bỏ vào giỏ cá.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This one is not going down there,\" she said.",
+     "vi": "\"Cái này thì không được xuống dưới đó,\" em nói.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa smiled and began to row home. The sun was turning the water orange.",
+     "vi": "Ông mỉm cười rồi chèo thuyền về. Mặt trời nhuộm mặt nước thành màu cam.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa, is there still anything to discover down there?\"",
+     "vi": "\"Ông ơi, dưới đó còn gì để khám phá nữa không ạ?\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Much of the deep sea has never been seen by anyone. There may be animals without names.\"",
+     "vi": "\"Phần lớn biển sâu chưa từng có ai nhìn thấy. Có khi còn những con vật chưa được đặt tên.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Vy looked down at the dark water and thought about a small steel ball and two brave men.",
+     "vi": "Vy nhìn xuống làn nước sẫm, nghĩ về quả cầu thép nhỏ và hai con người dũng cảm.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I will name one,\" she said. \"But first, I am going to learn to swim properly.\"",
+     "vi": "\"Thế thì cháu sẽ đặt tên cho một con,\" em nói. \"Nhưng trước hết cháu phải học bơi cho tử tế đã.\"",
+     "audio": "audio/l73.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-mariana-q1",
+   "type": "choice",
+   "prompt": "What would happen if Mount Everest stood at the bottom of the trench?",
+   "promptVi": "Nếu đặt Everest dưới đáy rãnh thì sao?",
+   "img": "🏔️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It would reach the clouds."
+    },
+    {
+     "text": "Its top would still be under water."
+    },
+    {
+     "text": "Its top would look like an island."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-mariana-q2",
+   "type": "choice",
+   "prompt": "What cracked when the Trieste was going down?",
+   "promptVi": "Khi Trieste đang lặn xuống, cái gì bị nứt?",
+   "img": "💥",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The petrol tank."
+    },
+    {
+     "text": "An outer window."
+    },
+    {
+     "text": "The thick steel ball."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-mariana-q3",
+   "type": "choice",
+   "prompt": "Why couldn't the two men see much at the bottom?",
+   "promptVi": "Vì sao ở đáy hai người không nhìn được nhiều?",
+   "img": "🌫️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Their landing lifted a cloud of mud."
+    },
+    {
+     "text": "A big fish covered the window."
+    },
+    {
+     "text": "Their lamp fell off."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-mariana-q4",
+   "type": "choice",
+   "prompt": "Who dived to the bottom alone in 2012?",
+   "promptVi": "Ai một mình lặn xuống đáy năm 2012?",
+   "img": "🎬",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "James Cameron."
+    },
+    {
+     "text": "Jacques Piccard."
+    },
+    {
+     "text": "Don Walsh."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-mariana-q5",
+   "type": "choice",
+   "prompt": "Why did Vy keep the plastic bag?",
+   "promptVi": "Vì sao Vy giữ lại chiếc túi ni lông?",
+   "img": "♻️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Grandpa wanted to sell it."
+    },
+    {
+     "text": "She did not want it to sink into the deep sea."
+    },
+    {
+     "text": "She wanted to catch fish with it."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "lib-so-map",
+  "strand": "B",
+  "level": "g2",
+  "title": "Leo's Treasure Map",
+  "titleVi": "Bản đồ kho báu của Leo",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-map",
+  "bytes": 489314,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 501,
+      "sha": "487b91564557d8f3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 29229,
+      "sha": "9a781c5255846d9f"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 34989,
+      "sha": "d196aa595ce18b42"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17997,
+      "sha": "8be1beb75bbf6742"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13869,
+      "sha": "e73fb88b5b26cfcb"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25197,
+      "sha": "2f71a5358e899366"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 34989,
+      "sha": "4e024c2f8561d138"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 45741,
+      "sha": "fd4e872e29084237"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 30861,
+      "sha": "16e56f621842fd5b"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11565,
+      "sha": "93b42f05ffc830dd"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11085,
+      "sha": "b8083e141325f87c"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15356,
+      "sha": "4b4f1fe1c1788f07"
+    },
+    {
+      "path": "audio/w-compass.mp3",
+      "bytes": 8876,
+      "sha": "b2ee19d7c95cd333"
+    },
+    {
+      "path": "audio/w-east.mp3",
+      "bytes": 9164,
+      "sha": "64ec3c8368d6c3a8"
+    },
+    {
+      "path": "audio/w-map.mp3",
+      "bytes": 8732,
+      "sha": "b311129a862fa212"
+    },
+    {
+      "path": "audio/w-north.mp3",
+      "bytes": 10028,
+      "sha": "83aa511266a5b27e"
+    },
+    {
+      "path": "audio/w-south.mp3",
+      "bytes": 9884,
+      "sha": "b8c8b7336a0c7368"
+    },
+    {
+      "path": "audio/w-west.mp3",
+      "bytes": 10028,
+      "sha": "8e6dd19dfbee16ed"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 24812,
+      "sha": "910ecedf1588a3da"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 26548,
+      "sha": "baa8b6aca2d7ec37"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21652,
+      "sha": "c1ec0c6c2ebc4b54"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 35448,
+      "sha": "f1bb992494a9001f"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 19270,
+      "sha": "69a3422e7a1a06ff"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 29284,
+      "sha": "2388dde4a6a30f00"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4209,
+      "sha": "6113c2929293b4db"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

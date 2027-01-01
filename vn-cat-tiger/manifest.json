@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-cat-tiger",
+  "strand": "A",
+  "level": "k",
+  "title": "The Cat Teaches the Tiger",
+  "titleVi": "Mèo dạy hổ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-cat-tiger",
+  "bytes": 471500,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 527,
+      "sha": "e9fdeac157852fbc"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 32397,
+      "sha": "6f6aa7a797abb4bb"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 20493,
+      "sha": "2714d150afec934d"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23373,
+      "sha": "ff702cf95bf75f7e"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 29037,
+      "sha": "33006f86d25685b4"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22605,
+      "sha": "a7f738ea3e9a136f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 19053,
+      "sha": "3b434ec3f775f958"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 21165,
+      "sha": "f249bcac6f8dc511"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 31053,
+      "sha": "7762183b5b6b0fca"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15405,
+      "sha": "3c574bed3814f203"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9645,
+      "sha": "c8194605585a95c2"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13869,
+      "sha": "50fb5271df6b41f7"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14061,
+      "sha": "449b0e1e29eeb9d1"
+    },
+    {
+      "path": "audio/w-cat.mp3",
+      "bytes": 10028,
+      "sha": "ca6949010aabc20c"
+    },
+    {
+      "path": "audio/w-climb.mp3",
+      "bytes": 11324,
+      "sha": "589965af7a8a40f9"
+    },
+    {
+      "path": "audio/w-jump.mp3",
+      "bytes": 9740,
+      "sha": "2e3b1d9beef52b29"
+    },
+    {
+      "path": "audio/w-teach.mp3",
+      "bytes": 9884,
+      "sha": "94ba8b3a0670747d"
+    },
+    {
+      "path": "audio/w-tiger.mp3",
+      "bytes": 11180,
+      "sha": "8ff847592dcbc8a1"
+    },
+    {
+      "path": "audio/w-tree.mp3",
+      "bytes": 10748,
+      "sha": "7066bff97adfd1ce"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 29870,
+      "sha": "7ef805612ccfa28f"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18642,
+      "sha": "05fa4d256a2da6fd"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 12222,
+      "sha": "4ad62ecb05425ad4"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26410,
+      "sha": "670f1e1599d4150a"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 15330,
+      "sha": "c4c44efc5426678a"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 25376,
+      "sha": "adaae554cd6ca9c6"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 23696,
+      "sha": "252c0dfed25000cd"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4367,
+      "sha": "615e879e3a8f5ba5"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

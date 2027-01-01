@@ -1,0 +1,837 @@
+{
+ "id": "emperor-clothes",
+ "pack": "lib-emperor-clothes",
+ "title": "The Emperor's New Clothes",
+ "titleVi": "Bộ quần áo mới của hoàng đế",
+ "emoji": "👑",
+ "level": "g5",
+ "origin": "Fairy tale by Hans Christian Andersen (1837)",
+ "originVi": "Truyện cổ Andersen (Đan Mạch, 1837)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Do not be afraid to say what is true, even when everyone says something else.",
+  "vi": "Đừng sợ nói sự thật, dù mọi người đều nói khác.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "emperor",
+   "vi": "hoàng đế",
+   "img": "👑",
+   "audio": "audio/w-emperor.mp3"
+  },
+  {
+   "word": "cloth",
+   "vi": "tấm vải",
+   "img": "🧵",
+   "audio": "audio/w-cloth.mp3"
+  },
+  {
+   "word": "loom",
+   "vi": "khung cửi",
+   "img": "🪡",
+   "audio": "audio/w-loom.mp3"
+  },
+  {
+   "word": "minister",
+   "vi": "tể tướng",
+   "img": "👴",
+   "audio": "audio/w-minister.mp3"
+  },
+  {
+   "word": "stupid",
+   "vi": "ngu ngốc",
+   "img": "🤪",
+   "audio": "audio/w-stupid.mp3"
+  },
+  {
+   "word": "pretend",
+   "vi": "giả vờ",
+   "img": "🎭",
+   "audio": "audio/w-pretend.mp3"
+  },
+  {
+   "word": "parade",
+   "vi": "lễ diễu hành",
+   "img": "🎺",
+   "audio": "audio/w-parade.mp3"
+  },
+  {
+   "word": "underwear",
+   "vi": "đồ lót",
+   "img": "🩳",
+   "audio": "audio/w-underwear.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "👑 👗 🕐 ~🙄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There was once an emperor who loved new clothes more than anything.",
+     "vi": "Ngày xưa có một hoàng đế mê quần áo mới hơn mọi thứ trên đời.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had a coat for every hour of the day.",
+     "vi": "Giờ nào trong ngày ngài cũng có một chiếc áo riêng.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At nine he wore red. At ten he wore gold. At eleven he wore red with gold.",
+     "vi": "Chín giờ ngài mặc đỏ. Mười giờ mặc vàng. Mười một giờ mặc đỏ viền vàng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your Majesty, the meeting began an hour ago,\" said the old minister.",
+     "vi": "\"Tâu bệ hạ, buổi chầu bắt đầu từ một giờ trước rồi ạ,\" vị tể tướng già thưa.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot. These buttons do not like these shoes.\"",
+     "vi": "\"Ta chưa ra được. Mấy cái cúc này không hợp với đôi giày.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But the roads are full of holes. A cart fell into one yesterday.\"",
+     "vi": "\"Nhưng đường sá đầy ổ gà. Hôm qua có chiếc xe bò lọt xuống hố.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was the driver well dressed?\"",
+     "vi": "\"Người đánh xe ăn mặc có đẹp không?\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No.\"",
+     "vi": "\"Tâu, không ạ.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then do not tell me about him. Bring me the green hat!\"",
+     "vi": "\"Vậy đừng kể với ta. Đem cái mũ xanh ra đây!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🎩 🧵 ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, two strangers came to the city. They said they were weavers.",
+     "vi": "Một hôm, có hai người lạ đến kinh thành. Chúng xưng là thợ dệt.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In truth, they could not even mend a sock.",
+     "vi": "Thật ra, đến cái tất chúng cũng chẳng biết vá.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We make the finest cloth in the world,\" said the tall one.",
+     "vi": "\"Chúng tôi dệt ra thứ vải đẹp nhất thế gian,\" gã cao nói.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Its colours are brighter than a parrot,\" said the short one. \"But that is not all.\"",
+     "vi": "\"Màu nó rực hơn lông vẹt,\" gã lùn tiếp lời. \"Nhưng chưa hết đâu ạ.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked left and right and whispered.",
+     "vi": "Gã ngó trái ngó phải rồi thì thầm.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This cloth is magic. Stupid people cannot see it.\"",
+     "vi": "\"Vải này có phép. Kẻ ngu ngốc không thể nhìn thấy nó.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nor can people who are bad at their jobs,\" added the tall one.",
+     "vi": "\"Người không xứng với chức vị cũng không thấy được,\" gã cao thêm.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor jumped up. \"With such clothes, I could find all the fools in my palace!\"",
+     "vi": "Hoàng đế bật dậy. \"Có bộ áo ấy, ta sẽ tìm ra hết lũ ngốc trong cung!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Start today!\"",
+     "vi": "\"Làm ngay hôm nay!\"",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "💰 🪡 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The two men asked for gold thread, the finest silk and three bags of coins.",
+     "vi": "Hai gã xin chỉ vàng, lụa thượng hạng và ba túi tiền.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They also wanted roast chicken, because weaving is hungry work.",
+     "vi": "Chúng còn xin cả gà quay, vì dệt vải thì mau đói lắm.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The silk went into their sacks. The gold went into their pockets.",
+     "vi": "Lụa chui vào bao tải. Vàng chui vào túi chúng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The chicken went into their stomachs.",
+     "vi": "Gà quay chui vào bụng chúng.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they set up two big looms with nothing on them.",
+     "vi": "Rồi chúng dựng hai khung cửi to tướng, trên đó chẳng có gì hết.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All day, they worked very hard at nothing.",
+     "vi": "Suốt ngày, chúng hì hục dệt cái không có gì.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clack, clack,\" said the tall one with his mouth.",
+     "vi": "\"Lách cách, lách cách,\" gã cao kêu bằng mồm.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Careful!\" cried the short one. \"You dropped a blue thread!\"",
+     "vi": "\"Cẩn thận!\" gã lùn hét. \"Anh đánh rơi sợi xanh rồi!\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So sorry. Is this it?\" He picked up some air and they both giggled.",
+     "vi": "\"Xin lỗi nhé. Có phải sợi này không?\" Gã nhặt lên một nhúm không khí, và cả hai rúc rích cười.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "👴 🪡 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The emperor wanted to see the cloth, but he was a little afraid.",
+     "vi": "Hoàng đế muốn xem vải, nhưng trong bụng hơi lo.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will send my old minister,\" he thought. \"He is honest and very clever.\"",
+     "vi": "\"Ta sẽ cử tể tướng già đi,\" ngài nghĩ. \"Ông ấy thật thà và rất sáng dạ.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The minister opened the door and looked at the loom.",
+     "vi": "Tể tướng mở cửa, nhìn vào khung cửi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He saw wood. He saw a chair. He saw no cloth at all.",
+     "vi": "Ông thấy gỗ. Ông thấy cái ghế. Vải thì tuyệt nhiên không thấy.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He cleaned his glasses and looked again. Still nothing.",
+     "vi": "Ông lau kính rồi nhìn lại. Vẫn trống trơn.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Am I stupid?\" he thought. \"Am I too old for my job? Nobody must know!\"",
+     "vi": "\"Mình ngu ngốc ư?\" ông nghĩ. \"Mình già quá, không xứng chức nữa ư? Không được để ai biết!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you like the roses on this side?\" asked the tall man.",
+     "vi": "\"Ngài thấy mấy bông hồng phía này thế nào?\" gã cao hỏi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Beautiful!\" said the minister quickly. \"Such roses! Such... roses!\"",
+     "vi": "\"Đẹp!\" tể tướng vội đáp. \"Hoa hồng gì mà... hồng thế!\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "👀 🗣️ 🏙️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The minister told the emperor that the cloth was wonderful.",
+     "vi": "Tể tướng về tâu với hoàng đế rằng tấm vải tuyệt đẹp.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A week later, the emperor sent an officer too.",
+     "vi": "Một tuần sau, hoàng đế cử thêm một viên quan nữa.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Feel how soft it is,\" said the short weaver.",
+     "vi": "\"Ngài sờ thử xem, mềm lắm,\" gã thợ dệt lùn mời.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The officer touched the air. \"Very soft,\" he said. \"Softer than soft.\"",
+     "vi": "Viên quan sờ vào không khí. \"Mềm thật,\" ông nói. \"Mềm hơn cả mềm.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the whole city was talking about the magic cloth.",
+     "vi": "Chẳng mấy chốc cả kinh thành bàn tán về tấm vải thần.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My neighbour is so stupid. He will see nothing,\" said the baker.",
+     "vi": "\"Lão hàng xóm nhà tôi ngốc lắm. Lão sẽ chẳng thấy gì đâu,\" ông bán bánh nói.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will see everything,\" said the neighbour.",
+     "vi": "\"Tôi thì thấy hết,\" lão hàng xóm cãi.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But at night, both men lay awake and worried.",
+     "vi": "Nhưng đêm đến, cả hai cùng nằm thao thức lo lắng.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What if it is me?\" everyone thought, and nobody said it.",
+     "vi": "\"Nhỡ người ngốc là mình thì sao?\" ai cũng nghĩ thế, mà chẳng ai nói ra.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "👑 😰 🪡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, the emperor came to see it himself.",
+     "vi": "Cuối cùng, hoàng đế thân hành đến xem.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look, Your Majesty!\" said the minister. \"The golden birds! The purple waves!\"",
+     "vi": "\"Bệ hạ xem!\" tể tướng nói. \"Nào chim vàng! Nào sóng tím!\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor looked. He saw an empty loom.",
+     "vi": "Hoàng đế nhìn. Ngài thấy một cái khung cửi trống không.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His face grew hot, and his moustache began to shake.",
+     "vi": "Mặt ngài nóng ran, bộ ria bắt đầu rung rung.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is terrible!\" he thought. \"Am I the only fool? Am I a bad emperor?\"",
+     "vi": "\"Nguy to rồi!\" ngài nghĩ. \"Chỉ mình ta ngốc thôi ư? Ta là ông vua kém cỏi ư?\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone was watching him. The two weavers waited.",
+     "vi": "Mọi người đều nhìn ngài. Hai gã thợ dệt chờ đợi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's...\" said the emperor. He swallowed. \"It's... wonderful.\"",
+     "vi": "\"Đẹp...\" hoàng đế nói. Ngài nuốt nước bọt. \"Đẹp... tuyệt vời.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wonderful!\" cried all his men, very loudly.",
+     "vi": "\"Tuyệt vời!\" cả đám quan đồng thanh hô thật to.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor gave each weaver a medal. \"You will make my clothes for the great parade!\"",
+     "vi": "Hoàng đế ban cho mỗi gã một tấm huy chương. \"Hai ngươi may lễ phục cho ta mặc đi diễu hành!\"",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🕯️ ✂️ 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The night before the parade, the weavers lit sixteen candles.",
+     "vi": "Đêm trước ngày lễ, hai gã thắp mười sáu ngọn nến.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People in the street could see how hard they worked.",
+     "vi": "Người ngoài phố ai cũng thấy chúng làm việc vất vả ra sao.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They took big scissors and cut the air into long pieces.",
+     "vi": "Chúng cầm kéo to, cắt không khí thành từng mảnh dài.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They sewed with needles that had no thread.",
+     "vi": "Chúng khâu bằng những cây kim chẳng xỏ chỉ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The short one even pretended to hurt his finger.",
+     "vi": "Gã lùn còn giả vờ bị kim đâm vào tay.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ow! My poor finger!\"",
+     "vi": "\"Ái! Ngón tay khốn khổ của tôi!\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Be brave,\" said the tall one loudly. \"The emperor needs his trousers!\"",
+     "vi": "\"Cố lên,\" gã cao nói to. \"Hoàng thượng đang cần quần!\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the sun came up, they held up their empty hands.",
+     "vi": "Mặt trời lên, chúng giơ hai bàn tay trống không.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Finished!\" they said. \"And it only cost five more bags of gold.\"",
+     "vi": "\"Xong rồi!\" chúng reo. \"Chỉ tốn thêm có năm túi vàng nữa thôi ạ.\"",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🪞 🥶 🎭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The emperor took off his clothes, except his long white underwear.",
+     "vi": "Hoàng đế cởi quần áo, chỉ giữ lại bộ đồ lót dài màu trắng.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It covered him from neck to ankles.",
+     "vi": "Bộ đồ ấy che kín từ cổ xuống tận mắt cá chân.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"First, the trousers,\" said the tall man, and he pulled up nothing.",
+     "vi": "\"Trước hết là quần ạ,\" gã cao nói, rồi kéo lên một thứ không có gì.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now the coat. It is as light as a spider's web.\"",
+     "vi": "\"Giờ đến áo. Áo nhẹ như tơ nhện.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, very light,\" said the emperor. \"A-choo!\"",
+     "vi": "\"Ừ, nhẹ thật,\" hoàng đế nói. \"Hắt xì!\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It feels like nothing. That is the beauty of it.\"",
+     "vi": "\"Bệ hạ sẽ thấy như chẳng mặc gì. Tuyệt vời là ở chỗ đó.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two servants bent down to carry the long tail.",
+     "vi": "Hai người hầu cúi xuống để nâng đuôi áo dài.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was no tail, so they pretended to hold it high.",
+     "vi": "Chẳng có đuôi áo đâu, họ đành giả vờ nâng thật cao.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor turned round in front of the mirror. \"How well it fits!\"",
+     "vi": "Hoàng đế xoay một vòng trước gương. \"Vừa khéo làm sao!\"",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🎺 🚶 👏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The trumpets played, and the parade began.",
+     "vi": "Kèn trống nổi lên, lễ diễu hành bắt đầu.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor walked slowly, with his chin up and his toes cold.",
+     "vi": "Hoàng đế bước chậm rãi, cằm hất cao, mười ngón chân lạnh cóng.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People filled the windows and the sides of the street.",
+     "vi": "Người đứng chật các cửa sổ và hai bên đường.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For a moment, they only stared. Then one man began to clap.",
+     "vi": "Thoạt đầu họ chỉ trố mắt. Rồi một người vỗ tay.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a beautiful coat!\" he shouted.",
+     "vi": "\"Áo đẹp quá!\" ông ta hô.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at that long tail!\" cried a lady with a basket.",
+     "vi": "\"Nhìn cái đuôi áo dài chưa kìa!\" một bà xách giỏ kêu lên.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The colours! The buttons! He has never looked so good!\"",
+     "vi": "\"Màu đẹp! Cúc đẹp! Chưa bao giờ ngài bảnh đến thế!\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each person thought, \"Only I cannot see it. I must shout louder.\"",
+     "vi": "Ai cũng nghĩ: \"Chắc chỉ mình ta không thấy. Phải hô to hơn mới được.\"",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So they shouted louder and louder, and the emperor felt very pleased.",
+     "vi": "Thế là họ hô mỗi lúc một to, còn hoàng đế thì khoái chí lắm.",
+     "audio": "audio/l80.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "👧 ☝️ 🤭 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A little girl called Lily sat high on her father's shoulders.",
+     "vi": "Bé Lily ngồi vắt vẻo trên vai bố.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looked at the emperor. She rubbed her eyes and looked again.",
+     "vi": "Bé nhìn hoàng đế. Bé dụi mắt rồi nhìn lại.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Daddy,\" she said in a big, clear voice.",
+     "vi": "\"Bố ơi,\" bé nói to, rõ mồn một.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But he has nothing on except his underwear!\"",
+     "vi": "\"Nhưng ông ấy có mặc gì đâu, chỉ mặc mỗi đồ lót!\"",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The trumpets stopped. The clapping stopped. A dog stopped scratching.",
+     "vi": "Kèn im bặt. Tiếng vỗ tay im bặt. Con chó đang gãi cũng ngừng gãi.",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hush!\" said her father. Then he looked again. \"She is right,\" he said slowly.",
+     "vi": "\"Suỵt!\" bố bé bảo. Rồi ông nhìn lại. \"Con bé nói đúng,\" ông chậm rãi nói.",
+     "audio": "audio/l86.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The child says he has nothing on,\" one woman whispered to another.",
+     "vi": "\"Con bé bảo ngài chẳng mặc gì,\" một bà thì thầm với bà bên cạnh.",
+     "audio": "audio/l87.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The whisper ran down the street like fire.",
+     "vi": "Lời thì thầm lan khắp phố nhanh như lửa bén.",
+     "audio": "audio/l88.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the whole city was saying it, and some people were laughing.",
+     "vi": "Chẳng mấy chốc cả thành đều nói thế, có người còn phì cười.",
+     "audio": "audio/l89.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "😳 🛤️ 🏅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The emperor's face turned as red as a tomato.",
+     "vi": "Mặt hoàng đế đỏ như quả cà chua.",
+     "audio": "audio/l90.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He knew they were right. But he walked on to the end of the street.",
+     "vi": "Ngài biết họ nói đúng. Nhưng ngài vẫn đi nốt đến cuối phố.",
+     "audio": "audio/l91.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, he put on an old brown coat and invited Lily and the minister.",
+     "vi": "Tối ấy, ngài khoác chiếc áo nâu cũ và cho mời bé Lily cùng tể tướng.",
+     "audio": "audio/l92.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I saw nothing on that loom,\" he said.",
+     "vi": "\"Ta chẳng thấy gì trên khung cửi cả,\" ngài nói.",
+     "audio": "audio/l93.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nor did I,\" said the old man, and he looked at the floor.",
+     "vi": "\"Thần cũng vậy ạ,\" ông già thưa, mắt nhìn xuống đất.",
+     "audio": "audio/l94.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only this child was brave. Thank you, Lily.\"",
+     "vi": "\"Chỉ có cô bé này đủ can đảm. Cảm ơn cháu, Lily.\"",
+     "audio": "audio/l95.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The weavers had run away.",
+     "vi": "Hai gã thợ dệt đã cao chạy xa bay.",
+     "audio": "audio/l96.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor sold half his coats and mended the roads.",
+     "vi": "Hoàng đế bán một nửa số áo, lấy tiền sửa đường.",
+     "audio": "audio/l97.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What shall we do at nine o'clock?\" asked the minister. \"A meeting,\" said the emperor.",
+     "vi": "\"Chín giờ ta làm gì ạ?\" tể tướng hỏi. \"Họp,\" hoàng đế đáp.",
+     "audio": "audio/l98.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "emperor-clothes-q1",
+   "type": "choice",
+   "prompt": "What did the weavers say about their cloth?",
+   "promptVi": "Hai gã thợ dệt nói gì về tấm vải?",
+   "img": "🧵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It never gets dirty."
+    },
+    {
+     "text": "It keeps people very warm."
+    },
+    {
+     "text": "Stupid people cannot see it."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "emperor-clothes-q2",
+   "type": "choice",
+   "prompt": "What was on the looms?",
+   "promptVi": "Trên khung cửi có gì?",
+   "img": "🪡",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A very thin gold coat."
+    },
+    {
+     "text": "Nothing at all."
+    },
+    {
+     "text": "Blue silk with roses."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "emperor-clothes-q3",
+   "type": "choice",
+   "prompt": "Why did the minister say the cloth was beautiful?",
+   "promptVi": "Vì sao tể tướng khen tấm vải đẹp?",
+   "img": "👴",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He wanted to buy the cloth."
+    },
+    {
+     "text": "He was afraid people would think he was stupid."
+    },
+    {
+     "text": "He could see the roses clearly."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "emperor-clothes-q4",
+   "type": "choice",
+   "prompt": "Who said the emperor had nothing on except his underwear?",
+   "promptVi": "Ai nói hoàng đế chẳng mặc gì ngoài đồ lót?",
+   "img": "👧",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The tall weaver."
+    },
+    {
+     "text": "The old minister."
+    },
+    {
+     "text": "A little girl."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "emperor-clothes-q5",
+   "type": "choice",
+   "prompt": "What did the emperor do with the money from his coats?",
+   "promptVi": "Hoàng đế dùng tiền bán áo làm gì?",
+   "img": "🛤️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He bought new hats."
+    },
+    {
+     "text": "He mended the roads."
+    },
+    {
+     "text": "He paid the weavers again."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

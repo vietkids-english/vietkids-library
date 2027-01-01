@@ -1,0 +1,600 @@
+{
+ "id": "elves-shoemaker",
+ "pack": "lib-elves-shoemaker",
+ "title": "The Elves and the Shoemaker",
+ "titleVi": "Ông thợ giày và những chú yêu tinh",
+ "emoji": "👞",
+ "level": "g4",
+ "origin": "Fairy tale by the Brothers Grimm (1812)",
+ "originVi": "Truyện cổ Grimm (Đức, 1812)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When someone helps you, say thank you and help them back.",
+  "vi": "Được giúp đỡ thì hãy biết ơn và giúp lại.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "shoes",
+   "vi": "đôi giày",
+   "img": "👞",
+   "audio": "audio/w-shoes.mp3"
+  },
+  {
+   "word": "poor",
+   "vi": "nghèo",
+   "img": "🥣",
+   "audio": "audio/w-poor.mp3"
+  },
+  {
+   "word": "leather",
+   "vi": "da thuộc",
+   "img": "👜",
+   "audio": "audio/w-leather.mp3"
+  },
+  {
+   "word": "night",
+   "vi": "ban đêm",
+   "img": "🌙",
+   "audio": "audio/w-night.mp3"
+  },
+  {
+   "word": "elf",
+   "vi": "yêu tinh tí hon",
+   "img": "🧝",
+   "audio": "audio/w-elf.mp3"
+  },
+  {
+   "word": "clothes",
+   "vi": "quần áo",
+   "img": "👕",
+   "audio": "audio/w-clothes.mp3"
+  },
+  {
+   "word": "present",
+   "vi": "món quà",
+   "img": "🎁",
+   "audio": "audio/w-present.mp3"
+  },
+  {
+   "word": "stitch",
+   "vi": "mũi khâu",
+   "img": "🧵",
+   "audio": "audio/w-stitch.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "❄️ 👴 👵 👞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was winter, a few weeks before Christmas.",
+     "vi": "Đó là mùa đông, còn vài tuần nữa là Giáng sinh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A shoemaker and his wife were very poor.",
+     "vi": "Hai vợ chồng ông thợ giày nghèo lắm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their soup was thin. It was mostly water and one onion.",
+     "vi": "Nồi canh loãng toẹt, gần như chỉ có nước và một củ hành.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How much leather do we have?\" asked his wife.",
+     "vi": "\"Mình còn bao nhiêu da?\" bà vợ hỏi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only enough for one pair of shoes,\" he said.",
+     "vi": "\"Chỉ đủ một đôi giày,\" ông đáp.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He cut the leather very carefully. His hands were cold.",
+     "vi": "Ông cắt da thật cẩn thận. Tay ông lạnh cóng.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will sew them in the morning,\" he said.",
+     "vi": "\"Sáng mai tôi sẽ khâu,\" ông nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He left the pieces on the table and went to bed.",
+     "vi": "Ông để mấy miếng da trên bàn rồi đi ngủ.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "☀️ 👞 👒 💰 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, he sat down to work. But the work was done!",
+     "vi": "Sáng ra, ông ngồi vào bàn làm việc. Nhưng việc đã xong rồi!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two beautiful shoes stood on the table.",
+     "vi": "Một đôi giày tuyệt đẹp nằm ngay ngắn trên bàn.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every stitch was small and straight.",
+     "vi": "Mũi khâu nào cũng nhỏ và thẳng tắp.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wife!\" he shouted. \"Did you make these?\"",
+     "vi": "\"Bà nó ơi!\" ông gọi to. \"Bà làm đấy à?\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me?\" said his wife. \"I can't sew tiny stitches like these!\"",
+     "vi": "\"Tôi ấy à?\" bà vợ đáp. \"Mũi nhỏ thế này tôi khâu sao nổi!\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A woman in a red hat came in. She tried on the shoes.",
+     "vi": "Một bà khách đội mũ đỏ bước vào. Bà đi thử đôi giày.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They fit like a dream!\" she said, and she danced around the shop.",
+     "vi": "\"Vừa như in!\" bà reo, rồi nhảy một vòng quanh tiệm.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She paid a lot. Now he could buy leather for two pairs.",
+     "vi": "Bà trả giá rất cao. Giờ ông mua được da đủ làm hai đôi.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👞 👞 🕯️ 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, he cut leather for two pairs. In the morning, two pairs were ready!",
+     "vi": "Tối ấy, ông cắt da cho hai đôi. Sáng ra, hai đôi đã xong!",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then there were four pairs. Then there were boots, too.",
+     "vi": "Rồi bốn đôi. Rồi có cả ủng nữa.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People stood in line outside the little shop.",
+     "vi": "Khách xếp hàng trước cửa tiệm nhỏ.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The shoemaker was happy, but he was puzzled.",
+     "vi": "Ông thợ giày vui, nhưng cũng thắc mắc lắm.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tonight I will not close my eyes,\" he said. \"I will catch our helper.\"",
+     "vi": "\"Đêm nay tôi sẽ không chợp mắt,\" ông nói. \"Tôi phải xem ai giúp mình.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sat on a chair with a broom in his hand.",
+     "vi": "Ông ngồi trên ghế, tay cầm chổi.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Five minutes later, he was snoring.",
+     "vi": "Năm phút sau, ông đã ngáy khò khò.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, the shoes were ready, and the broom was back in the corner.",
+     "vi": "Sáng ra, giày đã xong, còn cái chổi được cất gọn vào góc.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌙 👀 🧝 🧝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"This time we will watch together,\" said his wife.",
+     "vi": "\"Lần này hai ta cùng canh,\" bà vợ nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They hid behind a curtain. She pinched him when his eyes closed.",
+     "vi": "Họ nấp sau tấm rèm. Hễ ông díp mắt là bà véo một cái.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At midnight, the clock went dong, dong, dong.",
+     "vi": "Nửa đêm, đồng hồ đổ boong, boong, boong.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two tiny men climbed up the table leg. Each was smaller than the scissors!",
+     "vi": "Hai người tí hon trèo theo chân bàn lên. Người nào cũng bé hơn cái kéo!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their shirts were thin and torn. Their feet were bare.",
+     "vi": "Áo họ mỏng và rách. Chân họ để trần.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap, tap, tap! One elf hammered. The other pulled the thread.",
+     "vi": "Cốc, cốc, cốc! Một chú yêu tinh đóng đế. Chú kia kéo chỉ.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They sang, \"Stitch by stitch, shoe by shoe, when the sun comes, we are through!\"",
+     "vi": "Hai chú hát: \"Khâu từng mũi, đóng từng đôi, mặt trời lên, ta xong rồi!\"",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👵 🧶 👕 👢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, the wife was quiet for a long time.",
+     "vi": "Sáng hôm sau, bà vợ lặng im hồi lâu.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those little men made us warm and happy,\" she said. \"But they are freezing!\"",
+     "vi": "\"Hai cậu bé tí ấy cho mình ấm no,\" bà nói. \"Vậy mà các cậu ấy rét run!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are right,\" said her husband. \"We must help them.\"",
+     "vi": "\"Bà nói phải,\" ông đáp. \"Mình phải giúp các cậu ấy.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She knitted two tiny sweaters and sewed two pairs of trousers.",
+     "vi": "Bà đan hai cái áo len bé xíu và may hai chiếc quần.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He made two pairs of boots. Each boot was as small as his thumb.",
+     "vi": "Ông đóng hai đôi ủng. Chiếc nào cũng chỉ bằng ngón tay cái.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was very hard work.",
+     "vi": "Việc ấy khó lắm.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He dropped one boot and looked for it for an hour. It was in his tea!",
+     "vi": "Ông làm rơi một chiếc ủng, tìm cả tiếng đồng hồ. Hóa ra nó nằm trong tách trà!",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎁 🕺 🕺 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Christmas Eve, they did not put leather on the table.",
+     "vi": "Đêm Giáng sinh, họ không bày da lên bàn.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They put the clothes there, one little pile for each helper.",
+     "vi": "Họ bày quần áo, mỗi người giúp việc một chồng nhỏ.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At midnight, the elves came. They looked for the leather.",
+     "vi": "Nửa đêm, hai chú yêu tinh đến. Hai chú ngó tìm mấy miếng da.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they saw the present. Their eyes became round.",
+     "vi": "Rồi các chú thấy quà. Mắt tròn xoe.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They put on everything very fast. One put his trousers on his head first!",
+     "vi": "Các chú mặc vội vào. Một chú còn đội quần lên đầu!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They jumped, turned, and danced on the table.",
+     "vi": "Các chú nhảy, xoay tít và múa trên mặt bàn.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at us!\" they sang. \"Now we are fine gentlemen!\"",
+     "vi": "\"Nhìn chúng tôi này!\" các chú hát. \"Giờ ta là hai quý ông bảnh bao!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they danced out of the door and into the snow.",
+     "vi": "Rồi hai chú nhảy chân sáo ra cửa, vào màn tuyết.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👞 🧵 💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next night, the shoemaker cut leather and waited. Nobody came.",
+     "vi": "Đêm sau, ông thợ giày cắt da rồi đợi. Chẳng ai đến.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The elves never came back.",
+     "vi": "Hai chú tí hon không bao giờ quay lại.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I miss their little song,\" said the shoemaker sadly.",
+     "vi": "\"Tôi nhớ tiếng hát của các cậu ấy quá,\" ông buồn bã nói.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who will make our shoes now?\" asked his wife.",
+     "vi": "\"Giờ ai đóng giày cho mình?\" bà vợ hỏi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will,\" he said. He picked up the needle and began.",
+     "vi": "\"Tôi,\" ông đáp. Ông cầm kim lên và bắt đầu.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then something surprising happened. His stitch was small and straight!",
+     "vi": "Rồi một chuyện bất ngờ xảy ra. Mũi khâu của ông vừa nhỏ vừa thẳng!",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had watched the elves, and he had learned from them.",
+     "vi": "Ông đã nhìn hai chú làm, và đã học được nghề khéo.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They left us another present,\" he said.",
+     "vi": "\"Các cậu ấy còn để lại cho mình một món quà nữa,\" ông nói.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "❄️ 🧒 👢 🔘 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One cold night, a little boy walked past the window. He had no shoes.",
+     "vi": "Một đêm rét, một cậu bé đi ngang cửa sổ. Cậu đi chân đất.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The shoemaker opened the door at once. \"Come in!\"",
+     "vi": "Ông thợ giày mở cửa ngay. \"Vào đây cháu!\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gave the boy hot soup and a pair of new boots.",
+     "vi": "Ông cho cậu bát canh nóng và một đôi ủng mới.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have no money,\" said the boy.",
+     "vi": "\"Cháu không có tiền ạ,\" cậu bé nói.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Someone helped us once. Now it is our turn,\" said the shoemaker.",
+     "vi": "\"Ngày trước có người giúp ông bà. Giờ đến lượt ông bà,\" ông đáp.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, he found a tiny button on the table.",
+     "vi": "Sáng ra, ông thấy trên bàn có một chiếc khuy bé xíu.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was shining like a little star.",
+     "vi": "Nó lấp lánh như một ngôi sao nhỏ.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His wife smiled. \"I think someone is saying thank you.\"",
+     "vi": "Bà vợ mỉm cười. \"Tôi nghĩ có người đang cảm ơn đấy.\"",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "elves-shoemaker-q1",
+   "type": "choice",
+   "prompt": "How much leather did the shoemaker have at first?",
+   "promptVi": "Lúc đầu ông thợ giày còn bao nhiêu da?",
+   "img": "👜",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Enough for one pair."
+    },
+    {
+     "text": "He had no leather."
+    },
+    {
+     "text": "Enough for ten pairs."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "elves-shoemaker-q2",
+   "type": "choice",
+   "prompt": "Why did he not see the helpers the first time he waited?",
+   "promptVi": "Vì sao lần canh đầu ông không thấy ai?",
+   "img": "😴",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He fell asleep."
+    },
+    {
+     "text": "The helpers did not come."
+    },
+    {
+     "text": "He went to the market."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "elves-shoemaker-q3",
+   "type": "choice",
+   "prompt": "Why did they make clothes for the elves?",
+   "promptVi": "Vì sao họ may quần áo cho hai chú?",
+   "img": "👕",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The elves paid for them."
+    },
+    {
+     "text": "The elves were cold."
+    },
+    {
+     "text": "The elves asked for them."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "elves-shoemaker-q4",
+   "type": "choice",
+   "prompt": "What did the shoemaker learn from the elves?",
+   "promptVi": "Ông học được gì từ hai chú?",
+   "img": "🧵",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "To cook soup."
+    },
+    {
+     "text": "To sew well."
+    },
+    {
+     "text": "To sing well."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "elves-shoemaker-q5",
+   "type": "choice",
+   "prompt": "Why did he give boots to the boy?",
+   "promptVi": "Vì sao ông tặng ủng cho cậu bé?",
+   "img": "👢",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The boots were old."
+    },
+    {
+     "text": "The boy had a lot of money."
+    },
+    {
+     "text": "He wanted to help, as someone helped him."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

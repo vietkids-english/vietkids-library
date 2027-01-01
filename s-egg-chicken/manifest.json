@@ -1,0 +1,158 @@
+{
+  "id": "lib-s-egg-chicken",
+  "strand": "B",
+  "level": "g1",
+  "title": "From Egg to Chicken",
+  "titleVi": "Từ quả trứng thành con gà",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-egg-chicken",
+  "bytes": 419435,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 553,
+      "sha": "bb5a2dfe2f46b746"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 14061,
+      "sha": "ad5b453b9deba778"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19533,
+      "sha": "044a80a092707b68"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 13005,
+      "sha": "5dffcabeb28ddc8b"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 14204,
+      "sha": "04418da7ca868211"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 13197,
+      "sha": "b1f903de1e9ad98a"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 20205,
+      "sha": "973281aafb055653"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 11373,
+      "sha": "7d1afd0d0ee13f32"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 14060,
+      "sha": "5a2c85b44e217d9f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29709,
+      "sha": "5cd753840fa4ed47"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13772,
+      "sha": "bde50e9136ffec0e"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12237,
+      "sha": "c4085d6d117c0b45"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12333,
+      "sha": "197d1460b87a7824"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12621,
+      "sha": "7708222e32c6382f"
+    },
+    {
+      "path": "audio/w-chick.mp3",
+      "bytes": 9308,
+      "sha": "fa57a002b6808690"
+    },
+    {
+      "path": "audio/w-egg.mp3",
+      "bytes": 9164,
+      "sha": "c345943c47183651"
+    },
+    {
+      "path": "audio/w-grow.mp3",
+      "bytes": 9884,
+      "sha": "215ea5de727b5cda"
+    },
+    {
+      "path": "audio/w-hatch.mp3",
+      "bytes": 9020,
+      "sha": "92a71c40d88ecc97"
+    },
+    {
+      "path": "audio/w-hen.mp3",
+      "bytes": 9596,
+      "sha": "c065669690897cd9"
+    },
+    {
+      "path": "audio/w-warm.mp3",
+      "bytes": 10604,
+      "sha": "5e4d338e72bd77ad"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 23222,
+      "sha": "bf67feb389a132f7"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 26402,
+      "sha": "6ade429abfe8fbb8"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 30270,
+      "sha": "eb8bfe7a9b93b4e9"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14788,
+      "sha": "e35587d35ee2bb54"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 20398,
+      "sha": "6a9e4cc13935620d"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 23096,
+      "sha": "649cd0eff641c8c8"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 18626,
+      "sha": "d87d46b3a825c8f5"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4194,
+      "sha": "6821752826733826"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

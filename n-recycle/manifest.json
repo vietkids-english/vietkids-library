@@ -1,0 +1,153 @@
+{
+  "id": "lib-n-recycle",
+  "strand": "B",
+  "level": "g1",
+  "title": "Reuse and Recycle",
+  "titleVi": "Tái sử dụng và tái chế",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-recycle",
+  "bytes": 475258,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 534,
+      "sha": "67c626cf4495fe5e"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27789,
+      "sha": "d92f2a694bad2eac"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 30381,
+      "sha": "816dd74685d93a5b"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15884,
+      "sha": "abbac44d30a096ca"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13676,
+      "sha": "c1f58791ff7d8280"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 31821,
+      "sha": "ff0430b17356bace"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24429,
+      "sha": "a1cf04ccbd983baf"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 21837,
+      "sha": "b3c6c7797e584a78"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 40941,
+      "sha": "166bef80d8bc0102"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 10412,
+      "sha": "e271baece584b2f8"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11756,
+      "sha": "9ea100eacfc7c594"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13101,
+      "sha": "6bab05d7d36c1618"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16220,
+      "sha": "7f14a8ad20bc2c15"
+    },
+    {
+      "path": "audio/w-bottle.mp3",
+      "bytes": 10028,
+      "sha": "7629738e4ef0c8e6"
+    },
+    {
+      "path": "audio/w-earth.mp3",
+      "bytes": 8876,
+      "sha": "42934439a8a5dac5"
+    },
+    {
+      "path": "audio/w-paper.mp3",
+      "bytes": 11180,
+      "sha": "5677d29249450c32"
+    },
+    {
+      "path": "audio/w-recycle.mp3",
+      "bytes": 10604,
+      "sha": "d54becef442f8a9e"
+    },
+    {
+      "path": "audio/w-reuse.mp3",
+      "bytes": 10604,
+      "sha": "e4a727a06b63d1e7"
+    },
+    {
+      "path": "audio/w-trash.mp3",
+      "bytes": 11036,
+      "sha": "817592d60c7ded90"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17558,
+      "sha": "910183484b17156e"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 21452,
+      "sha": "19e475ce6cbbd79a"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 16436,
+      "sha": "83c89dcc1122f272"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15430,
+      "sha": "d05e906795f96d08"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 13566,
+      "sha": "08742929df5bd9e6"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 50414,
+      "sha": "dfdabfeeff3a5b6f"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 14832,
+      "sha": "d1658d60a68fbc1f"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4461,
+      "sha": "0812d35a7db05b2e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,514 @@
+{
+ "id": "starfruit",
+ "pack": "lib-starfruit",
+ "title": "The Starfruit Tree",
+ "titleVi": "Cây khế",
+ "emoji": "🌳",
+ "level": "g3",
+ "origin": "Vietnamese folk tale \"Cây khế\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Take what you need, and share. Greed can lose everything.",
+  "vi": "Lấy vừa đủ và biết sẻ chia. Tham quá thì mất hết.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "starfruit",
+   "vi": "quả khế",
+   "img": "⭐",
+   "audio": "audio/w-starfruit.mp3"
+  },
+  {
+   "word": "brother",
+   "vi": "anh em trai",
+   "img": "👦",
+   "audio": "audio/w-brother.mp3"
+  },
+  {
+   "word": "hut",
+   "vi": "túp lều",
+   "img": "🏠",
+   "audio": "audio/w-hut.mp3"
+  },
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "🐦",
+   "audio": "audio/w-bird.mp3"
+  },
+  {
+   "word": "gold",
+   "vi": "vàng",
+   "img": "💰",
+   "audio": "audio/w-gold.mp3"
+  },
+  {
+   "word": "bag",
+   "vi": "cái túi",
+   "img": "👜",
+   "audio": "audio/w-bag.mp3"
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🏝️",
+   "audio": "audio/w-island.mp3"
+  },
+  {
+   "word": "rice",
+   "vi": "gạo",
+   "img": "🍚",
+   "audio": "audio/w-rice.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🏠 🌳 🐃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story in Viet Nam.",
+     "vi": "Người Việt Nam kể một câu chuyện xưa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two brothers live in a small village.",
+     "vi": "Có hai anh em sống trong một làng nhỏ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their father and mother die, and they must share things.",
+     "vi": "Cha mẹ mất, hai anh em phải chia gia tài.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I take the big house,\" says the older brother.",
+     "vi": "\"Anh lấy nhà to,\" người anh nói.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I take the buffalo and the rice fields too.\"",
+     "vi": "\"Anh lấy cả trâu và ruộng lúa nữa.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And what is for me?\" asks the younger brother.",
+     "vi": "\"Còn em được gì ạ?\" người em hỏi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You get the little hut and that starfruit tree.\"",
+     "vi": "\"Chú được túp lều và cây khế kia.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, brother,\" he says with a smile.",
+     "vi": "\"Em cảm ơn anh,\" người em mỉm cười đáp.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⭐ 🌱 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The younger brother takes good care of his tree.",
+     "vi": "Người em chăm cây khế rất chu đáo.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He waters it in the morning and in the evening.",
+     "vi": "Sáng tưới, chiều cũng tưới.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grow, little tree, grow!\" he says.",
+     "vi": "\"Lớn đi nào, khế ơi!\" anh nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the tree is full of fruit, yellow like gold.",
+     "vi": "Chẳng bao lâu cây trĩu quả, vàng óng cả cành.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, a giant bird flies down.",
+     "vi": "Một hôm, có con chim khổng lồ sà xuống.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It eats one fruit, two fruits, ten fruits!",
+     "vi": "Nó ăn một quả, hai quả, mười quả!",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please stop!\" says the young man.",
+     "vi": "\"Chim ơi, đừng ăn nữa!\" chàng trai kêu.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This tree is all that I have.\"",
+     "vi": "\"Tôi chỉ có mỗi cây khế này thôi.\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐦 👜 💰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The bird looks at him and begins to sing.",
+     "vi": "Chim nhìn anh rồi cất tiếng hát.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I eat your fruit, I pay you gold.\"",
+     "vi": "\"Ăn một quả, trả cục vàng.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sew a bag, as long as your arm!\"",
+     "vi": "\"May túi bằng cánh tay mà đựng!\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The young man can hardly believe it.",
+     "vi": "Chàng trai không dám tin vào tai mình.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can a bird talk? Can a bird pay?\"",
+     "vi": "\"Chim mà biết nói? Chim mà biết trả tiền?\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But he sits down and sews a small bag.",
+     "vi": "Nhưng anh vẫn ngồi xuống may một chiếc túi nhỏ.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is just as long as his arm.",
+     "vi": "Túi dài đúng bằng cánh tay anh.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next morning, the bird comes back.",
+     "vi": "Sáng hôm sau, chim quay lại.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Climb on my back,\" it says. \"Hold on!\"",
+     "vi": "\"Trèo lên lưng tôi,\" chim bảo. \"Bám chắc nhé!\"",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌊 🏝️ 🍚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They fly over the blue sea.",
+     "vi": "Họ bay qua biển xanh.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They come to an island full of gold.",
+     "vi": "Họ đến một hòn đảo đầy vàng.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gold is under his feet, and gold is on the rocks.",
+     "vi": "Dưới chân là vàng, trên đá cũng là vàng.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The young man fills his small bag, and he stops.",
+     "vi": "Chàng trai nhét đầy chiếc túi nhỏ, rồi dừng tay.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is enough for me,\" he says.",
+     "vi": "\"Thế là đủ cho tôi rồi,\" anh nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Back home, he buys rice for the poor people.",
+     "vi": "Về nhà, anh mua gạo giúp người nghèo.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every family in the village gets a big bowl of rice.",
+     "vi": "Nhà nào trong làng cũng được bát cơm đầy.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The older brother hears this and runs over.",
+     "vi": "Người anh nghe chuyện, ba chân bốn cẳng chạy sang.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "👜 🐦 😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Take my house, my buffalo and my fields!\" says the older brother.",
+     "vi": "\"Lấy nhà, lấy trâu, lấy ruộng của anh đi!\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give me your starfruit tree!\"",
+     "vi": "\"Đổi cho anh cây khế!\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The younger brother says yes. The older one waits and waits.",
+     "vi": "Người em bằng lòng. Người anh ngồi chầu chực mãi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bird comes and eats.",
+     "vi": "Chim đến ăn khế.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I eat your fruit, I pay you gold.\"",
+     "vi": "\"Ăn một quả, trả cục vàng.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sew a bag, as long as your arm!\"",
+     "vi": "\"May túi bằng cánh tay mà đựng!\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But he sews a bag three times as big!",
+     "vi": "Nhưng anh ta may cái túi to gấp ba!",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tries to hide it in his sleeve.",
+     "vi": "Anh ta còn cố nhét nó vào tay áo.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a fat arm you have!\" says his brother.",
+     "vi": "\"Tay anh sao béo thế!\" người em nói.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💨 🌊 ⭐",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the island, he takes gold, gold and more gold.",
+     "vi": "Trên đảo, người anh vơ vàng, vơ vàng, vơ mãi.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stuffs gold into his sleeves and his shirt too.",
+     "vi": "Đầy túi rồi, anh ta còn nhét đầy tay áo và ngực áo.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the way home, a strong wind blows.",
+     "vi": "Trên đường về, gió nổi mạnh.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My wings are tired. Drop some gold!\" says the bird.",
+     "vi": "\"Cánh tôi mỏi rồi. Vứt bớt vàng đi!\" chim bảo.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No! Not one piece!\" he shouts.",
+     "vi": "\"Không! Một cục cũng không!\" anh ta hét.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bird tips to one side. He falls. Splash!",
+     "vi": "Chim nghiêng cánh. Anh ta rơi xuống. Ùm!",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The gold sinks. Nobody sees the older brother again.",
+     "vi": "Vàng chìm xuống đáy. Chẳng ai còn thấy người anh nữa.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The younger brother still waters the tree and saves fruit for the bird.",
+     "vi": "Người em vẫn tưới cây, và để dành khế cho chim.",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "starfruit-q1",
+   "type": "choice",
+   "prompt": "What does the younger brother get?",
+   "promptVi": "Người em được chia gì?",
+   "img": "🏠",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A hut and a starfruit tree."
+    },
+    {
+     "text": "A bag of gold."
+    },
+    {
+     "text": "A big house and a buffalo."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "starfruit-q2",
+   "type": "choice",
+   "prompt": "What does the bird pay for the fruit?",
+   "promptVi": "Chim lấy gì trả cho khế?",
+   "img": "🐦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A new hut."
+    },
+    {
+     "text": "Rice."
+    },
+    {
+     "text": "Gold."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "starfruit-q3",
+   "type": "choice",
+   "prompt": "What does the younger brother do with his gold?",
+   "promptVi": "Người em làm gì với vàng?",
+   "img": "🍚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He buys a giant bag."
+    },
+    {
+     "text": "He hides it in the sea."
+    },
+    {
+     "text": "He buys rice for poor people."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "starfruit-q4",
+   "type": "choice",
+   "prompt": "Why is the bird so tired at the end?",
+   "promptVi": "Sao cuối truyện chim mệt thế?",
+   "img": "💨",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It eats too many fruits."
+    },
+    {
+     "text": "The older brother takes too much gold."
+    },
+    {
+     "text": "It has no wings."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "starfruit-q5",
+   "type": "choice",
+   "prompt": "What is wrong with the older brother?",
+   "promptVi": "Người anh sai ở đâu?",
+   "img": "💡",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He is too greedy."
+    },
+    {
+     "text": "He is too shy."
+    },
+    {
+     "text": "He is too sleepy."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

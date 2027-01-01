@@ -1,0 +1,153 @@
+{
+  "id": "lib-an-squirrel-nuts",
+  "strand": "B",
+  "level": "g1",
+  "title": "Squirrel Saves Nuts",
+  "titleVi": "Sóc để dành hạt dẻ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện động vật VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/an-squirrel-nuts",
+  "bytes": 467884,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 531,
+      "sha": "c033b9569f786f55"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 20781,
+      "sha": "38a65d6005c93844"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 25389,
+      "sha": "7844e7d40176533e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 16845,
+      "sha": "de2403ad4a2fa54e"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25005,
+      "sha": "45a7d2d88bb8f349"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 36045,
+      "sha": "f48d419b1c765601"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25101,
+      "sha": "798b821747381710"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 31149,
+      "sha": "8bec508b86ef02b6"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27405,
+      "sha": "42bed3757b4237f9"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14349,
+      "sha": "e0bc5f4f62e23dd2"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13677,
+      "sha": "934a5ec6b5735e53"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14061,
+      "sha": "9c0edc0a8ff320a5"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15788,
+      "sha": "659af3a83491ce4a"
+    },
+    {
+      "path": "audio/w-hole.mp3",
+      "bytes": 9884,
+      "sha": "4d6a496eacf0bd43"
+    },
+    {
+      "path": "audio/w-nut.mp3",
+      "bytes": 9020,
+      "sha": "f270de05b6851529"
+    },
+    {
+      "path": "audio/w-save.mp3",
+      "bytes": 10028,
+      "sha": "c1357a0198d46fe1"
+    },
+    {
+      "path": "audio/w-share.mp3",
+      "bytes": 9308,
+      "sha": "bfc11667a26e5adb"
+    },
+    {
+      "path": "audio/w-squirrel.mp3",
+      "bytes": 10460,
+      "sha": "60edd043e9c1ae8a"
+    },
+    {
+      "path": "audio/w-winter.mp3",
+      "bytes": 11180,
+      "sha": "db50c7f5ae0aa26d"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 24506,
+      "sha": "4f2ec4c06c9d33ef"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18798,
+      "sha": "3117ca4e9072f579"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 10216,
+      "sha": "999e37619d0a5f61"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26280,
+      "sha": "19849cd09821f133"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21408,
+      "sha": "d3f117795a99be01"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 16072,
+      "sha": "52719c35355f29e9"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 19902,
+      "sha": "c3cf3eb386db05ad"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4696,
+      "sha": "80022f5b58433261"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-sun-safe",
+  "strand": "A",
+  "level": "k",
+  "title": "Hats On in the Sun",
+  "titleVi": "Đội mũ khi trời nắng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-sun-safe",
+  "bytes": 354258,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 502,
+      "sha": "e94e60b2f95fed95"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27501,
+      "sha": "bdd960127e74f5d7"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 25869,
+      "sha": "cab59ebd7ea5917a"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15885,
+      "sha": "9e97782219f4d637"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13965,
+      "sha": "fddd4afbc717e333"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 17997,
+      "sha": "09fcb02684fc4f13"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18381,
+      "sha": "bb75cb50b4a1042f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 26349,
+      "sha": "ccba0b69095e3928"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13965,
+      "sha": "b08b59462e26bcb4"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12429,
+      "sha": "5fbcbf3509b93dd2"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 9741,
+      "sha": "916c06ee7794f345"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 10125,
+      "sha": "6cbc469c7f355f71"
+    },
+    {
+      "path": "audio/w-hat.mp3",
+      "bytes": 9740,
+      "sha": "5aab79c5f8deac27"
+    },
+    {
+      "path": "audio/w-hot.mp3",
+      "bytes": 10028,
+      "sha": "915d4aeb62226f43"
+    },
+    {
+      "path": "audio/w-shade.mp3",
+      "bytes": 10316,
+      "sha": "1da4a4a90b5ba6b9"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9452,
+      "sha": "793c9fc75c5398ca"
+    },
+    {
+      "path": "audio/w-sunglasses.mp3",
+      "bytes": 11756,
+      "sha": "55a8cd0536df800a"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10748,
+      "sha": "37c1ad07db037491"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 13472,
+      "sha": "b1522ce3861cfe3b"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 9044,
+      "sha": "598f3b6321ea8a47"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15236,
+      "sha": "3da9bf6a8dd9564a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18082,
+      "sha": "ade03f160c7b6ecc"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 31604,
+      "sha": "6783edf80172950c"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 8172,
+      "sha": "7bdd4b16e2130779"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3899,
+      "sha": "1c8749ae3c950697"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

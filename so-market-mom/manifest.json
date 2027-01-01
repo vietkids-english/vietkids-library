@@ -1,0 +1,143 @@
+{
+  "id": "lib-so-market-mom",
+  "strand": "A",
+  "level": "k",
+  "title": "At the Market",
+  "titleVi": "Đi chợ cùng mẹ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-market-mom",
+  "bytes": 435874,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 509,
+      "sha": "074d2e7d72f6f14d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 15213,
+      "sha": "12e76e152648e3fd"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 25581,
+      "sha": "fd5ac0edcbb3fd27"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 16173,
+      "sha": "8ec0fa25749ca535"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 16269,
+      "sha": "6ae6d240249c5a7b"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 23085,
+      "sha": "9f0de8dd42036b40"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 21069,
+      "sha": "64e6e37f490f7e39"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 33165,
+      "sha": "45052115eaf51071"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11469,
+      "sha": "4528744fd1bac55f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11373,
+      "sha": "1ffb45fb71c7a4f5"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14829,
+      "sha": "1995df80c7ee4cbc"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12188,
+      "sha": "67df854cbac8b88b"
+    },
+    {
+      "path": "audio/w-basket.mp3",
+      "bytes": 11900,
+      "sha": "d1f8846aff241f69"
+    },
+    {
+      "path": "audio/w-buy.mp3",
+      "bytes": 10460,
+      "sha": "0c2d8795e43103fe"
+    },
+    {
+      "path": "audio/w-fruit.mp3",
+      "bytes": 11036,
+      "sha": "a64fe3c7ad59c6af"
+    },
+    {
+      "path": "audio/w-market.mp3",
+      "bytes": 11900,
+      "sha": "71ef593590201844"
+    },
+    {
+      "path": "audio/w-please.mp3",
+      "bytes": 11900,
+      "sha": "5fd5a1bfce915e22"
+    },
+    {
+      "path": "audio/w-vegetables.mp3",
+      "bytes": 12476,
+      "sha": "52739103d29308c8"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 37868,
+      "sha": "21dcea525b127d90"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 23608,
+      "sha": "38899f395a9c5ce6"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 28922,
+      "sha": "7107ae83e9fe1d62"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 27144,
+      "sha": "926f8653f23270e6"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 23680,
+      "sha": "7ecdebe77505a23e"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 20140,
+      "sha": "9622bbc444698ecb"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3917,
+      "sha": "25e086707d3a30d5"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

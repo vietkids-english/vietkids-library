@@ -1,0 +1,586 @@
+{
+ "id": "oops-1-10",
+ "pack": "lib-oops-1-10",
+ "title": "Surprise!",
+ "titleVi": "Bất ngờ chưa!",
+ "emoji": "🎂",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 10",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A kind surprise is sweet, even when it goes wrong.",
+  "vi": "Món quà bất ngờ từ trái tim vẫn ngọt, dù có trục trặc.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "birthday",
+   "vi": "sinh nhật",
+   "img": "🥳",
+   "audio": "audio/w-birthday.mp3"
+  },
+  {
+   "word": "cake",
+   "vi": "bánh kem",
+   "img": "🎂",
+   "audio": "audio/w-cake.mp3"
+  },
+  {
+   "word": "chair",
+   "vi": "cái ghế",
+   "img": "🪑",
+   "audio": "audio/w-chair.mp3"
+  },
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "🐈",
+   "audio": "audio/w-cat.mp3"
+  },
+  {
+   "word": "door",
+   "vi": "cái cửa",
+   "img": "🚪",
+   "audio": "audio/w-door.mp3"
+  },
+  {
+   "word": "tomorrow",
+   "vi": "ngày mai",
+   "img": "📅",
+   "audio": "audio/w-tomorrow.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🎂 🪑 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Today is Miss My's birthday! We have a surprise.",
+     "vi": "Hôm nay sinh nhật cô My! Lớp mình có một bất ngờ.",
+     "audio": "audio/a01.mp3",
+     "say": 2.92
+    },
+    {
+     "who": "narrator",
+     "en": "Bao Ngoc puts the cake on a chair.",
+     "vi": "Bảo Ngọc đặt bánh kem lên ghế.",
+     "audio": "audio/a02.mp3",
+     "say": 1.75
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Nobody sits on this chair. Nobody!",
+     "vi": "Không ai được ngồi ghế này. Không một ai!",
+     "audio": "audio/a03.mp3",
+     "say": 2.53
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Don't worry. I never sit. I always run.",
+     "vi": "Yên tâm. Tớ có ngồi bao giờ đâu. Tớ toàn chạy.",
+     "audio": "audio/a04.mp3",
+     "say": 2.85
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Turn off the light! Hide!",
+     "vi": "Tắt đèn! Trốn đi!",
+     "audio": "audio/a05.mp3",
+     "say": 1.26
+    },
+    {
+     "who": "narrator",
+     "en": "It is dark. Everyone is hiding. They hear the door.",
+     "vi": "Tối om. Ai cũng nấp. Có tiếng mở cửa.",
+     "audio": "audio/a06.mp3",
+     "say": 3.12
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚪 📄 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Surprise!",
+     "vi": "Bất ngờ chưa!",
+     "audio": "audio/a07.mp3",
+     "say": 1.32
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "Aaah! My papers!",
+     "vi": "Á! Giấy tờ của tôi!",
+     "audio": "audio/a08.mp3",
+     "say": 2.01
+    },
+    {
+     "who": "narrator",
+     "en": "It is not Miss My. It is Mr Hung.",
+     "vi": "Không phải cô My. Là thầy Hùng.",
+     "audio": "audio/a09.mp3",
+     "say": 3.7
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Happy birthday, Mr Hung?",
+     "vi": "Chúc mừng sinh nhật thầy Hùng ạ?",
+     "audio": "audio/a10.mp3",
+     "say": 1.75
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "It is not my birthday. And please, not so loud!",
+     "vi": "Đâu phải sinh nhật thầy. Mà nhỏ tiếng thôi nhé!",
+     "audio": "audio/a11.mp3",
+     "say": 3.91
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Sorry, Mr Hung. Please hide with us.",
+     "vi": "Chúng con xin lỗi thầy. Thầy trốn cùng tụi con đi ạ.",
+     "audio": "audio/a12.mp3",
+     "say": 2.22
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎨 ☂️ 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hai Anh is quiet. She opens her sketchbook.",
+     "vi": "Hải Anh lặng lẽ mở sổ vẽ ra.",
+     "audio": "audio/x01.mp3",
+     "say": 2.7
+    },
+    {
+     "who": "narrator",
+     "en": "She draws a big umbrella. A very big one.",
+     "vi": "Bạn vẽ một cái ô. To thật là to.",
+     "audio": "audio/x02.mp3",
+     "say": 3.09
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "My umbrella is bigger.",
+     "vi": "Ô của tớ to hơn.",
+     "audio": "audio/x03.mp3",
+     "say": 1.63
+    },
+    {
+     "who": "narrator",
+     "en": "She holds the picture over her head.",
+     "vi": "Bạn giơ bức tranh lên che đầu.",
+     "audio": "audio/x04.mp3",
+     "say": 1.7
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Hai Anh, that is not an umbrella. That is paper!",
+     "vi": "Hải Anh, đó đâu phải cái ô. Giấy mà!",
+     "audio": "audio/x05.mp3",
+     "say": 3.32
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "But it is working! Her head is dry!",
+     "vi": "Nhưng được việc đấy! Đầu bạn ấy khô nè!",
+     "audio": "audio/x06.mp3",
+     "say": 2.67
+    },
+    {
+     "who": "narrator",
+     "en": "Then the blue colour runs down her face. Drip, drip.",
+     "vi": "Rồi màu xanh chảy ròng ròng xuống mặt bạn. Tong, tong.",
+     "audio": "audio/x07.mp3",
+     "say": 3.09
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Oh. Now it is raining blue.",
+     "vi": "Ôi. Giờ trời mưa màu xanh.",
+     "audio": "audio/x08.mp3",
+     "say": 2.72
+    }
+   ],
+   "img": "img/x1.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚰 🔧 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The light goes off again. The door opens again.",
+     "vi": "Đèn lại tắt. Cửa lại mở.",
+     "audio": "audio/a13.mp3",
+     "say": 2.57
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Surprise!",
+     "vi": "Bất ngờ chưa!",
+     "audio": "audio/a14.mp3",
+     "say": 1.32
+    },
+    {
+     "who": "narrator",
+     "en": "It is Minh Nam's dad. He is here to fix the sink.",
+     "vi": "Là bố của Minh Nam. Bác đến sửa bồn rửa.",
+     "audio": "audio/a15.mp3",
+     "say": 3.47
+    },
+    {
+     "who": "narrator",
+     "en": "He jumps, hits the tap, and gets very wet.",
+     "vi": "Bác giật mình, đụng phải vòi nước, ướt nhẹp.",
+     "audio": "audio/a16.mp3",
+     "say": 2.63
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "Thank you. That is a very big surprise.",
+     "vi": "Cảm ơn nhé. Bất ngờ to thật đấy.",
+     "audio": "audio/a17.mp3",
+     "say": 3.09
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Dad, hide! You can hide with Mr Hung.",
+     "vi": "Bố ơi, trốn đi! Bố trốn cùng thầy Hùng nhé.",
+     "audio": "audio/a18.mp3",
+     "say": 2.37
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐈 🚪 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The door opens one more time. Very slowly.",
+     "vi": "Cửa mở thêm lần nữa. Thật từ từ.",
+     "audio": "audio/a19.mp3",
+     "say": 2.9
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Surprise!",
+     "vi": "Bất ngờ chưa!",
+     "audio": "audio/a20.mp3",
+     "say": 1.32
+    },
+    {
+     "who": "narrator",
+     "en": "It is a cat.",
+     "vi": "Là một con mèo.",
+     "audio": "audio/a21.mp3",
+     "say": 0.75
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "The cat is not surprised.",
+     "vi": "Con mèo chẳng bất ngờ tí nào.",
+     "audio": "audio/a22.mp3",
+     "say": 1.84
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Happy birthday, cat!",
+     "vi": "Chúc mừng sinh nhật, mèo ơi!",
+     "audio": "audio/a23.mp3",
+     "say": 1.15
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "⏳ 😩 🪑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They wait ten minutes. Twenty minutes. Thirty minutes.",
+     "vi": "Cả lớp chờ mười phút. Hai mươi phút. Ba mươi phút.",
+     "audio": "audio/a24.mp3",
+     "say": 3.66
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Is she coming? My tummy is very loud.",
+     "vi": "Cô sắp đến chưa? Bụng tớ kêu to lắm rồi.",
+     "audio": "audio/a25.mp3",
+     "say": 2.21
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Miss My is slow. Like Rocket.",
+     "vi": "Cô My chậm thật. Như Tên Lửa.",
+     "audio": "audio/a26.mp3",
+     "say": 2.39
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam is very tired. He forgets. He sits down.",
+     "vi": "Minh Nam mỏi quá. Bạn quên béng. Bạn ngồi phịch xuống.",
+     "audio": "audio/a27.mp3",
+     "say": 3.47
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎂 😱 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Squish! Oh no!",
+     "vi": "Bẹp! Thôi xong!",
+     "audio": "audio/a28.mp3",
+     "say": 1.6
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, the door opens. It is Miss My!",
+     "vi": "Đúng lúc đó cửa mở. Cô My tới!",
+     "audio": "audio/a29.mp3",
+     "say": 3.85
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Um... surprise?",
+     "vi": "Ờm... bất ngờ chưa ạ?",
+     "audio": "audio/a30.mp3",
+     "say": 1.48
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Happy birthday, Miss My. I am keeping your cake warm.",
+     "vi": "Con chúc mừng sinh nhật cô. Con đang ủ ấm bánh cho cô ạ.",
+     "audio": "audio/a31.mp3",
+     "say": 3.1
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Oh, children! Thank you so much.",
+     "vi": "Ôi các con! Cô cảm ơn nhiều lắm.",
+     "audio": "audio/a32.mp3",
+     "say": 2.9
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "But my birthday is tomorrow.",
+     "vi": "Nhưng sinh nhật cô là ngày mai cơ.",
+     "audio": "audio/a33.mp3",
+     "say": 1.69
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🍰 😋 🐈",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Tomorrow?! Then we can do it again!",
+     "vi": "Ngày mai á?! Thế mai mình làm lại!",
+     "audio": "audio/a34.mp3",
+     "say": 1.83
+    },
+    {
+     "who": "narrator",
+     "en": "Half the cake is still good. Everyone eats it today.",
+     "vi": "Nửa chiếc bánh vẫn ngon lành. Cả lớp ăn luôn hôm nay.",
+     "audio": "audio/a35.mp3",
+     "say": 2.99
+    },
+    {
+     "who": "narrator",
+     "en": "The other half is on Minh Nam. The cat likes that half.",
+     "vi": "Nửa còn lại dính trên quần Minh Nam. Con mèo khoái nửa ấy.",
+     "audio": "audio/a36.mp3",
+     "say": 3.43
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Mmm. What a nice early birthday!",
+     "vi": "Ừm. Sinh nhật đến sớm thế này thích quá!",
+     "audio": "audio/a37.mp3",
+     "say": 3.16
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎂 🎉 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, the new cake is on the table. Miss My comes.",
+     "vi": "Hôm sau, bánh mới nằm trên bàn. Cô My đến.",
+     "audio": "audio/a38.mp3",
+     "say": 3.68
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Surprise!",
+     "vi": "Bất ngờ chưa!",
+     "audio": "audio/a39.mp3",
+     "say": 1.32
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Oh! Now this is a surprise!",
+     "vi": "Ôi! Lần này mới đúng là bất ngờ!",
+     "audio": "audio/a40.mp3",
+     "say": 3.12
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "No cake on my shorts today! Now I can sit.",
+     "vi": "Hôm nay quần tớ không dính bánh! Giờ tớ ngồi được rồi.",
+     "audio": "audio/a41.mp3",
+     "say": 2.12
+    },
+    {
+     "who": "narrator",
+     "en": "He sits down. Squish!",
+     "vi": "Bạn ngồi xuống. Bẹp!",
+     "audio": "audio/a42.mp3",
+     "say": 1.54
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "That was my banana cake. For later.",
+     "vi": "Đấy là bánh chuối của tớ. Tớ để dành.",
+     "audio": "audio/a43.mp3",
+     "say": 1.85
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Not again, Minh Nam!",
+     "vi": "Lại nữa hả Minh Nam!",
+     "audio": "audio/a44.mp3",
+     "say": 1.21
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a45.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-10-q1",
+   "type": "choice",
+   "prompt": "Where does Bao Ngoc put the cake?",
+   "promptVi": "Bảo Ngọc đặt bánh ở đâu?",
+   "img": "🪑",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In a bag"
+    },
+    {
+     "text": "On the floor"
+    },
+    {
+     "text": "On a chair"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "oops-1-10-q2",
+   "type": "choice",
+   "prompt": "Who comes in first?",
+   "promptVi": "Ai bước vào đầu tiên?",
+   "img": "🚪",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The cat"
+    },
+    {
+     "text": "Mr Hung"
+    },
+    {
+     "text": "Miss My"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-10-q3",
+   "type": "choice",
+   "prompt": "When is Miss My's birthday?",
+   "promptVi": "Sinh nhật cô My là khi nào?",
+   "img": "📅",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Today"
+    },
+    {
+     "text": "On Sunday"
+    },
+    {
+     "text": "Tomorrow"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "oops"
+}

@@ -1,0 +1,723 @@
+{
+ "id": "n-migration",
+ "pack": "lib-n-migration",
+ "title": "The Long Journey",
+ "titleVi": "Hành trình dài",
+ "emoji": "🕊️",
+ "level": "g5",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Travelling animals need safe places at both ends and along the way. We can help keep a place ready for them.",
+  "vi": "Loài vật di cư cần chỗ an toàn ở hai đầu và dọc đường. Chúng ta có thể giúp giữ chỗ cho chúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "migrate",
+   "vi": "di cư",
+   "img": "🕊️",
+   "audio": "audio/w-migrate.mp3"
+  },
+  {
+   "word": "journey",
+   "vi": "hành trình",
+   "img": "🧭",
+   "audio": "audio/w-journey.mp3"
+  },
+  {
+   "word": "crane",
+   "vi": "sếu",
+   "img": "🐦",
+   "audio": "audio/w-crane.mp3"
+  },
+  {
+   "word": "wetland",
+   "vi": "đất ngập nước",
+   "img": "🌾",
+   "audio": "audio/w-wetland.mp3"
+  },
+  {
+   "word": "season",
+   "vi": "mùa",
+   "img": "🍂",
+   "audio": "audio/w-season.mp3"
+  },
+  {
+   "word": "mosquito",
+   "vi": "con muỗi",
+   "img": "😫",
+   "audio": "audio/w-mosquito.mp3"
+  },
+  {
+   "word": "compass",
+   "vi": "la bàn",
+   "img": "🌐",
+   "audio": "audio/w-compass.mp3"
+  },
+  {
+   "word": "danger",
+   "vi": "sự nguy hiểm",
+   "img": "⚠️",
+   "audio": "audio/w-danger.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sky",
+   "art": "🌙 🚣 🦟 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba woke Minh and Lan at four o'clock in the morning. It was February, the dry season.",
+     "vi": "Bốn giờ sáng, ông Ba đánh thức Minh và Lan. Bấy giờ là tháng Hai, mùa khô.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were going to Tram Chim National Park, in Dong Thap, to look for some very special birds.",
+     "vi": "Họ sắp vào Vườn quốc gia Tràm Chim, ở Đồng Tháp, để tìm những loài chim rất đặc biệt.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan was afraid of mosquitoes. She put on a shirt, then a sweater, then a thick jacket.",
+     "vi": "Lan sợ muỗi. Bạn mặc áo sơ mi, rồi áo len, rồi thêm áo khoác dày.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you move your arms?\" asked Minh.",
+     "vi": "\"Em còn cử động được tay không?\" Minh hỏi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Lan. \"But no mosquito can find me.\"",
+     "vi": "\"Không,\" Lan đáp. \"Nhưng chẳng con muỗi nào tìm được em.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little boat slid along a dark canal. Something buzzed. Then Lan slapped her own nose.",
+     "vi": "Con thuyền nhỏ lướt trên kênh tối. Có tiếng vo ve. Rồi Lan tự vỗ bốp vào mũi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It found you,\" said Minh.",
+     "vi": "\"Nó tìm được rồi đấy,\" Minh nói.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🌅 🐦 📣 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They waited behind tall grass. The sky turned grey, then orange. Nothing happened for an hour.",
+     "vi": "Cả ba nấp sau đám cỏ cao. Trời chuyển xám, rồi chuyển cam. Suốt một tiếng chẳng có gì.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe the birds are still asleep,\" whispered Lan. \"Smart birds.\"",
+     "vi": "\"Chắc chim còn ngủ,\" Lan thì thầm. \"Chim khôn thật.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Watching animals is mostly waiting,\" said Grandpa.",
+     "vi": "\"Ngắm động vật thì chủ yếu là đợi,\" ông nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a loud call rang across the fields. \"Garoo!\" Another voice answered it.",
+     "vi": "Bỗng một tiếng kêu lớn vang khắp đồng. \"Cà-rúc!\" Một tiếng khác đáp lại.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two huge grey birds came down on wide wings and landed on their long pink legs.",
+     "vi": "Hai con chim xám to lớn sải cánh rộng, đáp xuống trên đôi chân dài màu hồng.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their heads and the tops of their necks were bright red.",
+     "vi": "Đầu và phần cổ trên của chúng đỏ rực.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sarus cranes,\" said Grandpa. His voice shook a little. \"The tallest flying birds in the world.\"",
+     "vi": "\"Sếu đầu đỏ đấy,\" giọng ông hơi run. \"Loài chim bay cao nhất thế giới.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's almost as tall as my dad!\" said Minh.",
+     "vi": "\"Nó cao gần bằng bố cháu!\" Minh nói.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "💃 🐦 🌾 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One crane bowed its head. The other one opened its wings and jumped high into the air.",
+     "vi": "Một con cúi đầu. Con kia xòe cánh, nhảy vọt lên cao.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they ran in circles, bowed again and threw bits of grass up with their beaks.",
+     "vi": "Rồi chúng chạy vòng quanh, lại cúi chào và dùng mỏ tung cỏ lên.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are they fighting?\" asked Lan.",
+     "vi": "\"Chúng đánh nhau ạ?\" Lan hỏi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They're dancing,\" said Grandpa. \"Pairs often dance together. It helps them stay close, and many stay together for years.\"",
+     "vi": "\"Chúng múa đấy,\" ông đáp. \"Sếu thường múa đôi. Điệu múa giúp chúng gắn bó, nhiều cặp ở bên nhau nhiều năm.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan tried to copy the dance. She jumped up, but her three layers were too heavy.",
+     "vi": "Lan bắt chước điệu múa. Bạn nhảy lên, nhưng ba lớp áo nặng quá.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She landed on her bottom in the boat.",
+     "vi": "Bạn ngã phịch mông xuống lòng thuyền.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cranes stopped and looked. Everyone froze. After a long moment, the birds began to eat.",
+     "vi": "Đôi sếu dừng lại nhìn. Cả ba nín thở. Một lúc lâu sau, chúng mới bắt đầu ăn.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🗺️ 🌧️ 🌱 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Where do they come from?\" asked Minh.",
+     "vi": "\"Chúng từ đâu đến vậy ông?\" Minh hỏi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many spend the rainy season in Cambodia. They make nests in wet places among open forests.\"",
+     "vi": "\"Nhiều con sống qua mùa mưa ở Campuchia. Chúng làm tổ ở vùng nước giữa rừng thưa.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When the dry season comes, their ponds there grow small. So they fly to the Mekong Delta.\"",
+     "vi": "\"Đến mùa khô, ao đầm bên ấy cạn dần. Thế là chúng bay xuống đồng bằng sông Cửu Long.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa dug in the mud and showed them something small and brown.",
+     "vi": "Ông bới bùn, chìa ra một thứ nho nhỏ màu nâu.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This comes from a water plant called spikerush. For cranes, it's a favourite meal.\"",
+     "vi": "\"Đây là củ năn, củ của một loài cỏ mọc dưới nước. Với sếu, nó là món khoái khẩu.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When the rains return, they fly away again. To move like this with the seasons is to migrate.\"",
+     "vi": "\"Mưa về, chúng lại bay đi. Di chuyển theo mùa như thế gọi là di cư.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan said the new word slowly. \"Migrate. So we migrate to your house every Tet!\"",
+     "vi": "Lan chậm rãi đọc từ mới. \"Migrate. Thế Tết nào cháu cũng di cư về nhà ông!\"",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🐦 ❄️ 🌍 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Do other birds migrate too?\" asked Lan.",
+     "vi": "\"Chim khác cũng di cư chứ ạ?\" Lan hỏi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So many! Think of the Arctic tern. It's a small white bird with a black cap and a red beak.\"",
+     "vi": "\"Nhiều lắm! Như con nhạn biển Bắc Cực. Nó bé, lông trắng, đầu như đội mũ đen, mỏ đỏ.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has its babies in the far north, in summer there. Then it flies all the way to Antarctica.\"",
+     "vi": "\"Nó nuôi con ở tận phương bắc, vào mùa hè bên đó. Rồi nó bay tít xuống tận Nam Cực.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When it's winter in the north,\" said Grandpa, \"it's summer in the south.\"",
+     "vi": "\"Khi phương bắc vào đông,\" ông nói, \"thì phương nam đang hè.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh thought. \"So it gets two summers every year!\"",
+     "vi": "Minh ngẫm nghĩ. \"Thế là năm nào nó cũng được hai mùa hè!\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said Grandpa, \"but it works hard for them. There and back can be over seventy thousand kilometres.\"",
+     "vi": "\"Đúng,\" ông nói, \"nhưng nó phải vất vả lắm. Cả đi lẫn về có thể hơn bảy mươi nghìn ki-lô-mét.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's farther than going once around the Earth,\" he added.",
+     "vi": "\"Còn xa hơn đi một vòng quanh Trái Đất,\" ông nói thêm.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🌊 🐦 🏆 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I know a champion,\" Grandpa went on. \"The bar-tailed godwit. It's a brown bird with a very long beak.\"",
+     "vi": "\"Ông còn biết một nhà vô địch,\" ông kể tiếp. \"Chim dẽ mỏ thẳng đuôi vằn. Nó màu nâu, mỏ rất dài.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Before its journey, it eats and eats. It can almost double its weight.\"",
+     "vi": "\"Trước chuyến đi, nó ăn lấy ăn để. Cân nặng có thể tăng gần gấp đôi.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I do that at Tet,\" said Minh.",
+     "vi": "\"Tết cháu cũng thế,\" Minh nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then it leaves Alaska and flies over the Pacific Ocean to New Zealand or Australia.\"",
+     "vi": "\"Rồi nó rời Alaska, bay qua Thái Bình Dương đến New Zealand hoặc Úc.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It can fly for about eleven days, more than eleven thousand kilometres, without stopping once.\"",
+     "vi": "\"Nó có thể bay chừng mười một ngày, hơn mười một nghìn ki-lô-mét, không nghỉ lần nào.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No food? No sleep in a bed?\" asked Lan.",
+     "vi": "\"Không ăn gì ạ? Không được ngủ trên giường?\" Lan hỏi.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No food, no water, no bed. Just wings, day and night.\"",
+     "vi": "\"Không ăn, không uống, không giường. Chỉ có đôi cánh, ngày lẫn đêm.\"",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🧭 ⭐ ☀️ ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh looked at the endless sky. \"Why don't they get lost? I get lost in the market.\"",
+     "vi": "Minh nhìn bầu trời mênh mông. \"Sao chúng không lạc ạ? Cháu đi chợ còn lạc.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Scientists have tested many birds,\" said Grandpa. \"Birds use more than one clue.\"",
+     "vi": "\"Các nhà khoa học đã thử với nhiều loài chim,\" ông nói. \"Chim dùng nhiều manh mối cùng lúc.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"By day, some use the Sun. At night, some watch the stars.\"",
+     "vi": "\"Ban ngày, có loài dựa vào Mặt Trời. Ban đêm, có loài nhìn sao.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many can also feel the Earth's magnetic field, like having a compass inside.\"",
+     "vi": "\"Nhiều loài còn cảm nhận được từ trường Trái Đất, như có sẵn la bàn trong người.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And they remember rivers, coasts and mountains.\"",
+     "vi": "\"Chúng cũng nhớ sông, bờ biển và núi non.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Young cranes travel with their parents. They learn the way by flying it.\"",
+     "vi": "\"Sếu non bay cùng bố mẹ. Chúng vừa bay vừa học đường.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Like us,\" Lan told Grandpa. \"I'd never find this place without you.\"",
+     "vi": "\"Giống bọn cháu ạ,\" Lan nói với ông. \"Không có ông thì cháu chẳng bao giờ tìm được chỗ này.\"",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🐋 🦋 🐢 ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Birds aren't the only travellers,\" said Grandpa, while they watched the cranes eat.",
+     "vi": "\"Đâu chỉ chim mới đi xa,\" ông nói, khi cả ba ngồi xem sếu ăn.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Humpback whales feed in cold seas. Then many swim thousands of kilometres to warm water to have babies.\"",
+     "vi": "\"Cá voi lưng gù kiếm ăn ở biển lạnh. Rồi nhiều con bơi hàng nghìn ki-lô-mét đến vùng nước ấm để đẻ.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sea turtles can cross oceans and return to the area where they were born.\"",
+     "vi": "\"Rùa biển có thể vượt đại dương rồi quay về đúng vùng nơi chúng chào đời.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In North America, orange monarch butterflies fly south to Mexico.\"",
+     "vi": "\"Ở Bắc Mỹ, bướm vua màu cam bay xuống phía nam đến Mexico.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The trip north again is so long that several generations share it.\"",
+     "vi": "\"Chuyến trở lại phía bắc dài đến mức phải mấy đời bướm nối nhau mới đi hết.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan frowned. \"So the great-grandchildren come home, and they have never seen it?\"",
+     "vi": "Lan nhíu mày. \"Thế là chắt của chúng về nhà, mà chưa thấy nhà bao giờ ạ?\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's right. Nobody has shown them. It's one of nature's wonders.\"",
+     "vi": "\"Đúng thế. Chẳng ai chỉ đường cho chúng. Đó là một điều kỳ diệu của tự nhiên.\"",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "⚠️ 🌾 📉 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan looked at the cranes again. There were still only two, just one pair.",
+     "vi": "Lan lại nhìn đàn sếu. Vẫn chỉ có hai con, đúng một đôi.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa sat quietly for a while. \"In the 1980s, people counted about a thousand cranes here,\" he said.",
+     "vi": "Ông ngồi lặng một lúc. \"Những năm 1980, người ta đếm được khoảng một nghìn con ở đây,\" ông nói.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I remember,\" he went on, \"a sky full of red heads and loud calls.\"",
+     "vi": "\"Ông còn nhớ,\" ông kể tiếp, \"cả bầu trời đầy đầu đỏ và tiếng kêu vang.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where did they go?\" asked Lan.",
+     "vi": "\"Chúng đi đâu hết rồi ạ?\" Lan hỏi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They were in danger,\" said Grandpa. \"Wetlands became farms. The water was not right, so spikerush grew less.\"",
+     "vi": "\"Chúng gặp nguy hiểm,\" ông đáp. \"Đất ngập nước thành ruộng. Mực nước không còn hợp, nên củ năn ít đi.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In some recent years, only a few came. In some years, none came at all.\"",
+     "vi": "\"Mấy năm gần đây, có năm chỉ về vài con. Có năm không con nào.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan held his hand. Nobody in the boat spoke for a long time.",
+     "vi": "Lan nắm tay ông. Cả thuyền im lặng rất lâu.",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "💧 🌾 🐣 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Is it too late?\" asked Minh.",
+     "vi": "\"Muộn quá rồi ạ?\" Minh hỏi.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People don't think so,\" said Grandpa. \"Look over there.\"",
+     "vi": "\"Người ta không nghĩ thế,\" ông đáp. \"Cháu nhìn đằng kia.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The park workers try to move water with the seasons,\" he explained, \"so the grass can grow again.\"",
+     "vi": "\"Cán bộ vườn đang cố cho nước lên xuống theo mùa,\" ông giải thích, \"để cỏ năn mọc lại.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some farmers grow rice with fewer chemicals,\" he went on. \"That is safer for frogs and birds.\"",
+     "vi": "\"Một số nông dân trồng lúa dùng ít hóa chất,\" ông kể tiếp. \"Như thế an toàn hơn cho ếch và chim.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There is also a big project,\" he added. \"In 2025, the first cranes arrived from Thailand.\"",
+     "vi": "\"Còn có một dự án lớn,\" ông nói thêm. \"Năm 2025, những con sếu đầu tiên từ Thái Lan đã đến đây.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People hope these cranes and their babies will one day live free.\"",
+     "vi": "\"Người ta mong một ngày đàn sếu ấy và con của chúng được sống tự do.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can a crane from another country learn to live here?\"",
+     "vi": "\"Sếu nước khác có học sống ở đây được không ạ?\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is what everyone is working to find out,\" said Grandpa.",
+     "vi": "\"Đó là điều mọi người đang gắng tìm câu trả lời,\" ông đáp.",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "📓 🐦 💡 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before they left that evening, Minh opened his notebook. He wrote the date and one word: \"Two.\"",
+     "vi": "Chiều hôm ấy, trước khi về, Minh mở sổ. Cậu ghi ngày tháng và một chữ: \"Hai.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two cranes. Next year, he wanted to write a bigger number.",
+     "vi": "Hai con sếu. Năm sau, cậu muốn ghi một con số lớn hơn.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, the two birds lifted into the orange sky, calling to each other.",
+     "vi": "Đúng lúc ấy, đôi sếu cất cánh lên nền trời cam, vừa bay vừa gọi nhau.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan took off her thick jacket so she could wave. \"Have a safe journey!\" she shouted. \"Come back soon!\"",
+     "vi": "Lan cởi áo khoác dày cho dễ vẫy. \"Đi đường bình an nhé!\" bạn gọi to. \"Mau quay lại nhé!\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will they, Grandpa?\" asked Minh.",
+     "vi": "\"Chúng có về không ông?\" Minh hỏi.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't promise,\" said Grandpa. \"Travellers come back to a house when someone leaves a light on.\"",
+     "vi": "\"Ông không hứa được,\" ông nói. \"Người đi xa trở về khi nhà còn để đèn.\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"For cranes, the light is water, grass and quiet fields. We must keep it on.\"",
+     "vi": "\"Với sếu, ngọn đèn ấy là nước, cỏ và đồng ruộng yên bình. Mình phải giữ cho đèn sáng.\"",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-migration-q1",
+   "type": "choice",
+   "prompt": "Why did Lan wear three layers?",
+   "promptVi": "Vì sao Lan mặc ba lớp áo?",
+   "img": "😫",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It was snowing."
+    },
+    {
+     "text": "She was afraid of mosquitoes."
+    },
+    {
+     "text": "She wanted to look like a crane."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-migration-q2",
+   "type": "choice",
+   "prompt": "Why do the cranes come to the delta in the dry season?",
+   "promptVi": "Vì sao mùa khô sếu xuống đồng bằng?",
+   "img": "🌾",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To find tall trees."
+    },
+    {
+     "text": "To find water and food."
+    },
+    {
+     "text": "To lay their eggs."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-migration-q3",
+   "type": "choice",
+   "prompt": "Which bird gets two summers every year?",
+   "promptVi": "Loài chim nào mỗi năm được hai mùa hè?",
+   "img": "🌍",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The bar-tailed godwit."
+    },
+    {
+     "text": "The Arctic tern."
+    },
+    {
+     "text": "The sarus crane."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-migration-q4",
+   "type": "choice",
+   "prompt": "Why are there fewer cranes now?",
+   "promptVi": "Vì sao sếu còn ít?",
+   "img": "⚠️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Visitors took them home."
+    },
+    {
+     "text": "Their wetlands and food changed."
+    },
+    {
+     "text": "The sea became too cold."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-migration-q5",
+   "type": "choice",
+   "prompt": "What did Grandpa mean by \"leaves a light on\"?",
+   "promptVi": "Ông nói \"để đèn\" là ý gì?",
+   "img": "💡",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Read at night."
+    },
+    {
+     "text": "Keep a good home ready for the cranes."
+    },
+    {
+     "text": "Put electric lamps in the fields."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

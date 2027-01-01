@@ -1,0 +1,526 @@
+{
+ "id": "vn-betel",
+ "pack": "lib-vn-betel",
+ "title": "The Betel and the Areca Nut",
+ "titleVi": "Sự tích trầu cau",
+ "emoji": "🍃",
+ "level": "g3",
+ "origin": "Vietnamese folk tale \"Su tich trau cau\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Love your family, and tell them how you feel.",
+  "vi": "Hãy yêu thương gia đình, và nói ra điều mình nghĩ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "brother",
+   "vi": "anh em",
+   "img": "👬",
+   "audio": "audio/w-brother.mp3"
+  },
+  {
+   "word": "wife",
+   "vi": "người vợ",
+   "img": "👩",
+   "audio": "audio/w-wife.mp3"
+  },
+  {
+   "word": "rock",
+   "vi": "tảng đá",
+   "img": "⛰️",
+   "audio": "audio/w-rock.mp3"
+  },
+  {
+   "word": "areca",
+   "vi": "cây cau",
+   "img": "🌴",
+   "audio": "audio/w-areca.mp3"
+  },
+  {
+   "word": "betel",
+   "vi": "trầu",
+   "img": "🍃",
+   "audio": "audio/w-betel.mp3"
+  },
+  {
+   "word": "lime",
+   "vi": "vôi",
+   "img": "⚪",
+   "audio": "audio/w-lime.mp3"
+  },
+  {
+   "word": "wedding",
+   "vi": "đám cưới",
+   "img": "💒",
+   "audio": "audio/w-wedding.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👬 🐕 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story from Viet Nam.",
+     "vi": "Người Việt kể một chuyện từ thuở xưa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tan and Lang are two brothers.",
+     "vi": "Tân và Lang là hai anh em.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They look like two drops of water.",
+     "vi": "Họ giống nhau như hai giọt nước.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They have the same eyes and the same smile.",
+     "vi": "Mắt như nhau, nụ cười cũng như nhau.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Even their dog cannot tell who is who.",
+     "vi": "Đến con chó nhà cũng chẳng biết ai là ai.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It brings Tan's sandal to Lang.",
+     "vi": "Nó tha dép của Tân đến cho Lang.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wrong brother!\" laughs Lang.",
+     "vi": "\"Nhầm anh em rồi!\" Lang cười.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dog looks left, then right, then left.",
+     "vi": "Con chó ngó trái, ngó phải, rồi lại ngó trái.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The two brothers love each other very much.",
+     "vi": "Hai anh em thương nhau vô cùng.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💒 🚪 😳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, Tan marries a kind young woman.",
+     "vi": "Rồi Tân lấy vợ, một cô gái hiền.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The three of them live in one house.",
+     "vi": "Cả ba sống chung một nhà.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, Lang comes home first.",
+     "vi": "Một chiều nọ, Lang về nhà trước.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tan's wife sees him at the door.",
+     "vi": "Vợ Tân thấy chàng ở cửa.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My dear husband, dinner is ready!\" she says.",
+     "vi": "\"Mình ơi, cơm chín rồi!\" nàng nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sister, it is me, Lang!\" he says.",
+     "vi": "\"Chị ơi, em là Lang đây mà!\" chàng nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She turns pink. Lang turns very red.",
+     "vi": "Chị dâu đỏ mặt. Lang còn đỏ hơn.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After that day, Tan stays close to his wife.",
+     "vi": "Từ hôm ấy, Tân hay quấn quýt bên vợ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lang feels shy and very lonely.",
+     "vi": "Lang vừa ngượng vừa thấy lẻ loi.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌙 🏞️ ⛰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One night, Lang leaves the house quietly.",
+     "vi": "Một đêm, Lang lặng lẽ rời nhà.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He does not tell his brother.",
+     "vi": "Chàng không nói gì với anh.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walks and walks and walks.",
+     "vi": "Chàng đi, đi mãi, đi mãi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He comes to a wide river.",
+     "vi": "Chàng đến một con sông rộng.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is no boat. He cannot go on.",
+     "vi": "Chẳng có đò. Chàng không đi tiếp được.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sits down and thinks of home.",
+     "vi": "Chàng ngồi xuống, nhớ nhà.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sits very still, all night long.",
+     "vi": "Chàng ngồi im phăng phắc suốt đêm.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, there is no young man there.",
+     "vi": "Sáng ra, chẳng còn thấy chàng trai đâu.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is only a white rock.",
+     "vi": "Chỉ còn một tảng đá trắng.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🔍 ⛰️ 🌴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Lang! Lang! Where are you?\" calls Tan.",
+     "vi": "\"Lang ơi! Lang! Em ở đâu?\" Tân gọi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks in the fields and the forest.",
+     "vi": "Chàng tìm ngoài đồng, tìm trong rừng.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, he comes to the river.",
+     "vi": "Cuối cùng, chàng đến bên sông.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sees the white rock and understands.",
+     "vi": "Thấy tảng đá trắng, chàng hiểu ra.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My little brother, I am here,\" he says.",
+     "vi": "\"Em ơi, anh đây rồi,\" chàng nói.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will not leave you again.\"",
+     "vi": "\"Anh sẽ không rời em nữa.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stands close to the rock and waits.",
+     "vi": "Chàng đứng sát bên tảng đá mà đợi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, he turns into a tall areca tree.",
+     "vi": "Dần dần, chàng hóa thành cây cau cao.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its green leaves give the rock cool shade.",
+     "vi": "Tán lá xanh che mát cho tảng đá.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "👩 🌴 🍃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Tan's wife waits and waits.",
+     "vi": "Ở nhà, vợ Tân đợi mãi, đợi mãi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is my husband?\" she asks.",
+     "vi": "\"Chồng mình đâu rồi?\" nàng tự hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She goes to look for him.",
+     "vi": "Nàng lên đường đi tìm.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She walks to the same wide river.",
+     "vi": "Nàng cũng đến đúng con sông rộng ấy.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sees the rock and the tall tree.",
+     "vi": "Nàng thấy tảng đá và cây cau cao.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tired and sad, she leans on the tree.",
+     "vi": "Mệt và buồn, nàng tựa vào thân cây.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She turns into a green betel vine.",
+     "vi": "Nàng hóa thành dây trầu xanh.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The vine goes round and round the trunk.",
+     "vi": "Dây trầu quấn quanh thân cau, vòng này sang vòng khác.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the three are always together.",
+     "vi": "Từ nay cả ba mãi ở bên nhau.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🤴 🔴 💒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Years later, King Hung hears this story.",
+     "vi": "Nhiều năm sau, Vua Hùng nghe kể chuyện này.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His men bring a betel leaf, an areca nut and white lime.",
+     "vi": "Quân hầu đem đến lá trầu, quả cau và ít vôi trắng.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lime comes from white rock.",
+     "vi": "Vôi thì làm từ đá trắng.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king mixes the three together.",
+     "vi": "Vua cho ba thứ ấy quyện vào nhau.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They turn bright red, like love!",
+     "vi": "Chúng hóa đỏ tươi, như tình thương!",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, we see betel and areca at weddings.",
+     "vi": "Ngày nay, đám cưới vẫn có trầu cau.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They mean, \"Stay together and love each other.\"",
+     "vi": "Trầu cau như lời chúc: \"Hãy gắn bó, yêu thương nhau.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This is a story, but the love in it is real.",
+     "vi": "Đây là truyện kể, nhưng tình thương trong đó là thật.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-betel-q1",
+   "type": "choice",
+   "prompt": "Who cannot tell the two brothers apart?",
+   "promptVi": "Ai cũng nhầm hai anh em?",
+   "img": "🐕",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Even their dog"
+    },
+    {
+     "text": "A bird"
+    },
+    {
+     "text": "A fish"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-betel-q2",
+   "type": "choice",
+   "prompt": "What does Lang turn into?",
+   "promptVi": "Lang hóa thành gì?",
+   "img": "⛰️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A red flower"
+    },
+    {
+     "text": "A boat"
+    },
+    {
+     "text": "A white rock"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-betel-q3",
+   "type": "choice",
+   "prompt": "What does Tan turn into?",
+   "promptVi": "Tân hóa thành gì?",
+   "img": "🌴",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "An areca tree"
+    },
+    {
+     "text": "A banana"
+    },
+    {
+     "text": "A cloud"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-betel-q4",
+   "type": "choice",
+   "prompt": "What does the wife turn into?",
+   "promptVi": "Người vợ hóa thành gì?",
+   "img": "🍃",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A river"
+    },
+    {
+     "text": "A betel vine"
+    },
+    {
+     "text": "A moon"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-betel-q5",
+   "type": "choice",
+   "prompt": "Where do we see betel and areca today?",
+   "promptVi": "Ngày nay ta thấy trầu cau ở đâu?",
+   "img": "💒",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "At the zoo"
+    },
+    {
+     "text": "At weddings"
+    },
+    {
+     "text": "In space"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

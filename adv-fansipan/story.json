@@ -1,0 +1,650 @@
+{
+ "id": "adv-fansipan",
+ "pack": "lib-adv-fansipan",
+ "title": "To the Roof of Indochina",
+ "titleVi": "Lên nóc nhà Đông Dương",
+ "emoji": "🏔️",
+ "level": "g5",
+ "origin": "VietKids English Adventure (original)",
+ "originVi": "Truyện phiêu lưu VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Big goals are reached one step at a time. Listen to your guide, stay together and help others on the way.",
+  "vi": "Mục tiêu lớn đạt được từng bước một. Hãy nghe lời người dẫn đường, đi cùng nhau và giúp đỡ người khác trên đường.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "summit",
+   "vi": "đỉnh núi",
+   "img": "🏔️",
+   "audio": "audio/w-summit.mp3"
+  },
+  {
+   "word": "climb",
+   "vi": "leo núi",
+   "img": "🧗",
+   "audio": "audio/w-climb.mp3"
+  },
+  {
+   "word": "guide",
+   "vi": "người dẫn đường",
+   "img": "🧭",
+   "audio": "audio/w-guide.mp3"
+  },
+  {
+   "word": "trail",
+   "vi": "đường mòn",
+   "img": "🥾",
+   "audio": "audio/w-trail.mp3"
+  },
+  {
+   "word": "fog",
+   "vi": "sương mù",
+   "img": "🌫️",
+   "audio": "audio/w-fog.mp3"
+  },
+  {
+   "word": "forest",
+   "vi": "rừng",
+   "img": "🌲",
+   "audio": "audio/w-forest.mp3"
+  },
+  {
+   "word": "torch",
+   "vi": "đèn pin",
+   "img": "🔦",
+   "audio": "audio/w-torch.mp3"
+  },
+  {
+   "word": "blister",
+   "vi": "vết phồng rộp",
+   "img": "🩹",
+   "audio": "audio/w-blister.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "👦 👧 🚠 🥾 ~🤨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Look!\" said Chi. A cable car was sliding over their heads toward the clouds.",
+     "vi": "\"Nhìn kìa!\" Chi nói. Một cabin cáp treo đang lướt trên đầu các em, bay về phía mây.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That takes about fifteen minutes,\" she said. \"We are going to walk for two days. Why?\"",
+     "vi": "\"Đi cái đó chỉ chừng mười lăm phút,\" em nói. \"Mình thì đi bộ hai ngày. Để làm gì?\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Because I want to climb Fansipan with my own legs,\" said Minh.",
+     "vi": "\"Vì anh muốn leo Phan-xi-păng bằng chính đôi chân mình,\" Minh nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was the highest mountain in Viet Nam, more than three thousand, one hundred and forty metres high.",
+     "vi": "Đó là ngọn núi cao nhất Việt Nam, cao hơn ba nghìn một trăm bốn mươi mét.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh's mum and Chi's dad came too. Their guide was Mr. Pao, a Hmong man from a village below.",
+     "vi": "Mẹ của Minh và bố của Chi cũng đi. Người dẫn đường là chú Páo, người Mông ở bản dưới chân núi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three rules,\" said Mr. Pao. \"Stay together. Tell me when you hurt. Leave nothing behind but footprints.\"",
+     "vi": "\"Ba điều nhé,\" chú Páo nói. \"Đi cùng nhau. Đau thì phải báo. Không để lại gì ngoài dấu chân.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Easy!\" said Minh, and he ran ahead.",
+     "vi": "\"Dễ ợt!\" Minh nói rồi chạy vọt lên trước.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🎋 🌲 🪨 ~🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The trail went up through bamboo and tall trees. Water ran over the stones.",
+     "vi": "Đường mòn đi lên giữa trúc và cây cao. Nước chảy tràn trên đá.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Twenty minutes later, Minh was sitting on a rock, breathing like an old buffalo.",
+     "vi": "Hai mươi phút sau, Minh ngồi phịch trên tảng đá, thở phì phò như trâu già.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Pao came up slowly. He was carrying a huge bag, and he was not even hot.",
+     "vi": "Chú Páo chậm rãi đi tới. Chú đeo cái túi to đùng mà chẳng thấy nóng nực gì.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How do you do that?\" asked Minh.",
+     "vi": "\"Sao chú đi giỏi thế ạ?\" Minh hỏi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I walk like the buffalo, not like the dog. A dog runs, stops and runs. A buffalo never stops.",
+     "vi": "\"Chú đi kiểu con trâu, không đi kiểu con chó. Chó chạy rồi nghỉ rồi lại chạy. Trâu thì cứ đều đều.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Put your whole foot on the ground. Take small steps. Talk while you walk.",
+     "vi": "Đặt cả bàn chân xuống đất. Bước ngắn thôi. Vừa đi vừa nói chuyện.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If you cannot talk, you are going too fast.\"",
+     "vi": "Không nói nổi nữa tức là cháu đi nhanh quá.\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌳 🍃 🌺 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "By afternoon, the forest was different. The trees were old and wore thick green moss like winter coats.",
+     "vi": "Đến chiều, khu rừng đã khác hẳn. Cây cổ thụ khoác lớp rêu xanh dày như áo ấm.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where did the bamboo go?\" asked Chi.",
+     "vi": "\"Trúc đâu mất rồi ạ?\" Chi hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Higher up, it is colder and windier,\" said Mr. Pao. \"So different plants live at different heights.\"",
+     "vi": "\"Lên cao thì lạnh hơn, gió hơn,\" chú Páo nói. \"Nên mỗi độ cao có một loại cây.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Red rhododendron flowers hung above the trail. Chi wanted to pick one.",
+     "vi": "Hoa đỗ quyên đỏ rủ xuống lối đi. Chi muốn hái một bông.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look with your eyes,\" said Mr. Pao gently. \"The next person wants to see it too.\"",
+     "vi": "\"Ngắm bằng mắt thôi,\" chú Páo nhẹ nhàng nói. \"Người đi sau cũng muốn được ngắm.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he showed them a tiny plant. \"My grandmother used this for coughs. But never eat anything unless you really know it.\"",
+     "vi": "Rồi chú chỉ một cây nhỏ xíu. \"Bà chú dùng cây này chữa ho. Nhưng không biết chắc thì đừng ăn bất cứ thứ gì.\"",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🦶 🩹 👧 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Chi was walking more and more slowly. Then she stopped completely.",
+     "vi": "Chi đi mỗi lúc một chậm. Rồi em đứng hẳn lại.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hurry up!\" said Minh. \"We will arrive after dark!\"",
+     "vi": "\"Nhanh lên!\" Minh nói. \"Tối mất bây giờ!\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm fine,\" said Chi, but her eyes were full of tears.",
+     "vi": "\"Em không sao,\" Chi nói, nhưng mắt em ngân ngấn nước.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Pao asked her to take off her shoe. There was a big red blister on her heel.",
+     "vi": "Chú Páo bảo em tháo giày. Gót chân em phồng rộp một mảng to đỏ ửng.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rule two,\" he said, and he put a soft plaster on it. \"A small pain told early stays small.\"",
+     "vi": "\"Điều thứ hai,\" chú nói rồi dán cho em miếng băng mềm. \"Đau ít mà báo sớm thì nó vẫn ít.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh looked at the blister. His ears turned red.",
+     "vi": "Minh nhìn vết phồng rộp. Tai cậu đỏ lên.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give me your bag,\" he said. \"I can carry it on the front.\" Chi smiled a little.",
+     "vi": "\"Đưa ba lô đây,\" cậu nói. \"Anh đeo đằng trước được.\" Chi khẽ mỉm cười.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌫️ 🔦 😰 🌲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then the fog came. It rolled up from the valley like milk and filled the forest.",
+     "vi": "Rồi sương mù ập đến. Nó cuồn cuộn từ thung lũng lên như sữa, tràn ngập khu rừng.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh could not see the parents behind them. He could hardly see Mr. Pao in front.",
+     "vi": "Minh không thấy bố mẹ đi phía sau. Chú Páo phía trước cũng chỉ còn lờ mờ.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sky grew dark. Minh reached into the side pocket for his torch. It was not there!",
+     "vi": "Trời tối dần. Minh thò tay vào túi bên tìm đèn pin. Không còn nữa!",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I must have dropped it at the last rest,\" he said. \"It is only a little way back. I'll run!\"",
+     "vi": "\"Chắc anh đánh rơi ở chỗ nghỉ vừa nãy,\" cậu nói. \"Gần đây thôi. Anh chạy lại lấy!\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took three steps down the trail. Behind him, everything was white.",
+     "vi": "Cậu bước xuống ba bước. Sau lưng cậu, tất cả trắng xóa.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Minh!\" Chi caught his sleeve and held it hard. \"Rule one!\"",
+     "vi": "\"Anh Minh!\" Chi túm tay áo cậu thật chặt. \"Điều thứ nhất!\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "📣 🤝 🔦 ~😮‍💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh wanted to pull away. Then he saw that he could not tell which way the trail went.",
+     "vi": "Minh định giật tay ra. Rồi cậu nhận thấy mình không biết đường mòn đi lối nào nữa.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stopped. \"Mr. Pao!\" they shouted together. \"Mr. Pao! We are here!\"",
+     "vi": "Cậu dừng lại. \"Chú Páo ơi!\" hai đứa cùng gọi. \"Chú Páo! Chúng cháu ở đây!\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A yellow light moved in the fog. A calm voice answered, \"Stand still. I'm coming.\"",
+     "vi": "Một đốm sáng vàng di chuyển trong sương. Một giọng bình tĩnh đáp: \"Đứng yên đấy. Chú đến đây.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh waited for the scolding. Mr. Pao only looked at the two hands holding each other.",
+     "vi": "Minh chờ bị mắng. Chú Páo chỉ nhìn hai bàn tay đang nắm chặt.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I lost my torch,\" said Minh in a small voice.",
+     "vi": "\"Cháu làm mất đèn pin,\" Minh lí nhí.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We can buy a new torch,\" said Mr. Pao. \"We cannot buy a new Minh.\"",
+     "vi": "\"Đèn pin thì mua cái mới được,\" chú Páo nói. \"Minh thì không mua được cái mới đâu.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gave Minh a spare torch. Then he tied a bright cloth to his own bag, so they could follow it.",
+     "vi": "Chú đưa cậu chiếc đèn dự phòng. Rồi chú buộc một mảnh vải sáng màu lên ba lô để hai đứa nhìn mà đi theo.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏕️ 🍜 🔥 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon they reached the camp at two thousand, eight hundred metres, and the parents arrived too.",
+     "vi": "Chẳng bao lâu họ đến trạm nghỉ ở độ cao hai nghìn tám trăm mét, bố mẹ cũng vừa tới.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wind howled around the wooden hut. Mr. Pao and the porters cooked chicken and hot noodles.",
+     "vi": "Gió hú quanh căn lán gỗ. Chú Páo cùng các anh khuân vác nấu thịt gà và mì nóng.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nothing had ever tasted so good. Chi ate two bowls, then asked for a third.",
+     "vi": "Chưa bao giờ có món ngon đến thế. Chi ăn hết hai bát rồi xin bát thứ ba.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Pao told them about his first climb. He was twelve, and he followed his father.",
+     "vi": "Chú Páo kể về lần leo đầu tiên. Năm ấy chú mười hai tuổi, đi theo bố.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Were you scared?\" asked Minh.",
+     "vi": "\"Lúc đó chú có sợ không ạ?\" Minh hỏi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very. Only a silly man is never scared of a mountain. A wise man listens to it.",
+     "vi": "\"Sợ lắm. Chỉ người dại mới không biết sợ núi. Người khôn thì biết nghe núi.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sleep now. If your head hurts or you feel sick, wake me. Then we go down, not up.",
+     "vi": "Ngủ đi. Đau đầu hay buồn nôn thì gọi chú. Lúc đó mình đi xuống chứ không đi lên.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "We start before the sun.\"",
+     "vi": "Mai mình xuất phát trước khi mặt trời mọc.\"",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌌 🔦 🧗 🥶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At four o'clock, it was black and freezing. Chi's fingers hurt even inside her gloves.",
+     "vi": "Bốn giờ sáng, trời tối đen và lạnh buốt. Ngón tay Chi nhức cả trong găng.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big trees were gone. Now there were only rocks and short bamboo, no taller than Chi.",
+     "vi": "Cây lớn không còn nữa. Giờ chỉ có đá và trúc lùn, không cao quá đầu Chi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The path was steep. Sometimes they climbed with their hands as well as their feet.",
+     "vi": "Đường rất dốc. Có đoạn họ phải leo bằng cả tay lẫn chân.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't,\" said Chi. \"The top is too far.\"",
+     "vi": "\"Em chịu thôi,\" Chi nói. \"Đỉnh xa quá.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't climb to the top,\" said Minh. \"Climb to that white rock.\" Mr. Pao looked back and smiled.",
+     "vi": "\"Đừng leo lên đỉnh,\" Minh nói. \"Leo đến tảng đá trắng kia thôi.\" Chú Páo ngoái lại mỉm cười.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They reached the white rock. Then they climbed to a crooked branch, and then to the next rock.",
+     "vi": "Hai đứa đến tảng đá trắng. Rồi leo đến một cành cây cong, rồi đến tảng đá tiếp theo.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏔️ ☁️ 🌅 ~🥹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Suddenly there was nothing more to climb. A small metal pyramid stood on the rocks.",
+     "vi": "Bỗng nhiên chẳng còn gì để leo nữa. Một chóp kim loại nhỏ đứng trên nền đá.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were on the summit, the Roof of Indochina.",
+     "vi": "Họ đã ở trên đỉnh, nóc nhà Đông Dương.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All around them lay a white sea of cloud. Other mountain tops stood in it like small islands.",
+     "vi": "Xung quanh là biển mây trắng. Những đỉnh núi khác nhô lên như các hòn đảo nhỏ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the sun rose, and the white sea turned gold.",
+     "vi": "Rồi mặt trời lên, biển mây hóa vàng.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chi did not say anything for a long time. Minh did not either.",
+     "vi": "Chi lặng đi rất lâu. Minh cũng vậy.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last Chi touched the pyramid. \"You pulled me up,\" she said.",
+     "vi": "Cuối cùng Chi chạm vào chiếc chóp. \"Anh kéo em lên đấy,\" em nói.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You stopped me in the fog,\" said Minh. \"So we are even.\"",
+     "vi": "\"Em giữ anh lại trong sương,\" Minh nói. \"Thế là hòa.\"",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🚠 🗑️ 👣 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, the first cable car arrived, and many visitors came up in clean white shoes.",
+     "vi": "Lát sau, chuyến cáp treo đầu tiên đến, nhiều du khách đi giày trắng tinh bước lên.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They got here in fifteen minutes,\" said Chi. \"We needed two days.\"",
+     "vi": "\"Họ lên đây mất có mười lăm phút,\" Chi nói. \"Mình mất hai ngày.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you want to change places with them?\" asked Mr. Pao.",
+     "vi": "\"Cháu có muốn đổi chỗ với họ không?\" chú Páo hỏi.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chi thought about the moss, the fog, the noodles and the white rock. \"No,\" she said.",
+     "vi": "Chi nghĩ đến rêu xanh, sương mù, bát mì và tảng đá trắng. \"Không ạ,\" em nói.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh saw an empty bottle between the rocks. He put it into his bag without a word.",
+     "vi": "Minh thấy một vỏ chai rỗng kẹt giữa đá. Cậu lẳng lặng nhặt bỏ vào ba lô.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rule three,\" said Chi.",
+     "vi": "\"Điều thứ ba,\" Chi nói.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Pao nodded. \"Now you are mountain people,\" he said, \"for one morning at least.\"",
+     "vi": "Chú Páo gật đầu. \"Giờ các cháu là người của núi rồi,\" chú nói, \"ít ra là trong một buổi sáng.\"",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "adv-fansipan-q1",
+   "type": "choice",
+   "prompt": "Why did Minh and Chi walk instead of taking the cable car?",
+   "promptVi": "Vì sao Minh và Chi đi bộ chứ không đi cáp treo?",
+   "img": "🥾",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The cable car was broken."
+    },
+    {
+     "text": "Minh wanted to climb with his own legs."
+    },
+    {
+     "text": "Children could not ride the cable car."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "adv-fansipan-q2",
+   "type": "choice",
+   "prompt": "What did Mr. Pao mean by walking like a buffalo?",
+   "promptVi": "Đi kiểu con trâu theo chú Páo là thế nào?",
+   "img": "🐃",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Walk slowly and steadily without stopping often."
+    },
+    {
+     "text": "Run fast and rest a lot."
+    },
+    {
+     "text": "Walk in the water."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "adv-fansipan-q3",
+   "type": "choice",
+   "prompt": "What was wrong with Chi's foot?",
+   "promptVi": "Chân Chi bị làm sao?",
+   "img": "🩹",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A snake bit her."
+    },
+    {
+     "text": "She had a blister."
+    },
+    {
+     "text": "She had a broken toe."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "adv-fansipan-q4",
+   "type": "choice",
+   "prompt": "Why was it dangerous for Minh to go back for his torch?",
+   "promptVi": "Vì sao Minh quay lại lấy đèn là nguy hiểm?",
+   "img": "🌫️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Mr. Pao would go home."
+    },
+    {
+     "text": "The torch was very hot."
+    },
+    {
+     "text": "He could get lost in the fog."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "adv-fansipan-q5",
+   "type": "choice",
+   "prompt": "Why did Minh tell Chi to climb only to the white rock?",
+   "promptVi": "Vì sao Minh bảo Chi chỉ leo đến tảng đá trắng?",
+   "img": "🪨",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The rock was the summit."
+    },
+    {
+     "text": "A small goal made the climb feel easier."
+    },
+    {
+     "text": "They wanted to sleep there."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

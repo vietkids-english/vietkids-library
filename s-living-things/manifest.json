@@ -1,0 +1,138 @@
+{
+  "id": "lib-s-living-things",
+  "strand": "B",
+  "level": "g1",
+  "title": "Alive or Not?",
+  "titleVi": "Sống hay không sống?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-living-things",
+  "bytes": 382604,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 500,
+      "sha": "88d8a1bf721e8f76"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 22797,
+      "sha": "ea6b11241899f4f8"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 35661,
+      "sha": "0c4f34b5c51bd2ef"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 28845,
+      "sha": "09ed1acb7e5ab595"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 36141,
+      "sha": "de032124e874a4e4"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15693,
+      "sha": "a9b777dfc8a61801"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 22701,
+      "sha": "b4985ba02787b0c1"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 20109,
+      "sha": "184ece313c69335a"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 9645,
+      "sha": "a2f9f8b03ffb8438"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13197,
+      "sha": "db339061306bbcd9"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13484,
+      "sha": "027f58a537e4f820"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13340,
+      "sha": "ff4fd36e7dab96c2"
+    },
+    {
+      "path": "audio/w-alive.mp3",
+      "bytes": 11180,
+      "sha": "be766cc5fecb6f81"
+    },
+    {
+      "path": "audio/w-baby.mp3",
+      "bytes": 10316,
+      "sha": "c7acd6dd8713ed3d"
+    },
+    {
+      "path": "audio/w-breathe.mp3",
+      "bytes": 11180,
+      "sha": "78f7a2d8665ddf07"
+    },
+    {
+      "path": "audio/w-eat.mp3",
+      "bytes": 9164,
+      "sha": "a0d648c4fbec3da8"
+    },
+    {
+      "path": "audio/w-grow.mp3",
+      "bytes": 9884,
+      "sha": "215ea5de727b5cda"
+    },
+    {
+      "path": "audio/w-rock.mp3",
+      "bytes": 10172,
+      "sha": "7408e956e572ce2f"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 13406,
+      "sha": "a2168b7a18a00351"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 16036,
+      "sha": "1d4a873509223426"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19350,
+      "sha": "bce24c0c92ec4155"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15782,
+      "sha": "ff4055514d0acb51"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 20168,
+      "sha": "f232372f6a150b43"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3853,
+      "sha": "836792b558775e98"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

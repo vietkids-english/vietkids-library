@@ -1,0 +1,660 @@
+{
+ "id": "vn-ly-ong-trong",
+ "pack": "lib-vn-ly-ong-trong",
+ "title": "Ly Ong Trong the Giant",
+ "titleVi": "Lý Ông Trọng",
+ "emoji": "🗿",
+ "level": "g4",
+ "origin": "Vietnamese legend \"Ly Ong Trong\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A strong person uses strength to help others, and never forgets home.",
+  "vi": "Người mạnh dùng sức để giúp người, và không quên quê nhà.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "giant",
+   "vi": "người khổng lồ",
+   "img": "🗿",
+   "audio": "audio/w-giant.mp3"
+  },
+  {
+   "word": "strong",
+   "vi": "khỏe",
+   "img": "💪",
+   "audio": "audio/w-strong.mp3"
+  },
+  {
+   "word": "village",
+   "vi": "ngôi làng",
+   "img": "🏘️",
+   "audio": "audio/w-village.mp3"
+  },
+  {
+   "word": "emperor",
+   "vi": "hoàng đế",
+   "img": "👑",
+   "audio": "audio/w-emperor.mp3"
+  },
+  {
+   "word": "gate",
+   "vi": "cổng thành",
+   "img": "🏯",
+   "audio": "audio/w-gate.mp3"
+  },
+  {
+   "word": "statue",
+   "vi": "bức tượng",
+   "img": "🗽",
+   "audio": "audio/w-statue.mp3"
+  },
+  {
+   "word": "bronze",
+   "vi": "đồng",
+   "img": "🥉",
+   "audio": "audio/w-bronze.mp3"
+  },
+  {
+   "word": "temple",
+   "vi": "đền thờ",
+   "img": "⛩️",
+   "audio": "audio/w-temple.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🏘️ 🍚 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long, long ago, there was a village called Chem.",
+     "vi": "Ngày xửa ngày xưa, có một ngôi làng tên là Chem.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It stood beside the Red River, in today's Ha Noi.",
+     "vi": "Làng nằm bên sông Hồng, nay thuộc Ha Noi.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old story says a very unusual boy lived there.",
+     "vi": "Chuyện xưa kể rằng ở đó có một cậu bé rất lạ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His name was Ly Ong Trong. He grew and grew.",
+     "vi": "Tên cậu là Ly Ong Trong. Cậu cứ lớn mãi, lớn mãi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, his mother cooked rice for the whole family.",
+     "vi": "Một hôm, mẹ nấu cơm cho cả nhà.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She went out to pick some vegetables.",
+     "vi": "Bà ra vườn hái ít rau.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When she came back, the big pot was empty.",
+     "vi": "Khi bà quay vào, cái nồi to đã sạch trơn.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is our dinner?\" she asked.",
+     "vi": "\"Cơm tối đâu rồi?\" bà hỏi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was that for everybody?\" said Trong. \"I thought it was a snack.\"",
+     "vi": "\"Cơm của cả nhà ạ?\" Trong ngơ ngác. \"Con tưởng là bữa ăn vặt.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother sighed and washed more rice.",
+     "vi": "Mẹ thở dài rồi đi vo thêm gạo.",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚣 💪 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trong ate a lot, but he also worked a lot.",
+     "vi": "Trong ăn nhiều, nhưng làm cũng nhiều.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He carried water, wood and tired old buffaloes.",
+     "vi": "Chàng gánh nước, vác củi, cõng cả những con trâu già mỏi chân.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, people shouted by the river.",
+     "vi": "Một buổi sáng, ngoài bờ sông có tiếng kêu.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A big boat full of rice was stuck in the mud.",
+     "vi": "Một chiếc thuyền lớn chở đầy gạo mắc cạn trong bùn.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ten men pulled and pushed. The boat did not move at all.",
+     "vi": "Mười người đàn ông vừa kéo vừa đẩy. Thuyền chẳng nhúc nhích.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"May I help?\" asked Trong politely.",
+     "vi": "\"Cho cháu giúp một tay nhé?\" Trong lễ phép hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took the rope in one hand.",
+     "vi": "Chàng nắm dây bằng một tay.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pulled once. The boat slid into the deep water.",
+     "vi": "Chàng kéo một cái. Thuyền trôi tuột ra chỗ nước sâu.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everybody cheered, and the owner gave him a big basket of fish.",
+     "vi": "Ai nấy reo hò, chủ thuyền biếu chàng một rổ cá to.",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👑 📜 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "News about the strong young giant travelled far, over rivers and mountains.",
+     "vi": "Tin về chàng khổng lồ lan đi rất xa, qua bao sông núi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In those days, there was a great country to the north.",
+     "vi": "Thời ấy, ở phương bắc có một nước lớn.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Our king wanted peace with its emperor.",
+     "vi": "Vua nước ta muốn giữ hòa bình với hoàng đế nước ấy.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the king asked Trong to go north and help.",
+     "vi": "Vì thế vua cử Trong sang phương bắc giúp một tay.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If I go, maybe our village will live in peace,\" said Trong.",
+     "vi": "\"Con đi thì biết đâu làng mình được yên ổn,\" Trong đáp.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His mother made him a rice ball for the long road.",
+     "vi": "Mẹ nắm cho con một nắm cơm đi đường xa.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was as big as a baby buffalo.",
+     "vi": "Nắm cơm to bằng con nghé.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Eat it slowly,\" she said, with tears in her eyes.",
+     "vi": "\"Ăn từ từ thôi con,\" bà dặn, mắt rưng rưng.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐎 😱 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The emperor looked up at Trong, and then up some more.",
+     "vi": "Hoàng đế ngước nhìn Trong, rồi phải ngước thêm nữa.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please guard the gate at our far border,\" he said.",
+     "vi": "\"Nhờ tráng sĩ giữ cửa ải nơi biên giới xa,\" ngài nói.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Robbers often rode there to take food and horses.",
+     "vi": "Bọn cướp hay phi ngựa tới đó cướp lương và ngựa.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, Trong saw a cloud of dust.",
+     "vi": "Một buổi chiều, Trong thấy bụi bay mù mịt.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He politely stood up. His shadow covered the road, the horses and the hill.",
+     "vi": "Chàng lễ phép đứng dậy. Bóng chàng phủ kín con đường, đàn ngựa và cả quả đồi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The riders looked up. Their mouths fell open.",
+     "vi": "Bọn cướp ngẩng lên. Há hốc mồm.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They turned their horses and raced away.",
+     "vi": "Chúng quay ngựa phi thẳng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trong stood there with his hand in the air.",
+     "vi": "Trong đứng đó, tay vẫn còn giơ.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I only wanted to say hello,\" he said.",
+     "vi": "\"Ta chỉ định chào một câu thôi mà,\" chàng nói.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌙 🍚 🏞️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The robbers did not come back for a long time.",
+     "vi": "Rất lâu sau đó, bọn cướp không dám quay lại.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trong was a hero. But at night, he felt alone.",
+     "vi": "Trong thành anh hùng. Nhưng đêm đến, chàng thấy cô đơn.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He missed his mother's rice, hot from the clay pot.",
+     "vi": "Chàng nhớ cơm mẹ, nóng hổi từ nồi đất.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He missed the Red River and the sound of frogs.",
+     "vi": "Chàng nhớ sông Hồng và tiếng ếch nhái.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, he went to the emperor. \"Please let me go home.\"",
+     "vi": "Cuối cùng, chàng đến gặp hoàng đế. \"Xin cho thần về quê.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stay,\" said the emperor. \"I will give you gold and a fine house.\"",
+     "vi": "\"Ở lại đi,\" hoàng đế nói. \"Ta sẽ ban vàng và nhà đẹp.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you. But my village is not there.\"",
+     "vi": "\"Đa tạ bệ hạ. Nhưng ở đó không có làng của thần.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor was sorry, but he let him go.",
+     "vi": "Hoàng đế tiếc lắm, nhưng cũng để chàng về.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👴 🧒 🏡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trong came home to Chem.",
+     "vi": "Trong trở về làng Chem.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He smelled the rice before he saw the houses.",
+     "vi": "Chưa thấy nhà, chàng đã ngửi thấy mùi cơm.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The years passed. His black hair turned white.",
+     "vi": "Năm tháng qua đi. Tóc đen đã bạc trắng.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children rode on his shoulders to pick fruit.",
+     "vi": "Trẻ con ngồi trên vai ông hái quả.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, a messenger arrived from the north.",
+     "vi": "Một hôm, có sứ giả từ phương bắc tới.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The robbers have returned. The emperor needs you.\"",
+     "vi": "\"Giặc cướp đã quay lại. Hoàng đế cần ngài.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trong looked at the river for a long time.",
+     "vi": "Ông nhìn dòng sông rất lâu.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am old now,\" he said. \"My legs want to stay here.\"",
+     "vi": "\"Ta già rồi,\" ông nói. \"Đôi chân ta muốn ở lại đây.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He never went back. He stayed home for the rest of his life.",
+     "vi": "Ông không trở lại nữa. Ông ở quê cho đến cuối đời.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🗽 🥉 🏯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The old story says the emperor then had an idea.",
+     "vi": "Chuyện xưa kể rằng hoàng đế bèn nghĩ ra một kế.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Make me another Ly Ong Trong!\" he said.",
+     "vi": "\"Làm cho ta một Ly Ong Trong khác!\" ngài phán.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Workers made a giant statue from bronze.",
+     "vi": "Thợ đúc một bức tượng khổng lồ bằng đồng.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had his face, his hair and his big hands.",
+     "vi": "Tượng có khuôn mặt, mái tóc và đôi bàn tay to của ông.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The statue was hollow. People could hide inside it.",
+     "vi": "Bên trong tượng rỗng. Người có thể nấp trong đó.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They put it at a gate and pulled ropes inside. Its arms moved!",
+     "vi": "Họ đặt tượng ở cổng thành rồi kéo dây bên trong. Tay tượng cử động!",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The robbers rode up again. The giant slowly raised his hand.",
+     "vi": "Bọn cướp lại phi ngựa tới. Người khổng lồ từ từ giơ tay lên.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is still here!\" they cried.",
+     "vi": "\"Ông ta vẫn còn ở đây!\" chúng la.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And they ran away, faster than before.",
+     "vi": "Rồi chúng chạy, còn nhanh hơn lần trước.",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "⛩️ 🎊 🧒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Chem village never forgot him.",
+     "vi": "Làng Chem không bao giờ quên ông.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, there is a very old temple there for Ly Ong Trong.",
+     "vi": "Ngày nay, ở đó có đình Chèm rất cổ thờ Ly Ong Trong.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It looks out over the Red River.",
+     "vi": "Đình trông ra sông Hồng.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every summer, the village holds a festival for him.",
+     "vi": "Mỗi mùa hè, làng mở hội tưởng nhớ ông.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are drums, flags and boats on the water.",
+     "vi": "Có trống, có cờ, có thuyền trên sông.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This year, Lan visited with her family.",
+     "vi": "Năm nay, Lan cùng gia đình đến thăm.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She stood by the temple gate and put her hand on her head.",
+     "vi": "Cô bé đứng bên cổng đình, đặt tay lên đỉnh đầu.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How tall was he?\" she asked.",
+     "vi": "\"Ông cao bao nhiêu ạ?\" cô bé hỏi.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very tall,\" said her father. \"Eat your rice, and we will see.\"",
+     "vi": "\"Cao lắm,\" bố đáp. \"Con cứ chịu ăn cơm đi rồi biết.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan thought about it. \"But not the whole pot!\"",
+     "vi": "Lan nghĩ một lát. \"Nhưng không ăn cả nồi đâu ạ!\"",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-ly-ong-trong-q1",
+   "type": "choice",
+   "prompt": "What did young Trong eat by himself?",
+   "promptVi": "Cậu bé Trong một mình ăn hết gì?",
+   "img": "🍚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A basket of fish."
+    },
+    {
+     "text": "A buffalo."
+    },
+    {
+     "text": "The family's pot of rice."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-ly-ong-trong-q2",
+   "type": "choice",
+   "prompt": "How did he help the boat?",
+   "promptVi": "Chàng giúp chiếc thuyền thế nào?",
+   "img": "🚣",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He carried it home."
+    },
+    {
+     "text": "He blew on it."
+    },
+    {
+     "text": "He pulled it with one hand."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-ly-ong-trong-q3",
+   "type": "choice",
+   "prompt": "Why did Trong want to leave the north?",
+   "promptVi": "Vì sao Trong muốn rời phương bắc?",
+   "img": "🏡",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He missed home."
+    },
+    {
+     "text": "He had no food."
+    },
+    {
+     "text": "He was afraid of robbers."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-ly-ong-trong-q4",
+   "type": "choice",
+   "prompt": "Why did the robbers run from the statue?",
+   "promptVi": "Vì sao giặc bỏ chạy khi thấy tượng?",
+   "img": "🗽",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It was on fire."
+    },
+    {
+     "text": "It shot arrows."
+    },
+    {
+     "text": "They thought it was the real giant."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-ly-ong-trong-q5",
+   "type": "choice",
+   "prompt": "What does Chem village do to remember him?",
+   "promptVi": "Làng Chem làm gì để nhớ ông?",
+   "img": "⛩️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It builds a boat for the emperor."
+    },
+    {
+     "text": "It cooks fish for robbers."
+    },
+    {
+     "text": "It holds a summer festival at his temple."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

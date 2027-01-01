@@ -1,0 +1,570 @@
+{
+ "id": "puss-boots",
+ "pack": "lib-puss-boots",
+ "title": "Puss in Boots",
+ "titleVi": "Chú mèo đi hia",
+ "emoji": "👢",
+ "level": "g4",
+ "origin": "Charles Perrault (1697)",
+ "originVi": "Truyện cổ Perrault (1697)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Clever thinking helps, and the truth helps you keep good friends.",
+  "vi": "Trí thông minh giúp ích, còn sự thật giúp ta giữ được bạn tốt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "miller",
+   "vi": "ông thợ xay",
+   "img": "🌾",
+   "audio": "audio/w-miller.mp3"
+  },
+  {
+   "word": "boots",
+   "vi": "đôi ủng/hia",
+   "img": "👢",
+   "audio": "audio/w-boots.mp3"
+  },
+  {
+   "word": "bag",
+   "vi": "cái túi",
+   "img": "👜",
+   "audio": "audio/w-bag.mp3"
+  },
+  {
+   "word": "king",
+   "vi": "nhà vua",
+   "img": "🤴",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "clever",
+   "vi": "thông minh",
+   "img": "💡",
+   "audio": "audio/w-clever.mp3"
+  },
+  {
+   "word": "castle",
+   "vi": "lâu đài",
+   "img": "🏰",
+   "audio": "audio/w-castle.mp3"
+  },
+  {
+   "word": "ogre",
+   "vi": "yêu tinh",
+   "img": "👹",
+   "audio": "audio/w-ogre.mp3"
+  },
+  {
+   "word": "mouse",
+   "vi": "con chuột",
+   "img": "🐭",
+   "audio": "audio/w-mouse.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🌾 👦 🐱 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An old miller died, and his three sons shared his things.",
+     "vi": "Ông thợ xay già qua đời, ba người con chia gia tài.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first son got the mill. The second son got the donkey.",
+     "vi": "Anh cả được cối xay. Anh hai được con lừa.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The youngest son, Tom, got the cat.",
+     "vi": "Cậu út tên Tom được con mèo.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom sat on the step and looked at it.",
+     "vi": "Tom ngồi trên bậc cửa nhìn nó.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A mill makes flour. A donkey carries bags,\" he said. \"What does a cat do?\"",
+     "vi": "\"Cối xay thì ra bột. Lừa thì chở hàng,\" cậu nói. \"Còn mèo làm được gì?\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He answered himself. \"It sleeps on my shirt!\"",
+     "vi": "Rồi cậu tự đáp: \"Ngủ đè lên áo tôi chứ gì!\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat opened one eye. \"I also sleep on your socks,\" it said.",
+     "vi": "Con mèo hé một mắt. \"Tôi còn ngủ trên tất của cậu nữa,\" nó nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom almost fell off the step. \"You can talk!\"",
+     "vi": "Tom suýt ngã khỏi bậc cửa. \"Mày biết nói!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "👢 👜 💰 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Of course I can talk,\" said the cat. \"Don't be sad. Buy me boots and a bag, master.\"",
+     "vi": "\"Tất nhiên tôi biết nói,\" mèo đáp. \"Đừng buồn, cậu chủ. Sắm cho tôi đôi hia và cái túi nhé.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom had only one coin. It was for his bread.",
+     "vi": "Tom chỉ còn đúng một đồng. Đó là tiền mua bánh mì.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Boots? For a cat?\" asked Tom.",
+     "vi": "\"Hia ấy à? Cho mèo?\" Tom hỏi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clever cats need dry feet,\" said the cat.",
+     "vi": "\"Mèo thông minh thì chân phải khô ráo,\" mèo nói.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom thought for a long time. Then he spent his last coin.",
+     "vi": "Tom nghĩ mãi. Rồi cậu tiêu nốt đồng tiền cuối cùng.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat put on the boots and stood up on two legs.",
+     "vi": "Mèo xỏ hia rồi đứng thẳng trên hai chân.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walked up and down. Squeak, squeak! \"Now call me Puss in Boots.\"",
+     "vi": "Nó đi qua đi lại. Cót két, cót két! \"Từ nay cứ gọi tôi là Mèo Đi Hia.\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐇 👜 🤴 🎁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Puss put fresh green leaves in his bag. He left it open in a field.",
+     "vi": "Mèo bỏ rau xanh vào túi, rồi để túi mở miệng giữa cánh đồng.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he lay very still, like an old sock.",
+     "vi": "Rồi nó nằm im re, y như chiếc tất cũ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fat rabbit hopped in to eat. Puss pulled the string. Got you!",
+     "vi": "Một chú thỏ béo nhảy vào ăn. Mèo giật dây. Tóm được rồi!",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not eat it. He took it to the King.",
+     "vi": "Nó không ăn. Nó mang thỏ đến dâng nhà vua.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your Majesty,\" he said, \"this is a present from my master, the Marquis of Carabas.\"",
+     "vi": "\"Tâu bệ hạ,\" nó nói, \"đây là quà của chủ tôi, Hầu tước Carabas.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The King loved rabbit pie. \"What a kind Marquis!\" he said.",
+     "vi": "Vua rất mê bánh nhân thỏ. \"Hầu tước tốt quá!\" ngài nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All month, Puss brought more presents. Tom knew nothing about his grand new name.",
+     "vi": "Cả tháng ấy, mèo mang quà đến đều đều. Tom chẳng hề biết mình có tên mới oai thế.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏞️ 🆘 🤴 👸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, the King and the princess drove by the river.",
+     "vi": "Một hôm, vua và công chúa đi xe ngang bờ sông.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Master, quick!\" said Puss. \"Take a bath in the river!\"",
+     "vi": "\"Cậu chủ, mau lên!\" mèo giục. \"Xuống sông tắm đi!\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now? The water is freezing!\" But Tom jumped in.",
+     "vi": "\"Bây giờ á? Nước lạnh cóng!\" Nhưng Tom vẫn nhảy xuống.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puss hid Tom's old clothes under a stone.",
+     "vi": "Mèo giấu bộ quần áo cũ của Tom dưới một hòn đá.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he ran to the road. \"Help! Help! The Marquis of Carabas has no clothes!\"",
+     "vi": "Rồi nó chạy ra đường. \"Cứu với! Cứu với! Hầu tước Carabas mất hết quần áo rồi!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The King remembered the rabbit pies. He sent a warm cloak and a fine blue suit.",
+     "vi": "Vua nhớ đến những cái bánh thỏ. Ngài sai đưa áo choàng ấm và một bộ đồ xanh thật đẹp.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom looked very handsome. The princess smiled, and Tom turned red.",
+     "vi": "Tom trông bảnh hẳn lên. Công chúa mỉm cười, còn Tom đỏ cả mặt.",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌾 🐱 👨‍🌾 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Puss ran ahead of the carriage. He met some tired people in a wheat field.",
+     "vi": "Mèo chạy trước cỗ xe. Nó gặp mấy người thợ mệt lử trên ruộng lúa mì.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who owns this field?\" he asked.",
+     "vi": "\"Ruộng này của ai?\" mèo hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ogre,\" said an old reaper. \"He takes our wheat and leaves us the dry grass.\"",
+     "vi": "\"Của lão yêu tinh,\" một bác thợ gặt đáp. \"Lúa lão lấy hết, chỉ chừa cho chúng tôi rơm khô.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please help me,\" said Puss. \"Tell the King it belongs to the Marquis of Carabas.\"",
+     "vi": "\"Giúp tôi với,\" mèo nói. \"Bác hãy tâu vua rằng ruộng này của Hầu tước Carabas.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puss made a promise too. \"I will try to send the ogre away.\"",
+     "vi": "Mèo cũng hứa lại: \"Tôi sẽ tìm cách tống lão yêu tinh đi.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The reaper scratched his beard. \"A cat in boots? Well, why not!\"",
+     "vi": "Bác thợ gặt gãi râu. \"Mèo đi hia à? Thôi được, sao lại không!\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the King asked, and everyone shouted, \"The Marquis of Carabas!\"",
+     "vi": "Lát sau vua hỏi, ai nấy đều hô to: \"Của Hầu tước Carabas!\"",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏰 👹 🦁 🐱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Puss came to the ogre's castle. The ogre was as big as two doors.",
+     "vi": "Mèo đến lâu đài của yêu tinh. Lão to bằng hai cái cửa ghép lại.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I hear you can change into any animal,\" said Puss. \"Even a lion?\"",
+     "vi": "\"Nghe nói ngài hóa được thành bất cứ con vật nào,\" mèo nói. \"Cả sư tử ư?\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Poof! A huge lion stood there and roared.",
+     "vi": "Bụp! Một con sư tử khổng lồ hiện ra và gầm vang.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puss jumped up high, under the roof. But his boots were very slippery!",
+     "vi": "Mèo phóng tít lên sát mái. Nhưng đôi hia trơn ơi là trơn!",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He slid down, grabbed a lamp, and swung like a wet sock.",
+     "vi": "Nó trượt xuống, vớ được cái đèn treo, đu đưa như chiếc tất ướt.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very good!\" he called. His tail was shaking. \"Please change back now!\"",
+     "vi": "\"Giỏi quá!\" mèo gọi, đuôi run bần bật. \"Xin ngài biến lại đi ạ!\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ogre laughed and became an ogre again.",
+     "vi": "Yêu tinh cười ha hả và trở lại nguyên hình.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐭 🐾 👹 ~😎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Puss climbed down and fixed his boots.",
+     "vi": "Mèo leo xuống, chỉnh lại đôi hia.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A lion is easy for a big man like you,\" he said. \"Big into big! Where is the trick?\"",
+     "vi": "\"Người to như ngài hóa sư tử thì dễ quá,\" nó nói. \"To hóa to thì có gì tài?\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he sighed. \"But a mouse? No, that is too hard, even for you.\"",
+     "vi": "Rồi nó thở dài: \"Còn chuột ấy à? Không, khó quá, đến ngài cũng chịu thôi.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The proud ogre's face turned purple. \"Too hard? For me? Watch!\"",
+     "vi": "Mặt lão yêu tinh kiêu ngạo tím lại. \"Khó à? Với ta ấy à? Xem đây!\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Poof! A tiny brown mouse ran across the floor.",
+     "vi": "Bụp! Một con chuột nâu bé tí chạy ngang sàn.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Pounce! Gulp! And that was the end of the ogre.",
+     "vi": "Vồ! Ực! Thế là hết đời lão yêu tinh.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puss licked his paw. \"A little salty,\" he said.",
+     "vi": "Mèo liếm chân. \"Hơi mặn,\" nó nói.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he swept the floor and opened the front gate.",
+     "vi": "Rồi nó quét sàn và mở toang cổng lớn.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏰 👸 👦 🌾 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The carriage arrived. Puss bowed. \"Welcome to the Marquis's castle!\"",
+     "vi": "Xe vua đến nơi. Mèo cúi chào. \"Kính mời vào lâu đài của Hầu tước!\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom's legs shook. He took the princess to one side.",
+     "vi": "Chân Tom run lẩy bẩy. Cậu mời công chúa ra một góc.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am not a Marquis,\" he said. \"I am only a miller's son. I have nothing but a cat.\"",
+     "vi": "\"Tôi không phải Hầu tước,\" cậu nói. \"Tôi chỉ là con ông thợ xay. Tôi chẳng có gì ngoài một con mèo.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The princess laughed. \"Thank you for the truth. I like it better than a big name.\"",
+     "vi": "Công chúa bật cười. \"Cảm ơn anh đã nói thật. Tôi quý lời thật hơn một cái tên oai.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later they married. The fields went back to the people who worked there.",
+     "vi": "Về sau hai người cưới nhau. Ruộng đồng được trả cho những người cày cấy.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The King gave Puss a very important job. He still chased mice, but only for fun.",
+     "vi": "Nhà vua phong cho mèo một chức quan to. Nó vẫn đuổi chuột, nhưng chỉ cho vui.",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "puss-boots-q1",
+   "type": "choice",
+   "prompt": "What did Tom get from his father?",
+   "promptVi": "Tom được cha để lại gì?",
+   "img": "👦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A cat."
+    },
+    {
+     "text": "A mill."
+    },
+    {
+     "text": "A donkey."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "puss-boots-q2",
+   "type": "choice",
+   "prompt": "What did the cat ask Tom to buy?",
+   "promptVi": "Mèo xin Tom mua gì?",
+   "img": "👢",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Fish and milk."
+    },
+    {
+     "text": "Boots and a bag."
+    },
+    {
+     "text": "A hat and a coat."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "puss-boots-q3",
+   "type": "choice",
+   "prompt": "Who did Puss give the rabbits to?",
+   "promptVi": "Mèo đem thỏ biếu ai?",
+   "img": "🐇",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The King."
+    },
+    {
+     "text": "The reaper."
+    },
+    {
+     "text": "The ogre."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "puss-boots-q4",
+   "type": "choice",
+   "prompt": "Why did Puss ask the ogre to be a mouse?",
+   "promptVi": "Vì sao mèo bảo yêu tinh hóa chuột?",
+   "img": "🐭",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Mice are good friends."
+    },
+    {
+     "text": "The King liked mice."
+    },
+    {
+     "text": "A mouse is easy to catch."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "puss-boots-q5",
+   "type": "choice",
+   "prompt": "Why did the princess like Tom in the end?",
+   "promptVi": "Vì sao cuối cùng công chúa quý Tom?",
+   "img": "👸",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He had a big mill."
+    },
+    {
+     "text": "He told her the truth."
+    },
+    {
+     "text": "He was a real Marquis."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-under-sea",
+  "strand": "A",
+  "level": "k",
+  "title": "Under the Sea",
+  "titleVi": "Dưới đáy biển",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-under-sea",
+  "bytes": 322149,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 507,
+      "sha": "88b1567116f8c3b5"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 11565,
+      "sha": "02601db48055d608"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 9069,
+      "sha": "57780cf743832d05"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 12717,
+      "sha": "4da0ab9a24e45f60"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 11757,
+      "sha": "965e771a7512e6d4"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 12429,
+      "sha": "9f634635401167c3"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 15788,
+      "sha": "4c47de953cd048bd"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 26253,
+      "sha": "41b8170cd8e1c1ac"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13005,
+      "sha": "6073c4220d68b09a"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13389,
+      "sha": "522d6f49914869e1"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 9933,
+      "sha": "49d61585aedb14d4"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13340,
+      "sha": "540faaa3bda39dd9"
+    },
+    {
+      "path": "audio/w-crab.mp3",
+      "bytes": 9884,
+      "sha": "aaffbf4a11960b37"
+    },
+    {
+      "path": "audio/w-fish.mp3",
+      "bytes": 9452,
+      "sha": "03b0ae7a62a421d0"
+    },
+    {
+      "path": "audio/w-octopus.mp3",
+      "bytes": 12188,
+      "sha": "4aa78deb5324d612"
+    },
+    {
+      "path": "audio/w-starfish.mp3",
+      "bytes": 12332,
+      "sha": "434420250f37d81b"
+    },
+    {
+      "path": "audio/w-turtle.mp3",
+      "bytes": 10316,
+      "sha": "61f634f6109250f5"
+    },
+    {
+      "path": "audio/w-whale.mp3",
+      "bytes": 10748,
+      "sha": "593b9da075e6ba23"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 13722,
+      "sha": "733649dcc6c2f5d5"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 29914,
+      "sha": "5426cffde15cad12"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19566,
+      "sha": "950093b291fe5225"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 11528,
+      "sha": "edea4cf81d019005"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 8088,
+      "sha": "0dc4a53717016c74"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 21110,
+      "sha": "643cca9d069ca75d"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3549,
+      "sha": "bea8b966a84bcf2f"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

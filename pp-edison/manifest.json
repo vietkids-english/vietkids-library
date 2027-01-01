@@ -1,0 +1,143 @@
+{
+  "id": "lib-pp-edison",
+  "strand": "B",
+  "level": "g1",
+  "title": "Thomas Edison's Light",
+  "titleVi": "Bóng đèn của Thomas Edison",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-edison",
+  "bytes": 446487,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 541,
+      "sha": "06f576c0ca1e5a3c"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 29805,
+      "sha": "58f753b263af6e0b"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 43821,
+      "sha": "bc9c797d5f5c2c61"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 31341,
+      "sha": "30cb4a1eb71bd456"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 14157,
+      "sha": "332ea22d7c762822"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22509,
+      "sha": "499c72ee93dac30f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25197,
+      "sha": "1bf409ff0ea9df77"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 13293,
+      "sha": "e9a6c37e85c9b528"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 23085,
+      "sha": "083b94fa110be3f3"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 17133,
+      "sha": "3d1c53538fd6aa52"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11949,
+      "sha": "98dacd6fd65cb376"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 7917,
+      "sha": "5db1073f919c4eda"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16508,
+      "sha": "922ccdc45d1ba64c"
+    },
+    {
+      "path": "audio/w-dark.mp3",
+      "bytes": 10460,
+      "sha": "e22c8b8734b11ec0"
+    },
+    {
+      "path": "audio/w-electricity.mp3",
+      "bytes": 12620,
+      "sha": "1e9f8b45177c593d"
+    },
+    {
+      "path": "audio/w-idea.mp3",
+      "bytes": 9596,
+      "sha": "2eeb5fdd628367eb"
+    },
+    {
+      "path": "audio/w-inventor.mp3",
+      "bytes": 12332,
+      "sha": "beab3dffdae29623"
+    },
+    {
+      "path": "audio/w-light-bulb.mp3",
+      "bytes": 11756,
+      "sha": "1094e83ab777b713"
+    },
+    {
+      "path": "audio/w-try.mp3",
+      "bytes": 10748,
+      "sha": "c8c240b119c3d5e2"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12864,
+      "sha": "3de39e6fc0031578"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 31368,
+      "sha": "1bf7911dd468ec10"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 25614,
+      "sha": "9c7d7c36c0c6313b"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 21050,
+      "sha": "51bd1efb29cf311f"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 26630,
+      "sha": "80a06413322a5b2a"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4193,
+      "sha": "39df11bdec7890dc"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

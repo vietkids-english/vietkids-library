@@ -1,0 +1,766 @@
+{
+ "id": "eighty-days-8",
+ "pack": "lib-eighty-days-8",
+ "title": "Eighty Days 8: The Lost Day",
+ "titleVi": "80 ngày vòng quanh thế giới 8: Một ngày bị bỏ quên",
+ "emoji": "🕰️",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1872)",
+ "originVi": "Tiểu thuyết của Jules Verne (1872) · Chương 8",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Love and friends are worth more than money.",
+  "vi": "Tình yêu và bạn bè quý hơn tiền bạc.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cargo",
+   "vi": "hàng hóa chở trên tàu",
+   "img": "📦",
+   "audio": "audio/w-cargo.mp3"
+  },
+  {
+   "word": "coal",
+   "vi": "than đá",
+   "img": "🪨",
+   "audio": "audio/w-coal.mp3"
+  },
+  {
+   "word": "mast",
+   "vi": "cột buồm",
+   "img": "⛵",
+   "audio": "audio/w-mast.mp3"
+  },
+  {
+   "word": "arrest",
+   "vi": "bắt giữ",
+   "img": "👮",
+   "audio": "audio/w-arrest.mp3"
+  },
+  {
+   "word": "customs house",
+   "vi": "nhà hải quan",
+   "img": "🛃",
+   "audio": "audio/w-customs-house.mp3"
+  },
+  {
+   "word": "church",
+   "vi": "nhà thờ",
+   "img": "⛪",
+   "audio": "audio/w-church.mp3"
+  },
+  {
+   "word": "wedding",
+   "vi": "đám cưới",
+   "img": "💒",
+   "audio": "audio/w-wedding.mp3"
+  },
+  {
+   "word": "degree",
+   "vi": "độ (đo góc)",
+   "img": "📐",
+   "audio": "audio/w-degree.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🚢 📦 😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The China was gone, and London was still an ocean away. But Mr. Fogg did not give up.",
+     "vi": "Tàu China đã đi mất, mà Luân Đôn vẫn còn cách cả một đại dương. Nhưng ông Fogg không bỏ cuộc.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the twelfth of December, he found a cargo ship, the Henrietta. Its captain was a loud man called Speedy.",
+     "vi": "Ngày mười hai tháng Mười Hai, ông tìm được một tàu hàng tên Henrietta. Thuyền trưởng là một người to mồm tên Speedy.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take us to Liverpool,\" said Mr. Fogg.",
+     "vi": "\"Xin đưa chúng tôi đến Liverpool,\" ông Fogg nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No!\" shouted the captain. \"I am going to Bordeaux, in France. I do not carry people. People talk!\"",
+     "vi": "\"Không!\" thuyền trưởng quát. \"Tôi đi Bordeaux bên Pháp. Tôi không chở người. Người thì hay lắm lời!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then take us to Bordeaux,\" said Mr. Fogg. \"I will pay two thousand dollars for each person.\"",
+     "vi": "\"Vậy xin đưa chúng tôi đến Bordeaux,\" ông Fogg nói. \"Tôi trả hai nghìn đô mỗi người.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Captain Speedy stopped shouting at once. There were four people. That made eight thousand dollars!",
+     "vi": "Thuyền trưởng Speedy nín bặt. Có bốn người. Vị chi là tám nghìn đô!",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Get on board,\" he said. \"But no talking.\"",
+     "vi": "\"Lên tàu đi,\" ông ta nói. \"Nhưng cấm nói chuyện.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "⚓ 🚪 🤬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day later, the ship was not going to Bordeaux. It was going to Liverpool.",
+     "vi": "Một ngày sau, con tàu không đi Bordeaux nữa. Nó đang đi Liverpool.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg made friends with the sailors. He paid them well, and they did not love their captain much.",
+     "vi": "Ông Fogg đã làm thân với thủy thủ. Ông trả công họ hậu hĩnh, mà họ cũng chẳng mến gì thuyền trưởng.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now Mr. Fogg stood at the wheel. Captain Speedy was locked in his own cabin.",
+     "vi": "Giờ ông Fogg đứng cầm lái. Còn thuyền trưởng Speedy bị khóa trong chính phòng mình.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pirates!\" he roared through the door. \"Thieves! Let me out!\"",
+     "vi": "\"Đồ cướp biển!\" ông ta gầm qua cánh cửa. \"Quân trộm cắp! Thả ta ra!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Would you like some lunch, Captain?\" asked Passepartout politely.",
+     "vi": "\"Thuyền trưởng dùng bữa trưa chứ ạ?\" Passepartout lễ phép hỏi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was a long silence. \"What is it?\" asked the captain.",
+     "vi": "Im lặng một hồi lâu. \"Món gì?\" thuyền trưởng hỏi.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Chicken soup,\" said Passepartout.",
+     "vi": "\"Súp gà ạ,\" Passepartout đáp.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bring it,\" said the captain. \"Then I will shout again.\"",
+     "vi": "\"Mang vào đây,\" thuyền trưởng nói. \"Ăn xong ta quát tiếp.\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🪨 🔥 🪓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the eighteenth, a sailor ran up. \"The coal is almost finished, sir!\"",
+     "vi": "Ngày mười tám, một thủy thủ chạy lên. \"Thưa ông, than sắp hết rồi!\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg sent for Captain Speedy. \"I want to buy your ship,\" he said.",
+     "vi": "Ông Fogg cho mời thuyền trưởng Speedy. \"Tôi muốn mua con tàu của ông,\" ông nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never!\" shouted the captain. \"Not for all the gold in the world!\"",
+     "vi": "\"Không đời nào!\" thuyền trưởng quát. \"Có đem hết vàng trên đời cũng không!\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will give you sixty thousand dollars,\" said Mr. Fogg. \"I only want to burn the wood. The iron is still yours.\"",
+     "vi": "\"Tôi trả ông sáu mươi nghìn đô,\" ông Fogg nói. \"Tôi chỉ cần đốt phần gỗ. Phần sắt vẫn là của ông.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The captain's red face slowly became a happy face. It was a very old ship.",
+     "vi": "Khuôn mặt đỏ gay của thuyền trưởng từ từ tươi roi rói. Con tàu này cũ lắm rồi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My dear friend!\" he cried, and he shook Mr. Fogg's hand.",
+     "vi": "\"Ôi, ông bạn quý của tôi!\" ông ta reo lên, nắm chặt tay ông Fogg mà lắc.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon they were burning the cabins, the chairs, the doors and even the masts.",
+     "vi": "Chẳng mấy chốc, họ đem đốt buồng ngủ, ghế, cửa và cả cột buồm.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👮 🛃 ⛓️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They reached Ireland, took a night train and then a fast boat.",
+     "vi": "Họ đến Ireland, đi chuyến tàu hỏa đêm, rồi đáp một chiếc tàu thủy cao tốc.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "By Mr. Fogg's diary, it was twenty to twelve in the morning on the twenty-first of December. They were in Liverpool.",
+     "vi": "Theo sổ của ông Fogg, lúc đó là mười hai giờ kém hai mươi trưa ngày hai mươi mốt tháng Mười Hai. Họ đã ở Liverpool.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "London was only six hours away. He had plenty of time!",
+     "vi": "Từ đây về Luân Đôn chỉ mất sáu tiếng. Còn dư dả thời gian!",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Fix laid his hand on Mr. Fogg's shoulder.",
+     "vi": "Đúng lúc ấy, Fix đặt tay lên vai ông Fogg.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Phileas Fogg,\" he said, \"we are on English ground. I arrest you in the name of the Queen.\"",
+     "vi": "\"Phileas Fogg,\" ông ta nói, \"ta đang ở trên đất Anh. Tôi nhân danh Nữ hoàng bắt giữ ông.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They locked Mr. Fogg in the customs house. He sat down on a wooden bench and put his watch on the table.",
+     "vi": "Họ nhốt ông Fogg trong nhà hải quan. Ông ngồi xuống ghế gỗ, đặt chiếc đồng hồ lên bàn.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout cried outside the door. \"Why did I not tell him?\"",
+     "vi": "Passepartout khóc ngoài cửa. \"Sao mình không nói với ông từ trước?\"",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏃 😰 🔓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At one o'clock, the hands of the watch moved. At two o'clock, they still moved.",
+     "vi": "Một giờ, kim đồng hồ nhích đi. Hai giờ, kim vẫn nhích.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At twenty-seven minutes to three, the door flew open. Fix ran in, with his hair standing up.",
+     "vi": "Ba giờ kém hai mươi bảy phút, cửa bật tung. Fix lao vào, tóc dựng ngược.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir,\" he said, and he could hardly speak. \"I am so sorry. The real thief... he was caught three days ago!",
+     "vi": "\"Thưa ông,\" ông ta thở không ra hơi. \"Tôi vô cùng xin lỗi. Tên trộm thật... bị bắt ba hôm trước rồi!",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You are free.\"",
+     "vi": "Ông được tự do.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg stood up. He looked at Fix for a very long time.",
+     "vi": "Ông Fogg đứng dậy. Ông nhìn Fix rất lâu.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not say one word. Fix wished that the floor would open and swallow him.",
+     "vi": "Ông không nói một lời. Fix chỉ ước sàn nhà nứt ra mà nuốt chửng mình.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Mr. Fogg put his watch in his pocket. \"A train to London,\" he said. \"A special one. Now.\"",
+     "vi": "Rồi ông Fogg bỏ đồng hồ vào túi. \"Một chuyến tàu đi Luân Đôn,\" ông nói. \"Tàu riêng. Ngay bây giờ.\"",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚂 🕘 💔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The special train raced across England. The engineer did his best, but there was trouble on the line.",
+     "vi": "Chuyến tàu riêng phóng băng băng qua nước Anh. Người lái tàu cố hết sức, nhưng đường ray lại trục trặc.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When they reached London, all the clocks showed ten minutes to nine.",
+     "vi": "Khi đến Luân Đôn, mọi đồng hồ đều chỉ chín giờ kém mười.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were five minutes late.",
+     "vi": "Họ trễ năm phút.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Around the whole world, through storms and snow, and they were five minutes late!",
+     "vi": "Đi trọn một vòng thế giới, qua bão qua tuyết, vậy mà trễ năm phút!",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg had lost. His money was gone.",
+     "vi": "Ông Fogg đã thua. Tiền bạc mất sạch.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please buy something for supper,\" he said quietly. \"Then we will go home.\"",
+     "vi": "\"Anh mua chút gì cho bữa tối nhé,\" ông khẽ nói. \"Rồi ta về nhà.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In his bedroom, Passepartout found his gas lamp. It was still burning. It burned all that time.",
+     "vi": "Trong phòng ngủ, Passepartout thấy ngọn đèn ga của mình. Nó vẫn cháy. Nó đã cháy suốt từ hôm ấy.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🕯️ 👩 ❤️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "All the next day, Mr. Fogg stayed in his room. In the evening, he asked to see Aouda.",
+     "vi": "Suốt ngày hôm sau, ông Fogg ở lì trong phòng. Đến tối, ông xin gặp Aouda.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Forgive me,\" he said. \"I brought you to England when I was rich. Now I have almost nothing.\"",
+     "vi": "\"Xin cô thứ lỗi,\" ông nói. \"Tôi đưa cô đến Anh khi còn giàu. Giờ tôi gần như trắng tay.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You saved my life,\" said Aouda. \"Who will take care of you now?\"",
+     "vi": "\"Ông đã cứu mạng tôi,\" Aouda nói. \"Giờ ai sẽ chăm sóc ông?\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody,\" said Mr. Fogg. \"I am used to it.\"",
+     "vi": "\"Chẳng ai cả,\" ông Fogg đáp. \"Tôi quen rồi.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aouda took a deep breath and held his hand.",
+     "vi": "Aouda hít một hơi thật sâu, nắm lấy tay ông.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mr. Fogg, would you like a friend and a wife? Will you marry me?\"",
+     "vi": "\"Ông Fogg, ông có muốn có một người bạn, một người vợ không? Ông cưới tôi nhé?\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For once, the calm face changed. His eyes shone. \"I love you,\" he said. \"Yes. With all my heart, yes!\"",
+     "vi": "Lần đầu tiên, khuôn mặt điềm tĩnh ấy đổi khác. Mắt ông sáng lên. \"Tôi yêu em,\" ông nói. \"Vâng. Bằng cả trái tim, vâng!\"",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏃 ⛪ 🗓️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At five past eight, Passepartout ran off to the church to arrange the wedding.",
+     "vi": "Tám giờ năm phút, Passepartout chạy đến nhà thờ để thu xếp đám cưới.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A wedding tomorrow, please! Tomorrow, Monday!\"",
+     "vi": "\"Xin mục sư làm đám cưới ngày mai! Ngày mai, thứ Hai ạ!\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The church minister smiled. \"Monday? Tomorrow is Sunday, young man.\"",
+     "vi": "Vị mục sư mỉm cười. \"Thứ Hai ư? Mai là Chủ nhật, chàng trai ạ.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, no,\" said Passepartout. \"Today is Sunday.\"",
+     "vi": "\"Không, không,\" Passepartout nói. \"Hôm nay mới là Chủ nhật.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Today is Saturday,\" said the minister, and he showed him the calendar.",
+     "vi": "\"Hôm nay là thứ Bảy,\" vị mục sư nói và chỉ cho anh xem tờ lịch.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout stared at it. Saturday. The twenty-first of December!",
+     "vi": "Passepartout trố mắt nhìn. Thứ Bảy. Ngày hai mươi mốt tháng Mười Hai!",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not even say goodbye. He ran down the street like the wind.",
+     "vi": "Anh quên cả chào. Anh phóng như gió dọc theo phố.",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌍 ☀️ ⌚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Sir!\" he gasped at eight thirty-five. \"We are one day early! You have ten minutes!\"",
+     "vi": "\"Ông ơi!\" anh hổn hển khi đồng hồ chỉ tám giờ ba mươi lăm. \"Ta đến sớm một ngày! Ông còn mười phút!\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "How did this happen? They travelled east, toward the sunrise.",
+     "vi": "Sao lại thế được? Họ đã đi về hướng đông, hướng mặt trời mọc.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every fifteen degrees to the east, the sun comes up one hour earlier. So noon comes one hour earlier too.",
+     "vi": "Cứ đi về phía đông mười lăm độ, mặt trời lại mọc sớm hơn một giờ. Giữa trưa cũng đến sớm hơn một giờ.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The whole way around the Earth is three hundred and sixty degrees. That makes twenty-four hours, or one full day!",
+     "vi": "Đi trọn một vòng Trái Đất là ba trăm sáu mươi độ. Vậy là hai mươi bốn giờ, tức tròn một ngày!",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout's watch kept London time, so the sun ran ahead of it, hour by hour.",
+     "vi": "Đồng hồ của Passepartout giữ giờ Luân Đôn, nên mặt trời cứ chạy trước nó, từng giờ một.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When Mr. Fogg reached London, he counted eighty sunrises. But the people in London counted only seventy-nine!",
+     "vi": "Khi về đến Luân Đôn, ông Fogg đếm được tám mươi lần mặt trời mọc. Nhưng người ở Luân Đôn chỉ đếm được bảy mươi chín lần!",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐎 🕰️ 😬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the club, five friends sat and stared at the big clock.",
+     "vi": "Ở câu lạc bộ, năm người bạn ngồi dán mắt vào chiếc đồng hồ lớn.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A great crowd waited in the street. Did anyone see Phileas Fogg? Nobody did.",
+     "vi": "Một đám đông lớn chờ ngoài phố. Có ai thấy Phileas Fogg không? Không một ai.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Eight forty-four,\" said Mr. Stuart. His voice shook. \"In one minute, we win.\"",
+     "vi": "\"Tám giờ bốn mươi bốn,\" ông Stuart nói, giọng run run. \"Một phút nữa là ta thắng.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Forty seconds,\" said another man.",
+     "vi": "\"Còn bốn mươi giây,\" một người khác nói.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fifty seconds went by. Fifty-five. Fifty-six.",
+     "vi": "Giây thứ năm mươi trôi qua. Năm mươi lăm. Năm mươi sáu.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the fifty-seventh second, the door opened.",
+     "vi": "Đến giây thứ năm mươi bảy, cánh cửa bật mở.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Here I am, gentlemen,\" said Mr. Fogg.",
+     "vi": "\"Tôi đây, thưa các ông,\" ông Fogg nói.",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏆 💷 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He won twenty thousand pounds! But he spent about nineteen thousand on the way.",
+     "vi": "Ông thắng hai mươi nghìn bảng! Nhưng dọc đường ông đã tiêu khoảng mười chín nghìn.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So you gained almost nothing,\" said Mr. Stuart. \"Why did you do it?\"",
+     "vi": "\"Vậy là ông gần như chẳng lãi đồng nào,\" ông Stuart nói. \"Thế ông đi để làm gì?\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg thought for a moment. He gave the rest of the money to Passepartout and to Fix.",
+     "vi": "Ông Fogg nghĩ một lát. Số tiền còn lại, ông chia cho Passepartout và Fix.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"To Fix?\" cried Passepartout. \"He arrested you, sir!\"",
+     "vi": "\"Cho cả Fix ạ?\" Passepartout kêu lên. \"Ông ta bắt ông cơ mà!\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He also waited all night in the snow,\" said Mr. Fogg.",
+     "vi": "\"Ông ta cũng đã chờ suốt đêm trong tuyết,\" ông Fogg đáp.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix opened his mouth, shut it again and blew his nose very loudly.",
+     "vi": "Fix há miệng, lại ngậm vào, rồi hỉ mũi thật to.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg looked at Aouda. \"I did not gain money,\" he said. \"I found something better.\"",
+     "vi": "Ông Fogg nhìn Aouda. \"Tôi không lãi tiền,\" ông nói. \"Tôi tìm được thứ quý hơn.\"",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  },
+  {
+   "scene": "town",
+   "art": "💒 🔔 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Monday, there was a wedding. Aouda wore a sari, and Mr. Fogg smiled all morning.",
+     "vi": "Thứ Hai, đám cưới được tổ chức. Aouda mặc sari, còn ông Fogg cười suốt cả buổi sáng.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout cried the most. He blew his nose more loudly than Fix.",
+     "vi": "Passepartout khóc nhiều nhất. Anh hỉ mũi còn to hơn cả Fix.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Outside the church, he asked, \"Sir, about my gas lamp. It burned for eighty days...\"",
+     "vi": "Ra khỏi nhà thờ, anh hỏi: \"Thưa ông, về cái đèn ga của tôi. Nó cháy suốt tám mươi ngày...\"",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Seventy-nine,\" said Mr. Fogg.",
+     "vi": "\"Bảy mươi chín,\" ông Fogg nói.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Seventy-nine days, sir. Who will pay for the gas?\"",
+     "vi": "\"Vâng, bảy mươi chín ngày ạ. Thế ai trả tiền ga?\"",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You will,\" said Mr. Fogg.",
+     "vi": "\"Anh,\" ông Fogg đáp.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout looked at the long bill and laughed. \"I wanted a quiet life!\"",
+     "vi": "Passepartout nhìn tờ hóa đơn dài dằng dặc rồi phá lên cười. \"Thế mà mình chỉ muốn sống yên tĩnh!\"",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"From tomorrow,\" said Mr. Fogg, and Aouda took his arm.",
+     "vi": "\"Từ ngày mai,\" ông Fogg nói, và Aouda khoác tay ông.",
+     "audio": "audio/l85.mp3"
+    }
+   ],
+   "img": "img/p12.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "eighty-days-8-q1",
+   "type": "choice",
+   "prompt": "What did Mr. Fogg burn when the coal was finished?",
+   "promptVi": "Khi hết than, ông Fogg đốt gì?",
+   "img": "🔥",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The bags of the travellers."
+    },
+    {
+     "text": "The bank notes."
+    },
+    {
+     "text": "The wood of the ship."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-8-q2",
+   "type": "choice",
+   "prompt": "Why was Fix sorry in Liverpool?",
+   "promptVi": "Vì sao Fix xin lỗi ở Liverpool?",
+   "img": "👮",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He lost Mr. Fogg's bag."
+    },
+    {
+     "text": "He broke the watch."
+    },
+    {
+     "text": "The police already had the real thief."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-8-q3",
+   "type": "choice",
+   "prompt": "Who told Passepartout the right day?",
+   "promptVi": "Ai cho Passepartout biết đúng ngày hôm đó?",
+   "img": "⛪",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The church minister."
+    },
+    {
+     "text": "Mr. Stuart."
+    },
+    {
+     "text": "Captain Speedy."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-8-q4",
+   "type": "choice",
+   "prompt": "Why did Mr. Fogg gain one day?",
+   "promptVi": "Vì sao ông Fogg dôi ra một ngày?",
+   "img": "🌍",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "His watch was too fast."
+    },
+    {
+     "text": "The club made a mistake."
+    },
+    {
+     "text": "He travelled east around the whole Earth."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-8-q5",
+   "type": "choice",
+   "prompt": "What was the best thing that Mr. Fogg got from his journey?",
+   "promptVi": "Điều quý nhất ông Fogg có được từ chuyến đi là gì?",
+   "img": "❤️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A new ship."
+    },
+    {
+     "text": "A lot of money."
+    },
+    {
+     "text": "Love and a new family."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

@@ -1,0 +1,520 @@
+{
+ "id": "s-dinosaurs",
+ "pack": "lib-s-dinosaurs",
+ "title": "When Dinosaurs Lived",
+ "titleVi": "Thời khủng long",
+ "emoji": "🦖",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Dinosaurs lived long ago, and birds are their relatives today.",
+  "vi": "Khủng long sống từ rất xưa, và chim ngày nay là họ hàng của chúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "dinosaur",
+   "vi": "khủng long",
+   "img": "🦕",
+   "audio": "audio/w-dinosaur.mp3"
+  },
+  {
+   "word": "museum",
+   "vi": "bảo tàng",
+   "img": "🏛️",
+   "audio": "audio/w-museum.mp3"
+  },
+  {
+   "word": "bone",
+   "vi": "xương",
+   "img": "🦴",
+   "audio": "audio/w-bone.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "rock",
+   "vi": "tảng đá",
+   "img": "🌑",
+   "audio": "audio/w-rock.mp3"
+  },
+  {
+   "word": "brush",
+   "vi": "chải, quét",
+   "img": "🖌️",
+   "audio": "audio/w-brush.mp3"
+  },
+  {
+   "word": "chicken",
+   "vi": "con gà",
+   "img": "🐔",
+   "audio": "audio/w-chicken.mp3"
+  },
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "🐦",
+   "audio": "audio/w-bird.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🏛️ 🦴 👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ben and Hoa are at the museum.",
+     "vi": "Ben và Hoa đang ở bảo tàng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They see a very tall skeleton.",
+     "vi": "Hai bạn thấy một bộ xương cao thật là cao.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a dinosaur!\" says Hoa.",
+     "vi": "\"Khủng long đấy!\" Hoa nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at that long, long neck.\"",
+     "vi": "\"Cậu nhìn cái cổ dài ngoằng kìa.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben looks up and up. His cap falls off.",
+     "vi": "Ben ngửa mãi lên. Mũ bạn rơi mất.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want to see a real one,\" he says.",
+     "vi": "\"Tớ muốn thấy con khủng long thật,\" bạn nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, Ben goes to bed with his cap on.",
+     "vi": "Tối đó, Ben đội nguyên mũ đi ngủ.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He closes his eyes and dreams.",
+     "vi": "Bạn nhắm mắt và nằm mơ.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🦕 🍃 🧢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the dream, Ben is in a warm, green forest.",
+     "vi": "Trong mơ, Ben ở giữa khu rừng xanh ấm áp.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump, bump! The ground shakes.",
+     "vi": "Thịch, thịch! Mặt đất rung lên.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Here comes a dinosaur with a very long neck.",
+     "vi": "Một con khủng long cổ dài thật dài đi tới.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It eats leaves all day.",
+     "vi": "Cả ngày nó chỉ ăn lá.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello!\" says Ben.",
+     "vi": "\"Chào bạn!\" Ben nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dinosaur sees his blue cap.",
+     "vi": "Con khủng long nhìn thấy cái mũ xanh.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then it takes the cap in its mouth!",
+     "vi": "Thế rồi nó ngậm luôn cái mũ!",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is not a leaf!\" shouts Ben. \"That is my cap!\"",
+     "vi": "\"Lá đâu mà lá!\" Ben hét. \"Mũ của tớ đấy!\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🦖 👃 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Ben hears a loud roar.",
+     "vi": "Rồi Ben nghe một tiếng gầm to.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a T. rex!",
+     "vi": "Một con khủng long bạo chúa!",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its teeth are very big. Its arms are very short.",
+     "vi": "Răng nó rất to. Tay nó rất ngắn.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben hides behind a plant.",
+     "vi": "Ben nấp sau một bụi cây.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the T. rex is not looking for Ben.",
+     "vi": "Nhưng bạo chúa không đi tìm Ben.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its nose is itchy.",
+     "vi": "Nó đang ngứa mũi.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It tries to scratch. It cannot!",
+     "vi": "Nó cố gãi. Không tới!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It tries again. It still cannot!",
+     "vi": "Nó cố lần nữa. Vẫn không tới!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big teeth, little arms!\" sings Ben.",
+     "vi": "\"Răng thì to, tay thì bé!\" Ben hát.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌑 🌫️ 🦕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Suddenly, the dream shows a very old story.",
+     "vi": "Bỗng giấc mơ chiếu một chuyện xưa thật xưa.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "About sixty-six million years ago, a huge rock came from space.",
+     "vi": "Khoảng sáu mươi sáu triệu năm trước, một tảng đá khổng lồ từ vũ trụ lao tới.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It hit Earth. Boom!",
+     "vi": "Nó đâm vào Trái Đất. Ầm!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dust and smoke went up into the sky.",
+     "vi": "Bụi và khói bốc lên trời.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sky turned dark for a long time.",
+     "vi": "Bầu trời tối đen suốt một thời gian dài.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many plants could not grow.",
+     "vi": "Nhiều cây cối không mọc được.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Most dinosaurs disappeared.",
+     "vi": "Phần lớn khủng long biến mất.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no,\" says Ben. \"Where are my big friends?\"",
+     "vi": "\"Ôi không,\" Ben nói. \"Các bạn to lớn của tớ đâu rồi?\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🖌️ 🦴 🔎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ben opens his eyes. Then he closes them again.",
+     "vi": "Ben mở mắt. Rồi bạn lại nhắm vào.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now he sees a scientist in the sun.",
+     "vi": "Giờ bạn thấy một cô nhà khoa học giữa nắng.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She brushes the ground very softly.",
+     "vi": "Cô đang quét đất thật nhẹ.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is in there?\" asks Ben.",
+     "vi": "\"Trong đó có gì thế ạ?\" Ben hỏi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A bone,\" she says. \"It is as hard as stone now.\"",
+     "vi": "\"Một mẩu xương,\" cô nói. \"Giờ nó cứng như đá.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We call it a fossil.\"",
+     "vi": "\"Người ta gọi là hóa thạch.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fossils tell us about dinosaurs.\"",
+     "vi": "\"Hóa thạch kể cho ta nghe về khủng long.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I brush too?\" asks Ben.",
+     "vi": "\"Cháu quét cùng được không ạ?\" Ben hỏi.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. Slowly, slowly.\"",
+     "vi": "\"Được. Từ từ, từ từ thôi nhé.\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐔 🙇 🌅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, Ben wakes up.",
+     "vi": "Sáng ra, Ben thức dậy.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His cap is under the bed. No leaves on it!",
+     "vi": "Mũ bạn nằm dưới gầm giường. Chẳng dính lá nào!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa comes to play. In the yard, a chicken walks by.",
+     "vi": "Hoa sang chơi. Ngoài sân, một cô gà đi ngang qua.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa says, \"Birds are relatives of dinosaurs.\"",
+     "vi": "Hoa bảo: \"Chim là họ hàng của khủng long đấy.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Even this chicken?\" asks Ben.",
+     "vi": "\"Cả cô gà này á?\" Ben hỏi.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Even this chicken!\"",
+     "vi": "\"Cả cô gà này luôn!\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben takes off his cap and bows low.",
+     "vi": "Ben bỏ mũ, cúi chào thật thấp.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good morning, little dinosaur,\" he says.",
+     "vi": "\"Chào buổi sáng, khủng long nhỏ,\" bạn nói.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The chicken looks at the cap. \"Run, cap!\" shouts Ben.",
+     "vi": "Cô gà nhìn cái mũ. \"Chạy đi, mũ ơi!\" Ben kêu.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-dinosaurs-q1",
+   "type": "choice",
+   "prompt": "What does the long-necked dinosaur eat?",
+   "promptVi": "Khủng long cổ dài ăn gì?",
+   "img": "🍃",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Fish"
+    },
+    {
+     "text": "Noodles"
+    },
+    {
+     "text": "Leaves"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-dinosaurs-q2",
+   "type": "choice",
+   "prompt": "Why can't the T. rex scratch its nose?",
+   "promptVi": "Vì sao bạo chúa không gãi được mũi?",
+   "img": "🦖",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Ben holds its arms."
+    },
+    {
+     "text": "Its nose is under water."
+    },
+    {
+     "text": "Its arms are very short."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-dinosaurs-q3",
+   "type": "choice",
+   "prompt": "What came from space long ago?",
+   "promptVi": "Ngày xưa cái gì từ vũ trụ lao tới?",
+   "img": "🌑",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A big cap"
+    },
+    {
+     "text": "A giant chicken"
+    },
+    {
+     "text": "A huge rock"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-dinosaurs-q4",
+   "type": "choice",
+   "prompt": "What does the scientist brush?",
+   "promptVi": "Cô nhà khoa học quét cái gì?",
+   "img": "🖌️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A fossil bone"
+    },
+    {
+     "text": "Ben's hair"
+    },
+    {
+     "text": "A green leaf"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-dinosaurs-q5",
+   "type": "choice",
+   "prompt": "Why does Ben bow to the chicken?",
+   "promptVi": "Vì sao Ben cúi chào cô gà?",
+   "img": "🐔",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The chicken is a scientist."
+    },
+    {
+     "text": "The chicken gives him a cap."
+    },
+    {
+     "text": "Birds are relatives of dinosaurs."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,582 @@
+{
+ "id": "pp-galileo",
+ "pack": "lib-pp-galileo",
+ "title": "Galileo Looks Up",
+ "titleVi": "Galileo ngước nhìn bầu trời",
+ "emoji": "🔭",
+ "level": "g4",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Trust evidence, and have the courage to share the truth.",
+  "vi": "Hãy tin vào bằng chứng, và dũng cảm nói lên sự thật.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "telescope",
+   "vi": "kính thiên văn",
+   "img": "🔭",
+   "audio": "audio/w-telescope.mp3"
+  },
+  {
+   "word": "lamp",
+   "vi": "ngọn đèn",
+   "img": "🏮",
+   "audio": "audio/w-lamp.mp3"
+  },
+  {
+   "word": "mountain",
+   "vi": "ngọn núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountain.mp3"
+  },
+  {
+   "word": "planet",
+   "vi": "hành tinh",
+   "img": "🪐",
+   "audio": "audio/w-planet.mp3"
+  },
+  {
+   "word": "moon",
+   "vi": "mặt trăng",
+   "img": "🌙",
+   "audio": "audio/w-moon.mp3"
+  },
+  {
+   "word": "letter",
+   "vi": "lá thư",
+   "img": "✉️",
+   "audio": "audio/w-letter.mp3"
+  },
+  {
+   "word": "truth",
+   "vi": "sự thật",
+   "img": "✅",
+   "audio": "audio/w-truth.mp3"
+  },
+  {
+   "word": "question",
+   "vi": "câu hỏi",
+   "img": "❓",
+   "audio": "audio/w-question.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "night",
+   "art": "⛪ 🕯️ ✋ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago in Pisa, in Italy, there was a young man named Galileo Galilei.",
+     "vi": "Ngày xưa ở Pisa, nước Ý, có một chàng trai tên là Galileo Galilei.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say that one day in church, he saw a big lamp swinging.",
+     "vi": "Người ta kể một hôm ở nhà thờ, chàng thấy một ngọn đèn lớn đung đưa.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It went left and right, left and right.",
+     "vi": "Nó đưa sang trái rồi sang phải, sang trái rồi sang phải.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first it swung far. Then it swung only a little.",
+     "vi": "Lúc đầu đèn đưa rất xa. Sau đó nó chỉ còn đưa nhè nhẹ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had no clock, so he felt his wrist and counted. One, two, three!",
+     "vi": "Không có đồng hồ, chàng bắt mạch ở cổ tay mà đếm. Một, hai, ba!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Big swing or small swing, it took about the same time!",
+     "vi": "Đưa xa hay đưa gần cũng mất chừng ấy thời gian!",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How interesting!\" he said loudly.",
+     "vi": "\"Hay quá!\" chàng nói to.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shh!\" said an old lady next to him.",
+     "vi": "\"Suỵt!\" một bà cụ bên cạnh nhắc.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Galileo was too excited to be quiet.",
+     "vi": "Nhưng Galileo mừng quá, chẳng im nổi.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "night",
+   "art": "❓ ⚪ 📐 ~🙄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Galileo grew up and became a teacher. He asked a lot of questions.",
+     "vi": "Galileo lớn lên và làm thầy giáo. Ông hay đặt câu hỏi lắm.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Heavy things fall in one way,\" said a friend. \"It is in the old books.\"",
+     "vi": "\"Vật nặng rơi kiểu ấy đấy,\" một người bạn nói. \"Sách xưa viết rồi.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How do we know?\" asked Galileo. \"Let us try it!\"",
+     "vi": "\"Sao ta biết được?\" Galileo hỏi. \"Thử xem nào!\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He made a long, smooth slope and rolled balls down it, again and again.",
+     "vi": "Ông làm một cái máng dốc thật nhẵn rồi cho bi lăn xuống, hết lần này đến lần khác.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He measured the time with drops of water.",
+     "vi": "Ông đo thời gian bằng những giọt nước nhỏ xuống.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not again!\" said his friend. \"It is time for dinner.\"",
+     "vi": "\"Lại nữa à!\" người bạn rên. \"Đến giờ ăn tối rồi.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just one more,\" said Galileo, for the tenth time.",
+     "vi": "\"Một lần nữa thôi,\" Galileo nói, đến lần thứ mười.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His friend ate both dinners.",
+     "vi": "Thế là người bạn chén luôn cả hai suất.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🔭 🗼 ⛵ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1609, news came from Holland: a tube with glass could make far things look near.",
+     "vi": "Năm 1609, có tin từ Hà Lan: một cái ống gắn kính giúp nhìn vật ở xa như ở gần.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Galileo ground his own glass and built a much better telescope.",
+     "vi": "Galileo tự mài kính và làm ra một chiếc kính thiên văn tốt hơn nhiều.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took the leaders and rich merchants of Venice up a high tower.",
+     "vi": "Ông đưa các nhà cầm quyền và lái buôn giàu có ở Venice lên một ngọn tháp cao.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One old man puffed and puffed on the stairs. Then he looked.",
+     "vi": "Một ông già leo thang thở phì phò. Rồi ông ghé mắt nhìn.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A ship!\" he cried. \"I cannot see it with my own eyes!\"",
+     "vi": "\"Có thuyền!\" ông kêu. \"Mắt thường của ta chẳng thấy gì cả!\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That ship arrived about two hours later.",
+     "vi": "Chừng hai tiếng sau con thuyền ấy mới cập bến.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The leaders of Venice were so happy that they paid him more money.",
+     "vi": "Các nhà cầm quyền Venice thích quá, tăng lương cho ông.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🌙 ⛰️ 🔭 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Galileo did something new. He pointed his telescope at the Moon.",
+     "vi": "Rồi Galileo làm một việc mới mẻ. Ông chĩa kính thiên văn lên Mặt Trăng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many people thought the Moon was as smooth as a glass ball.",
+     "vi": "Nhiều người tưởng Mặt Trăng nhẵn bóng như một quả cầu thủy tinh.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Galileo saw bumps, dark holes and long shadows.",
+     "vi": "Nhưng Galileo thấy những chỗ gồ ghề, những hố tối và những cái bóng dài.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were mountains! The Moon had mountains, like the Earth!",
+     "vi": "Có núi! Mặt Trăng cũng có núi, y như Trái Đất!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He drew what he saw, night after night.",
+     "vi": "Đêm này qua đêm khác, ông vẽ lại những gì mình thấy.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go to bed!\" someone called. \"The Moon will wait!\" he answered.",
+     "vi": "\"Đi ngủ đi!\" có người gọi. \"Mặt Trăng sẽ đợi đấy!\" ông đáp.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One warning: never look at the Sun through a telescope. It can blind you.",
+     "vi": "Nhớ nhé: đừng bao giờ nhìn Mặt Trời qua kính thiên văn. Có thể mù mắt đấy.",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🪐 ✨ 📝 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One cold night in January 1610, he looked at the planet Jupiter.",
+     "vi": "Một đêm lạnh tháng Giêng năm 1610, ông ngắm hành tinh Mộc.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Next to it were three little points of light.",
+     "vi": "Cạnh nó có ba chấm sáng nhỏ.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next night, they were in different places.",
+     "vi": "Đêm sau, chúng đã đổi chỗ.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did Jupiter move? Or did you move, little lights?\" he asked.",
+     "vi": "\"Sao Mộc dịch đi à? Hay chính các ngươi dịch chỗ, hỡi mấy đốm sáng?\" ông hỏi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His fingers were so cold that he could hardly hold his pen.",
+     "vi": "Ngón tay ông lạnh cóng, gần như không cầm nổi bút.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He watched again and again, and soon he found a fourth one.",
+     "vi": "Ông quan sát mãi, và chẳng bao lâu tìm ra đốm thứ tư.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last he understood. They were four moons, going around Jupiter!",
+     "vi": "Cuối cùng ông hiểu ra. Đó là bốn mặt trăng đang quay quanh sao Mộc!",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "night",
+   "art": "☀️ 🌍 🔄 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "So not everything went around the Earth!",
+     "vi": "Vậy là không phải thứ gì cũng quay quanh Trái Đất!",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Before him, a man called Copernicus had said that the Earth goes around the Sun.",
+     "vi": "Trước ông, có người tên là Copernicus đã nói rằng Trái Đất quay quanh Mặt Trời.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Most people did not believe it. \"I do not feel the Earth moving!\" they said.",
+     "vi": "Hầu hết mọi người không tin. \"Tôi có thấy đất nhúc nhích gì đâu!\" họ nói.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Galileo saw that Venus changes its shape, just like the Moon.",
+     "vi": "Rồi Galileo thấy sao Kim cũng đổi hình dạng, giống hệt Mặt Trăng.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This showed that Venus goes around the Sun. Copernicus had a good idea!",
+     "vi": "Điều đó cho thấy sao Kim quay quanh Mặt Trời. Ý của Copernicus thật có lý!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Imagine the Sun is this orange,\" Galileo told his friend.",
+     "vi": "\"Cứ coi Mặt Trời là quả cam này,\" Galileo bảo người bạn.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His friend looked at the orange, and then he ate it.",
+     "vi": "Người bạn ngắm quả cam, rồi bóc ăn luôn.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🏠 ✉️ 📖 ~😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Some powerful leaders of the Church were angry. They thought his idea was wrong.",
+     "vi": "Một số người đứng đầu đầy quyền lực của Giáo hội nổi giận. Họ cho rằng ý ấy sai.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1633, Galileo was put on trial. He was old and tired.",
+     "vi": "Năm 1633, Galileo bị đưa ra xét xử. Ông đã già và mệt.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had to say he was wrong, and stay in his own house until he died.",
+     "vi": "Ông buộc phải nhận là mình sai, và phải ở yên trong nhà cho đến cuối đời.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His daughter, Maria Celeste, lived in a convent. She wrote him loving letters.",
+     "vi": "Con gái ông, Maria Celeste, sống trong tu viện. Cô viết cho cha những lá thư đầy yêu thương.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She told him to be brave and not to lose hope.",
+     "vi": "Cô khuyên cha hãy vững lòng, đừng mất hy vọng.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He saved her letters. People can still read them today.",
+     "vi": "Ông cất giữ những lá thư ấy. Ngày nay người ta vẫn còn đọc được.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Galileo did not stop. He wrote another great book about science.",
+     "vi": "Galileo không bỏ cuộc. Ông viết thêm một cuốn sách lớn nữa về khoa học.",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🛰️ 🪐 👧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today we know the truth: the Earth does go around the Sun.",
+     "vi": "Ngày nay chúng ta biết sự thật: Trái Đất đúng là quay quanh Mặt Trời.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A spacecraft named Galileo even flew around Jupiter for nearly eight years.",
+     "vi": "Một con tàu vũ trụ mang tên Galileo còn bay quanh sao Mộc gần tám năm trời.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tonight in Viet Nam, a girl named Mia and her dad hold binoculars very still.",
+     "vi": "Tối nay ở Việt Nam, bé Mia cùng bố giữ chiếc ống nhòm thật yên.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, she only sees the neighbour's window. Then she finds the bright planet.",
+     "vi": "Lúc đầu, bé chỉ thấy cửa sổ nhà hàng xóm. Rồi bé tìm ra hành tinh sáng.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dad, there are tiny dots next to Jupiter!\"",
+     "vi": "\"Bố ơi, cạnh sao Mộc có mấy chấm bé xíu!\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are they moons?\" said Dad. \"How do we know?\"",
+     "vi": "\"Có phải mặt trăng không nhỉ?\" bố hỏi. \"Sao ta biết được?\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia smiled. \"We look again tomorrow!\"",
+     "vi": "Mia cười tươi. \"Mai mình xem lại ạ!\"",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-galileo-q1",
+   "type": "choice",
+   "prompt": "What did young Galileo watch in church?",
+   "promptVi": "Chàng Galileo trẻ quan sát gì trong nhà thờ?",
+   "img": "🏮",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A flying bird."
+    },
+    {
+     "text": "A swinging lamp."
+    },
+    {
+     "text": "A ringing bell."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-galileo-q2",
+   "type": "choice",
+   "prompt": "What did Galileo ask his friend about the old books?",
+   "promptVi": "Nghe bạn nhắc sách xưa, Galileo hỏi gì?",
+   "img": "❓",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "What is for dinner?"
+    },
+    {
+     "text": "How do we know?"
+    },
+    {
+     "text": "Who has the old book?"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-galileo-q3",
+   "type": "choice",
+   "prompt": "What did he see on the Moon?",
+   "promptVi": "Ông thấy gì trên Mặt Trăng?",
+   "img": "⛰️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Trees and rivers."
+    },
+    {
+     "text": "Houses and roads."
+    },
+    {
+     "text": "Mountains and holes."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-galileo-q4",
+   "type": "choice",
+   "prompt": "What did he find around Jupiter?",
+   "promptVi": "Ông tìm thấy gì quanh sao Mộc?",
+   "img": "🪐",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Four moons."
+    },
+    {
+     "text": "A ring of fire."
+    },
+    {
+     "text": "A big ship."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-galileo-q5",
+   "type": "choice",
+   "prompt": "Why will Mia look again tomorrow?",
+   "promptVi": "Vì sao mai Mia muốn xem lại?",
+   "img": "🔍",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "To look at the Sun."
+    },
+    {
+     "text": "To check if the dots move."
+    },
+    {
+     "text": "Because the dots are gone."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

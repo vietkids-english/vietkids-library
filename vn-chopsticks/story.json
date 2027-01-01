@@ -1,0 +1,526 @@
+{
+ "id": "vn-chopsticks",
+ "pack": "lib-vn-chopsticks",
+ "title": "The Bundle of Chopsticks",
+ "titleVi": "Câu chuyện bó đũa",
+ "emoji": "🥢",
+ "level": "g3",
+ "origin": "Vietnamese folk tale \"Cau chuyen bo dua\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "One stick breaks easily, but many sticks together are strong.",
+  "vi": "Một chiếc đũa thì dễ gãy, cả bó đũa thì bền chắc.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "chopsticks",
+   "vi": "đôi đũa",
+   "img": "🥢",
+   "audio": "audio/w-chopsticks.mp3"
+  },
+  {
+   "word": "roof",
+   "vi": "mái nhà",
+   "img": "🏠",
+   "audio": "audio/w-roof.mp3"
+  },
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3"
+  },
+  {
+   "word": "soup",
+   "vi": "canh",
+   "img": "🥣",
+   "audio": "audio/w-soup.mp3"
+  },
+  {
+   "word": "break",
+   "vi": "bẻ gãy",
+   "img": "💥",
+   "audio": "audio/w-break.mp3"
+  },
+  {
+   "word": "together",
+   "vi": "cùng nhau",
+   "img": "🤝",
+   "audio": "audio/w-together.mp3"
+  },
+  {
+   "word": "strong",
+   "vi": "khỏe mạnh",
+   "img": "💪",
+   "audio": "audio/w-strong.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🍗 ☂️ 😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An old father has four grown children.",
+     "vi": "Một ông cụ có bốn người con đã lớn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are two sons and two daughters.",
+     "vi": "Hai trai và hai gái.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They fight about everything.",
+     "vi": "Chuyện gì họ cũng cãi nhau được.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At dinner, there is one fat chicken leg.",
+     "vi": "Bữa tối có một cái đùi gà béo ngậy.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mine, mine, mine!\" shouts the older son.",
+     "vi": "\"Của tôi, của tôi, của tôi!\" anh cả hét.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mine, mine, mine!\" shouts the younger son.",
+     "vi": "\"Của tôi, của tôi, của tôi!\" anh thứ hét.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When it rains, the daughters fight for one umbrella.",
+     "vi": "Trời mưa, hai cô con gái lại giành nhau một cái ô.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mine, mine, mine!\" And they both get wet.",
+     "vi": "\"Của tôi, của tôi, của tôi!\" Thế là cả hai cùng ướt.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their poor father shakes his head.",
+     "vi": "Ông bố khổ quá, chỉ biết lắc đầu.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🏠 🌧️ 🥣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One windy night, the wind makes a hole in the roof.",
+     "vi": "Một đêm, gió lớn làm mái nhà thủng một lỗ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fix it from the left!\" says the older son.",
+     "vi": "\"Lợp từ bên trái!\" anh cả bảo.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, from the right!\" says the younger son.",
+     "vi": "\"Không, từ bên phải!\" anh thứ cãi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Use my straw!\" says the older daughter.",
+     "vi": "\"Dùng rơm của chị!\" chị ba nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, my leaves!\" says the younger daughter.",
+     "vi": "\"Không, dùng lá của em!\" cô út nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They all pull and pull, each one a different way.",
+     "vi": "Ai cũng kéo, mỗi người kéo một phía.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the hole is bigger!",
+     "vi": "Giờ thì cái lỗ to thêm!",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! Plop! The rain falls into Father's soup.",
+     "vi": "Plop! Plop! Nước mưa rơi tõm vào bát canh của cha.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have a lot of soup today,\" says Father sadly.",
+     "vi": "\"Hôm nay cha được nhiều canh quá,\" ông buồn rầu nói.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🥢 💰 🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, Father calls all four children.",
+     "vi": "Hôm sau, cha gọi cả bốn con lại.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts a bag of money on the table.",
+     "vi": "Ông đặt một túi tiền lên bàn.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mine, mine, mine!\" say four voices.",
+     "vi": "\"Của con, của con, của con!\" bốn cái miệng cùng nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not so fast,\" says Father.",
+     "vi": "\"Từ từ đã,\" cha bảo.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He shows them a big bunch of chopsticks.",
+     "vi": "Ông giơ ra một nắm đũa to.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are tied together with a string.",
+     "vi": "Đũa được buộc chặt bằng một sợi dây.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you break all these?\" he asks.",
+     "vi": "\"Các con bẻ gãy được cả bó này không?\" ông hỏi.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The money is for the one who can.\"",
+     "vi": "\"Ai bẻ được thì được túi tiền.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Easy!\" say the four children.",
+     "vi": "\"Dễ ợt!\" bốn người con đáp.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "😤 🦷 💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The older son goes first.",
+     "vi": "Anh cả thử trước.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He bends and bends until his face is red.",
+     "vi": "Anh cố bẻ, cố bẻ đến đỏ cả mặt.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The younger son sits on the chopsticks.",
+     "vi": "Anh thứ ngồi phịch lên bó đũa.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ouch! My bottom!\" he says.",
+     "vi": "\"Ối, cái mông tôi!\" anh kêu.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The older daughter stands on them.",
+     "vi": "Chị ba đứng hẳn lên mà đạp.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The younger daughter bites them. \"Oh, my teeth!\"",
+     "vi": "Cô út cắn luôn. \"Ối, răng em!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Not one chopstick breaks.",
+     "vi": "Chẳng chiếc đũa nào gãy.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Father drinks his tea and waits.",
+     "vi": "Cha nhâm nhi chén trà, ngồi chờ.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You try, Father,\" says the older son. \"Nobody can do it!\"",
+     "vi": "\"Cha thử đi,\" anh cả nói. \"Không ai làm nổi đâu!\"",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "💥 ☝️ 💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Father takes off the string.",
+     "vi": "Cha cởi sợi dây ra.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He takes just one chopstick. It breaks!",
+     "vi": "Ông rút đúng một chiếc. Gãy!",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He takes one more. It breaks too!",
+     "vi": "Ông rút chiếc nữa. Cũng gãy!",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon all the chopsticks are broken.",
+     "vi": "Chẳng mấy chốc đũa gãy sạch.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is easy!\" says the younger son.",
+     "vi": "\"Thế thì dễ quá!\" anh thứ nói.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" says Father. \"It is easy, one by one.\"",
+     "vi": "\"Ừ,\" cha đáp. \"Bẻ từng chiếc thì dễ.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are like these chopsticks,\" he says.",
+     "vi": "\"Các con giống như những chiếc đũa này,\" ông nói.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One alone is weak. Together, you are strong.\"",
+     "vi": "\"Lẻ loi thì yếu. Hợp lại thì mạnh.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The four children look at the floor.",
+     "vi": "Bốn người con cúi mặt xuống.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🤝 🏠 🍚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, they fix the roof together.",
+     "vi": "Sáng hôm sau, bốn anh em cùng lợp lại mái nhà.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two hold the straw, and two tie it.",
+     "vi": "Hai người giữ rơm, hai người buộc.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "By lunch, the hole is gone!",
+     "vi": "Chưa đến trưa, lỗ thủng đã biến mất!",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At dinner, they look for chopsticks.",
+     "vi": "Đến bữa tối, họ đi tìm đũa.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are no chopsticks! They are all broken.",
+     "vi": "Chẳng còn đôi nào! Gãy hết cả rồi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They laugh and eat with their hands.",
+     "vi": "Cả nhà phá lên cười, rồi ăn bốc.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Whose chicken leg is this?\" asks Father.",
+     "vi": "\"Cái đùi gà này của ai đây?\" cha hỏi.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ours!\" say the four children. \"But you eat first!\"",
+     "vi": "\"Của chúng con!\" bốn người con đáp. \"Nhưng cha ăn trước ạ!\"",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-chopsticks-q1",
+   "type": "choice",
+   "prompt": "What do the children shout at the start?",
+   "promptVi": "Lúc đầu các con hay hét gì?",
+   "img": "😠",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "\"Help me cook!\""
+    },
+    {
+     "text": "\"Mine, mine, mine!\""
+    },
+    {
+     "text": "\"Good night!\""
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-chopsticks-q2",
+   "type": "choice",
+   "prompt": "What falls into Father's soup?",
+   "promptVi": "Cái gì rơi vào bát canh của cha?",
+   "img": "🥣",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Money"
+    },
+    {
+     "text": "Rain"
+    },
+    {
+     "text": "A chopstick"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-chopsticks-q3",
+   "type": "choice",
+   "prompt": "Who can break the tied chopsticks?",
+   "promptVi": "Ai bẻ gãy được cả bó đũa?",
+   "img": "🥢",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Not one of the four children"
+    },
+    {
+     "text": "The older son"
+    },
+    {
+     "text": "The younger daughter"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-chopsticks-q4",
+   "type": "choice",
+   "prompt": "How does Father break the chopsticks?",
+   "promptVi": "Cha bẻ đũa bằng cách nào?",
+   "img": "💥",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He sits on them."
+    },
+    {
+     "text": "With his teeth"
+    },
+    {
+     "text": "One by one"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-chopsticks-q5",
+   "type": "choice",
+   "prompt": "Why do they eat with their hands?",
+   "promptVi": "Vì sao cả nhà ăn bốc?",
+   "img": "🍚",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "All the chopsticks are broken."
+    },
+    {
+     "text": "They have no rice bowls."
+    },
+    {
+     "text": "Their hands are cold."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

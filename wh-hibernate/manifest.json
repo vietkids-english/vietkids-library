@@ -1,0 +1,158 @@
+{
+  "id": "lib-wh-hibernate",
+  "strand": "B",
+  "level": "g2",
+  "title": "Why Do Some Animals Sleep All Winter?",
+  "titleVi": "Vì sao có con vật ngủ suốt mùa đông?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-hibernate",
+  "bytes": 541500,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 561,
+      "sha": "e5f685523352af13"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 26637,
+      "sha": "d5a7f5260a2f035f"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13101,
+      "sha": "da6d3b9af06c20e7"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 40077,
+      "sha": "7a7aca8daf162487"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27789,
+      "sha": "6df7343baee0fb1f"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 37677,
+      "sha": "09a1f3fe55aed8f5"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 29133,
+      "sha": "25d53243e27b6842"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 41805,
+      "sha": "7accc84445b5159f"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 50061,
+      "sha": "11cea01b8d346122"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 25005,
+      "sha": "8e167e374b26a54c"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13773,
+      "sha": "7d5e64f31921b1bf"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 17037,
+      "sha": "e60bfd48ddd145a4"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13965,
+      "sha": "b0fb3e89f3077553"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16557,
+      "sha": "87d032402d9a3c5d"
+    },
+    {
+      "path": "audio/w-bear.mp3",
+      "bytes": 9308,
+      "sha": "f29e49b5790231ef"
+    },
+    {
+      "path": "audio/w-den.mp3",
+      "bytes": 9596,
+      "sha": "7658c474ec2c0c3e"
+    },
+    {
+      "path": "audio/w-fat.mp3",
+      "bytes": 9020,
+      "sha": "f15a54f88387e838"
+    },
+    {
+      "path": "audio/w-hibernate.mp3",
+      "bytes": 12188,
+      "sha": "6854f422abed03c4"
+    },
+    {
+      "path": "audio/w-migrate.mp3",
+      "bytes": 11756,
+      "sha": "5434676f4027954a"
+    },
+    {
+      "path": "audio/w-winter.mp3",
+      "bytes": 11036,
+      "sha": "e7d6333dc7028415"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 14248,
+      "sha": "f7a920cc4ed9013a"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 14964,
+      "sha": "dce2dab33097fab3"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 18826,
+      "sha": "22dd57e238784345"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 21104,
+      "sha": "da9aa913230b8848"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 18724,
+      "sha": "bdfa04f58ffea28b"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 5800,
+      "sha": "c9d5ede057c63fc8"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 26720,
+      "sha": "c854ad4a9d3ba9ad"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5032,
+      "sha": "0462e67e99e2c5e2"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

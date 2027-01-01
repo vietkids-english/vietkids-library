@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-monkey",
+  "strand": "B",
+  "level": "g1",
+  "title": "How the Monkey Got Its Red Bottom",
+  "titleVi": "Sự tích con khỉ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-monkey",
+  "bytes": 560245,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 534,
+      "sha": "532876b3a1fbaa1e"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 28077,
+      "sha": "e03614561492bd44"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 25965,
+      "sha": "f4d3932b0517a93e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 38829,
+      "sha": "a37d602a89e52ed8"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 31341,
+      "sha": "25be18cd154635b3"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 35373,
+      "sha": "97793de2e0463a29"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25389,
+      "sha": "2abfc4e58cbb8943"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 30093,
+      "sha": "6e9e6b1d8b113fc7"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29229,
+      "sha": "933ccd1095ccfb14"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15021,
+      "sha": "b5ac765f52dc446a"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12333,
+      "sha": "4d381e683b74b3ae"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15117,
+      "sha": "2afef9cc2148ec7f"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15885,
+      "sha": "6cd938a429d65db7"
+    },
+    {
+      "path": "audio/w-mean.mp3",
+      "bytes": 10604,
+      "sha": "664ad5758411e2e7"
+    },
+    {
+      "path": "audio/w-monkey.mp3",
+      "bytes": 10604,
+      "sha": "7818e61da238aabb"
+    },
+    {
+      "path": "audio/w-old-man.mp3",
+      "bytes": 12044,
+      "sha": "05b177d465b36897"
+    },
+    {
+      "path": "audio/w-rich.mp3",
+      "bytes": 9740,
+      "sha": "202555f8625de860"
+    },
+    {
+      "path": "audio/w-servant.mp3",
+      "bytes": 11036,
+      "sha": "9b4c7506631b9a43"
+    },
+    {
+      "path": "audio/w-stone.mp3",
+      "bytes": 10316,
+      "sha": "86ac7f3be188a700"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 45934,
+      "sha": "f3000b915852d86f"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 26664,
+      "sha": "2c91e88bf0e7c1f6"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 33446,
+      "sha": "5414787f39311435"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 9654,
+      "sha": "ce7286a0a0494845"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 26218,
+      "sha": "aada74fdb6db000f"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 14726,
+      "sha": "1fb5fb44a815cb7c"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 31530,
+      "sha": "689931117e501921"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4543,
+      "sha": "ee0146ea9faff669"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

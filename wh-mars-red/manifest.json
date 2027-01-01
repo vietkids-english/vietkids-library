@@ -1,0 +1,389 @@
+{
+  "id": "lib-wh-mars-red",
+  "strand": "B",
+  "level": "g3",
+  "title": "Why Is Mars Red?",
+  "titleVi": "Vì sao sao Hỏa màu đỏ?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m",
+    "flux-2-klein"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-mars-red",
+  "bytes": 1667512,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 1853,
+      "sha": "76f66d8092135fb4"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 17324,
+      "sha": "f47d6aceb393d4a3"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 20492,
+      "sha": "5373f00e7b2554db"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17516,
+      "sha": "8004cfc389f2579d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 12044,
+      "sha": "eb99059344946b1d"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16172,
+      "sha": "2c24770723bb4336"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 15212,
+      "sha": "266739c24ff60d8a"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 20300,
+      "sha": "34f9527950c5392e"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 9932,
+      "sha": "1f9c8b74f31cafb3"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 16076,
+      "sha": "7c8ec0dcd843df42"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 10604,
+      "sha": "35fc26fe80738dcf"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 17612,
+      "sha": "5f5253262de95a6b"
+    },
+    {
+      "path": "audio/l12.mp3",
+      "bytes": 15596,
+      "sha": "e60de43f8160371f"
+    },
+    {
+      "path": "audio/l13.mp3",
+      "bytes": 13484,
+      "sha": "95ca8b64599a55b3"
+    },
+    {
+      "path": "audio/l14.mp3",
+      "bytes": 13772,
+      "sha": "63f96445b7100eda"
+    },
+    {
+      "path": "audio/l15.mp3",
+      "bytes": 19724,
+      "sha": "f6143edd1cb08988"
+    },
+    {
+      "path": "audio/l16.mp3",
+      "bytes": 10316,
+      "sha": "033464a5f73dae04"
+    },
+    {
+      "path": "audio/l17.mp3",
+      "bytes": 22604,
+      "sha": "78ed1e4716e76dfa"
+    },
+    {
+      "path": "audio/l18.mp3",
+      "bytes": 12140,
+      "sha": "b7440755ee81975f"
+    },
+    {
+      "path": "audio/l19.mp3",
+      "bytes": 12716,
+      "sha": "13e89f81fe57f357"
+    },
+    {
+      "path": "audio/l20.mp3",
+      "bytes": 19148,
+      "sha": "afd68933873f2f83"
+    },
+    {
+      "path": "audio/l21.mp3",
+      "bytes": 24812,
+      "sha": "04740cc37bb13056"
+    },
+    {
+      "path": "audio/l22.mp3",
+      "bytes": 19148,
+      "sha": "a6cfa478dde45a13"
+    },
+    {
+      "path": "audio/l23.mp3",
+      "bytes": 15788,
+      "sha": "fdb4520656205a5f"
+    },
+    {
+      "path": "audio/l24.mp3",
+      "bytes": 15308,
+      "sha": "a3b8d6f8ee3f4146"
+    },
+    {
+      "path": "audio/l25.mp3",
+      "bytes": 17132,
+      "sha": "445d989c3fc068b6"
+    },
+    {
+      "path": "audio/l26.mp3",
+      "bytes": 32108,
+      "sha": "48cdc1371e49c74d"
+    },
+    {
+      "path": "audio/l27.mp3",
+      "bytes": 10988,
+      "sha": "56800803262f4a06"
+    },
+    {
+      "path": "audio/l28.mp3",
+      "bytes": 11180,
+      "sha": "96bbaaa331fb6a1e"
+    },
+    {
+      "path": "audio/l29.mp3",
+      "bytes": 10220,
+      "sha": "b6b98c77e27c2bea"
+    },
+    {
+      "path": "audio/l30.mp3",
+      "bytes": 16652,
+      "sha": "51d74f578c07e67c"
+    },
+    {
+      "path": "audio/l31.mp3",
+      "bytes": 13100,
+      "sha": "c8e8c748a166c0c2"
+    },
+    {
+      "path": "audio/l32.mp3",
+      "bytes": 13484,
+      "sha": "b38980d9f96cd042"
+    },
+    {
+      "path": "audio/l33.mp3",
+      "bytes": 17036,
+      "sha": "89cf961b7d9c2c52"
+    },
+    {
+      "path": "audio/l34.mp3",
+      "bytes": 18188,
+      "sha": "a91638b34eda2745"
+    },
+    {
+      "path": "audio/l35.mp3",
+      "bytes": 14252,
+      "sha": "557c1fcc9ee983a2"
+    },
+    {
+      "path": "audio/l36.mp3",
+      "bytes": 13100,
+      "sha": "39950770f21c9416"
+    },
+    {
+      "path": "audio/l37.mp3",
+      "bytes": 12908,
+      "sha": "1a8315bd626e32bd"
+    },
+    {
+      "path": "audio/l38.mp3",
+      "bytes": 16460,
+      "sha": "668f63841908c80c"
+    },
+    {
+      "path": "audio/l39.mp3",
+      "bytes": 11948,
+      "sha": "f80c558d77bd84ff"
+    },
+    {
+      "path": "audio/l40.mp3",
+      "bytes": 11180,
+      "sha": "369b18cfdd199b73"
+    },
+    {
+      "path": "audio/l41.mp3",
+      "bytes": 18284,
+      "sha": "ef3c2b9d4a00f6df"
+    },
+    {
+      "path": "audio/l42.mp3",
+      "bytes": 19148,
+      "sha": "16958453a7637cc1"
+    },
+    {
+      "path": "audio/l43.mp3",
+      "bytes": 15884,
+      "sha": "4808750b3a0ee8be"
+    },
+    {
+      "path": "audio/l44.mp3",
+      "bytes": 16076,
+      "sha": "af75697e302a8755"
+    },
+    {
+      "path": "audio/l45.mp3",
+      "bytes": 15500,
+      "sha": "f6e92737df353f36"
+    },
+    {
+      "path": "audio/l46.mp3",
+      "bytes": 11468,
+      "sha": "cec0c73feb43263d"
+    },
+    {
+      "path": "audio/l47.mp3",
+      "bytes": 14924,
+      "sha": "a176b9e08f388d2a"
+    },
+    {
+      "path": "audio/l48.mp3",
+      "bytes": 9644,
+      "sha": "1ce1b5b70e240d0f"
+    },
+    {
+      "path": "audio/l49.mp3",
+      "bytes": 11372,
+      "sha": "6cba5ad186f58ee3"
+    },
+    {
+      "path": "audio/l50.mp3",
+      "bytes": 9452,
+      "sha": "e925a6e57495daaf"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 17996,
+      "sha": "0111e439682f6f32"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 9836,
+      "sha": "c1fe76e6a3a87288"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 10316,
+      "sha": "392231651e99d706"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11372,
+      "sha": "9e1f09a76ac4c6b9"
+    },
+    {
+      "path": "audio/q4.mp3",
+      "bytes": 14732,
+      "sha": "327aff04c5abd87f"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "bytes": 11660,
+      "sha": "cbad07b283de4d97"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11757,
+      "sha": "13e8742dc0dd8416"
+    },
+    {
+      "path": "audio/w-dust.mp3",
+      "bytes": 9020,
+      "sha": "21d8b7b251e18e81"
+    },
+    {
+      "path": "audio/w-ice.mp3",
+      "bytes": 8876,
+      "sha": "9512f49b84fc20c8"
+    },
+    {
+      "path": "audio/w-mars.mp3",
+      "bytes": 10892,
+      "sha": "e9c694d56c82f8f3"
+    },
+    {
+      "path": "audio/w-planet.mp3",
+      "bytes": 10892,
+      "sha": "fb144387e25f9f01"
+    },
+    {
+      "path": "audio/w-robot.mp3",
+      "bytes": 10892,
+      "sha": "6bd91b76853f50fc"
+    },
+    {
+      "path": "audio/w-rover.mp3",
+      "bytes": 10748,
+      "sha": "a994eb81f3355048"
+    },
+    {
+      "path": "audio/w-rust.mp3",
+      "bytes": 9308,
+      "sha": "187312bd5ee0e729"
+    },
+    {
+      "path": "audio/w-telescope.mp3",
+      "bytes": 11036,
+      "sha": "eb62cb02c050d3f4"
+    },
+    {
+      "path": "img/p01.webp",
+      "bytes": 86730,
+      "sha": "b30f21478555f8a0"
+    },
+    {
+      "path": "img/p02.webp",
+      "bytes": 122148,
+      "sha": "857302d8943a0639"
+    },
+    {
+      "path": "img/p03.webp",
+      "bytes": 68814,
+      "sha": "52eb414ffaa930d5"
+    },
+    {
+      "path": "img/p04.webp",
+      "bytes": 106654,
+      "sha": "390f727db3469145"
+    },
+    {
+      "path": "img/p05.webp",
+      "bytes": 71314,
+      "sha": "acd7a0613c0cd8dc"
+    },
+    {
+      "path": "img/p06.webp",
+      "bytes": 148606,
+      "sha": "0066cf515c6d98f0"
+    },
+    {
+      "path": "img/t.webp",
+      "bytes": 109596,
+      "sha": "b7bc40e92cb4799c"
+    },
+    {
+      "path": "story.json",
+      "bytes": 12936,
+      "sha": "4e32f4f0589b65f5"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

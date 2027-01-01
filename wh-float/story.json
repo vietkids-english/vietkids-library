@@ -1,0 +1,508 @@
+{
+ "id": "wh-float",
+ "pack": "lib-wh-float",
+ "title": "Why Do Ships Float?",
+ "titleVi": "Vì sao tàu thủy nổi được?",
+ "emoji": "🚢",
+ "level": "g3",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Don't just guess. Test it!",
+  "vi": "Đừng chỉ đoán. Hãy thử xem!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "float",
+   "vi": "nổi",
+   "img": "🛟",
+   "audio": "audio/w-float.mp3"
+  },
+  {
+   "word": "sink",
+   "vi": "chìm",
+   "img": "⬇️",
+   "audio": "audio/w-sink.mp3"
+  },
+  {
+   "word": "ship",
+   "vi": "tàu thủy",
+   "img": "🚢",
+   "audio": "audio/w-ship.mp3"
+  },
+  {
+   "word": "steel",
+   "vi": "thép",
+   "img": "🔩",
+   "audio": "audio/w-steel.mp3"
+  },
+  {
+   "word": "clay",
+   "vi": "đất nặn",
+   "img": "🏺",
+   "audio": "audio/w-clay.mp3"
+  },
+  {
+   "word": "watermelon",
+   "vi": "quả dưa hấu",
+   "img": "🍉",
+   "audio": "audio/w-watermelon.mp3"
+  },
+  {
+   "word": "marble",
+   "vi": "viên bi",
+   "img": "🔵",
+   "audio": "audio/w-marble.mp3"
+  },
+  {
+   "word": "push",
+   "vi": "đẩy",
+   "img": "👐",
+   "audio": "audio/w-push.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "💰 🚢 🛁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ben plays with water in the backyard.",
+     "vi": "Ben đang nghịch nước ở sân sau.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His big sister Hoa and Dr. Kim are there too.",
+     "vi": "Chị Hoa và cô Kim cũng ở đó.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben drops a coin into a tub of water. Plop!",
+     "vi": "Ben thả một đồng xu vào chậu nước. Plop!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The coin sinks to the bottom.",
+     "vi": "Đồng xu chìm xuống đáy.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa puts a toy ship on the water.",
+     "vi": "Chị Hoa đặt chiếc tàu đồ chơi lên mặt nước.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little ship floats like a duck.",
+     "vi": "Chiếc tàu bé nổi bồng bềnh như chú vịt.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is just a toy,\" says Ben. \"Big things sink!\"",
+     "vi": "\"Đó chỉ là đồ chơi thôi,\" Ben nói. \"Đồ to thì chìm!\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hmm,\" says Dr. Kim. \"Float or sink? Let's test!\"",
+     "vi": "\"Ừm,\" cô Kim nói. \"Nổi hay chìm? Thử là biết!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🍉 🔵 🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Big things sink!\" Ben says again.",
+     "vi": "\"Đồ to là chìm!\" Ben vẫn nói chắc nịch.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you sure?\" says Dr. Kim with a smile.",
+     "vi": "\"Cháu chắc không?\" cô Kim mỉm cười hỏi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She goes inside and brings out a huge watermelon.",
+     "vi": "Cô vào nhà, bê ra một quả dưa hấu to đùng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Float or sink?\" she asks.",
+     "vi": "\"Nổi hay chìm?\" cô hỏi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sink!\" shouts Ben.",
+     "vi": "\"Chìm!\" Ben hét.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash! The watermelon floats.",
+     "vi": "Splash! Quả dưa hấu nổi lềnh bềnh.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Next, Hoa drops in a tiny marble.",
+     "vi": "Tiếp đó, chị Hoa thả một viên bi bé xíu.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiny marble sinks at once.",
+     "vi": "Viên bi bé xíu chìm nghỉm.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben scratches his head. \"Water is tricky!\"",
+     "vi": "Ben gãi đầu. \"Nước lắm trò thật!\"",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👐 💧 ⬆️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dr. Kim gives Ben an empty bowl.",
+     "vi": "Cô Kim đưa Ben một cái bát không.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Push it down into the water,\" she says.",
+     "vi": "\"Cháu ấn nó xuống nước đi,\" cô bảo.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben pushes and pushes.",
+     "vi": "Ben ấn lấy ấn để.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The water is pushing back!\" he says.",
+     "vi": "\"Nước đang đẩy lại cháu!\" cậu kêu.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes! Water pushes things up,\" says Dr. Kim.",
+     "vi": "\"Đúng rồi! Nước đẩy đồ vật lên,\" cô Kim nói.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A thing in water pushes some water away.\"",
+     "vi": "\"Vật ở trong nước sẽ chiếm chỗ, gạt bớt nước đi.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When it moves more water, the push is bigger.\"",
+     "vi": "\"Gạt được càng nhiều nước thì lực đẩy lên càng mạnh.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The marble is too heavy for its small size.\"",
+     "vi": "\"Viên bi bé mà nặng quá so với cỡ của nó.\"",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🏺 🥣 🚢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Hoa takes some clay.",
+     "vi": "Giờ chị Hoa lấy ít đất nặn.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben rolls it into a ball and drops it in. It sinks.",
+     "vi": "Ben vo đất thành viên tròn rồi thả vào nước. Nó chìm nghỉm.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa makes the same clay into a wide bowl.",
+     "vi": "Chị Hoa nặn đúng chỗ đất ấy thành cái bát rộng.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Float or sink?\" asks Dr. Kim.",
+     "vi": "\"Nổi hay chìm?\" cô Kim hỏi.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It floats! It is a little boat now.",
+     "vi": "Nó nổi! Giờ nó là một con thuyền nhỏ.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The bowl pushes away more water,\" says Dr. Kim.",
+     "vi": "\"Cái bát gạt được nhiều nước hơn,\" cô Kim nói.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A steel ship is like a big bowl.\"",
+     "vi": "\"Tàu thép cũng giống một cái bát to.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has lots of air inside, so it floats.\"",
+     "vi": "\"Bên trong nó chứa rất nhiều không khí, nên nó nổi.\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "💰 🛶 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Ben has a new idea for a game.",
+     "vi": "Giờ Ben nảy ra một trò mới.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts one small coin in the clay boat.",
+     "vi": "Cậu đặt một đồng xu nhỏ vào thuyền đất.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little boat still floats very well.",
+     "vi": "Chiếc thuyền con vẫn nổi ngon lành.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two coins, three coins, four coins!",
+     "vi": "Hai xu, ba xu, bốn xu!",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boat sits lower and lower.",
+     "vi": "Thuyền cứ lún dần, lún dần.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Float or sink?\" says Hoa with a smile.",
+     "vi": "\"Nổi hay chìm đây?\" chị Hoa cười hỏi.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben adds one more coin. Plop!",
+     "vi": "Ben thêm một đồng nữa. Plop!",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Too heavy!\" says Ben. \"Goodbye, little boat!\"",
+     "vi": "\"Nặng quá rồi!\" Ben nói. \"Tạm biệt nhé, thuyền con!\"",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🛁 🌊 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now I am a ship!\" says Ben.",
+     "vi": "\"Giờ cháu là tàu thủy!\" Ben tuyên bố.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He climbs into the big washtub and sits down fast.",
+     "vi": "Cậu trèo vào cái chậu giặt to rồi ngồi phịch xuống.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash! Water flies out everywhere.",
+     "vi": "Splash! Nước văng tung tóe khắp nơi.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa is wet. Dr. Kim is wet.",
+     "vi": "Chị Hoa ướt. Cô Kim cũng ướt.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Float or sink?\" asks Hoa.",
+     "vi": "\"Nổi hay chìm?\" chị Hoa hỏi.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Does Ben float? No! He sits on the bottom.",
+     "vi": "Ben có nổi không? Không! Cậu ngồi bệt dưới đáy.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There is too little water in the tub,\" says Dr. Kim.",
+     "vi": "\"Chậu ít nước quá,\" cô Kim nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I am a very wet coin!\" says Ben.",
+     "vi": "\"Thế thì cháu là đồng xu ướt nhẹp!\" Ben nói.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-float-q1",
+   "type": "choice",
+   "prompt": "What floats in the tub?",
+   "promptVi": "Cái gì nổi trong chậu?",
+   "img": "🍉",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The huge watermelon"
+    },
+    {
+     "text": "The tiny marble"
+    },
+    {
+     "text": "The coin"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-float-q2",
+   "type": "choice",
+   "prompt": "What pushes things up?",
+   "promptVi": "Cái gì đẩy đồ vật lên?",
+   "img": "💧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Sand"
+    },
+    {
+     "text": "Water"
+    },
+    {
+     "text": "Light"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-float-q3",
+   "type": "choice",
+   "prompt": "What shape helps the clay float?",
+   "promptVi": "Đất nặn hình gì thì nổi?",
+   "img": "🥣",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A thin stick"
+    },
+    {
+     "text": "A wide bowl"
+    },
+    {
+     "text": "A round ball"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-float-q4",
+   "type": "choice",
+   "prompt": "Why can a steel ship float?",
+   "promptVi": "Vì sao tàu thép nổi được?",
+   "img": "🚢",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It is like a big bowl full of air."
+    },
+    {
+     "text": "Fish hold it up."
+    },
+    {
+     "text": "It is very small."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-float-q5",
+   "type": "choice",
+   "prompt": "What happens when Ben sits down in the washtub?",
+   "promptVi": "Ben ngồi vào chậu thì sao?",
+   "img": "🛁",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The tub turns into a ship."
+    },
+    {
+     "text": "He flies up."
+    },
+    {
+     "text": "Water goes everywhere."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

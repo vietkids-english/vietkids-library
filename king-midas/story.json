@@ -1,0 +1,526 @@
+{
+ "id": "king-midas",
+ "pack": "lib-king-midas",
+ "title": "King Midas and the Golden Touch",
+ "titleVi": "Vua Midas và bàn tay vàng",
+ "emoji": "👑",
+ "level": "g3",
+ "origin": "Greek myth",
+ "originVi": "Thần thoại Hy Lạp",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Time with the people we love is better than gold.",
+  "vi": "Thời gian bên người mình yêu quý hơn vàng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "king",
+   "vi": "nhà vua",
+   "img": "🤴",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "gold",
+   "vi": "vàng",
+   "img": "✨",
+   "audio": "audio/w-gold.mp3"
+  },
+  {
+   "word": "wish",
+   "vi": "điều ước",
+   "img": "⭐",
+   "audio": "audio/w-wish.mp3"
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3"
+  },
+  {
+   "word": "grapes",
+   "vi": "quả nho",
+   "img": "🍇",
+   "audio": "audio/w-grapes.mp3"
+  },
+  {
+   "word": "statue",
+   "vi": "bức tượng",
+   "img": "🗿",
+   "audio": "audio/w-statue.mp3"
+  },
+  {
+   "word": "river",
+   "vi": "dòng sông",
+   "img": "🌊",
+   "audio": "audio/w-river.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "🤴 ✨ ⚽",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story about King Midas.",
+     "vi": "Người ta kể một chuyện xưa về vua Midas.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Midas loves gold very, very much.",
+     "vi": "Vua Midas mê vàng ơi là mê.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every morning, he counts his gold coins.",
+     "vi": "Sáng nào ngài cũng đếm tiền vàng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His daughter Marigold runs in with a ball.",
+     "vi": "Con gái Marigold ôm bóng chạy vào.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Father, come and play!\" she says.",
+     "vi": "\"Cha ơi, ra chơi với con!\" cô bé nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Later,\" says the king. \"One hundred and one...\"",
+     "vi": "\"Để sau,\" vua đáp. \"Một trăm linh một...\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Father, look at my flower!\" says Marigold.",
+     "vi": "\"Cha ơi, xem hoa của con này!\" Marigold nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Later, later,\" says the king, and counts on.",
+     "vi": "\"Để sau, để sau,\" vua nói rồi đếm tiếp.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Marigold sighs and plays with the ball alone.",
+     "vi": "Marigold thở dài và chơi bóng một mình.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🍇 ⭐ 🌹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, Midas helps a friend of Dionysus.",
+     "vi": "Một hôm, Midas giúp một người bạn của thần Dionysus.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dionysus is a god in old Greek stories.",
+     "vi": "Dionysus là một vị thần trong truyện Hy Lạp cổ.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you,\" says the god. \"Make one wish.\"",
+     "vi": "\"Cảm ơn nhé,\" thần nói. \"Hãy ước một điều.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want all my things to turn to gold!\" says Midas.",
+     "vi": "\"Tôi ước chạm vào gì, cái đó hóa vàng!\" Midas nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All your things?\" asks the god. \"Think again.\"",
+     "vi": "\"Gì cũng hóa vàng ư?\" thần hỏi. \"Nghĩ lại đi.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Gold, gold, more gold!\" says Midas.",
+     "vi": "\"Vàng, vàng, thêm vàng!\" Midas nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very well,\" says Dionysus, with a sad smile.",
+     "vi": "\"Được thôi,\" Dionysus nói, cười buồn.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Midas is so happy that he dances.",
+     "vi": "Midas sướng quá nhảy múa tưng bừng.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🛏️ 🌹 👃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Midas touches his bed. It is gold!",
+     "vi": "Midas chạm vào giường. Giường hóa vàng!",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He touches a chair. It is gold too!",
+     "vi": "Ngài chạm vào ghế. Ghế cũng hóa vàng!",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sits down. Bump! The chair is very hard.",
+     "vi": "Ngài ngồi phịch xuống. Bump! Ghế cứng quá.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He runs to the garden and touches the roses.",
+     "vi": "Ngài chạy ra vườn sờ những bông hồng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Gold, gold, more gold!\" he sings.",
+     "vi": "\"Vàng, vàng, thêm vàng!\" ngài hát.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts his nose in a rose.",
+     "vi": "Ngài dí mũi vào một bông hoa.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It has no sweet smell now.",
+     "vi": "Hoa chẳng còn thơm nữa.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bees fly away. They do not like gold.",
+     "vi": "Đàn ong bay đi. Chúng không ưa vàng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come back, bees!\" calls the king.",
+     "vi": "\"Ong ơi, quay lại!\" vua gọi.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🍞 🍇 🦷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At breakfast, Midas is very hungry.",
+     "vi": "Đến bữa sáng, Midas đói cồn cào.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He takes some warm bread. It turns to gold.",
+     "vi": "Ngài cầm ổ bánh nóng. Bánh hóa vàng.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He bites it. \"Oh, my tooth!\"",
+     "vi": "Ngài cắn một cái. \"Ối, răng của ta!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He picks up grapes. They are little gold balls.",
+     "vi": "Ngài cầm chùm nho. Nho thành những viên bi vàng.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lifts a cup of water.",
+     "vi": "Ngài nâng cốc nước lên.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water turns hard and yellow.",
+     "vi": "Nước đông cứng lại, vàng khè.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot eat gold!\" says the king.",
+     "vi": "\"Ta đâu ăn được vàng!\" vua kêu.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His tummy says, \"Boom!\"",
+     "vi": "Bụng ngài kêu: \"Boom!\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Gold is not a good breakfast,\" he says.",
+     "vi": "\"Ăn sáng bằng vàng chẳng ngon chút nào,\" ngài nói.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🤗 🗿 😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Marigold comes in. She sees her sad father.",
+     "vi": "Marigold bước vào. Cô bé thấy cha buồn.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not cry, Father,\" she says.",
+     "vi": "\"Cha đừng khóc,\" cô bé nói.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop! Do not touch me!\" shouts the king.",
+     "vi": "\"Dừng lại! Đừng chạm vào cha!\" vua hét.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But she is already hugging him.",
+     "vi": "Nhưng cô bé đã ôm chầm lấy cha rồi.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now his little girl is a gold statue.",
+     "vi": "Giờ con gái bé bỏng là một bức tượng vàng.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Marigold, come and play!\" he says.",
+     "vi": "\"Marigold ơi, ra chơi đi!\" ngài gọi.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The statue does not move.",
+     "vi": "Bức tượng không nhúc nhích.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king cries and cries.",
+     "vi": "Nhà vua khóc mãi, khóc mãi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want my girl, not gold!\" he says.",
+     "vi": "\"Ta cần con gái, không cần vàng!\" ngài nói.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌊 👧 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Please take the gold away!\" he says to Dionysus.",
+     "vi": "\"Xin thần lấy lại phép vàng đi!\" ngài nói với Dionysus.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go and wash in the river,\" says the god.",
+     "vi": "\"Ra sông mà tắm,\" thần bảo.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Midas jumps in. Splash!",
+     "vi": "Midas nhảy ùm xuống. Splash!",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He takes a jug of river water home.",
+     "vi": "Ngài múc một bình nước sông mang về.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pours it on the statue.",
+     "vi": "Ngài dội nước lên tượng.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Marigold blinks. \"Father, you are all wet!\"",
+     "vi": "Marigold chớp mắt. \"Cha ơi, cha ướt hết rồi!\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come and play!\" says Midas. \"Not later. Now!\"",
+     "vi": "\"Ra chơi nào!\" Midas nói. \"Không để sau. Ngay bây giờ!\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He still likes one yellow thing.",
+     "vi": "Ngài vẫn thích một thứ màu vàng.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is the warm sun on her hair.",
+     "vi": "Đó là nắng ấm trên tóc con gái.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "king-midas-q1",
+   "type": "choice",
+   "prompt": "What does King Midas love at first?",
+   "promptVi": "Lúc đầu vua Midas mê gì?",
+   "img": "✨",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Gold"
+    },
+    {
+     "text": "Grapes"
+    },
+    {
+     "text": "Ball games"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "king-midas-q2",
+   "type": "choice",
+   "prompt": "What does Midas wish for?",
+   "promptVi": "Midas ước gì?",
+   "img": "⭐",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "His things turn to gold."
+    },
+    {
+     "text": "His garden grows big."
+    },
+    {
+     "text": "His daughter sleeps."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "king-midas-q3",
+   "type": "choice",
+   "prompt": "Why can he not eat his breakfast?",
+   "promptVi": "Vì sao ngài không ăn được bữa sáng?",
+   "img": "🍞",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The food is too hot."
+    },
+    {
+     "text": "Marigold eats it all."
+    },
+    {
+     "text": "The food turns into gold."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "king-midas-q4",
+   "type": "choice",
+   "prompt": "What happens when Marigold hugs him?",
+   "promptVi": "Marigold ôm cha thì sao?",
+   "img": "🤗",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "She falls into the river."
+    },
+    {
+     "text": "He turns into a tree."
+    },
+    {
+     "text": "She turns into a gold statue."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "king-midas-q5",
+   "type": "choice",
+   "prompt": "What does Midas learn?",
+   "promptVi": "Midas học được điều gì?",
+   "img": "👧",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "His daughter is better than gold."
+    },
+    {
+     "text": "Gold smells very sweet."
+    },
+    {
+     "text": "Counting is fun."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "folk"
+}

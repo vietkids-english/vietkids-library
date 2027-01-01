@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-park",
+  "strand": "A",
+  "level": "k",
+  "title": "At the Park",
+  "titleVi": "Ở công viên",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-park",
+  "bytes": 347406,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 498,
+      "sha": "d3e59c3c977f6abb"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 11949,
+      "sha": "ec431e9de64bbb51"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16557,
+      "sha": "4b0cf84d59ad0a53"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24141,
+      "sha": "9001be7adb66a17f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13389,
+      "sha": "694fe18866546da9"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 23757,
+      "sha": "9211b0fb10d99350"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 12717,
+      "sha": "ec8c835542e6c495"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 15789,
+      "sha": "c33361f17e0fe7fc"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13677,
+      "sha": "a4f2046d23c3270f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12429,
+      "sha": "30a09bba6848ebb1"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11469,
+      "sha": "082ce10264840825"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12332,
+      "sha": "57ba93e07838516c"
+    },
+    {
+      "path": "audio/w-ball.mp3",
+      "bytes": 9740,
+      "sha": "5460a8cc2ae58d62"
+    },
+    {
+      "path": "audio/w-park.mp3",
+      "bytes": 10460,
+      "sha": "70a7d1b5a4b9e25e"
+    },
+    {
+      "path": "audio/w-run.mp3",
+      "bytes": 9164,
+      "sha": "39007d80a05e7343"
+    },
+    {
+      "path": "audio/w-slide.mp3",
+      "bytes": 11180,
+      "sha": "17fa5f1f9f70e549"
+    },
+    {
+      "path": "audio/w-swing.mp3",
+      "bytes": 10892,
+      "sha": "672d3e11cd42a136"
+    },
+    {
+      "path": "audio/w-turn.mp3",
+      "bytes": 10748,
+      "sha": "a917f65d7314a762"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 21042,
+      "sha": "7d99297b1e281e7f"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18894,
+      "sha": "89ef7ef8b7b5ce3b"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 12522,
+      "sha": "61f06dcd18a6e129"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18198,
+      "sha": "1e174a59496411c0"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 19016,
+      "sha": "84b03473437975d5"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 23172,
+      "sha": "e31b968a044f5da2"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3674,
+      "sha": "e58155756c0bd7e2"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

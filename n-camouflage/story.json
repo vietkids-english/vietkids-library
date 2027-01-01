@@ -1,0 +1,520 @@
+{
+ "id": "n-camouflage",
+ "pack": "lib-n-camouflage",
+ "title": "Hide and Seek in Nature",
+ "titleVi": "Trốn tìm trong thiên nhiên",
+ "emoji": "🦎",
+ "level": "g3",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Many animals hide with colours and shapes like the things around them. Look slowly and carefully.",
+  "vi": "Nhiều con vật ẩn mình nhờ màu sắc và hình dáng giống cảnh xung quanh. Hãy nhìn chậm và kỹ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hide",
+   "vi": "trốn, ẩn mình",
+   "img": "🙈",
+   "audio": "audio/w-hide.mp3"
+  },
+  {
+   "word": "colour",
+   "vi": "màu sắc",
+   "img": "🎨",
+   "audio": "audio/w-colour.mp3"
+  },
+  {
+   "word": "insect",
+   "vi": "côn trùng",
+   "img": "🐛",
+   "audio": "audio/w-insect.mp3"
+  },
+  {
+   "word": "lizard",
+   "vi": "thằn lằn",
+   "img": "🦎",
+   "audio": "audio/w-lizard.mp3"
+  },
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3"
+  },
+  {
+   "word": "octopus",
+   "vi": "bạch tuộc",
+   "img": "🐙",
+   "audio": "audio/w-octopus.mp3"
+  },
+  {
+   "word": "snow",
+   "vi": "tuyết",
+   "img": "❄️",
+   "audio": "audio/w-snow.mp3"
+  },
+  {
+   "word": "orange",
+   "vi": "quả cam, màu cam",
+   "img": "🍊",
+   "audio": "audio/w-orange.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🙈 🌳 👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Eight, nine, ten! Here I come!\" says Leo.",
+     "vi": "\"Tám, chín, mười! Tớ đi tìm đây!\" Leo gọi.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks behind a tree. No Lan.",
+     "vi": "Cậu ngó sau gốc cây. Không thấy Lan.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks under a bench. No Lan.",
+     "vi": "Cậu ngó dưới ghế đá. Không thấy Lan.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walks past a big green bush.",
+     "vi": "Cậu đi ngang qua một bụi cây xanh to.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walks past it again.",
+     "vi": "Cậu lại đi ngang qua lần nữa.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Boo!\" says the bush.",
+     "vi": "\"Òa!\" bụi cây kêu.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo jumps. It is Lan in her green shirt!",
+     "vi": "Leo giật bắn mình. Lan mặc áo xanh lá!",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are the same colour as the leaves!\" says Leo.",
+     "vi": "\"Áo cậu cùng màu với lá!\" Leo nói.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now you see how to hide,\" says Dr. Kim.",
+     "vi": "\"Giờ cháu biết cách trốn rồi đấy,\" cô Kim nói.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🍃 🐛 👓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Some animals play this game every day,\" says Dr. Kim.",
+     "vi": "\"Có những con vật ngày nào cũng chơi trò này,\" cô Kim nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim points to a branch.",
+     "vi": "Cô Kim chỉ vào một cành cây.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How many leaves can you see?\" she asks.",
+     "vi": "\"Các cháu thấy mấy chiếc lá?\" cô hỏi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three,\" says Lan.",
+     "vi": "\"Ba ạ,\" Lan đáp.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then one leaf starts to walk!",
+     "vi": "Bỗng một chiếc lá bắt đầu đi!",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a flat green leaf insect.",
+     "vi": "Đó là con bọ lá, dẹt và xanh.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It even moves like a leaf in the wind.",
+     "vi": "Nó còn đung đưa như lá trong gió.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So two leaves and one friend,\" says Leo.",
+     "vi": "\"Vậy là hai chiếc lá và một bạn,\" Leo nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Look slowly, and look again!",
+     "vi": "Nhìn chậm, rồi nhìn lại nhé!",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌳 🦎 ✋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo puts his hand near a tree.",
+     "vi": "Leo đưa tay lại gần một thân cây.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This bark has a funny bump,\" he says.",
+     "vi": "\"Vỏ cây có cục gì ngộ lắm,\" cậu nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bump opens one eye.",
+     "vi": "Cục ấy mở một mắt.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh! The tree is looking at me!\" says Leo.",
+     "vi": "\"Ối! Cái cây đang nhìn cháu!\" Leo kêu.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a lizard,\" says Dr. Kim.",
+     "vi": "\"Con thằn lằn đấy,\" cô Kim nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is brown and rough, like the bark.",
+     "vi": "Nó nâu và sần sùi, y như vỏ cây.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It stays very, very still.",
+     "vi": "Nó nằm im, im thít.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Birds cannot find it easily,\" says Dr. Kim.",
+     "vi": "\"Chim khó mà tìm ra nó,\" cô Kim nói.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Look slowly, and look again!",
+     "vi": "Nhìn chậm, rồi nhìn lại nhé!",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "❄️ 🦊 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They sit down, and Dr. Kim tells a story.",
+     "vi": "Cả ba ngồi xuống, nghe cô Kim kể.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Far in the north, there lives a little fox.\"",
+     "vi": "\"Tít tận phương bắc có một loài cáo nhỏ.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is called the Arctic fox.\"",
+     "vi": "\"Nó tên là cáo Bắc Cực.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In winter, its coat is white like snow.\"",
+     "vi": "\"Mùa đông, lông nó trắng như tuyết.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In summer, the snow goes away.\"",
+     "vi": "\"Mùa hè, tuyết tan hết.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then its coat turns brown, like the ground.\"",
+     "vi": "\"Lúc ấy lông nó đổi sang nâu, giống mặt đất.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has two coats!\" says Lan.",
+     "vi": "\"Nó có tận hai cái áo!\" Lan nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I only have one orange shirt,\" says Leo.",
+     "vi": "\"Cháu chỉ có một cái áo cam,\" Leo than.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐙 🌊 🎨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The best hider lives in the sea,\" says Dr. Kim.",
+     "vi": "\"Cao thủ trốn tìm sống dưới biển,\" cô Kim nói.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has eight arms and no bones.\"",
+     "vi": "\"Nó có tám tay và không có xương.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"An octopus!\" shouts Lan.",
+     "vi": "\"Bạch tuộc!\" Lan reo.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It can change colour very fast.\"",
+     "vi": "\"Nó đổi màu nhanh lắm.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"On a brown rock, it looks brown.\"",
+     "vi": "\"Đậu trên đá nâu, nó trông nâu.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Its skin can even look bumpy, like a rock.\"",
+     "vi": "\"Da nó còn nổi sần lên được như đá.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want skin like that!\" says Leo.",
+     "vi": "\"Cháu cũng muốn có da như thế!\" Leo nói.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then you can never lose,\" says Lan.",
+     "vi": "\"Thế thì cậu chẳng bao giờ thua,\" Lan bảo.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🍊 🙈 😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is Leo's turn to hide.",
+     "vi": "Đến lượt Leo đi trốn.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He goes to the market next to the park.",
+     "vi": "Cậu sang khu chợ cạnh công viên.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sits still by a big pile of oranges.",
+     "vi": "Cậu ngồi im bên đống cam to.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Orange shirt, orange fruit!",
+     "vi": "Áo cam, quả cam!",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan walks past. Dr. Kim walks past.",
+     "vi": "Lan đi ngang qua. Cô Kim đi ngang qua.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody can find him.",
+     "vi": "Chẳng ai tìm ra cậu.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then his tummy says, \"Food! I want an orange!\"",
+     "vi": "Bỗng bụng cậu kêu: \"Ọc ọc! Muốn ăn cam!\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Boo!\" says Lan. \"A talking orange!\"",
+     "vi": "\"Òa!\" Lan nói. \"Quả cam biết nói!\"",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-camouflage-q1",
+   "type": "choice",
+   "prompt": "Why can't Leo see Lan in the bush?",
+   "promptVi": "Vì sao Leo không thấy Lan trong bụi cây?",
+   "img": "🌿",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "She goes home."
+    },
+    {
+     "text": "It is night."
+    },
+    {
+     "text": "Her green shirt is like the leaves."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-camouflage-q2",
+   "type": "choice",
+   "prompt": "What walks on the branch?",
+   "promptVi": "Cái gì biết đi trên cành?",
+   "img": "🍃",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "An octopus"
+    },
+    {
+     "text": "A small fox"
+    },
+    {
+     "text": "A leaf insect"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-camouflage-q3",
+   "type": "choice",
+   "prompt": "What colour is the Arctic fox in winter?",
+   "promptVi": "Mùa đông cáo Bắc Cực màu gì?",
+   "img": "🦊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Brown"
+    },
+    {
+     "text": "Green"
+    },
+    {
+     "text": "White"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-camouflage-q4",
+   "type": "choice",
+   "prompt": "What can an octopus do very fast?",
+   "promptVi": "Bạch tuộc làm được gì rất nhanh?",
+   "img": "🐙",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Climb trees"
+    },
+    {
+     "text": "Change colour"
+    },
+    {
+     "text": "Grow bones"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-camouflage-q5",
+   "type": "choice",
+   "prompt": "How does Lan find Leo at the market?",
+   "promptVi": "Lan tìm ra Leo ở chợ nhờ đâu?",
+   "img": "🍊",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "His tummy makes a noise."
+    },
+    {
+     "text": "Dr. Kim tells her."
+    },
+    {
+     "text": "His shirt turns blue."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

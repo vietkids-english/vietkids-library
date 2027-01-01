@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-cuoi",
+  "strand": "B",
+  "level": "g1",
+  "title": "Cuoi on the Moon",
+  "titleVi": "Chú Cuội cung trăng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-cuoi",
+  "bytes": 538231,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 533,
+      "sha": "6a7f23ef7921c9e9"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 39117,
+      "sha": "b92038e7fff5c8a3"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16365,
+      "sha": "555eed9ae199a714"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 39885,
+      "sha": "24eab3d41525d8c2"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27789,
+      "sha": "24cd6ed799a2a3e3"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 28461,
+      "sha": "c9965c4f4e35f3be"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 21261,
+      "sha": "297952529ab13984"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 37197,
+      "sha": "9e40519d6548e4a8"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27405,
+      "sha": "4604888dff0c7c25"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13965,
+      "sha": "c631c96b6fce72ab"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13773,
+      "sha": "a525616f67f0d827"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 9453,
+      "sha": "4913d5ae9f095d5a"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9165,
+      "sha": "81e2791bce82e6f2"
+    },
+    {
+      "path": "audio/w-leaf.mp3",
+      "bytes": 9884,
+      "sha": "4aac0bfe99bbcab5"
+    },
+    {
+      "path": "audio/w-magic.mp3",
+      "bytes": 10316,
+      "sha": "45eed970ea718640"
+    },
+    {
+      "path": "audio/w-mid-autumn.mp3",
+      "bytes": 11900,
+      "sha": "7b86f9f181265616"
+    },
+    {
+      "path": "audio/w-moon.mp3",
+      "bytes": 9740,
+      "sha": "dd7497a0444bd4d9"
+    },
+    {
+      "path": "audio/w-tree.mp3",
+      "bytes": 9884,
+      "sha": "152c8270b4fcd1dd"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10460,
+      "sha": "3e3920faa4d5f871"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 38310,
+      "sha": "54753eb445891739"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 12384,
+      "sha": "f32fc1b52d278555"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 29714,
+      "sha": "629efac4473acbb3"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 31510,
+      "sha": "f808710f58d3589a"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21234,
+      "sha": "19611ed2ec46a244"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 26368,
+      "sha": "4c9d453df38efcd9"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 27624,
+      "sha": "02560f5fee09c7c1"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4534,
+      "sha": "d44ee6696fb52512"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

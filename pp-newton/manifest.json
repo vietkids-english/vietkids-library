@@ -1,0 +1,148 @@
+{
+  "id": "lib-pp-newton",
+  "strand": "B",
+  "level": "g2",
+  "title": "Isaac Newton and the Apple",
+  "titleVi": "Isaac Newton và quả táo",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-newton",
+  "bytes": 449490,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 564,
+      "sha": "2919f35c0bc7e00b"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27309,
+      "sha": "991f48b00e9ce443"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 17805,
+      "sha": "e1c1fe635da1c5aa"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 29133,
+      "sha": "98b2567b7cfc1118"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23085,
+      "sha": "fb8404df75dd44db"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 20973,
+      "sha": "f0b8a1f85a54b2e6"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 10029,
+      "sha": "0a80bbce0819daf0"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 27597,
+      "sha": "0ecfbb5b9af4034a"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 30189,
+      "sha": "7e121348d3dc1b94"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 36429,
+      "sha": "927e7fe680ae2bcd"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11853,
+      "sha": "7f73c3bf50165151"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 16941,
+      "sha": "3c121928351b819b"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12909,
+      "sha": "361f0963ac6bb946"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13773,
+      "sha": "35f4386c195df3d6"
+    },
+    {
+      "path": "audio/w-apple.mp3",
+      "bytes": 9740,
+      "sha": "12208c25ac0b010a"
+    },
+    {
+      "path": "audio/w-fall.mp3",
+      "bytes": 9596,
+      "sha": "59f22a0a53a17792"
+    },
+    {
+      "path": "audio/w-gravity.mp3",
+      "bytes": 10172,
+      "sha": "1129fb7e2d67e2ff"
+    },
+    {
+      "path": "audio/w-moon.mp3",
+      "bytes": 9596,
+      "sha": "78b8abc004091491"
+    },
+    {
+      "path": "audio/w-question.mp3",
+      "bytes": 10892,
+      "sha": "a40a263bcafa78ff"
+    },
+    {
+      "path": "audio/w-rainbow.mp3",
+      "bytes": 10892,
+      "sha": "9801358fa9a1ac9a"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 28446,
+      "sha": "067758bc80b83331"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 26658,
+      "sha": "58cf32786e08a973"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 6778,
+      "sha": "0321833bff2ddac6"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18698,
+      "sha": "fc77f50c6dcab387"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 24822,
+      "sha": "05bcd5bbd36a9ac1"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4611,
+      "sha": "9b8db090fe9ad201"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

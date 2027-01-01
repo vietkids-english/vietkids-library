@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-breakfast",
+  "strand": "A",
+  "level": "k",
+  "title": "Yummy Breakfast",
+  "titleVi": "Bữa sáng ngon lành",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-breakfast",
+  "bytes": 337775,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 507,
+      "sha": "2a697ff54fc0e25c"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 14061,
+      "sha": "421229b54cb96967"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 12045,
+      "sha": "91f2710d534b6080"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 13773,
+      "sha": "17ff76a439a2381d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 14829,
+      "sha": "67a5aa62e0d56830"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15021,
+      "sha": "6cc2946ad98d6090"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18861,
+      "sha": "5b19ae71a694c613"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 19437,
+      "sha": "da3e41edc9e2085f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13005,
+      "sha": "795a20434ed24297"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12813,
+      "sha": "889bef2665488775"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12429,
+      "sha": "5b76136c59642e06"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14636,
+      "sha": "a002c2a02663eb5e"
+    },
+    {
+      "path": "audio/w-banana.mp3",
+      "bytes": 9596,
+      "sha": "862275129944b7df"
+    },
+    {
+      "path": "audio/w-bread.mp3",
+      "bytes": 10748,
+      "sha": "1c4f25af203dd8d4"
+    },
+    {
+      "path": "audio/w-breakfast.mp3",
+      "bytes": 9596,
+      "sha": "92376d29e658587c"
+    },
+    {
+      "path": "audio/w-egg.mp3",
+      "bytes": 9452,
+      "sha": "112b64091e321bd0"
+    },
+    {
+      "path": "audio/w-milk.mp3",
+      "bytes": 10460,
+      "sha": "9731ed35ecd91df0"
+    },
+    {
+      "path": "audio/w-noodles.mp3",
+      "bytes": 11324,
+      "sha": "2c5124cc0caf7ca0"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17618,
+      "sha": "ddfdaa08db89ff51"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 16312,
+      "sha": "0969cbc5bb67a07e"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 9738,
+      "sha": "2d241d86777a9e3a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 27856,
+      "sha": "610002624ae96ad3"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 14290,
+      "sha": "91bf68fbbe14c72e"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 25670,
+      "sha": "aa74b02bad6cfb40"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3698,
+      "sha": "b6471428534659bb"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "lib-billy-goats",
+  "strand": "A",
+  "level": "k",
+  "title": "The Three Billy Goats Gruff",
+  "titleVi": "Ba chú dê Gruff",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện dân gian Na Uy (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/billy-goats",
+  "bytes": 481572,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 502,
+      "sha": "3b5ea157e07e20a3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 19341,
+      "sha": "6c019a2e27526d5b"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16461,
+      "sha": "f51828ec619cc859"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 38829,
+      "sha": "fcff3be5fe5808d2"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 29709,
+      "sha": "f45a94ddd3201246"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 42573,
+      "sha": "a4f0230b72301b49"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 15117,
+      "sha": "003a8a223756d62f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29037,
+      "sha": "143df9c6c2ea960f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12909,
+      "sha": "aec62e2fec716c78"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12813,
+      "sha": "02e4240c71b5e00e"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12813,
+      "sha": "04aa3591608458c6"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12333,
+      "sha": "65b54f647327b1bb"
+    },
+    {
+      "path": "audio/w-big.mp3",
+      "bytes": 9596,
+      "sha": "ebdc3474789a520d"
+    },
+    {
+      "path": "audio/w-bridge.mp3",
+      "bytes": 11324,
+      "sha": "bb4ed057a14258e9"
+    },
+    {
+      "path": "audio/w-goat.mp3",
+      "bytes": 10028,
+      "sha": "2eb3aa36150d2c92"
+    },
+    {
+      "path": "audio/w-grass.mp3",
+      "bytes": 11180,
+      "sha": "10cc6e061e1fe20a"
+    },
+    {
+      "path": "audio/w-little.mp3",
+      "bytes": 10028,
+      "sha": "8a39a0387988d8b6"
+    },
+    {
+      "path": "audio/w-troll.mp3",
+      "bytes": 11324,
+      "sha": "9ba9c445540770da"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 10944,
+      "sha": "953b809245cb7a89"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 42312,
+      "sha": "0c8406fd9e9fd956"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 30724,
+      "sha": "db37f38fbd631301"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26226,
+      "sha": "da34101f4e8fe434"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 33428,
+      "sha": "32131661df13dcb8"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 27908,
+      "sha": "f8e5da82c9e792da"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4113,
+      "sha": "d459f02397d4d6b6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

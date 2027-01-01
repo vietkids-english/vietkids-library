@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-dress-myself",
+  "strand": "A",
+  "level": "k",
+  "title": "I Can Dress Myself",
+  "titleVi": "Con tự mặc quần áo",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-dress-myself",
+  "bytes": 375416,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 505,
+      "sha": "7b056932b6b83052"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16077,
+      "sha": "83d076fc0612e139"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 33837,
+      "sha": "311a2ea6e7c215cc"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23661,
+      "sha": "a53225140441d17f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15693,
+      "sha": "7be558e999a7b26d"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 35469,
+      "sha": "d2466c8c917480bd"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24045,
+      "sha": "a7d5b78843cb83ba"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 31821,
+      "sha": "3b926dfd9b6c59f1"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 8493,
+      "sha": "2a48b1b598bfbe18"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14349,
+      "sha": "75714e9a903cc2cd"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14157,
+      "sha": "f9f45b20130f50eb"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12909,
+      "sha": "c3d97f1605a4c4c2"
+    },
+    {
+      "path": "audio/w-button.mp3",
+      "bytes": 8876,
+      "sha": "a33007b721580c90"
+    },
+    {
+      "path": "audio/w-myself.mp3",
+      "bytes": 10892,
+      "sha": "7e496ee08c344479"
+    },
+    {
+      "path": "audio/w-pants.mp3",
+      "bytes": 9596,
+      "sha": "58a4d416cb9aecb7"
+    },
+    {
+      "path": "audio/w-shirt.mp3",
+      "bytes": 10028,
+      "sha": "e21cf901f85a498e"
+    },
+    {
+      "path": "audio/w-shoes.mp3",
+      "bytes": 11036,
+      "sha": "192a26485135f99c"
+    },
+    {
+      "path": "audio/w-socks.mp3",
+      "bytes": 10893,
+      "sha": "fd3a91f0d67b6cc8"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 16836,
+      "sha": "5aab536059be4232"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10588,
+      "sha": "296c3fe8b2d39892"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 9358,
+      "sha": "5f4080122ae42f8d"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12584,
+      "sha": "910a2a4af41ca7c8"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 18778,
+      "sha": "51da568a3e0a81a0"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 10916,
+      "sha": "23a585150ac2d359"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4019,
+      "sha": "c009b9f0724e505b"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

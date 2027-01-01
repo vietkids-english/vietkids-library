@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-tich-chu",
+  "strand": "B",
+  "level": "g1",
+  "title": "Tich Chu and Grandma",
+  "titleVi": "Sự tích Tích Chu",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-tich-chu",
+  "bytes": 544498,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 533,
+      "sha": "86a8a8bc4b8f734e"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 29229,
+      "sha": "fd605010fc350e08"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 29229,
+      "sha": "9962ff864418a722"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 49485,
+      "sha": "89a3d9b5a64d089d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 31053,
+      "sha": "2f2f104e8efe0311"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 41133,
+      "sha": "3bb351fcb38d8319"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 28269,
+      "sha": "cdee4d891dedf548"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 35949,
+      "sha": "0d557ce8ca7f6885"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29997,
+      "sha": "e70b4f39c323041b"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13773,
+      "sha": "c7eae58b7697d0b5"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14253,
+      "sha": "07b69cbb88122275"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13389,
+      "sha": "ce560f0831cf5d12"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11469,
+      "sha": "fea371939f3085c1"
+    },
+    {
+      "path": "audio/w-bird.mp3",
+      "bytes": 10460,
+      "sha": "84b16d46e58a146f"
+    },
+    {
+      "path": "audio/w-fairy.mp3",
+      "bytes": 10892,
+      "sha": "fc63f1f13aeb7ce4"
+    },
+    {
+      "path": "audio/w-grandma.mp3",
+      "bytes": 11324,
+      "sha": "ddbde3a70871c301"
+    },
+    {
+      "path": "audio/w-love.mp3",
+      "bytes": 10172,
+      "sha": "a90e7753cfa5a330"
+    },
+    {
+      "path": "audio/w-thirsty.mp3",
+      "bytes": 11900,
+      "sha": "95018091758431e5"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10460,
+      "sha": "3e3920faa4d5f871"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 25404,
+      "sha": "177aa2c20d9aa69f"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 21804,
+      "sha": "ebeb7039639a7a5d"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 28210,
+      "sha": "85bf0db6f091125b"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 13308,
+      "sha": "366b6700fb9c128c"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 14274,
+      "sha": "7c074915b7e9ce70"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 18788,
+      "sha": "a45c143d32ec5890"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 25146,
+      "sha": "119e168f7177032d"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4595,
+      "sha": "af562915e923307f"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

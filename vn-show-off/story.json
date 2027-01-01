@@ -1,0 +1,520 @@
+{
+ "id": "vn-show-off",
+ "pack": "lib-vn-show-off",
+ "title": "The New Shirt and the Wedding Pig",
+ "titleVi": "Lợn cưới, áo mới",
+ "emoji": "👕",
+ "level": "g3",
+ "origin": "Vietnamese funny tale \"Lon cuoi ao moi\"",
+ "originVi": "Truyện cười Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you show off too much, people laugh at you.",
+  "vi": "Khoe khoang quá thì dễ bị người ta cười.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "shirt",
+   "vi": "cái áo",
+   "img": "👕",
+   "audio": "audio/w-shirt.mp3"
+  },
+  {
+   "word": "gate",
+   "vi": "cái cổng",
+   "img": "🚪",
+   "audio": "audio/w-gate.mp3"
+  },
+  {
+   "word": "chicken",
+   "vi": "con gà",
+   "img": "🐔",
+   "audio": "audio/w-chicken.mp3"
+  },
+  {
+   "word": "pig",
+   "vi": "con lợn",
+   "img": "🐖",
+   "audio": "audio/w-pig.mp3"
+  },
+  {
+   "word": "wedding",
+   "vi": "đám cưới",
+   "img": "💒",
+   "audio": "audio/w-wedding.mp3"
+  },
+  {
+   "word": "mud",
+   "vi": "bùn",
+   "img": "💦",
+   "audio": "audio/w-mud.mp3"
+  },
+  {
+   "word": "show off",
+   "vi": "khoe khoang",
+   "img": "😎",
+   "audio": "audio/w-show-off.mp3"
+  },
+  {
+   "word": "laugh",
+   "vi": "cười",
+   "img": "😆",
+   "audio": "audio/w-laugh.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "👕 🚪 🐔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Shirt has a new green shirt.",
+     "vi": "Anh Áo Mới có một cái áo xanh mới tinh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is very, very nice. He wants to show off.",
+     "vi": "Áo đẹp ơi là đẹp. Anh muốn khoe quá.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, he stands at the gate.",
+     "vi": "Từ sáng sớm, anh ra đứng cổng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He waits for someone to say, \"What a nice shirt!\"",
+     "vi": "Anh chờ ai đó khen: \"Áo đẹp quá!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He turns left. He turns right.",
+     "vi": "Anh xoay sang trái. Anh xoay sang phải.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He coughs loudly, again and again.",
+     "vi": "Anh cứ ho rõ to, ho mãi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only one chicken looks at him.",
+     "vi": "Chỉ có mỗi một con gà nhìn anh.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you like my new shirt?\" he asks.",
+     "vi": "\"Mày thấy áo mới của tao thế nào?\" anh hỏi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The chicken says nothing and eats a worm.",
+     "vi": "Con gà chẳng nói chẳng rằng, mổ một con giun.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👩 ☁️ 👕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He waits and waits. His legs are tired.",
+     "vi": "Anh chờ mãi, chờ mãi. Mỏi cả chân.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, a neighbour walks by.",
+     "vi": "Mãi mới có bà hàng xóm đi qua.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good morning!\" says Mr. Shirt, and he pulls at his shirt.",
+     "vi": "\"Chào bác!\" anh Áo Mới nói, tay kéo kéo vạt áo.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good morning,\" she says.",
+     "vi": "\"Chào chú,\" bà đáp.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at those black clouds. I think it will rain.\"",
+     "vi": "\"Nhìn mây đen kìa. Trời này chắc sắp mưa.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, but look down here!\" says Mr. Shirt.",
+     "vi": "\"Vâng, nhưng bác nhìn xuống đây này!\" anh Áo Mới nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So she looks down at the ground.",
+     "vi": "Thế là bà nhìn xuống đất.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh yes, the ground is very dry,\" she says.",
+     "vi": "\"Ừ nhỉ, đất khô quá,\" bà nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And she walks on.",
+     "vi": "Rồi bà đi thẳng.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🥣 🚪 😩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next comes an old man who sells porridge.",
+     "vi": "Tiếp đến là ông lão bán cháo.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Shirt turns round and round for him.",
+     "vi": "Anh Áo Mới xoay một vòng, rồi hai vòng cho ông xem.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How nice!\" says the old man.",
+     "vi": "\"Đẹp quá!\" ông lão khen.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Shirt smiles from ear to ear.",
+     "vi": "Anh Áo Mới cười toe toét.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How nice your gate is!\" says the old man.",
+     "vi": "\"Cái cổng nhà chú đẹp quá!\" ông nói tiếp.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And off he goes with his porridge.",
+     "vi": "Rồi ông quẩy gánh cháo đi mất.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Poor Mr. Shirt!",
+     "vi": "Tội nghiệp anh Áo Mới!",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now it is late, he is hungry, and nobody likes his shirt.",
+     "vi": "Đã muộn, bụng đói meo, mà chẳng ai khen cái áo.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐖 💒 🏃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the same village lives Mr. Pig.",
+     "vi": "Cùng làng ấy có anh Lợn Cưới.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tomorrow is his wedding day.",
+     "vi": "Mai là ngày anh cưới vợ.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has a huge pig for the wedding dinner.",
+     "vi": "Anh có một con lợn to đùng để làm cỗ cưới.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is very proud of that pig.",
+     "vi": "Anh hãnh diện về con lợn lắm.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the pig does not want to go to a wedding.",
+     "vi": "Nhưng con lợn lại chẳng muốn đi ăn cưới.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! It breaks the little gate and runs away.",
+     "vi": "Bump! Nó húc tung cửa chuồng chạy mất.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop! Come back!\" shouts Mr. Pig.",
+     "vi": "\"Đứng lại! Quay về!\" anh Lợn Cưới hét.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pig does not stop.",
+     "vi": "Con lợn đâu chịu đứng.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐖 ❓ 👕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Pig runs all over the village.",
+     "vi": "Anh Lợn Cưới chạy khắp làng.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He asks a girl. He asks a dog.",
+     "vi": "Anh hỏi một cô bé. Anh hỏi cả một con chó.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he sees a man at a gate.",
+     "vi": "Rồi anh thấy một người đứng ở cổng.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did you see my big wedding pig?\" he asks.",
+     "vi": "\"Anh có thấy con lợn cưới của tôi chạy qua không?\" anh hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He says \"wedding\" very loudly.",
+     "vi": "Hai chữ \"lợn cưới\" anh nói rõ to.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, Mr. Shirt has someone to talk to!",
+     "vi": "Anh Áo Mới mừng quá, cuối cùng cũng có người hỏi mình!",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lifts his shirt high.",
+     "vi": "Anh giơ cao vạt áo.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Since I put on this new shirt, I have seen no pig!\"",
+     "vi": "\"Từ lúc tôi mặc cái áo mới này, chẳng thấy con lợn nào cả!\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐖 💦 😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Just then, the pig runs past them.",
+     "vi": "Đúng lúc ấy, con lợn phóng vụt qua.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It runs into the mud. Splash!",
+     "vi": "Nó lao vào vũng bùn. Splash!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the new shirt is brown, from top to bottom.",
+     "vi": "Cái áo mới giờ nâu xỉn từ trên xuống dưới.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My shirt!\" cries Mr. Shirt.",
+     "vi": "\"Ối, áo của tôi!\" anh Áo Mới kêu.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My pig!\" cries Mr. Pig.",
+     "vi": "\"Ối, lợn của tôi!\" anh Lợn Cưới kêu.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The two men chase the pig. The whole village laughs.",
+     "vi": "Hai anh cùng đuổi lợn. Cả làng cười nghiêng ngả.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next day, the wet shirt hangs on the gate.",
+     "vi": "Hôm sau, cái áo ướt được phơi trên cổng.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only the chicken looks at it.",
+     "vi": "Chỉ có con gà nhìn nó.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please do not look!\" says Mr. Shirt.",
+     "vi": "\"Thôi, đừng nhìn nữa!\" anh Áo Mới nói.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-show-off-q1",
+   "type": "choice",
+   "prompt": "Why does Mr. Shirt stand at the gate?",
+   "promptVi": "Vì sao anh Áo Mới đứng ở cổng?",
+   "img": "👕",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He wants to show off his new shirt."
+    },
+    {
+     "text": "He sells porridge."
+    },
+    {
+     "text": "He waits for the rain."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-show-off-q2",
+   "type": "choice",
+   "prompt": "What does the porridge seller like?",
+   "promptVi": "Ông bán cháo khen cái gì?",
+   "img": "🚪",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The chicken"
+    },
+    {
+     "text": "The gate"
+    },
+    {
+     "text": "The shirt"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-show-off-q3",
+   "type": "choice",
+   "prompt": "Why does Mr. Pig have a huge pig?",
+   "promptVi": "Anh Lợn Cưới nuôi lợn to để làm gì?",
+   "img": "💒",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "For a friend's birthday"
+    },
+    {
+     "text": "For his wedding dinner"
+    },
+    {
+     "text": "For a race"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-show-off-q4",
+   "type": "choice",
+   "prompt": "What does Mr. Shirt say about the pig?",
+   "promptVi": "Anh Áo Mới trả lời sao về con lợn?",
+   "img": "🐖",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The pig is at the river."
+    },
+    {
+     "text": "He has seen no pig since he put on his new shirt."
+    },
+    {
+     "text": "The pig is in his house."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-show-off-q5",
+   "type": "choice",
+   "prompt": "What happens to the new shirt?",
+   "promptVi": "Cái áo mới bị làm sao?",
+   "img": "💦",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It flies away."
+    },
+    {
+     "text": "It gets very muddy."
+    },
+    {
+     "text": "The chicken eats it."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

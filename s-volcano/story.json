@@ -1,0 +1,624 @@
+{
+ "id": "s-volcano",
+ "pack": "lib-s-volcano",
+ "title": "Inside a Volcano",
+ "titleVi": "Bên trong núi lửa",
+ "emoji": "🌋",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Volcanoes can be dangerous, but science helps us stay safe. They also give us rich soil.",
+  "vi": "Núi lửa có thể nguy hiểm, nhưng khoa học giúp ta an toàn. Núi lửa còn cho ta đất tốt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "volcano",
+   "vi": "núi lửa",
+   "img": "🌋",
+   "audio": "audio/w-volcano.mp3"
+  },
+  {
+   "word": "crater",
+   "vi": "miệng núi lửa",
+   "img": "🕳️",
+   "audio": "audio/w-crater.mp3"
+  },
+  {
+   "word": "soil",
+   "vi": "đất trồng",
+   "img": "🌱",
+   "audio": "audio/w-soil.mp3"
+  },
+  {
+   "word": "crust",
+   "vi": "lớp vỏ Trái Đất",
+   "img": "🥚",
+   "audio": "audio/w-crust.mp3"
+  },
+  {
+   "word": "magma",
+   "vi": "đá nóng chảy trong lòng đất",
+   "img": "🔥",
+   "audio": "audio/w-magma.mp3"
+  },
+  {
+   "word": "lava",
+   "vi": "dung nham",
+   "img": "♨️",
+   "audio": "audio/w-lava.mp3"
+  },
+  {
+   "word": "ash",
+   "vi": "tro",
+   "img": "🌫️",
+   "audio": "audio/w-ash.mp3"
+  },
+  {
+   "word": "scientist",
+   "vi": "nhà khoa học",
+   "img": "🔬",
+   "audio": "audio/w-scientist.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🌼 ⛰️ 😲 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan climbed a green hill in Gia Lai with Aunt Vy.",
+     "vi": "Lan cùng cô Vy leo một quả đồi xanh ở Gia Lai.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Yellow wild sunflowers covered the path like small suns.",
+     "vi": "Hoa dã quỳ vàng rực hai bên lối đi như những mặt trời tí hon.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This hill is called Chu Dang Ya,\" said Mr. Siu, their guide.",
+     "vi": "\"Đồi này tên là Chư Đăng Ya,\" chú Siu dẫn đường nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the top, the ground dropped into a huge round bowl.",
+     "vi": "Lên đến đỉnh, mặt đất trũng xuống thành một cái lòng chảo tròn khổng lồ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were neat fields inside it, red, green and brown.",
+     "vi": "Trong lòng chảo là những thửa ruộng ngăn nắp, đỏ, xanh và nâu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a nice bowl!\" said Lan. \"Who made it?\"",
+     "vi": "\"Cái bát đẹp quá!\" Lan nói. \"Ai làm ra nó thế ạ?\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A volcano did,\" said Aunt Vy. \"This is its crater.\"",
+     "vi": "\"Núi lửa đấy,\" cô Vy đáp. \"Đây là miệng núi lửa.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan jumped so high that her hat fell off. \"A volcano! Run!\"",
+     "vi": "Lan nhảy dựng lên, rơi cả mũ. \"Núi lửa! Chạy thôi!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "😴 🌱 🍠 ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Siu laughed until he had to sit down.",
+     "vi": "Chú Siu cười đến mức phải ngồi bệt xuống.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't worry,\" said Aunt Vy. \"This volcano has been quiet very long.\"",
+     "vi": "\"Đừng lo,\" cô Vy nói. \"Núi lửa này nằm yên từ lâu lắm rồi.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It last erupted a very long time ago, before your village.\"",
+     "vi": "\"Lần cuối nó phun là từ xa xưa, trước cả khi có làng cháu.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So it is asleep?\" asked Lan, still looking at her feet.",
+     "vi": "\"Vậy là nó đang ngủ ạ?\" Lan hỏi, mắt vẫn dán xuống chân.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"More than asleep. Scientists call it extinct.\"",
+     "vi": "\"Còn hơn ngủ. Các nhà khoa học gọi nó là núi lửa đã tắt.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Siu picked up some red soil and rubbed it.",
+     "vi": "Chú Siu bốc một nắm đất đỏ rồi miết trong tay.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My family grows sweet potatoes here,\" he said proudly.",
+     "vi": "\"Nhà chú trồng khoai lang ở đây,\" chú tự hào nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Old volcano rock breaks into rich soil,\" said Aunt Vy. \"Plants love it.\"",
+     "vi": "\"Đá núi lửa cũ vỡ vụn thành đất tốt,\" cô Vy giải thích. \"Cây thích lắm.\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🥚 🌍 ✂️ ~🤓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At lunch, Aunt Vy took out a boiled egg.",
+     "vi": "Đến bữa trưa, cô Vy lấy ra một quả trứng luộc.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is that your lunch?\" asked Lan. \"Only one egg?\"",
+     "vi": "\"Cô ăn trưa thế thôi ạ?\" Lan hỏi. \"Có một quả trứng?\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is my lesson first,\" said Aunt Vy. She cut it in half.",
+     "vi": "\"Nó làm bài học trước đã,\" cô Vy nói rồi bổ đôi quả trứng.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The thin shell is like the crust, where we live.\"",
+     "vi": "\"Lớp vỏ mỏng giống lớp vỏ Trái Đất, nơi chúng ta sống.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The white is like the mantle. It is very hot rock.\"",
+     "vi": "\"Lòng trắng giống lớp phủ. Đó là đá cực nóng.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The yolk is like the core, deep in the middle.\"",
+     "vi": "\"Lòng đỏ giống cái lõi, nằm sâu ở chính giữa.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan tapped the shell. Cracks ran all over it.",
+     "vi": "Lan gõ lên vỏ. Vết nứt chạy khắp nơi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The crust is cracked too,\" said Aunt Vy. \"The big pieces are called plates.\"",
+     "vi": "\"Vỏ Trái Đất cũng nứt,\" cô Vy nói. \"Những mảnh lớn gọi là mảng kiến tạo.\"",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🔥 🫧 🥤 ~💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Where does the fire come from?\" asked Lan.",
+     "vi": "\"Thế lửa ở đâu ra ạ?\" Lan hỏi.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some rock deep down melts,\" said Aunt Vy. \"We call it magma.\"",
+     "vi": "\"Một phần đá dưới sâu bị nóng chảy,\" cô Vy nói. \"Ta gọi là mắc-ma.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Magma is lighter than the rock around it, so it rises.\"",
+     "vi": "\"Mắc-ma nhẹ hơn đá xung quanh nên nó trồi lên.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It also holds gas, like a shaken bottle of soda.\"",
+     "vi": "\"Nó còn chứa khí, giống chai nước ngọt bị lắc.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Vy used some paper to put baking soda into a bottle.",
+     "vi": "Cô Vy dùng mẩu giấy trút muối nở vào một cái chai.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now pour in the vinegar,\" she said, \"and step back!\"",
+     "vi": "\"Giờ cháu rót giấm vào,\" cô dặn, \"rồi lùi ra nhé!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Whoosh! White foam shot out and ran down the sides.",
+     "vi": "Xì xèo! Bọt trắng phụt ra, chảy tràn xuống thân chai.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I made a volcano!\" cried Lan. Some foam was on her nose.",
+     "vi": "\"Cháu làm ra núi lửa rồi!\" Lan reo, trên mũi còn dính bọt.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌋 ♨️ 🌫️ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Outside, magma is called lava,\" said Aunt Vy.",
+     "vi": "\"Ra khỏi mặt đất, mắc-ma được gọi là dung nham,\" cô Vy nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She drew two mountains in the soil with a stick.",
+     "vi": "Cô lấy que vẽ hai ngọn núi trên đất.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In Hawaii, lava often flows slowly, like thick hot soup.\"",
+     "vi": "\"Ở Hawaii, dung nham thường chảy chậm, như nồi súp đặc nóng hổi.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People can watch it from a safe place,\" she added.",
+     "vi": "\"Người ta có thể đứng chỗ an toàn mà ngắm,\" cô nói thêm.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Other volcanoes explode,\" she said, and clapped her hands.",
+     "vi": "\"Có núi lửa thì nổ tung,\" cô nói và vỗ tay đánh bốp.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The magma is thick, so the gas cannot get out easily.\"",
+     "vi": "\"Mắc-ma đặc quá nên khí khó thoát ra.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then the mountain throws rocks and ash high into the sky.\"",
+     "vi": "\"Thế là núi ném đá và tro lên tận trời cao.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it like kitchen ash?\" asked Lan.",
+     "vi": "\"Giống tro bếp không ạ?\" Lan hỏi.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. It is tiny sharp pieces of rock and glass.\"",
+     "vi": "\"Không. Đó là những mảnh đá và thủy tinh li ti, sắc cạnh.\"",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🔬 📈 🚚 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can anyone know when a volcano will wake up?\" asked Lan.",
+     "vi": "\"Có ai biết được khi nào núi lửa thức dậy không ạ?\" Lan hỏi.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sometimes,\" said Aunt Vy. Then she told a true story.",
+     "vi": "\"Đôi khi biết được,\" cô Vy đáp. Rồi cô kể một chuyện có thật.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 1991, Mount Pinatubo in the Philippines began to shake.\"",
+     "vi": "\"Năm 1991, núi Pinatubo ở Philippines bắt đầu rung chuyển.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Scientists watched the small earthquakes and the gas day and night.\"",
+     "vi": "\"Các nhà khoa học ngày đêm theo dõi những trận động đất nhỏ và khí thoát ra.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They warned that a big eruption was coming and told people to leave.\"",
+     "vi": "\"Họ cảnh báo núi sắp phun lớn và bảo mọi người rời đi.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tens of thousands left in time, and then the mountain exploded.\"",
+     "vi": "\"Hàng chục nghìn người đã kịp rời đi, rồi ngọn núi nổ tung.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan was silent for a while. \"They saved all those families.\"",
+     "vi": "Lan lặng đi một lúc. \"Họ đã cứu bao nhiêu gia đình.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thousands of lives,\" said Aunt Vy softly. \"That is why I study.\"",
+     "vi": "\"Hàng nghìn mạng người,\" cô Vy khẽ nói. \"Vì thế cô mới theo nghề này.\"",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏝️ ♨️ ⚡ 🌱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"So volcanoes are just bad?\" asked Lan.",
+     "vi": "\"Vậy núi lửa toàn làm điều xấu ạ?\" Lan hỏi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not at all,\" said Aunt Vy. \"They also build new land.\"",
+     "vi": "\"Không đâu,\" cô Vy nói. \"Chúng còn tạo ra đất mới.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many islands were born from lava under the sea.\"",
+     "vi": "\"Nhiều hòn đảo sinh ra từ dung nham dưới đáy biển.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hot rock underground can warm water and make hot springs.\"",
+     "vi": "\"Đá nóng dưới đất làm ấm nước, tạo thành suối nước nóng.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some countries use that heat to make electricity.\"",
+     "vi": "\"Có nước còn dùng sức nóng ấy để làm ra điện.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looked down at the busy fields.",
+     "vi": "Lan nhìn xuống những thửa ruộng tươi tốt bên dưới.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And they make good soil for Mr. Siu,\" she said.",
+     "vi": "\"Lại làm ra đất tốt cho chú Siu nữa,\" em nói.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Exactly,\" said Mr. Siu. \"My sweet potatoes say thank you every year.\"",
+     "vi": "\"Đúng thế,\" chú Siu nói. \"Năm nào khoai nhà chú cũng gửi lời cảm ơn.\"",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🪨 🍠 😋 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before they left, Lan found a dark stone with many holes.",
+     "vi": "Trước khi về, Lan nhặt được một hòn đá sẫm màu lỗ chỗ.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is basalt,\" said Aunt Vy. \"It was once hot lava.\"",
+     "vi": "\"Đá bazan đấy,\" cô Vy nói. \"Ngày xưa nó là dung nham nóng.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Gas bubbles left these little holes,\" she explained.",
+     "vi": "\"Bọt khí để lại những lỗ nhỏ này,\" cô giải thích.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan held it for a long time and then put it back.",
+     "vi": "Lan cầm hòn đá rất lâu rồi đặt lại chỗ cũ.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has waited here so long,\" she said. \"It should stay.\"",
+     "vi": "\"Nó nằm đây chờ lâu thế rồi,\" em nói. \"Cứ để nó ở lại.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Siu gave her a hot sweet potato from his fire.",
+     "vi": "Chú Siu đưa em một củ khoai nướng nóng hổi.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan blew on it and took a big bite.",
+     "vi": "Lan thổi phù phù rồi cắn một miếng to.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This grew in volcano soil,\" she said with her mouth full.",
+     "vi": "\"Khoai này mọc trên đất núi lửa,\" em vừa nhồm nhoàm vừa nói.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm eating a volcano!\"",
+     "vi": "\"Cháu đang ăn núi lửa đây này!\"",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-volcano-q1",
+   "type": "choice",
+   "prompt": "What is the big round bowl on the hill?",
+   "promptVi": "Cái lòng chảo tròn trên đồi là gì?",
+   "img": "🕳️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A lake for fish."
+    },
+    {
+     "text": "A football field."
+    },
+    {
+     "text": "A crater of an old volcano."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-volcano-q2",
+   "type": "choice",
+   "prompt": "Which part of the egg is like the crust?",
+   "promptVi": "Phần nào của quả trứng giống lớp vỏ Trái Đất?",
+   "img": "🥚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The shell."
+    },
+    {
+     "text": "The white."
+    },
+    {
+     "text": "The yolk."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-volcano-q3",
+   "type": "choice",
+   "prompt": "What do we call magma when it comes out?",
+   "promptVi": "Mắc-ma ra khỏi mặt đất gọi là gì?",
+   "img": "♨️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Soil."
+    },
+    {
+     "text": "Lava."
+    },
+    {
+     "text": "Steam."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-volcano-q4",
+   "type": "choice",
+   "prompt": "How did scientists help people near Mount Pinatubo?",
+   "promptVi": "Các nhà khoa học giúp dân gần núi Pinatubo bằng cách nào?",
+   "img": "🔬",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They watched the signs and told people to leave."
+    },
+    {
+     "text": "They stopped the eruption."
+    },
+    {
+     "text": "They built a roof over the mountain."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-volcano-q5",
+   "type": "choice",
+   "prompt": "Why do farmers like old volcano soil?",
+   "promptVi": "Vì sao nông dân thích đất núi lửa cũ?",
+   "img": "🌱",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It has gold in it."
+    },
+    {
+     "text": "Plants grow well in it."
+    },
+    {
+     "text": "It is always hot."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,711 @@
+{
+ "id": "an-langur",
+ "pack": "lib-an-langur",
+ "title": "The White-Trousered Langur",
+ "titleVi": "Voọc quần đùi trắng",
+ "emoji": "🐒",
+ "level": "g5",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Forests are homes, not just trees. When people protect them, rare animals have a chance to come back.",
+  "vi": "Rừng là ngôi nhà, không chỉ là cây cối. Khi con người bảo vệ rừng, loài quý hiếm có cơ hội trở lại.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "langur",
+   "vi": "con voọc",
+   "img": "🐒",
+   "audio": "audio/w-langur.mp3"
+  },
+  {
+   "word": "cliff",
+   "vi": "vách đá",
+   "img": "⛰️",
+   "audio": "audio/w-cliff.mp3"
+  },
+  {
+   "word": "troop",
+   "vi": "bầy (khỉ, voọc)",
+   "img": "🐾",
+   "audio": "audio/w-troop.mp3"
+  },
+  {
+   "word": "tail",
+   "vi": "cái đuôi",
+   "img": "〰️",
+   "audio": "audio/w-tail.mp3"
+  },
+  {
+   "word": "hunter",
+   "vi": "thợ săn",
+   "img": "🏹",
+   "audio": "audio/w-hunter.mp3"
+  },
+  {
+   "word": "reserve",
+   "vi": "khu bảo tồn",
+   "img": "🌳",
+   "audio": "audio/w-reserve.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🕳️",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "rare",
+   "vi": "quý hiếm",
+   "img": "💎",
+   "audio": "audio/w-rare.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "⛰️ 🐒 🛶 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun rose over Van Long, in Ninh Binh. Grey cliffs stood straight up from the quiet green water.",
+     "vi": "Mặt trời lên trên Vân Long, Ninh Bình. Những vách đá xám dựng đứng giữa làn nước xanh lặng tờ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I see them!\" whispered Lan from her boat. \"Black monkeys in white shorts!\"",
+     "vi": "\"Con thấy rồi!\" Lan thì thào trên thuyền. \"Mấy con khỉ đen mặc quần đùi trắng!\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They're Delacour's langurs,\" said her aunt, Dr. Kim. \"And those aren't shorts. It's their fur.\"",
+     "vi": "\"Đó là voọc mông trắng,\" dì Kim, một tiến sĩ, nói. \"Mà không phải quần đùi đâu. Lông đấy.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One langur sat on a sharp rock, and its long black tail hung down like a thick rope.",
+     "vi": "Một con voọc ngồi trên mỏm đá nhọn, cái đuôi đen dài buông xuống như một sợi thừng to.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then something small and orange popped up beside it. \"Is that a toy?\" asked Lan.",
+     "vi": "Rồi một cái gì bé xíu màu cam ló ra bên cạnh. \"Đồ chơi ạ?\" Lan hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The toy sneezed.",
+     "vi": "Món đồ chơi hắt xì một cái.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🧡 🐒 👂 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A baby!\" said Dr. Kim. \"Young langurs are born bright orange. The black comes later.\"",
+     "vi": "\"Em bé đấy!\" dì Kim nói. \"Voọc con sinh ra có lông cam rực. Màu đen mọc sau.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan named the baby Coco. Coco did not know this, and she was very busy.",
+     "vi": "Lan đặt tên cho bé là Coco. Coco chẳng hề hay biết, vì bé đang rất bận.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her mother held her. Then an aunt took her for a while, and then another aunt.",
+     "vi": "Mẹ đang bế bé. Rồi một cô voọc đón lấy bế một lúc, rồi đến một cô khác.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everybody wants a turn,\" said Lan.",
+     "vi": "\"Ai cũng đòi bế một tí,\" Lan nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Coco looked at the second aunt's ear. It was a very interesting ear.",
+     "vi": "Coco ngắm cái tai của cô thứ hai. Một cái tai hết sức thú vị.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She grabbed it and pulled. The poor aunt closed her eyes and waited, but Coco did not let go.",
+     "vi": "Bé tóm lấy và kéo. Cô voọc tội nghiệp nhắm mắt chờ, nhưng Coco nhất định không buông.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My little cousin does that,\" said Lan, holding her own ear.",
+     "vi": "\"Em họ con cũng y như thế,\" Lan vừa nói vừa ôm tai mình.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🍃 😋 😴 ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next came breakfast. The troop ate leaves, leaves and more leaves.",
+     "vi": "Đến giờ ăn sáng. Cả bầy ăn lá, lá, và lại lá.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some of those leaves could make other animals sick,\" said Dr. Kim.",
+     "vi": "\"Có vài loại lá ở đó, con vật khác ăn vào có thể bị ốm,\" dì Kim nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why don't the langurs get sick?\" asked Lan.",
+     "vi": "\"Sao voọc ăn lại không sao ạ?\" Lan hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Their stomachs have several parts. Tiny living things inside help to break down tough leaves, and even some poisons.\"",
+     "vi": "\"Dạ dày của chúng có nhiều ngăn. Những sinh vật tí hon trong đó giúp tiêu hoá lá dai, cả một số chất độc.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Coco tried a leaf. She chewed it, made a face and dropped it on her mother's head.",
+     "vi": "Coco nếm thử một cái lá. Bé nhai, nhăn mặt rồi thả luôn xuống đầu mẹ.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the big langurs sat very still with round bellies. A full stomach of leaves needs a long rest.",
+     "vi": "Chẳng bao lâu, voọc lớn ngồi im, bụng tròn căng. Một bụng đầy lá cần nghỉ thật lâu mới tiêu.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Coco did not need a rest. She jumped on a sleeping uncle.",
+     "vi": "Coco thì chẳng cần nghỉ. Bé nhảy phóc lên một ông bác đang ngủ.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "👵 🐒 ⚠️ ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Suddenly the oldest female gave a loud, rough call. All the langurs looked down.",
+     "vi": "Bỗng con voọc cái già nhất cất tiếng kêu to và khàn. Cả bầy nhìn xuống.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fisherman was lifting a long pole. When he lowered it, the troop relaxed.",
+     "vi": "Một người đánh cá đang giơ cao một cây sào dài. Đến khi ông hạ sào xuống, cả bầy mới yên.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why was she so scared of a stick?\" asked Lan.",
+     "vi": "\"Sao bà voọc lại sợ cây sào thế ạ?\" Lan hỏi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old boatman, Mr. Hai, stopped rowing. \"Maybe it looked like a gun,\" he said.",
+     "vi": "Bác Hai chèo thuyền dừng tay. \"Chắc nó trông giống khẩu súng,\" bác nói.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Years ago, people here hunted langurs with guns and traps,\" he went on. \"Many families of langurs disappeared.\"",
+     "vi": "\"Ngày trước, người ở đây săn voọc bằng súng và bẫy,\" bác kể tiếp. \"Nhiều gia đình voọc đã biến mất.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Hai was quiet. \"The others hid in caves and on the highest cliffs,\" he said.",
+     "vi": "Bác Hai lặng đi một lúc. \"Những con sống sót trốn trong hang và trên vách đá cao nhất,\" bác nói.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Coco pressed close to the old female's side and did not move.",
+     "vi": "Coco nép sát vào sườn bà voọc già, không nhúc nhích.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🛶 👨 🌳 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"How do you know all that?\" asked Lan. Mr. Hai looked at the water for a long time.",
+     "vi": "\"Sao bác biết rõ thế ạ?\" Lan hỏi. Bác Hai nhìn mặt nước hồi lâu.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was one of the hunters,\" he said. \"I knew where they slept.\"",
+     "vi": "\"Bác từng là một thợ săn,\" bác nói. \"Bác biết chỗ chúng ngủ.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan did not know what to say. She moved a little farther away from him.",
+     "vi": "Lan không biết nói gì. Cô bé hơi nhích ra xa bác.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 2001, this wetland became a nature reserve,\" said Dr. Kim. \"Mr. Hai was asked to help guard it.\"",
+     "vi": "\"Năm 2001, vùng đất ngập nước này thành khu bảo tồn thiên nhiên,\" dì Kim nói. \"Người ta mời bác Hai canh giữ.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now I still look for the langurs every day,\" said Mr. Hai. \"But I only count them.\"",
+     "vi": "\"Giờ ngày nào bác vẫn đi tìm voọc,\" bác Hai nói. \"Nhưng chỉ để đếm thôi.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan thought about this. Then she moved back and asked, \"Can I count with you?\"",
+     "vi": "Lan nghĩ ngợi. Rồi cô bé ngồi xích lại và hỏi: \"Con đếm cùng bác được không ạ?\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🤸 ⛰️ 😨 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That afternoon, the big langurs began to jump from rock to rock. Their long tails helped them balance.",
+     "vi": "Chiều hôm ấy, voọc lớn bắt đầu chuyền từ mỏm đá này sang mỏm đá khác. Đuôi dài giúp chúng giữ thăng bằng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Coco watched her mother fly across a wide gap. It looked easy.",
+     "vi": "Coco nhìn mẹ bay qua một khe rộng. Trông dễ ợt.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no,\" said Mr. Hai. \"That little one is going to try.\"",
+     "vi": "\"Thôi chết,\" bác Hai nói. \"Con bé kia định thử đấy.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Coco bent her legs, waved her tail and jumped.",
+     "vi": "Coco khuỵu chân, ngoáy đuôi và nhảy.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her hands touched the other rock, but she could not hold on. She slid down, down, down.",
+     "vi": "Tay bé chạm được mỏm đá bên kia nhưng không bám nổi. Bé trượt xuống, xuống, xuống mãi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last she stopped on a ledge as narrow as a school ruler. Below her there was only air and water.",
+     "vi": "Cuối cùng bé dừng trên một gờ đá hẹp như cây thước kẻ. Bên dưới chỉ có khoảng không và nước.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Eee! Eee!\" cried Coco.",
+     "vi": "\"Chí! Chí!\" Coco khóc.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "😰 🛶 ✋ ~🤞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan jumped up, and the boat rocked. \"We have to help her! Row to the cliff!\"",
+     "vi": "Lan bật dậy làm thuyền chòng chành. \"Mình phải cứu bé! Bác chèo lại chân núi đi ạ!\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit down,\" said Dr. Kim, and she held Lan's arm. \"We can't climb that rock.\"",
+     "vi": "\"Ngồi xuống con,\" dì Kim giữ tay Lan. \"Mình không leo nổi vách đá ấy đâu.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But she'll fall!\"",
+     "vi": "\"Nhưng bé ngã mất!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If we go near,\" said Dr. Kim softly, \"her family may run away. Then she will be alone.\"",
+     "vi": "\"Mình lại gần,\" dì Kim nhẹ nhàng nói, \"cả nhà nó có thể bỏ chạy. Lúc ấy bé chỉ còn một mình.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So we just do nothing?\" Lan's eyes were wet.",
+     "vi": "\"Thế mình cứ ngồi không ạ?\" Mắt Lan rơm rớm.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We wait quietly. Her mother knows that cliff much better than we do.\"",
+     "vi": "\"Mình im lặng chờ. Mẹ nó thuộc vách đá ấy hơn mình nhiều.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody spoke. Mr. Hai held the oar still, and Lan held her breath.",
+     "vi": "Không ai nói gì. Bác Hai giữ yên mái chèo, còn Lan nín thở.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐒 ❤️ 🧗 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then a black shape came down the cliff. It was Coco's mother.",
+     "vi": "Rồi một bóng đen leo xuống vách đá. Đó là mẹ của Coco.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She did not hurry. She stopped just above the ledge and made a soft sound.",
+     "vi": "Mẹ không vội. Mẹ dừng ngay trên gờ đá và cất tiếng gọi khe khẽ.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Coco stopped crying and looked up. Her mother climbed one step, then waited.",
+     "vi": "Coco nín khóc, ngước lên. Mẹ trèo lên một bước rồi chờ.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Coco put one small hand on the rock. \"That's it,\" Lan whispered.",
+     "vi": "Coco đặt một bàn tay nhỏ lên đá. \"Đúng rồi,\" Lan thì thầm.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mother climbed again and waited again. Coco followed, hand by hand and foot by foot.",
+     "vi": "Mẹ lại trèo rồi lại chờ. Coco bám theo, từng tay từng chân.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Once her foot slipped, and all three people said, \"Oh!\" But she held on.",
+     "vi": "Có lúc bé trượt chân, cả ba người cùng kêu \"Ối!\" Nhưng bé vẫn bám chắc.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the top, Coco climbed onto her mother's belly and hid her face in the black fur.",
+     "vi": "Lên đến đỉnh, Coco chui vào bụng mẹ, rúc mặt vào bộ lông đen.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌧️ 🕳️ 💤 ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the evening, cold rain began to fall. Mr. Hai turned the boat for home.",
+     "vi": "Chập tối, trời đổ mưa lạnh. Bác Hai quay mũi thuyền về.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where will Coco sleep?\" asked Lan. \"She has no bed and no blanket.\"",
+     "vi": "\"Coco sẽ ngủ ở đâu ạ?\" Lan hỏi. \"Bé chẳng có giường, chẳng có chăn.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Hai pointed to a dark hole high in the cliff. \"She has something better.\"",
+     "vi": "Bác Hai chỉ một cái hốc tối tít trên vách đá. \"Nó có thứ tốt hơn thế.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One by one, the langurs went into the cave. Long points of stone hung from the roof.",
+     "vi": "Từng con một, bầy voọc chui vào hang. Những mũi đá dài rủ xuống từ trần hang.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Drip, drip, went the water. Outside, the wind blew, but inside it was dry.",
+     "vi": "Tí tách, tí tách, nước nhỏ giọt. Ngoài kia gió thổi, nhưng trong hang khô ráo.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The troop sat close together. Coco lay in the middle, between her mother and the old female.",
+     "vi": "Cả bầy ngồi sát vào nhau. Coco nằm ở giữa, giữa mẹ và bà voọc già.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was the warmest place on the mountain.",
+     "vi": "Đó là chỗ ấm nhất cả ngọn núi.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "📅 🐒 🧡 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Four years passed before Lan came back. Now she was taller than her aunt.",
+     "vi": "Bốn năm sau Lan mới quay lại. Giờ cô bé đã cao hơn dì.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Hai's hair was completely white, but he still rowed the same small boat.",
+     "vi": "Tóc bác Hai đã bạc trắng, nhưng bác vẫn chèo chiếc thuyền nhỏ ngày nào.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is Coco?\" Lan asked at once. \"Is she still alive?\"",
+     "vi": "\"Coco đâu rồi ạ?\" Lan hỏi ngay. \"Nó còn sống không bác?\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Hai smiled and pointed. A young black langur was sitting on a rock.",
+     "vi": "Bác Hai cười và chỉ tay. Một cô voọc đen còn trẻ đang ngồi trên mỏm đá.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That can't be her,\" said Lan. \"Coco is orange!\"",
+     "vi": "\"Không phải nó đâu,\" Lan nói. \"Coco màu cam cơ mà!\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Were you this tall four years ago?\" asked Mr. Hai.",
+     "vi": "\"Thế bốn năm trước con có cao thế này không?\" bác Hai hỏi.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Coco now had white shorts and a very long tail. In her arms was a tiny orange baby.",
+     "vi": "Coco giờ đã có quần đùi trắng và cái đuôi rất dài. Trong tay nó là một em bé cam bé xíu.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The baby reached up and pulled Coco's ear.",
+     "vi": "Em bé vươn tay kéo tai Coco.",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🔢 💎 🛶 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan laughed so loudly that Coco looked down. For a moment, their eyes seemed to meet.",
+     "vi": "Lan cười to đến nỗi Coco phải nhìn xuống. Trong một thoáng, hai bên như nhìn vào mắt nhau.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's count,\" said Mr. Hai. Lan lifted her binoculars.",
+     "vi": "\"Đếm nào,\" bác Hai nói. Lan giơ ống nhòm lên.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Five, six, seven... there's the old one!\" Lan counted. \"Eight, nine, and the baby makes ten.\"",
+     "vi": "\"Năm, sáu, bảy... bà già kia rồi!\" Lan đếm. \"Tám, chín, thêm em bé nữa là mười.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These langurs are very rare,\" said Dr. Kim. \"In the wild, they live only in Viet Nam.\"",
+     "vi": "\"Loài voọc này rất quý hiếm,\" dì Kim nói. \"Ngoài tự nhiên, chúng chỉ sống ở Việt Nam.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How many are left?\" asked Lan.",
+     "vi": "\"Còn lại bao nhiêu con ạ?\" Lan hỏi.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only a few hundred. There are more here now, but they still need us.\"",
+     "vi": "\"Chỉ vài trăm con. Ở đây đã đông hơn trước, nhưng chúng vẫn cần chúng ta.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan wrote a big ten in her notebook. \"I'll count again next summer,\" she said.",
+     "vi": "Lan mở sổ, ghi một con số mười thật to. \"Hè sang năm con lại đếm,\" cô nói.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "High above her, the tiny orange baby sneezed.",
+     "vi": "Tít trên cao, em bé màu cam hắt xì một cái.",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-langur-q1",
+   "type": "choice",
+   "prompt": "What colour was Coco when she was a baby?",
+   "promptVi": "Hồi bé, Coco có màu gì?",
+   "img": "🧡",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Dark grey."
+    },
+    {
+     "text": "Bright orange."
+    },
+    {
+     "text": "Black and white."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-langur-q2",
+   "type": "choice",
+   "prompt": "Why did the old female call when she saw the long pole?",
+   "promptVi": "Vì sao bà voọc kêu khi thấy cây sào dài?",
+   "img": "⚠️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "She wanted some fish."
+    },
+    {
+     "text": "It may have looked like a gun."
+    },
+    {
+     "text": "She wanted to call Coco for breakfast."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-langur-q3",
+   "type": "choice",
+   "prompt": "What was Mr. Hai's job before he became a guard?",
+   "promptVi": "Trước khi làm người canh giữ, bác Hai làm gì?",
+   "img": "👨",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He was a teacher."
+    },
+    {
+     "text": "He was a scientist."
+    },
+    {
+     "text": "He was a hunter."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-langur-q4",
+   "type": "choice",
+   "prompt": "Why did Dr. Kim tell Lan to wait when Coco fell?",
+   "promptVi": "Vì sao dì Kim bảo Lan chờ khi Coco bị rơi?",
+   "img": "🤞",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Coco was only playing a game."
+    },
+    {
+     "text": "Going near could scare the langurs away."
+    },
+    {
+     "text": "Mr. Hai was too tired to row."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-langur-q5",
+   "type": "choice",
+   "prompt": "How did Lan feel about Mr. Hai at the end of their first talk?",
+   "promptVi": "Cuối lần trò chuyện đầu, Lan cảm thấy thế nào về bác Hai?",
+   "img": "💬",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She trusted him and wanted to help him."
+    },
+    {
+     "text": "She thought he was joking."
+    },
+    {
+     "text": "She was afraid and wanted to go home."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "animal"
+}

@@ -1,0 +1,532 @@
+{
+ "id": "n-ricefield",
+ "pack": "lib-n-ricefield",
+ "title": "Life in the Rice Field",
+ "titleVi": "Sự sống trên đồng lúa",
+ "emoji": "🌾",
+ "level": "g3",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A rice field is home to many animals, and every bowl of rice needs a lot of work.",
+  "vi": "Đồng lúa là nhà của nhiều loài vật, và mỗi bát cơm đều cần rất nhiều công sức.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rice",
+   "vi": "lúa, gạo",
+   "img": "🌾",
+   "audio": "audio/w-rice.mp3"
+  },
+  {
+   "word": "field",
+   "vi": "cánh đồng",
+   "img": "🌄",
+   "audio": "audio/w-field.mp3"
+  },
+  {
+   "word": "mud",
+   "vi": "bùn",
+   "img": "💦",
+   "audio": "audio/w-mud.mp3"
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "🐸",
+   "audio": "audio/w-frog.mp3"
+  },
+  {
+   "word": "snail",
+   "vi": "con ốc",
+   "img": "🐌",
+   "audio": "audio/w-snail.mp3"
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3"
+  },
+  {
+   "word": "buffalo",
+   "vi": "con trâu",
+   "img": "🐃",
+   "audio": "audio/w-buffalo.mp3"
+  },
+  {
+   "word": "harvest",
+   "vi": "vụ gặt",
+   "img": "🧺",
+   "audio": "audio/w-harvest.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "farm",
+   "art": "🌾 👟 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia is visiting Grandpa Ba in the country.",
+     "vi": "Mia về quê thăm ông Ba.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sees a big green field.",
+     "vi": "Bé thấy một cánh đồng xanh mênh mông.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a lot of grass!\" she says.",
+     "vi": "\"Ôi, nhiều cỏ quá!\" bé nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It moves softly in the wind.",
+     "vi": "Cỏ đung đưa nhè nhẹ trong gió.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is not grass,\" laughs Grandpa Ba.",
+     "vi": "\"Không phải cỏ đâu,\" ông Ba cười.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is rice. You eat it every day.\"",
+     "vi": "\"Lúa đấy. Ngày nào cháu chẳng ăn.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia steps into the field in her new shoes.",
+     "vi": "Mia xỏ đôi giày mới bước xuống ruộng.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her feet go down, down, down.",
+     "vi": "Chân bé lún xuống, xuống mãi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pulls. One shoe stays in the mud!",
+     "vi": "Bé rút chân. Một chiếc giày nằm lại dưới bùn!",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "🌱 👣 〰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Mia has bare feet, like Grandpa Ba.",
+     "vi": "Giờ Mia đi chân đất như ông Ba.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gives her a bunch of little green plants.",
+     "vi": "Ông đưa cho bé một nắm cây xanh nhỏ xíu.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These are seedlings,\" he says. \"They are baby rice.\"",
+     "vi": "\"Đây là mạ,\" ông nói. \"Là lúa còn bé đấy.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Plant them one by one,\" he says.",
+     "vi": "\"Cấy từng cây một nhé,\" ông dặn.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One plant, one step back.",
+     "vi": "Cấy một cây, lùi một bước.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One plant, one step back.",
+     "vi": "Cấy một cây, lùi một bước.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba makes a very straight line.",
+     "vi": "Hàng của ông Ba thẳng tắp.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia's line goes left, then right.",
+     "vi": "Hàng của Mia lượn sang trái, rồi sang phải.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My rice is dancing!\" says Mia.",
+     "vi": "\"Lúa của cháu đang nhảy múa!\" Mia nói.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "🐟 🦀 🐸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Something moves near Mia's toes.",
+     "vi": "Có cái gì động đậy gần ngón chân Mia.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a little fish!",
+     "vi": "Một chú cá tí hon!",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It tickles!\" says Mia.",
+     "vi": "\"Buồn quá!\" Mia nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a crab walks past, sideways.",
+     "vi": "Rồi một chú cua đi ngang qua, đúng là đi ngang.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A green frog sits on the bank.",
+     "vi": "Một chú ếch xanh ngồi trên bờ.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is he on holiday too?\" asks Mia.",
+     "vi": "\"Bạn ấy cũng đang đi nghỉ hè ạ?\" Mia hỏi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, he is working,\" says Grandpa Ba.",
+     "vi": "\"Không, nó đang làm việc,\" ông Ba nói.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He eats bugs that eat our rice.\"",
+     "vi": "\"Nó ăn sâu bọ phá lúa nhà mình.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, Frog!\" says Mia.",
+     "vi": "\"Cảm ơn ếch nhé!\" Mia nói.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "🦆 🐌 👟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Here come the ducks! Quack, quack!",
+     "vi": "Đàn vịt tới rồi! Cạp, cạp!",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ducks work here too,\" says Grandpa Ba.",
+     "vi": "\"Vịt cũng làm việc ở đây,\" ông Ba nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They eat snails that eat young rice.\"",
+     "vi": "\"Chúng ăn ốc phá lúa non.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A duck sees Mia's shoe on the bank.",
+     "vi": "Một chú vịt nhìn thấy chiếc giày của Mia trên bờ.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The duck looks left and right.",
+     "vi": "Chú ngó trái, ngó phải.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It takes the lace in its beak.",
+     "vi": "Chú ngậm lấy dây giày.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It pulls and pulls.",
+     "vi": "Chú kéo, kéo mãi.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is not a snail!\" shouts Mia.",
+     "vi": "\"Đó không phải con ốc đâu!\" Mia hét.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe he thinks it is a worm,\" says Grandpa.",
+     "vi": "\"Chắc nó tưởng là con giun,\" ông bảo.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "🐃 👦 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the afternoon, Mia meets Nam.",
+     "vi": "Buổi chiều, Mia gặp bạn Nam.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam is riding a big grey buffalo.",
+     "vi": "Nam đang cưỡi một con trâu xám to đùng.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you want to ride?\" he asks.",
+     "vi": "\"Cậu muốn cưỡi thử không?\" bạn hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Does it have a seat belt?\" asks Mia.",
+     "vi": "\"Nó có dây an toàn không?\" Mia hỏi.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has ears,\" says Nam, \"but do not pull them!\"",
+     "vi": "\"Nó có tai,\" Nam đáp, \"nhưng đừng kéo nhé!\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia climbs up and sits behind Nam.",
+     "vi": "Mia trèo lên ngồi sau Nam.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The buffalo walks slowly, step by step.",
+     "vi": "Trâu đi chầm chậm, từng bước một.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am the queen of the field!\" says Mia.",
+     "vi": "\"Tớ là nữ hoàng cánh đồng!\" Mia nói.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "farm",
+   "art": "🧺 🍚 〰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Months later, Mia comes back.",
+     "vi": "Vài tháng sau, Mia quay lại.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big green field is gold now.",
+     "vi": "Cánh đồng xanh giờ đã vàng ươm.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is harvest time!",
+     "vi": "Mùa gặt đến rồi!",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looks for her rice.",
+     "vi": "Mia đi tìm lúa của mình.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is easy to find. The line is dancing!",
+     "vi": "Dễ tìm lắm. Cái hàng đang nhảy múa kia!",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, Grandpa Ba cooks new rice.",
+     "vi": "Tối đó, ông Ba nấu cơm gạo mới.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is this from my funny line?\" asks Mia.",
+     "vi": "\"Gạo này từ hàng lúa ngộ nghĩnh của cháu ạ?\" Mia hỏi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, and it is very good,\" says Grandpa.",
+     "vi": "\"Ừ, mà ngon lắm,\" ông đáp.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a lot of rice, not grass!\" says Mia.",
+     "vi": "\"Nhiều lúa quá, không phải cỏ đâu nhé!\" Mia nói.",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-ricefield-q1",
+   "type": "choice",
+   "prompt": "What does Mia think the field is at first?",
+   "promptVi": "Lúc đầu Mia tưởng cánh đồng là gì?",
+   "img": "🌿",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Grass"
+    },
+    {
+     "text": "A football pitch"
+    },
+    {
+     "text": "A lake"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-ricefield-q2",
+   "type": "choice",
+   "prompt": "What gets stuck in the mud?",
+   "promptVi": "Cái gì bị kẹt trong bùn?",
+   "img": "👟",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Mia's shoe"
+    },
+    {
+     "text": "Grandpa Ba's hat"
+    },
+    {
+     "text": "The buffalo"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-ricefield-q3",
+   "type": "choice",
+   "prompt": "Why are the frogs good for the rice?",
+   "promptVi": "Vì sao ếch có ích cho lúa?",
+   "img": "🐸",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They carry water."
+    },
+    {
+     "text": "They plant the rice."
+    },
+    {
+     "text": "They eat bugs."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-ricefield-q4",
+   "type": "choice",
+   "prompt": "What do the ducks eat in the field?",
+   "promptVi": "Vịt ăn gì ngoài ruộng?",
+   "img": "🦆",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Buffaloes"
+    },
+    {
+     "text": "Snails"
+    },
+    {
+     "text": "Shoes"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-ricefield-q5",
+   "type": "choice",
+   "prompt": "How does Mia know which rice is hers?",
+   "promptVi": "Vì sao Mia nhận ra lúa của mình?",
+   "img": "〰️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Her rice is blue."
+    },
+    {
+     "text": "Her line is not straight."
+    },
+    {
+     "text": "Her name is on it."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

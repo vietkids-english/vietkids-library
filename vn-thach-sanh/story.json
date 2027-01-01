@@ -1,0 +1,538 @@
+{
+ "id": "vn-thach-sanh",
+ "pack": "lib-vn-thach-sanh",
+ "title": "Thach Sanh the Brave Woodcutter",
+ "titleVi": "Thạch Sanh",
+ "emoji": "🏹",
+ "level": "g3",
+ "origin": "Vietnamese folk tale \"Thach Sanh\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A kind and brave heart wins in the end.",
+  "vi": "Người tốt bụng và dũng cảm cuối cùng sẽ được đền đáp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "woodcutter",
+   "vi": "người đốn củi",
+   "img": "🌳",
+   "audio": "audio/w-woodcutter.mp3"
+  },
+  {
+   "word": "monster",
+   "vi": "quái vật",
+   "img": "🐍",
+   "audio": "audio/w-monster.mp3"
+  },
+  {
+   "word": "eagle",
+   "vi": "đại bàng",
+   "img": "🦅",
+   "audio": "audio/w-eagle.mp3"
+  },
+  {
+   "word": "princess",
+   "vi": "công chúa",
+   "img": "👸",
+   "audio": "audio/w-princess.mp3"
+  },
+  {
+   "word": "bow",
+   "vi": "cây cung",
+   "img": "🏹",
+   "audio": "audio/w-bow.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "cái hang",
+   "img": "⛰️",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "lute",
+   "vi": "cây đàn",
+   "img": "🎸",
+   "audio": "audio/w-lute.mp3"
+  },
+  {
+   "word": "pot",
+   "vi": "niêu cơm",
+   "img": "🍲",
+   "audio": "audio/w-pot.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🌳 🌳 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story about Thach Sanh.",
+     "vi": "Dân gian kể một chuyện xưa về Thạch Sanh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is a poor young woodcutter.",
+     "vi": "Chàng là một người đốn củi trẻ, nghèo lắm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He lives alone under a big banyan tree.",
+     "vi": "Chàng sống một mình dưới gốc đa to.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All he has is an axe.",
+     "vi": "Cả gia tài chỉ có một cái rìu.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh is kind, and Thach Sanh is strong.",
+     "vi": "Thạch Sanh tốt bụng, Thạch Sanh khỏe mạnh.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Ly Thong sees him lift a huge log.",
+     "vi": "Một hôm, Lý Thông thấy chàng vác khúc gỗ khổng lồ.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So strong! He can work for me,\" thinks Ly Thong.",
+     "vi": "\"Khỏe thế! Phải để nó làm việc cho mình,\" hắn nghĩ.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Be my brother!\" says Ly Thong.",
+     "vi": "\"Làm em kết nghĩa của anh nhé!\" Lý Thông nói.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh is very happy to have a family.",
+     "vi": "Thạch Sanh mừng lắm vì có người thân.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐍 🌙 🏹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A giant snake monster lives near an old temple.",
+     "vi": "Một con chằn tinh khổng lồ ở gần ngôi miếu cổ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tonight, it is Ly Thong's turn to go there.",
+     "vi": "Tối nay đến lượt Lý Thông phải ra đó.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Brother, please watch the temple for me,\" he says.",
+     "vi": "\"Em ơi, canh miếu hộ anh nhé,\" hắn bảo.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He hides the truth about the snake!",
+     "vi": "Còn chuyện chằn tinh, hắn giấu nhẹm!",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At midnight, the big monster comes.",
+     "vi": "Nửa đêm, con quái vật to lớn mò tới.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh fights it with his axe, and wins.",
+     "vi": "Thạch Sanh vung rìu đánh và chiến thắng.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he finds a golden bow.",
+     "vi": "Rồi chàng tìm được một cây cung vàng.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is the King's snake! Run!\" says Ly Thong.",
+     "vi": "\"Đó là rắn của vua đấy! Trốn mau!\" Lý Thông dọa.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh runs home. Ly Thong gets the praise.",
+     "vi": "Thạch Sanh về gốc đa, còn Lý Thông nhận hết công lao.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🦅 👸 ⛰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, a giant eagle takes the princess away.",
+     "vi": "Một hôm, đại bàng khổng lồ quắp công chúa đi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh shoots an arrow from his golden bow.",
+     "vi": "Thạch Sanh giương cung vàng bắn một mũi tên.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He follows the eagle to a deep cave.",
+     "vi": "Chàng lần theo đại bàng đến một cái hang sâu.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He goes down on a long rope.",
+     "vi": "Chàng bám dây thừng dài tụt xuống.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He beats the eagle and finds the princess.",
+     "vi": "Chàng hạ đại bàng và tìm thấy công chúa.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go up first,\" says Thach Sanh.",
+     "vi": "\"Nàng lên trước đi,\" Thạch Sanh nói.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ly Thong is at the top. He takes the princess away.",
+     "vi": "Lý Thông chờ sẵn ở trên. Hắn đưa công chúa đi mất.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he closes the cave with big rocks!",
+     "vi": "Sau đó hắn lấy đá to lấp cửa hang!",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Poor Thach Sanh is alone in the dark.",
+     "vi": "Tội nghiệp Thạch Sanh, trơ trọi trong bóng tối.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌊 🤴 🎸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But he does not sit and cry.",
+     "vi": "Nhưng chàng không ngồi khóc.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walks deeper into the cave.",
+     "vi": "Chàng đi sâu hơn vào hang.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He hears a voice. \"Help me!\"",
+     "vi": "Chàng nghe tiếng kêu: \"Cứu tôi với!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A young man is in a cage.",
+     "vi": "Một chàng trai đang bị nhốt trong cũi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is the son of the Sea King.",
+     "vi": "Đó là con trai vua Thủy Tề.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh breaks the cage. Boom!",
+     "vi": "Thạch Sanh phá cũi. Boom!",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The prince takes him to the Sea King.",
+     "vi": "Thái tử đưa chàng xuống gặp vua cha.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Sea King gives him a magic lute and sends him home.",
+     "vi": "Vua biển tặng chàng cây đàn thần rồi đưa chàng về.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh is kind, and Thach Sanh is strong.",
+     "vi": "Thạch Sanh tốt bụng, Thạch Sanh khỏe mạnh.",
+     "audio": "audio/l05.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🎵 👸 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back home, bad luck finds Thach Sanh again.",
+     "vi": "Về đến nhà, chàng lại gặp vận rủi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king's men lock him up by mistake.",
+     "vi": "Quân lính của vua bắt nhầm, nhốt chàng lại.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the palace, the princess cannot speak now.",
+     "vi": "Trong cung, công chúa đã không nói được nữa.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One night, in his locked room, Thach Sanh plays his lute.",
+     "vi": "Một đêm, trong phòng giam, Thạch Sanh gảy đàn.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sweet music flies to the palace.",
+     "vi": "Tiếng đàn hay bay đến tận cung vua.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The princess jumps up. She can speak!",
+     "vi": "Công chúa bật dậy. Nàng nói được rồi!",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is the man who saved me!\" she says.",
+     "vi": "\"Chính chàng đã cứu con!\" nàng nói.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the king knows the truth.",
+     "vi": "Giờ thì vua đã rõ sự thật.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sends Ly Thong away.",
+     "vi": "Vua đuổi Lý Thông đi.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🍲 😂 💒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, soldiers from other lands come to fight.",
+     "vi": "Về sau, quân nước khác kéo đến đánh.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh plays his lute again.",
+     "vi": "Thạch Sanh lại đem đàn ra gảy.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The soldiers think of home, and drop their swords.",
+     "vi": "Quân lính nhớ nhà, buông cả gươm giáo.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gives them one tiny pot of rice.",
+     "vi": "Chàng mời họ một niêu cơm bé tẹo.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ha ha! That is for one mouse!\" they laugh.",
+     "vi": "\"Ha ha! Cơm này cho chuột ăn à!\" họ cười.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They eat and eat. The pot is still full!",
+     "vi": "Họ ăn mãi, ăn mãi. Niêu cơm vẫn đầy!",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon their tummies are as round as drums.",
+     "vi": "Chẳng mấy chốc bụng ai cũng tròn như cái trống.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh marries the princess.",
+     "vi": "Thạch Sanh cưới công chúa.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thach Sanh is kind, and Thach Sanh is strong!",
+     "vi": "Thạch Sanh tốt bụng, Thạch Sanh khỏe mạnh!",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-thach-sanh-q1",
+   "type": "choice",
+   "prompt": "Where does Thach Sanh live at first?",
+   "promptVi": "Lúc đầu Thạch Sanh sống ở đâu?",
+   "img": "🌳",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In a palace"
+    },
+    {
+     "text": "Under a banyan tree"
+    },
+    {
+     "text": "On a boat"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-thach-sanh-q2",
+   "type": "choice",
+   "prompt": "What does he find after the fight with the snake?",
+   "promptVi": "Đánh chằn tinh xong chàng được gì?",
+   "img": "🏹",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A golden bow"
+    },
+    {
+     "text": "A red shoe"
+    },
+    {
+     "text": "A big fish"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-thach-sanh-q3",
+   "type": "choice",
+   "prompt": "Who takes the princess away?",
+   "promptVi": "Ai quắp công chúa đi?",
+   "img": "🦅",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A tiger"
+    },
+    {
+     "text": "A giant eagle"
+    },
+    {
+     "text": "A sea turtle"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-thach-sanh-q4",
+   "type": "choice",
+   "prompt": "What does the princess say when she hears the lute?",
+   "promptVi": "Nghe đàn, công chúa nói gì?",
+   "img": "🎸",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "\"Go away, music!\""
+    },
+    {
+     "text": "\"That is the man who saved me!\""
+    },
+    {
+     "text": "\"I am hungry!\""
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-thach-sanh-q5",
+   "type": "choice",
+   "prompt": "What is special about the rice pot?",
+   "promptVi": "Niêu cơm có gì lạ?",
+   "img": "🍲",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It stays full."
+    },
+    {
+     "text": "It can sing."
+    },
+    {
+     "text": "It can fly."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

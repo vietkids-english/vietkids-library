@@ -1,0 +1,148 @@
+{
+  "id": "lib-wh-water",
+  "strand": "B",
+  "level": "g1",
+  "title": "Why Do We Need Water?",
+  "titleVi": "Vì sao chúng ta cần nước?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-water",
+  "bytes": 406505,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 533,
+      "sha": "ee33a717a90e3665"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 28461,
+      "sha": "ec225fd668c5095c"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19053,
+      "sha": "d5743dbb6c9a4cd1"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 21645,
+      "sha": "3f555eba7a452100"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 28269,
+      "sha": "32fffbf31ee02895"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 20109,
+      "sha": "02e05e9d85a3182f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 23565,
+      "sha": "7fd8731529fc4f3b"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 32397,
+      "sha": "a29fe4f81a7e641a"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 31245,
+      "sha": "0e95cc8ff909d7d6"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14733,
+      "sha": "66664a39024ef5ee"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11277,
+      "sha": "e36504822877fb99"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13485,
+      "sha": "f68a6ab599d3850b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9741,
+      "sha": "9a57c2ca23ee7510"
+    },
+    {
+      "path": "audio/w-drink.mp3",
+      "bytes": 10172,
+      "sha": "40f6e4191f7009aa"
+    },
+    {
+      "path": "audio/w-plant.mp3",
+      "bytes": 10748,
+      "sha": "32f09851bcde8b97"
+    },
+    {
+      "path": "audio/w-sweat.mp3",
+      "bytes": 9596,
+      "sha": "43b683dd35942843"
+    },
+    {
+      "path": "audio/w-thirsty.mp3",
+      "bytes": 11900,
+      "sha": "7bd4c91b8471e5ba"
+    },
+    {
+      "path": "audio/w-waste.mp3",
+      "bytes": 10460,
+      "sha": "0f07081a8652b85c"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10460,
+      "sha": "3e3920faa4d5f871"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 10180,
+      "sha": "e12e7a4657151886"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13862,
+      "sha": "1712d86cb0c71f76"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 10588,
+      "sha": "d8badb10a55b7166"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15446,
+      "sha": "37aeb3d09bc55126"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 17826,
+      "sha": "fd088bab7741785b"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 16224,
+      "sha": "ec3ed6b85ad7fbc1"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4530,
+      "sha": "560e8f7f502e0e93"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,502 @@
+{
+ "id": "vn-golden-buffalo",
+ "pack": "lib-vn-golden-buffalo",
+ "title": "The Golden Buffalo of West Lake",
+ "titleVi": "Trâu vàng Hồ Tây",
+ "emoji": "🐃",
+ "level": "g3",
+ "origin": "Vietnamese legend \"Trau vang Ho Tay\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Some things are dearer than gold: a mother is one of them.",
+  "vi": "Có những thứ quý hơn vàng: mẹ là một trong số đó.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "monk",
+   "vi": "nhà sư",
+   "img": "🧘",
+   "audio": "audio/w-monk.mp3"
+  },
+  {
+   "word": "bag",
+   "vi": "cái túi",
+   "img": "🎒",
+   "audio": "audio/w-bag.mp3"
+  },
+  {
+   "word": "bronze",
+   "vi": "đồng",
+   "img": "🥉",
+   "audio": "audio/w-bronze.mp3"
+  },
+  {
+   "word": "bell",
+   "vi": "chuông",
+   "img": "🔔",
+   "audio": "audio/w-bell.mp3"
+  },
+  {
+   "word": "buffalo",
+   "vi": "con trâu",
+   "img": "🐃",
+   "audio": "audio/w-buffalo.mp3"
+  },
+  {
+   "word": "lake",
+   "vi": "cái hồ",
+   "img": "🏞️",
+   "audio": "audio/w-lake.mp3"
+  },
+  {
+   "word": "emperor",
+   "vi": "hoàng đế",
+   "img": "🤴",
+   "audio": "audio/w-emperor.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "🧘 🎒 🤴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story about a monk, Khong Lo.",
+     "vi": "Người ta kể một chuyện xưa về nhà sư Không Lộ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has a small bag, but it is magic.",
+     "vi": "Sư có một cái túi nhỏ, nhưng là túi thần.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, he walks far to the north.",
+     "vi": "Một hôm, sư đi bộ thật xa sang phương Bắc.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please, may I have some bronze?\" he asks the emperor.",
+     "vi": "\"Xin bệ hạ cho tôi ít đồng,\" sư nói với nhà vua.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want to make a big bell.\"",
+     "vi": "\"Tôi muốn đúc một quả chuông lớn.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor looks at the little bag and laughs.",
+     "vi": "Vua nhìn cái túi bé xíu rồi cười ha hả.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take all you can carry!\" he says.",
+     "vi": "\"Mang được bao nhiêu thì cứ lấy!\" vua bảo.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you very much,\" says the monk, and he smiles.",
+     "vi": "\"Cảm ơn bệ hạ nhiều,\" nhà sư đáp và mỉm cười.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🎒 🥉 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The monk opens his bag in the emperor's store room.",
+     "vi": "Sư mở túi trong kho của nhà vua.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A bronze pot jumps in. In it goes!",
+     "vi": "Một cái nồi đồng nhảy tót vào. Vào túi!",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ten bronze plates fly in. In they go!",
+     "vi": "Mười cái mâm đồng bay vèo vào. Vào túi!",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big bronze pans go in too.",
+     "vi": "Mấy cái chảo đồng to tướng cũng chui vào nốt.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the room is empty, but the bag is still small.",
+     "vi": "Chẳng mấy chốc kho trống trơn, mà túi vẫn bé tí.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor rubs his eyes.",
+     "vi": "Vua dụi mắt.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is all my bronze?\" he cries.",
+     "vi": "\"Đồng của trẫm đâu hết rồi?\" vua kêu lên.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can carry it all,\" says the monk. \"Goodbye!\"",
+     "vi": "\"Tôi mang được hết mà,\" sư nói. \"Xin chào!\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🔥 🔔 💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back home, Khong Lo makes a giant bell.",
+     "vi": "Về nước, sư Không Lộ đúc một quả chuông khổng lồ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is dark and shiny, and as big as a house.",
+     "vi": "Chuông đen bóng, to bằng cả cái nhà.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People come from every village to see it.",
+     "vi": "Dân khắp các làng kéo đến xem.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The monk takes a long piece of wood.",
+     "vi": "Sư cầm một cái chày gỗ dài.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He hits the bell just once.",
+     "vi": "Sư gióng đúng một tiếng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom! The trees shake.",
+     "vi": "Boom! Cây cối rung rinh.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom! The soup jumps out of the bowls.",
+     "vi": "Boom! Canh trong bát nhảy cả ra ngoài.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sound travels over rivers and hills, far to the north.",
+     "vi": "Tiếng chuông vượt sông vượt núi, bay tít sang phương Bắc.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐃 👂 🏃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the north lives a little golden buffalo.",
+     "vi": "Ở phương Bắc có một chú trâu vàng con.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say that black bronze is the mother of gold.",
+     "vi": "Người ta bảo đồng đen là mẹ của vàng.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The buffalo hears the bell and lifts its ears.",
+     "vi": "Trâu nghe tiếng chuông liền vểnh tai lên.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum, is that you?\" it cries.",
+     "vi": "\"Mẹ ơi, mẹ đấy à?\" trâu con gọi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom! says the bell, far away.",
+     "vi": "Boom! Tiếng chuông đáp từ đằng xa.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am coming, Mum!\" says the buffalo.",
+     "vi": "\"Con đến đây, mẹ ơi!\" trâu con nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It runs out of the gate.",
+     "vi": "Nó phóng ra khỏi cổng.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It runs all day and all night.",
+     "vi": "Nó chạy suốt ngày suốt đêm.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It does not even stop to eat grass.",
+     "vi": "Cỏ ngon nó cũng chẳng dừng lại ăn.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐃 🌀 🏞️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, the buffalo comes near Khong Lo's temple.",
+     "vi": "Cuối cùng, trâu vàng đến gần chùa của sư Không Lộ.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the bell is quiet now. Where is Mum?",
+     "vi": "Nhưng chuông đã im. Mẹ đâu rồi?",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It looks here. It looks there.",
+     "vi": "Nó tìm bên này. Nó ngó bên kia.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It runs around and around and around.",
+     "vi": "Nó chạy vòng, chạy vòng, rồi lại chạy vòng.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum, is that you?\" it asks a big rock.",
+     "vi": "\"Mẹ ơi, mẹ đấy à?\" nó hỏi một tảng đá to.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The rock says nothing.",
+     "vi": "Tảng đá chẳng nói gì.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Under its heavy feet, the ground goes down.",
+     "vi": "Dưới bước chân nặng nề, đất lún xuống.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Water comes up, and soon there is a big lake.",
+     "vi": "Nước dâng lên, chẳng mấy chốc thành một cái hồ lớn.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🔔 🌅 🚲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The monk feels sorry for the little buffalo.",
+     "vi": "Nhà sư thương chú trâu con.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He rolls the big bell into the lake. Splash!",
+     "vi": "Sư lăn quả chuông to xuống hồ. Splash!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum!\" The happy buffalo dives down to the bell.",
+     "vi": "\"Mẹ!\" Trâu vàng mừng quá, lặn xuống bên chuông.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, we call this lake West Lake, in Ha Noi.",
+     "vi": "Ngày nay, ta gọi hồ ấy là Hồ Tây, ở Hà Nội.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One evening, Nam walks by the lake with his dad.",
+     "vi": "Một buổi chiều, Nam cùng bố đi dạo ven hồ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad rings the little bell on his bicycle.",
+     "vi": "Bố bấm cái chuông nhỏ trên xe đạp: kính coong!",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shh! Not too loud!\" says Nam.",
+     "vi": "\"Suỵt! Khẽ thôi bố!\" Nam nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The golden buffalo may think its mum is calling!\"",
+     "vi": "\"Kẻo trâu vàng tưởng mẹ nó gọi đấy!\"",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-golden-buffalo-q1",
+   "type": "choice",
+   "prompt": "What is special about the monk's bag?",
+   "promptVi": "Túi của nhà sư có gì đặc biệt?",
+   "img": "🎒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It can hold lots and lots of bronze."
+    },
+    {
+     "text": "It is full of rice."
+    },
+    {
+     "text": "It can sing."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-golden-buffalo-q2",
+   "type": "choice",
+   "prompt": "What does the monk make with the bronze?",
+   "promptVi": "Sư dùng đồng làm gì?",
+   "img": "🔔",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A tall chair"
+    },
+    {
+     "text": "A long boat"
+    },
+    {
+     "text": "A giant bell"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-golden-buffalo-q3",
+   "type": "choice",
+   "prompt": "Why does the golden buffalo run south?",
+   "promptVi": "Vì sao trâu vàng chạy xuống phương Nam?",
+   "img": "🐃",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It thinks its mum is calling."
+    },
+    {
+     "text": "It wants to eat soup."
+    },
+    {
+     "text": "A tiger is behind it."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-golden-buffalo-q4",
+   "type": "choice",
+   "prompt": "What makes the big lake?",
+   "promptVi": "Cái gì làm nên hồ lớn?",
+   "img": "🏞️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The emperor cries all night."
+    },
+    {
+     "text": "The buffalo runs around, and the ground goes down."
+    },
+    {
+     "text": "The monk washes his bag."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-golden-buffalo-q5",
+   "type": "choice",
+   "prompt": "Why does Nam say \"Shh!\"?",
+   "promptVi": "Vì sao Nam nói \"Suỵt!\"?",
+   "img": "🚲",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A baby is sleeping."
+    },
+    {
+     "text": "Dad is singing."
+    },
+    {
+     "text": "The buffalo may think the bell is its mum."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

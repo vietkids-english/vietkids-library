@@ -1,0 +1,143 @@
+{
+  "id": "lib-s-baby-animals",
+  "strand": "A",
+  "level": "k",
+  "title": "Animal Babies",
+  "titleVi": "Con của các con vật",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-baby-animals",
+  "bytes": 306478,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 503,
+      "sha": "c92e1e698820acc9"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 13293,
+      "sha": "24b204a828d46284"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 10125,
+      "sha": "8d4dadf540db5606"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 10221,
+      "sha": "fecc52a5133bda02"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 9933,
+      "sha": "a86835d9a2601500"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22221,
+      "sha": "e0a7040c1090d94a"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 16077,
+      "sha": "f62c70408891d0cc"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 20301,
+      "sha": "5274b39dba77072d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12621,
+      "sha": "006fff301cce2d65"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 10893,
+      "sha": "3afe0ea27fdef774"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14541,
+      "sha": "fe321c8e85dcda63"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14780,
+      "sha": "8d86a4c28ad6151c"
+    },
+    {
+      "path": "audio/w-baby.mp3",
+      "bytes": 10604,
+      "sha": "4ab3c1faaa1f4a37"
+    },
+    {
+      "path": "audio/w-calf.mp3",
+      "bytes": 9884,
+      "sha": "0880d9d3242d9ec6"
+    },
+    {
+      "path": "audio/w-chick.mp3",
+      "bytes": 9308,
+      "sha": "fa57a002b6808690"
+    },
+    {
+      "path": "audio/w-kitten.mp3",
+      "bytes": 10028,
+      "sha": "0c3b2f923c8b7ed8"
+    },
+    {
+      "path": "audio/w-mother.mp3",
+      "bytes": 9884,
+      "sha": "c98c2bd15b426de4"
+    },
+    {
+      "path": "audio/w-puppy.mp3",
+      "bytes": 9452,
+      "sha": "2699c71a65733fd1"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 10576,
+      "sha": "e460c66bfd5a2829"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 11002,
+      "sha": "58cfa2b4b5713184"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 24116,
+      "sha": "767de34a722f6983"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14508,
+      "sha": "b3581dc42aafadd1"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 7812,
+      "sha": "41aded1c137533e3"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 20152,
+      "sha": "92e3524bfc88bb3b"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3643,
+      "sha": "d8396bf7311937f7"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

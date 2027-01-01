@@ -1,0 +1,148 @@
+{
+  "id": "lib-so-mid-autumn",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Mid-Autumn Festival",
+  "titleVi": "Tết Trung thu",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-mid-autumn",
+  "bytes": 514936,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 577,
+      "sha": "7ceb06a1f9af6e7c"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 29709,
+      "sha": "de0bc1c9a617e8f1"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 30381,
+      "sha": "c5147d285414ff98"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 19341,
+      "sha": "105b38abdf4cbb5d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27885,
+      "sha": "db8d51efba253286"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 37197,
+      "sha": "97ccc7b44136b2f9"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 22989,
+      "sha": "ecb30c693fa1fef1"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 21741,
+      "sha": "ce368590bf16b0a2"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 16845,
+      "sha": "3cf95c77dcfcfc26"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32781,
+      "sha": "bed748b2b1b510fc"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13101,
+      "sha": "2ff906ac8adfc8c2"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13581,
+      "sha": "f691c14b4aa125c2"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 10509,
+      "sha": "cf440c270251d4b3"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16364,
+      "sha": "5a1abd88759a5ca2"
+    },
+    {
+      "path": "audio/w-festival.mp3",
+      "bytes": 11180,
+      "sha": "6db430a160e90aeb"
+    },
+    {
+      "path": "audio/w-full-moon.mp3",
+      "bytes": 12332,
+      "sha": "fea3edd641be8ca4"
+    },
+    {
+      "path": "audio/w-lantern.mp3",
+      "bytes": 11036,
+      "sha": "268910c2bcc3f5b0"
+    },
+    {
+      "path": "audio/w-lion-dance.mp3",
+      "bytes": 12908,
+      "sha": "acc9f350986d47b7"
+    },
+    {
+      "path": "audio/w-mooncake.mp3",
+      "bytes": 11900,
+      "sha": "2d2c45492e47bd70"
+    },
+    {
+      "path": "audio/w-parade.mp3",
+      "bytes": 11180,
+      "sha": "9df5aa79dde0e829"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 19136,
+      "sha": "67ab9cb66e4de3f7"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 21440,
+      "sha": "d4806360791dac85"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17964,
+      "sha": "cacc28da39867e81"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 49908,
+      "sha": "1208584a63cb2fa5"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 38406,
+      "sha": "d1bdaf232a2ba1eb"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4545,
+      "sha": "71b6d1992a741da2"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

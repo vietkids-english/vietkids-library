@@ -1,0 +1,502 @@
+{
+ "id": "s-weather-tools",
+ "pack": "lib-s-weather-tools",
+ "title": "Little Weather Reporter",
+ "titleVi": "Phóng viên thời tiết nhí",
+ "emoji": "🌡️",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Look, measure and write every day to guess the weather better.",
+  "vi": "Quan sát, đo và ghi mỗi ngày thì đoán thời tiết giỏi hơn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "weather",
+   "vi": "thời tiết",
+   "img": "⛅",
+   "audio": "audio/w-weather.mp3"
+  },
+  {
+   "word": "thermometer",
+   "vi": "nhiệt kế",
+   "img": "🌡️",
+   "audio": "audio/w-thermometer.mp3"
+  },
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3"
+  },
+  {
+   "word": "wind",
+   "vi": "gió",
+   "img": "🍃",
+   "audio": "audio/w-wind.mp3"
+  },
+  {
+   "word": "cloud",
+   "vi": "đám mây",
+   "img": "☁️",
+   "audio": "audio/w-cloud.mp3"
+  },
+  {
+   "word": "umbrella",
+   "vi": "cái ô",
+   "img": "☔",
+   "audio": "audio/w-umbrella.mp3"
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "🐸",
+   "audio": "audio/w-frog.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "☀️ 🌧️ 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The weather will be sunny all day!\" says Minh.",
+     "vi": "\"Hôm nay trời nắng cả ngày!\" Minh nói.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's play outside, everyone!\"",
+     "vi": "\"Cả lớp ra sân chơi đi!\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The whole class runs out to play.",
+     "vi": "Cả lớp ùa ra chơi.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then big drops fall. Plop, plop!",
+     "vi": "Rồi mưa rơi hạt to. Lộp độp!",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon everyone is very wet.",
+     "vi": "Chẳng mấy chốc ai cũng ướt nhẹp.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sunny Minh!\" says Linh. \"My socks are swimming!\"",
+     "vi": "\"Minh Nắng ơi!\" Linh nói. \"Tất tớ đang bơi này!\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone laughs. Minh laughs too, a little.",
+     "vi": "Cả lớp cười. Minh cũng cười, một tí thôi.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Next time, I will know the weather,\" he says.",
+     "vi": "\"Lần sau tớ sẽ biết trước thời tiết,\" bạn nói.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌡️ 🌅 🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa gives Minh a thermometer.",
+     "vi": "Ông cho Minh cái nhiệt kế.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It tells us how hot the air is,\" he says.",
+     "vi": "\"Nó cho biết không khí nóng bao nhiêu,\" ông nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The red line goes up when it is hot.\"",
+     "vi": "\"Trời nóng thì vạch đỏ dâng lên.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It goes down when it is cool.\"",
+     "vi": "\"Trời mát thì vạch tụt xuống.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, the line is low.",
+     "vi": "Buổi sáng, vạch ở thấp.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At noon, the line is high.",
+     "vi": "Buổi trưa, vạch lên cao.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Up when hot, down when cool!\" says Minh.",
+     "vi": "\"Nóng thì lên, mát thì xuống!\" Minh nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" says Grandpa. \"But will it rain?\"",
+     "vi": "\"Giỏi,\" ông bảo. \"Nhưng trời có mưa không?\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🍼 🐸 🌧️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"We need a rain cup,\" says Grandpa.",
+     "vi": "\"Mình cần cái cốc đo mưa,\" ông nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He cuts the top off a plastic bottle.",
+     "vi": "Ông cắt phần đầu chai nhựa.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh draws lines on the side.",
+     "vi": "Minh kẻ vạch bên thành chai.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts it outside in the garden.",
+     "vi": "Bạn đặt nó ra chỗ trống trong vườn.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"More rain, more water,\" says Grandpa.",
+     "vi": "\"Mưa nhiều thì nước nhiều,\" ông giảng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night it rains.",
+     "vi": "Đêm đó trời mưa.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, Minh runs to look.",
+     "vi": "Sáng ra, Minh chạy đi xem.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is water. There is also a frog!",
+     "vi": "Có nước. Có cả một chú ếch!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Get out!\" says Minh. \"You are not rain!\"",
+     "vi": "\"Ra ngay!\" Minh nói. \"Cậu đâu phải nước mưa!\"",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎡 ☁️ 📝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Linh helps him make a paper pinwheel.",
+     "vi": "Linh giúp bạn làm chong chóng giấy.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When it spins fast, the wind is strong,\" says Linh.",
+     "vi": "\"Nó quay tít là gió mạnh,\" Linh nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They look at the sky too.",
+     "vi": "Hai bạn còn nhìn trời nữa.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Small white clouds often mean a nice day.",
+     "vi": "Mây trắng xốp thường là trời đẹp.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Big, dark clouds often bring rain.",
+     "vi": "Mây đen to thường kéo mưa đến.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every day, Minh writes in his notebook.",
+     "vi": "Ngày nào Minh cũng ghi vào sổ.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He writes down the heat, the rain, the wind and the clouds.",
+     "vi": "Bạn ghi độ nóng, mưa, gió và mây.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Day after day, he looks, measures and writes.",
+     "vi": "Ngày qua ngày, bạn nhìn, đo rồi ghi.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌫️ ☁️ ☂️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One morning, dragonflies fly very low.",
+     "vi": "Một sáng, chuồn chuồn bay rất thấp.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Old people say a low dragonfly means rain,\" says Grandpa.",
+     "vi": "\"Người già bảo chuồn chuồn bay thấp thì mưa,\" ông nói.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh checks the sky. The clouds are dark.",
+     "vi": "Minh xem trời. Mây đen kịt.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pinwheel spins and spins.",
+     "vi": "Chong chóng quay tít mù.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At school, he says, \"It will rain today.\"",
+     "vi": "Đến lớp, bạn báo: \"Hôm nay sẽ mưa.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sunny Minh says rain!\" The class laughs.",
+     "vi": "\"Minh Nắng báo mưa kìa!\" Cả lớp cười.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It will be sunny!\" they say.",
+     "vi": "\"Thế thì trời nắng rồi!\" các bạn nói.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only Linh takes an umbrella.",
+     "vi": "Chỉ có Linh mang ô.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "☔ 😄 🌧️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home time, the sky turns black.",
+     "vi": "Đến giờ tan học, trời tối sầm.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop, plop! Then, splash!",
+     "vi": "Lộp độp! Rồi ào ào!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Minh is right!\" shouts the class.",
+     "vi": "\"Minh nói đúng rồi!\" cả lớp hét.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa comes, but he has no umbrella.",
+     "vi": "Ông đến đón, mà ông chẳng mang ô.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't you believe me?\" asks Minh.",
+     "vi": "\"Ông không tin cháu ạ?\" Minh hỏi.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I do,\" says Grandpa. \"But I always forget my umbrella!\"",
+     "vi": "\"Tin chứ,\" ông nói. \"Nhưng ông toàn quên ô!\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So three people walk under one umbrella.",
+     "vi": "Thế là ba người đi chung một cái ô.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My socks are swimming again!\" says Linh.",
+     "vi": "\"Tất tớ lại đang bơi rồi!\" Linh kêu.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-weather-tools-q1",
+   "type": "choice",
+   "prompt": "What does a thermometer tell us?",
+   "promptVi": "Nhiệt kế cho biết gì?",
+   "img": "🌡️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "How hot the air is"
+    },
+    {
+     "text": "How fast a frog jumps"
+    },
+    {
+     "text": "What day it is"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-weather-tools-q2",
+   "type": "choice",
+   "prompt": "What is in the rain cup with the water?",
+   "promptVi": "Trong cốc đo mưa có gì ngoài nước?",
+   "img": "🐸",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A fish"
+    },
+    {
+     "text": "A frog"
+    },
+    {
+     "text": "A sock"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-weather-tools-q3",
+   "type": "choice",
+   "prompt": "What does a fast pinwheel show?",
+   "promptVi": "Chong chóng quay nhanh cho biết gì?",
+   "img": "🎡",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The wind is strong."
+    },
+    {
+     "text": "The sun is hot."
+    },
+    {
+     "text": "It is night."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-weather-tools-q4",
+   "type": "choice",
+   "prompt": "What clouds often bring rain?",
+   "promptVi": "Mây nào thường kéo mưa?",
+   "img": "☁️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Pink clouds"
+    },
+    {
+     "text": "Small white clouds"
+    },
+    {
+     "text": "Big, dark clouds"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-weather-tools-q5",
+   "type": "choice",
+   "prompt": "Why does Minh say it will rain?",
+   "promptVi": "Vì sao Minh báo trời mưa?",
+   "img": "📝",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Linh tells him to."
+    },
+    {
+     "text": "He sees a big fish."
+    },
+    {
+     "text": "He looks at the sky, the wind and the dragonflies."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

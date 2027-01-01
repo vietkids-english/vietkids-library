@@ -1,0 +1,143 @@
+{
+  "id": "lib-n-coral",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Coral Reef",
+  "titleVi": "Rạn san hô",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-coral",
+  "bytes": 408645,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 512,
+      "sha": "32e4f0320e2ed507"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 21357,
+      "sha": "41b8a682d9e2d5fe"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27789,
+      "sha": "5be68248ddfb59bf"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 27117,
+      "sha": "a44937caad8ec942"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 16557,
+      "sha": "e077feb77d972e55"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 24429,
+      "sha": "b72a9e64cb15e640"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 35085,
+      "sha": "02bab71c48ee6d19"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 31341,
+      "sha": "736119107e19fb71"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13773,
+      "sha": "3b67533b71fb4ad1"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12045,
+      "sha": "3c1190f7116fca0a"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 10989,
+      "sha": "24a2e90df5990099"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13628,
+      "sha": "a7e7b0f3209ce360"
+    },
+    {
+      "path": "audio/w-clownfish.mp3",
+      "bytes": 11900,
+      "sha": "dcfd4f1f4c5c0d87"
+    },
+    {
+      "path": "audio/w-colorful.mp3",
+      "bytes": 11756,
+      "sha": "2e1d7b55fd1c5580"
+    },
+    {
+      "path": "audio/w-coral.mp3",
+      "bytes": 10892,
+      "sha": "945ae17a6afffee5"
+    },
+    {
+      "path": "audio/w-reef.mp3",
+      "bytes": 9884,
+      "sha": "36d9e9817279b758"
+    },
+    {
+      "path": "audio/w-snorkel.mp3",
+      "bytes": 11180,
+      "sha": "fca27722a8123f22"
+    },
+    {
+      "path": "audio/w-turtle.mp3",
+      "bytes": 9740,
+      "sha": "6efd55c3b68042b2"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 22972,
+      "sha": "c98ec9880f204596"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20406,
+      "sha": "523b95e438f1c497"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 14544,
+      "sha": "74d72d24084ae3e7"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 20236,
+      "sha": "ea917d1b07d7e5c1"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 13580,
+      "sha": "2bb5dfb8d8b7dcc2"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12838,
+      "sha": "4c90f66510c69b82"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4095,
+      "sha": "ccbeadefae5e1872"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

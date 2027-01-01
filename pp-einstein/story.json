@@ -1,0 +1,496 @@
+{
+ "id": "pp-einstein",
+ "pack": "lib-pp-einstein",
+ "title": "Albert Einstein's Big Questions",
+ "titleVi": "Những câu hỏi lớn của Albert Einstein",
+ "emoji": "🧠",
+ "level": "g3",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A good question can take you very far. Keep asking why!",
+  "vi": "Một câu hỏi hay có thể đưa con đi rất xa. Hãy cứ hỏi \"vì sao\"!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "compass",
+   "vi": "la bàn",
+   "img": "🧭",
+   "audio": "audio/w-compass.mp3"
+  },
+  {
+   "word": "needle",
+   "vi": "cây kim",
+   "img": "📍",
+   "audio": "audio/w-needle.mp3"
+  },
+  {
+   "word": "light",
+   "vi": "ánh sáng",
+   "img": "💡",
+   "audio": "audio/w-light.mp3"
+  },
+  {
+   "word": "clock",
+   "vi": "đồng hồ",
+   "img": "⏰",
+   "audio": "audio/w-clock.mp3"
+  },
+  {
+   "word": "map",
+   "vi": "bản đồ",
+   "img": "🗺️",
+   "audio": "audio/w-map.mp3"
+  },
+  {
+   "word": "violin",
+   "vi": "đàn vi-ô-lông",
+   "img": "🎻",
+   "audio": "audio/w-violin.mp3"
+  },
+  {
+   "word": "sock",
+   "vi": "chiếc tất",
+   "img": "🧦",
+   "audio": "audio/w-sock.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🛏️ 🧭 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Little Albert was about five. He was sick in bed.",
+     "vi": "Cậu bé Albert chừng năm tuổi. Cậu đang ốm nằm trên giường.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His father gave him a compass.",
+     "vi": "Bố cho cậu một chiếc la bàn.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had a small needle inside.",
+     "vi": "Bên trong có một cây kim nhỏ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Albert turned the compass to the left.",
+     "vi": "Albert xoay la bàn sang trái.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The needle still pointed north.",
+     "vi": "Kim vẫn chỉ hướng bắc.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He turned it to the right. He turned it around and around.",
+     "vi": "Cậu xoay sang phải. Cậu xoay vòng vòng.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The needle still pointed north!",
+     "vi": "Kim vẫn cứ chỉ hướng bắc!",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is pushing it?\" asked Albert. \"Nobody is touching it!\"",
+     "vi": "\"Ai đang đẩy nó thế?\" Albert hỏi. \"Có ai chạm vào đâu!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🏫 🙋 😫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At school, the children had to say their lessons again and again.",
+     "vi": "Ở trường, học trò phải đọc đi đọc lại bài cho thuộc.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Albert did not like that.",
+     "vi": "Albert chẳng thích thế.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He liked to ask questions.",
+     "vi": "Cậu thích đặt câu hỏi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But why?\" he asked in class, with his hand up.",
+     "vi": "\"Nhưng vì sao ạ?\" cậu giơ tay hỏi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The teacher told him why, very slowly.",
+     "vi": "Cô giáo giải thích cho cậu thật chậm rãi.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But why?\" asked Albert again.",
+     "vi": "\"Nhưng vì sao ạ?\" Albert lại hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Because I say so!\" said the teacher.",
+     "vi": "\"Vì cô bảo thế!\" cô giáo đáp.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But why do you say so?\" asked Albert.",
+     "vi": "\"Nhưng sao cô lại bảo thế ạ?\" Albert hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The poor teacher needed a long rest.",
+     "vi": "Tội nghiệp cô giáo, mệt muốn đứt hơi.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "💡 🏃 💭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At sixteen, Albert had a strange idea.",
+     "vi": "Năm mười sáu tuổi, Albert nảy ra một ý lạ.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What if I run next to a ray of light?\" he asked himself.",
+     "vi": "\"Nếu mình chạy song song với một tia sáng thì sao?\" cậu tự hỏi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I run as fast as the light,\" he thought.",
+     "vi": "\"Mình chạy nhanh bằng ánh sáng,\" cậu nghĩ.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What will I see then?\"",
+     "vi": "\"Lúc đó mình sẽ thấy gì?\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will the light stand still next to me?\"",
+     "vi": "\"Tia sáng có đứng yên bên cạnh mình không?\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He could not try it. His legs were too slow!",
+     "vi": "Cậu không thử được. Chân cậu chậm quá!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But he could try it in his head.",
+     "vi": "Nhưng cậu thử được ở trong đầu.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He thought about this question for many years.",
+     "vi": "Cậu nghĩ mãi về câu hỏi ấy suốt nhiều năm.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🏢 🔧 ✏️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, Albert worked in an office in Switzerland.",
+     "vi": "Về sau, Albert làm việc ở một văn phòng tại Thụy Sĩ.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People brought their new inventions to that office.",
+     "vi": "Người ta mang phát minh mới đến văn phòng ấy.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Albert looked at each one very carefully.",
+     "vi": "Albert xem xét từng cái thật cẩn thận.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he had free time, he thought about his light.",
+     "vi": "Lúc rảnh, ông lại nghĩ về tia sáng của mình.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He thought about time too.",
+     "vi": "Ông nghĩ cả về thời gian.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But why?\" he still asked.",
+     "vi": "\"Nhưng vì sao?\" ông vẫn hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1905, he wrote some amazing papers.",
+     "vi": "Năm 1905, ông viết mấy bài báo khoa học tuyệt vời.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Those papers changed science for ever!",
+     "vi": "Những bài ấy đã làm khoa học đổi thay mãi mãi!",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "⏰ 🛰️ 🗺️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Here is one of his big ideas.",
+     "vi": "Đây là một ý lớn của ông.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When a clock moves very, very fast, it runs a little slower.",
+     "vi": "Một chiếc đồng hồ đi rất, rất nhanh sẽ chạy chậm lại một chút.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You cannot see this on a bike.",
+     "vi": "Đạp xe thì không thấy được đâu.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The change is much too small.",
+     "vi": "Thay đổi ấy quá nhỏ.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But satellites go very fast around the Earth.",
+     "vi": "Nhưng vệ tinh bay quanh Trái Đất rất nhanh.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They carry very good clocks.",
+     "vi": "Chúng mang theo đồng hồ rất chính xác.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Scientists use Albert's ideas to fix those clocks.",
+     "vi": "Các nhà khoa học dùng ý của Albert để chỉnh đồng hồ ấy.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the map on a phone can find you!",
+     "vi": "Nhờ vậy bản đồ trên điện thoại mới tìm đúng chỗ con đứng!",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎻 🧦 🧭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Old Albert played the violin. He did not like socks.",
+     "vi": "Về già, ông Albert hay kéo đàn vi-ô-lông. Ông không thích đi tất.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why no socks?\" asked a little girl.",
+     "vi": "\"Sao ông không đi tất ạ?\" một bé gái hỏi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My big toe always makes a hole,\" said Albert.",
+     "vi": "\"Ngón chân cái của ông toàn chọc thủng tất,\" ông Albert đáp.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But why?\" asked the girl.",
+     "vi": "\"Nhưng vì sao ạ?\" cô bé hỏi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Albert's eyes became big and bright.",
+     "vi": "Mắt ông mở to, sáng long lanh.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at his toe as he once looked at the compass.",
+     "vi": "Ông nhìn ngón chân y như từng nhìn chiếc la bàn ngày nào.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a good question!\" he said. \"But why?\"",
+     "vi": "\"Câu hỏi hay quá!\" ông nói. \"Ừ nhỉ, vì sao?\"",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-einstein-q1",
+   "type": "choice",
+   "prompt": "What does Albert's father give him?",
+   "promptVi": "Bố cho Albert cái gì?",
+   "img": "🧭",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A compass"
+    },
+    {
+     "text": "A violin"
+    },
+    {
+     "text": "A sock"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-einstein-q2",
+   "type": "choice",
+   "prompt": "Where does the needle point?",
+   "promptVi": "Cây kim chỉ về đâu?",
+   "img": "📍",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "North"
+    },
+    {
+     "text": "At his father"
+    },
+    {
+     "text": "At the bed"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-einstein-q3",
+   "type": "choice",
+   "prompt": "What does Albert like to ask?",
+   "promptVi": "Albert thích hỏi gì?",
+   "img": "❓",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "\"Can I sleep?\""
+    },
+    {
+     "text": "\"Where is lunch?\""
+    },
+    {
+     "text": "\"But why?\""
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-einstein-q4",
+   "type": "choice",
+   "prompt": "What happens to a very fast clock?",
+   "promptVi": "Đồng hồ đi rất nhanh thì sao?",
+   "img": "⏰",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It runs a little slower."
+    },
+    {
+     "text": "It turns into a map."
+    },
+    {
+     "text": "It sings a song."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-einstein-q5",
+   "type": "choice",
+   "prompt": "Why does old Albert wear no socks?",
+   "promptVi": "Vì sao về già Albert không đi tất?",
+   "img": "🧦",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "His feet are too small."
+    },
+    {
+     "text": "His big toe makes holes in them."
+    },
+    {
+     "text": "The girl takes them."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

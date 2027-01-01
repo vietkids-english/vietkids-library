@@ -1,0 +1,148 @@
+{
+  "id": "lib-ph-pig-dig",
+  "strand": "A",
+  "level": "k",
+  "title": "The Pig Can Dig",
+  "titleVi": "Chú heo biết đào",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc phonics VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/ph-pig-dig",
+  "bytes": 299758,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 489,
+      "sha": "05285a5c588b186e"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 11756,
+      "sha": "c86e643baecd67da"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 9645,
+      "sha": "5b74fc37d830fdc4"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15356,
+      "sha": "98a4df67f1c45938"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 9933,
+      "sha": "f976078df94c52f1"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 12813,
+      "sha": "129a8f2f39ca07e6"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 10701,
+      "sha": "a3c3c3b99d657f74"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 13005,
+      "sha": "3a591fe2b9c7f6b0"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11949,
+      "sha": "e3ca698d0a936487"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9645,
+      "sha": "37560b6722420842"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12429,
+      "sha": "107c2e7d4d8ccb47"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9741,
+      "sha": "887ae4b58752a36e"
+    },
+    {
+      "path": "audio/w-cap.mp3",
+      "bytes": 9164,
+      "sha": "62ef4700589ba7a6"
+    },
+    {
+      "path": "audio/w-cat.mp3",
+      "bytes": 9164,
+      "sha": "d42f6448768ff1e2"
+    },
+    {
+      "path": "audio/w-dig.mp3",
+      "bytes": 9884,
+      "sha": "9f632c086b1650fd"
+    },
+    {
+      "path": "audio/w-map.mp3",
+      "bytes": 8732,
+      "sha": "11c1127133fd44b4"
+    },
+    {
+      "path": "audio/w-pig.mp3",
+      "bytes": 9596,
+      "sha": "73657fa1f9871f6e"
+    },
+    {
+      "path": "audio/w-pot.mp3",
+      "bytes": 9164,
+      "sha": "62bd2d9fd7c65fcc"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 14666,
+      "sha": "74868586c978e957"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 8242,
+      "sha": "2f5e60597fe1daea"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 26000,
+      "sha": "c42d7a5ccd192849"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 19504,
+      "sha": "ea12d44a176d4d77"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 14510,
+      "sha": "7b7c0eb0d66dd3e3"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12090,
+      "sha": "1007bcd5432f1551"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 17872,
+      "sha": "3e855c7373e1c5b4"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3708,
+      "sha": "e110360cb556dfbf"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

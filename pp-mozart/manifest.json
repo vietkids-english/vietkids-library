@@ -1,0 +1,133 @@
+{
+  "id": "lib-pp-mozart",
+  "strand": "A",
+  "level": "k",
+  "title": "Little Mozart",
+  "titleVi": "Cậu bé Mozart",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-mozart",
+  "bytes": 400598,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 475,
+      "sha": "e44ec6c357890c13"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 26733,
+      "sha": "d12dfb2a56b5b12c"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 26445,
+      "sha": "b9e2f0be80c0dbaf"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 27309,
+      "sha": "97e4efcbfaad0f1f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 16653,
+      "sha": "35e861ea50721cab"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27501,
+      "sha": "265cc1820de7e83f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27885,
+      "sha": "8957c32733615ebd"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12621,
+      "sha": "ddce4d6379884de6"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15885,
+      "sha": "f273db28659b37b2"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11853,
+      "sha": "4fd83b38998767e0"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14060,
+      "sha": "e7c11c69eeb3ab95"
+    },
+    {
+      "path": "audio/w-listen.mp3",
+      "bytes": 10460,
+      "sha": "9ed5f51c7a2f2446"
+    },
+    {
+      "path": "audio/w-music.mp3",
+      "bytes": 10604,
+      "sha": "24d5dec389490e3e"
+    },
+    {
+      "path": "audio/w-piano.mp3",
+      "bytes": 11036,
+      "sha": "a1d666fd94bc5355"
+    },
+    {
+      "path": "audio/w-play.mp3",
+      "bytes": 11180,
+      "sha": "f4f2a3ab8cc6279b"
+    },
+    {
+      "path": "audio/w-song.mp3",
+      "bytes": 9884,
+      "sha": "42c8807b87a92e59"
+    },
+    {
+      "path": "audio/w-violin.mp3",
+      "bytes": 11900,
+      "sha": "3143dfb9dede7895"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 21408,
+      "sha": "02bd85e0a512b3f5"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 27380,
+      "sha": "125adab6e3aed511"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 23626,
+      "sha": "4d0e51b3caf4f2dd"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 23196,
+      "sha": "179981bdf6394b40"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 28764,
+      "sha": "8e614224777d9c8a"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3740,
+      "sha": "342c164991e62108"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

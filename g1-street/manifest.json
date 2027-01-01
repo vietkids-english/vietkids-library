@@ -1,0 +1,143 @@
+{
+  "id": "lib-g1-street",
+  "strand": "B",
+  "level": "g1",
+  "title": "On My Street",
+  "titleVi": "Trên con phố của tớ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/g1-street",
+  "bytes": 451248,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 514,
+      "sha": "eb54da70e18d8feb"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 15501,
+      "sha": "e2ef00e5b602f0b3"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 35565,
+      "sha": "95361c9cf2f1b95c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 25581,
+      "sha": "68ea28064017f0fe"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 32781,
+      "sha": "cd015e837250cbe7"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22221,
+      "sha": "c6f43dc1b42a05b3"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 23853,
+      "sha": "cc85fdce24f4824c"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 24333,
+      "sha": "0ea315cf8797dc1d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11661,
+      "sha": "7dd38ae32bcd71a3"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12909,
+      "sha": "48433e9470acee60"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11277,
+      "sha": "92db8088d3c730aa"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13628,
+      "sha": "0196bfb29c4a8113"
+    },
+    {
+      "path": "audio/w-cross.mp3",
+      "bytes": 9308,
+      "sha": "ea5efc58d72ddead"
+    },
+    {
+      "path": "audio/w-motorbike.mp3",
+      "bytes": 12188,
+      "sha": "2e7b15628cbf19e3"
+    },
+    {
+      "path": "audio/w-shop.mp3",
+      "bytes": 9740,
+      "sha": "eaef3fdf7ad99e69"
+    },
+    {
+      "path": "audio/w-stop.mp3",
+      "bytes": 10172,
+      "sha": "357417753435efb2"
+    },
+    {
+      "path": "audio/w-street.mp3",
+      "bytes": 10748,
+      "sha": "514d98b65915da25"
+    },
+    {
+      "path": "audio/w-traffic-light.mp3",
+      "bytes": 13196,
+      "sha": "5fdbf90fe1f94bf5"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20154,
+      "sha": "17e91204ce38dbe0"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 31452,
+      "sha": "41b398b8d36701d5"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20456,
+      "sha": "5a8a705236dc152d"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 27888,
+      "sha": "af44c9e782ce001d"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 23948,
+      "sha": "dd65b978b084f757"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 28172,
+      "sha": "7d0440b173afe510"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4002,
+      "sha": "eb5f250d9b771133"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,726 @@
+{
+ "id": "wh-food-bad",
+ "pack": "lib-wh-food-bad",
+ "title": "Why Does Food Go Bad?",
+ "titleVi": "Vì sao thức ăn bị hỏng?",
+ "emoji": "🍞",
+ "level": "g4",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Store food well and don't waste it. Clean hands and a clean kitchen keep the family healthy.",
+  "vi": "Bảo quản thức ăn cho khéo và đừng lãng phí. Tay sạch, bếp sạch thì cả nhà khỏe.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mould",
+   "vi": "nấm mốc",
+   "img": "🍄",
+   "audio": "audio/w-mould.mp3"
+  },
+  {
+   "word": "bacteria",
+   "vi": "vi khuẩn",
+   "img": "🦠",
+   "audio": "audio/w-bacteria.mp3"
+  },
+  {
+   "word": "fridge",
+   "vi": "tủ lạnh",
+   "img": "❄️",
+   "audio": "audio/w-fridge.mp3"
+  },
+  {
+   "word": "salt",
+   "vi": "muối",
+   "img": "🧂",
+   "audio": "audio/w-salt.mp3"
+  },
+  {
+   "word": "dry",
+   "vi": "khô",
+   "img": "☀️",
+   "audio": "audio/w-dry.mp3"
+  },
+  {
+   "word": "yoghurt",
+   "vi": "sữa chua",
+   "img": "🥛",
+   "audio": "audio/w-yoghurt.mp3"
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3"
+  },
+  {
+   "word": "waste",
+   "vi": "lãng phí",
+   "img": "🗑️",
+   "audio": "audio/w-waste.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "kitchen",
+   "art": "🎒 🍞 🤢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Monday, Lan did not finish her bread at school.",
+     "vi": "Hôm thứ Hai, Lan ăn bánh mì ở trường không hết.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will eat it later,\" she said, and put it in her bag.",
+     "vi": "\"Lát nữa ăn,\" bạn nói rồi nhét vào cặp.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "By Friday, her bag smelled very strange.",
+     "vi": "Đến thứ Sáu, cặp bạn bốc ra một mùi rất lạ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, Lan blamed her shoes.",
+     "vi": "Đầu tiên Lan đổ tại đôi giày.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she blamed the cat next door.",
+     "vi": "Rồi đổ tại con mèo hàng xóm.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, she looked inside, under three books and a sock.",
+     "vi": "Cuối cùng bạn lục cặp, dưới ba quyển sách và một chiếc tất.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was half a loaf of bread.",
+     "vi": "Nửa ổ bánh mì nằm đó.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had soft green spots, like the fur of a tiny animal.",
+     "vi": "Trên đó là những đốm xanh mềm mềm, như lông con thú tí hon.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma!\" she screamed. \"My bread is growing hair!\"",
+     "vi": "\"Bà ơi!\" bạn hét. \"Bánh mì của cháu mọc lông!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "👵 🗑️ 🍄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma Tu came and looked. Lan waited to be told off.",
+     "vi": "Bà Tư đến xem. Lan chờ bị mắng.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Grandma did not shout.",
+     "vi": "Nhưng bà không quát.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She put the bread in a bag and tied it tightly.",
+     "vi": "Bà bỏ bánh vào túi, buộc thật chặt.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This bread could be somebody's dinner,\" she said quietly.",
+     "vi": "\"Miếng bánh này đáng lẽ là bữa tối của ai đó,\" bà nói khẽ.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Somebody grew the wheat. Somebody got up early to bake it.\"",
+     "vi": "\"Có người trồng lúa mì. Có người dậy từ sớm để nướng.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's cheeks became hot.",
+     "vi": "Má Lan nóng ran.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is the green fur?\" she asked in a small voice.",
+     "vi": "\"Cái lông xanh ấy là gì ạ?\" bạn lí nhí hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mould,\" said Grandma. \"It is a living thing.\"",
+     "vi": "\"Nấm mốc,\" bà đáp. \"Nó là sinh vật sống đấy.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Its tiny seeds float in the air.\"",
+     "vi": "\"Hạt mốc bé xíu bay trong không khí.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It eats our food and grows. Tiny bacteria do that too.\"",
+     "vi": "\"Nó ăn thức ăn của ta rồi lớn lên. Vi khuẩn tí hon cũng vậy.\"",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🧪 🍞 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why did my bread go bad?\" asked Lan.",
+     "vi": "\"Sao bánh của cháu lại hỏng ạ?\" Lan hỏi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's ask the bread,\" said Grandma.",
+     "vi": "\"Mình hỏi thẳng bánh mì xem,\" bà bảo.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She cut a fresh slice into four small pieces.",
+     "vi": "Bà lấy một lát bánh mới, cắt làm bốn mẩu nhỏ.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first piece went into a bag, dry.",
+     "vi": "Mẩu thứ nhất để khô, cho vào túi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The other three each got a few drops of water.",
+     "vi": "Ba mẩu kia, mỗi mẩu được nhỏ vài giọt nước.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One wet piece stayed on the shelf with the dry one.",
+     "vi": "Một mẩu ướt nằm trên kệ, cạnh mẩu khô.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One went into the fridge.",
+     "vi": "Một mẩu chui vào tủ lạnh.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One went to a warm corner by the window.",
+     "vi": "Một mẩu ra góc ấm bên cửa sổ.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Close the bags,\" said Grandma, \"and never open them.\"",
+     "vi": "\"Buộc kín lại,\" bà dặn, \"và không được mở ra.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Which one will win?\" asked Lan.",
+     "vi": "\"Theo bà mẩu nào thắng ạ?\" Lan hỏi.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You tell me,\" said Grandma.",
+     "vi": "\"Cháu đoán đi,\" bà cười.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "📅 🔍 ❄️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every morning, Lan ran to check the bags.",
+     "vi": "Sáng nào Lan cũng chạy ra ngó mấy cái túi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For two days, nothing happened.",
+     "vi": "Hai ngày liền chẳng có gì.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This experiment is broken,\" said Lan.",
+     "vi": "\"Thí nghiệm này hỏng rồi bà ạ,\" Lan chán nản.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait,\" said Grandma.",
+     "vi": "\"Đợi đi,\" bà bảo.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On day five, Lan shouted, and Grandma dropped a spoon.",
+     "vi": "Đến ngày thứ năm, Lan hét to, bà đánh rơi cả thìa.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The warm, wet piece was covered in green and black.",
+     "vi": "Mẩu ướt để chỗ ấm phủ kín xanh với đen.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wet piece on the shelf had a few spots.",
+     "vi": "Mẩu ướt trên kệ lấm tấm vài đốm.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dry piece was a bit hard, but it had none.",
+     "vi": "Mẩu khô hơi cứng, nhưng không có đốm nào.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The one in the fridge still looked fine.",
+     "vi": "Mẩu trong tủ lạnh trông vẫn ổn.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They like to be warm and wet!\" said Lan.",
+     "vi": "\"Chúng nó thích ấm với ẩm!\" Lan reo lên.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And cold makes them slow,\" said Grandma.",
+     "vi": "\"Còn lạnh làm chúng chậm lại,\" bà nói.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🐟 🧂 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Did you have a fridge when you were little?\" asked Lan.",
+     "vi": "\"Hồi bé nhà bà có tủ lạnh không ạ?\" Lan hỏi.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We did not even have electricity!\"",
+     "vi": "\"Đến điện còn chưa có ấy chứ!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then how did you keep your food?\"",
+     "vi": "\"Thế bà giữ đồ ăn kiểu gì ạ?\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"With the sun and with salt.\"",
+     "vi": "\"Bằng nắng và muối.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My mother and I dried fish on big flat baskets.\"",
+     "vi": "\"Bà với cụ phơi cá trên những cái nong to.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dry things are hard for mould to eat.\"",
+     "vi": "\"Đồ khô thì mốc khó ăn được.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We put cabbage in salty water and made pickles.\"",
+     "vi": "\"Rau cải thì ngâm nước muối làm dưa.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We put fish and lots of salt in big jars.\"",
+     "vi": "\"Cá với thật nhiều muối thì cho vào chum.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Months later, we had fish sauce.\"",
+     "vi": "\"Mấy tháng sau là có nước mắm.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who chased the cats away?\"",
+     "vi": "\"Thế ai đuổi mèo ạ?\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me,\" said Grandma. \"All day. I was very bad at it.\"",
+     "vi": "\"Bà đây,\" bà đáp. \"Đuổi cả ngày. Mà đuổi dở lắm.\"",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🥛 🦠 😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan made a face. \"I hate tiny living things.\"",
+     "vi": "Lan nhăn mặt. \"Cháu ghét mấy con li ti này.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Really?\" said Grandma. \"But you love yoghurt.\"",
+     "vi": "\"Thật không?\" bà hỏi. \"Thế mà cháu mê sữa chua đấy.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good bacteria turn milk into yoghurt.\"",
+     "vi": "\"Vi khuẩn có ích biến sữa thành sữa chua đấy.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That afternoon, they made yoghurt together.",
+     "vi": "Chiều hôm ấy, hai bà cháu làm sữa chua.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They warmed some milk, but not too much.",
+     "vi": "Họ đun sữa ấm lên, không nóng quá.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan stirred in a spoon of old yoghurt.",
+     "vi": "Lan khuấy vào một thìa sữa chua cũ.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These are the workers,\" said Grandma.",
+     "vi": "\"Thợ của mình đây,\" bà chỉ.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They covered the little jars and kept them warm all night.",
+     "vi": "Họ đậy kín các hũ và ủ ấm qua đêm.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, the milk had become yoghurt.",
+     "vi": "Sáng ra, sữa đã thành sữa chua.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan thanked every jar, one by one.",
+     "vi": "Lan cảm ơn từng hũ một.",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "⚠️ 🧼 📅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Lan picked up the worst bag.",
+     "vi": "Rồi Lan cầm cái túi mốc nhất lên.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I open it and smell it?\" asked Lan.",
+     "vi": "\"Cháu mở ra ngửi thử được không ạ?\" Lan hỏi.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never,\" said Grandma. \"Don't smell mould. Throw the whole bag away.\"",
+     "vi": "\"Tuyệt đối không,\" bà nghiêm mặt. \"Đừng ngửi nấm mốc. Vứt nguyên cả túi.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And if soft food has one spot, don't just cut it off.\"",
+     "vi": "\"Đồ mềm mà có một đốm mốc thì đừng chỉ cắt chỗ đó.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Its thin threads can go deep inside.\"",
+     "vi": "\"Sợi mốc mảnh có thể ăn sâu vào trong.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Throw it all away, and wash your hands.\"",
+     "vi": "\"Bỏ cả, rồi đi rửa tay.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Check the date on food, too.\"",
+     "vi": "\"Đồ ăn thì nhớ xem cả hạn dùng.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If you are not sure, ask a grown-up.\"",
+     "vi": "\"Không chắc thì phải hỏi người lớn.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan washed her hands twice.",
+     "vi": "Lan rửa tay hai lượt liền.",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "kitchen",
+   "art": "🛒 🎒 🍌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Sunday, they went to the market.",
+     "vi": "Chủ nhật, hai bà cháu đi chợ.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Buy only what we need,\" said Grandma, \"so there is no waste.\"",
+     "vi": "\"Mua vừa đủ ăn thôi,\" bà nói, \"cho khỏi lãng phí.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At home, she put old food in front.",
+     "vi": "Về nhà, bà xếp đồ cũ ra phía ngoài.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Eat old things first.\"",
+     "vi": "\"Cũ ăn trước.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan wanted to be a food hero.",
+     "vi": "Lan muốn làm người hùng cứu thức ăn.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will never forget food again!\"",
+     "vi": "\"Cháu sẽ không bao giờ bỏ quên đồ ăn nữa!\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she cleaned her school bag.",
+     "vi": "Rồi bạn dọn cặp sách.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out came three books, the sock and a pencil.",
+     "vi": "Ra ba quyển sách, chiếc tất và cái bút chì.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she felt something soft.",
+     "vi": "Rồi bạn chạm phải cái gì nhũn nhũn.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a very black, very flat banana.",
+     "vi": "Một quả chuối đen sì, bẹp dí.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looked at Grandma. Grandma looked at the ceiling.",
+     "vi": "Lan nhìn bà. Bà nhìn lên trần nhà.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will start again tomorrow,\" said Lan.",
+     "vi": "\"Thôi, mai cháu làm lại từ đầu,\" Lan nói.",
+     "audio": "audio/l83.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-food-bad-q1",
+   "type": "choice",
+   "prompt": "What was in Lan's school bag?",
+   "promptVi": "Trong cặp Lan có gì?",
+   "img": "🎒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A small dog."
+    },
+    {
+     "text": "Old bread with green spots."
+    },
+    {
+     "text": "A jar of yoghurt."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-food-bad-q2",
+   "type": "choice",
+   "prompt": "Which piece of bread grew the most mould?",
+   "promptVi": "Mẩu bánh nào mốc nhiều nhất?",
+   "img": "🍞",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The warm, wet one."
+    },
+    {
+     "text": "The one in the fridge."
+    },
+    {
+     "text": "The dry one."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-food-bad-q3",
+   "type": "choice",
+   "prompt": "How did Grandma keep fish with no fridge?",
+   "promptVi": "Không có tủ lạnh, bà giữ cá thế nào?",
+   "img": "🐟",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "She kept it in warm water."
+    },
+    {
+     "text": "She left it in a school bag."
+    },
+    {
+     "text": "She dried it or salted it."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-food-bad-q4",
+   "type": "choice",
+   "prompt": "What do good bacteria do to milk?",
+   "promptVi": "Vi khuẩn có ích làm gì với sữa?",
+   "img": "🥛",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They turn it into bread."
+    },
+    {
+     "text": "They turn it into salt."
+    },
+    {
+     "text": "They turn it into yoghurt."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-food-bad-q5",
+   "type": "choice",
+   "prompt": "Soft food has one spot of mould. What should you do?",
+   "promptVi": "Đồ mềm có một đốm mốc thì làm sao?",
+   "img": "⚠️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Throw it all away."
+    },
+    {
+     "text": "Smell it closely first."
+    },
+    {
+     "text": "Cut off the spot and eat it."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

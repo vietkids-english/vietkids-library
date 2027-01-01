@@ -1,0 +1,532 @@
+{
+ "id": "s-heart",
+ "pack": "lib-s-heart",
+ "title": "Your Hard-Working Heart",
+ "titleVi": "Trái tim chăm chỉ",
+ "emoji": "❤️",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Your heart works all day and all night. Run, sleep and eat vegetables to take care of it.",
+  "vi": "Trái tim làm việc suốt ngày đêm. Hãy chạy nhảy, ngủ đủ và ăn rau để chăm sóc tim nhé.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "heart",
+   "vi": "trái tim",
+   "img": "❤️",
+   "audio": "audio/w-heart.mp3"
+  },
+  {
+   "word": "muscle",
+   "vi": "cơ",
+   "img": "💪",
+   "audio": "audio/w-muscle.mp3"
+  },
+  {
+   "word": "blood",
+   "vi": "máu",
+   "img": "🔴",
+   "audio": "audio/w-blood.mp3"
+  },
+  {
+   "word": "fist",
+   "vi": "nắm tay",
+   "img": "✊",
+   "audio": "audio/w-fist.mp3"
+  },
+  {
+   "word": "truck",
+   "vi": "xe tải",
+   "img": "🚚",
+   "audio": "audio/w-truck.mp3"
+  },
+  {
+   "word": "oxygen",
+   "vi": "khí ô-xi",
+   "img": "💨",
+   "audio": "audio/w-oxygen.mp3"
+  },
+  {
+   "word": "tummy",
+   "vi": "cái bụng",
+   "img": "😋",
+   "audio": "audio/w-tummy.mp3"
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🏃 🦆 ❤️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Ready, set, go!\" shouts Lan.",
+     "vi": "\"Chuẩn bị, sẵn sàng, chạy!\" Lan hô.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh and Lan run to the big tree.",
+     "vi": "Minh và Lan chạy tới gốc cây to.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A white duck runs too.",
+     "vi": "Một chú vịt trắng cũng chạy.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh runs fast, and Lan runs very fast.",
+     "vi": "Minh chạy nhanh, còn Lan chạy rất nhanh.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the duck gets to the tree first!",
+     "vi": "Thế mà vịt lại tới gốc cây trước!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot lose to a duck!\" says Minh.",
+     "vi": "\"Tớ không thể thua một con vịt được!\" Minh nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stops and holds his chest.",
+     "vi": "Cậu dừng lại, ôm lấy ngực.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom, boom, boom, goes his heart.",
+     "vi": "Boom, boom, boom, trái tim cậu đập.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Miss Hoa! Something is knocking inside me!\"",
+     "vi": "\"Cô Hoa ơi! Có cái gì đang gõ trong người em!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "✊ ❤️ 💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss Hoa smiles. \"That is your heart,\" she says.",
+     "vi": "Cô Hoa cười. \"Đó là trái tim của em đấy,\" cô nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Make a fist, Minh,\" she says.",
+     "vi": "\"Nắm tay lại nào, Minh,\" cô bảo.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh makes a fist and holds it up.",
+     "vi": "Minh nắm tay lại rồi giơ lên.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks at it very carefully.",
+     "vi": "Cậu ngắm nó thật kỹ.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your heart is about as big as your fist,\" she says.",
+     "vi": "\"Tim em to cỡ nắm tay của em,\" cô nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So small?\" says Minh. \"But so loud!\"",
+     "vi": "\"Bé thế thôi ạ?\" Minh hỏi. \"Mà sao kêu to thế!\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a strong muscle,\" says Miss Hoa.",
+     "vi": "\"Tim là một khối cơ khỏe,\" cô Hoa nói.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It squeezes and rests, again and again.\"",
+     "vi": "\"Nó bóp vào rồi giãn ra, hết lần này tới lần khác.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh opens and closes his hand. Squeeze, rest, squeeze!",
+     "vi": "Minh xòe tay ra lại nắm vào. Bóp, nghỉ, bóp!",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚚 🔴 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What does the muscle do?\" asks Lan.",
+     "vi": "\"Khối cơ ấy làm gì hả cô?\" Lan hỏi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It pushes blood all around your body.\"",
+     "vi": "\"Nó đẩy máu đi khắp cơ thể.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Blood is like a delivery truck,\" says Miss Hoa.",
+     "vi": "\"Máu giống như xe giao hàng,\" cô Hoa nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It carries food and oxygen from the air.\"",
+     "vi": "\"Nó chở thức ăn và khí ô-xi từ không khí.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It takes them to your legs and your head.\"",
+     "vi": "\"Nó đem tới tận chân và đầu em.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Beep, beep!\" shouts Minh. \"I am a truck!\"",
+     "vi": "\"Bíp, bíp!\" Minh hét. \"Tớ là xe tải đây!\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He drives around Lan two times.",
+     "vi": "Cậu lái vòng quanh Lan hai vòng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Beep! Food for my toes!\" says Minh.",
+     "vi": "\"Bíp! Đồ ăn cho mấy ngón chân đây!\" Minh nói.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏃 ⏳ ❤️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now jump ten times,\" says Miss Hoa.",
+     "vi": "\"Giờ em nhảy mười cái nhé,\" cô Hoa bảo.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh jumps and jumps.",
+     "vi": "Minh nhảy, nhảy mãi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Seven, eight, nine, ten!\"",
+     "vi": "\"Bảy, tám, chín, mười!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan sits still on a bench.",
+     "vi": "Lan ngồi yên trên ghế đá.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They put two fingers on their wrists and count.",
+     "vi": "Hai bạn đặt hai ngón tay lên cổ tay và đếm.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's heart goes slowly: boom... boom... boom.",
+     "vi": "Tim Lan đập chầm chậm: boom... boom... boom.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh's heart goes fast: boom, boom, boom!",
+     "vi": "Tim Minh đập thình thịch: boom, boom, boom!",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Busy muscles need more food and oxygen,\" says Miss Hoa.",
+     "vi": "\"Cơ bắp làm nhiều thì cần thêm thức ăn và ô-xi,\" cô Hoa nói.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So your heart works faster.\"",
+     "vi": "\"Vì thế tim phải đập nhanh hơn.\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📜 👂 😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan rolls some paper into a long tube.",
+     "vi": "Lan cuộn giấy thành cái ống dài.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now I am a doctor,\" she says.",
+     "vi": "\"Giờ tớ là bác sĩ,\" bạn nói.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She puts it on Minh's chest and listens.",
+     "vi": "Bạn áp ống lên ngực Minh và nghe.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom, boom, boom! \"I can hear your heart!\" she says.",
+     "vi": "Boom, boom, boom! \"Tớ nghe thấy tim cậu rồi!\" bạn nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she moves the tube down.",
+     "vi": "Rồi bạn dời ống xuống dưới.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Food! Feed me!\" says Minh's tummy.",
+     "vi": "\"Ọc ọc! Cho tôi ăn đi!\" bụng Minh kêu.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your heart says boom,\" laughs Lan.",
+     "vi": "\"Tim cậu kêu boom,\" Lan cười.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your tummy says lunch!\"",
+     "vi": "\"Còn bụng cậu kêu cơm trưa!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh holds his tummy. \"It is right!\"",
+     "vi": "Minh ôm bụng. \"Nó nói đúng đấy!\"",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "😴 🥦 🦆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Does my heart sleep at night?\" asks Minh.",
+     "vi": "\"Đêm đến tim em có ngủ không cô?\" Minh hỏi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. You sleep, but it works.\"",
+     "vi": "\"Không. Em ngủ, còn tim vẫn làm việc.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It never takes a day off,\" says Miss Hoa.",
+     "vi": "\"Nó chẳng nghỉ ngày nào,\" cô Hoa nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So run, sleep well and eat your vegetables.\"",
+     "vi": "\"Vậy nên hãy chạy nhảy, ngủ ngon và ăn rau nhé.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And rest when you are tired.\"",
+     "vi": "\"Mệt thì nghỉ nhé.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh eats all his vegetables at lunch.",
+     "vi": "Bữa trưa, Minh ăn sạch rau.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he calls Lan and the duck.",
+     "vi": "Rồi cậu gọi Lan và chú vịt.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ready, set, go!\"",
+     "vi": "\"Chuẩn bị, sẵn sàng, chạy!\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom, boom, boom! The duck wins again.",
+     "vi": "Boom, boom, boom! Vịt lại thắng.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-heart-q1",
+   "type": "choice",
+   "prompt": "What is your heart?",
+   "promptVi": "Trái tim là gì?",
+   "img": "💪",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A strong muscle"
+    },
+    {
+     "text": "A bag of air"
+    },
+    {
+     "text": "A small bone"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-heart-q2",
+   "type": "choice",
+   "prompt": "How big is your heart?",
+   "promptVi": "Tim của em to cỡ nào?",
+   "img": "✊",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "As small as a rice grain"
+    },
+    {
+     "text": "About as big as your fist"
+    },
+    {
+     "text": "As big as your head"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-heart-q3",
+   "type": "choice",
+   "prompt": "What does blood carry?",
+   "promptVi": "Máu chở những gì?",
+   "img": "🚚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Food and oxygen"
+    },
+    {
+     "text": "Paper tubes"
+    },
+    {
+     "text": "Toys and books"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-heart-q4",
+   "type": "choice",
+   "prompt": "Why does Minh's heart beat fast?",
+   "promptVi": "Vì sao tim Minh đập nhanh?",
+   "img": "🏃",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "His muscles are working hard."
+    },
+    {
+     "text": "He is sleeping."
+    },
+    {
+     "text": "He is sitting on a bench."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-heart-q5",
+   "type": "choice",
+   "prompt": "Who wins the last race?",
+   "promptVi": "Ai thắng cuộc đua cuối?",
+   "img": "🦆",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The duck"
+    },
+    {
+     "text": "Miss Hoa"
+    },
+    {
+     "text": "Minh"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

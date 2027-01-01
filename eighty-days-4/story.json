@@ -1,0 +1,687 @@
+{
+ "id": "eighty-days-4",
+ "pack": "lib-eighty-days-4",
+ "title": "Eighty Days 4: A Ghost at Sunrise",
+ "titleVi": "80 ngày vòng quanh thế giới 4: Con ma lúc bình minh",
+ "emoji": "👻",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1872)",
+ "originVi": "Tiểu thuyết của Jules Verne (1872) · Chương 4",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Brave people can be afraid and still do the right thing.",
+  "vi": "Người dũng cảm có thể vẫn sợ, nhưng vẫn làm điều đúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "guard",
+   "vi": "lính gác",
+   "img": "💂",
+   "audio": "audio/w-guard.mp3"
+  },
+  {
+   "word": "ghost",
+   "vi": "con ma",
+   "img": "👻",
+   "audio": "audio/w-ghost.mp3"
+  },
+  {
+   "word": "arrow",
+   "vi": "mũi tên",
+   "img": "🏹",
+   "audio": "audio/w-arrow.mp3"
+  },
+  {
+   "word": "trunk",
+   "vi": "vòi voi",
+   "img": "🐘",
+   "audio": "audio/w-trunk.mp3"
+  },
+  {
+   "word": "judge",
+   "vi": "quan tòa",
+   "img": "⚖️",
+   "audio": "audio/w-judge.mp3"
+  },
+  {
+   "word": "prison",
+   "vi": "nhà tù",
+   "img": "⛓️",
+   "audio": "audio/w-prison.mp3"
+  },
+  {
+   "word": "bail",
+   "vi": "tiền bảo lãnh",
+   "img": "💰",
+   "audio": "audio/w-bail.mp3"
+  },
+  {
+   "word": "rescue",
+   "vi": "giải cứu",
+   "img": "🛟",
+   "audio": "audio/w-rescue.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🌙 🛕 💂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg and his friends wanted to rescue Aouda before the sun came up. They reached the little temple at midnight.",
+     "vi": "Ông Fogg và các bạn muốn giải cứu Aouda trước khi mặt trời mọc. Nửa đêm, họ đến được ngôi đền nhỏ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aouda was locked inside. In front of the door, guards with torches and swords walked up and down.",
+     "vi": "Aouda bị nhốt bên trong. Trước cửa, lính gác cầm đuốc và gươm đi qua đi lại.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They will sleep,\" whispered the general.",
+     "vi": "\"Rồi họ sẽ ngủ thôi,\" vị tướng thì thầm.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They waited one hour. The guards did not sleep.",
+     "vi": "Họ đợi một tiếng. Lính gác không ngủ.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They waited two hours. One guard yawned, and everyone held their breath. Then he woke up his friend to talk.",
+     "vi": "Họ đợi hai tiếng. Một tên lính ngáp, ai nấy nín thở. Thế rồi hắn lay tên bạn dậy để tán gẫu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh, no,\" groaned Passepartout. \"A guard who likes conversation!\"",
+     "vi": "\"Ôi trời,\" Passepartout rên khẽ. \"Lại gặp đúng ông lính gác thích buôn chuyện!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🧱 🔪 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"There is no door at the back,\" said the guide. \"But we can make one.\"",
+     "vi": "\"Phía sau không có cửa,\" người dẫn đường nói. \"Nhưng ta có thể làm một cái.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They crept behind the temple. With their small knives, they began to take out the old bricks.",
+     "vi": "Họ lẻn ra sau đền. Họ dùng mấy con dao nhỏ cạy từng viên gạch cũ.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One brick came out. Then another. The hole was nearly as big as Passepartout's head.",
+     "vi": "Một viên gạch rời ra. Rồi viên nữa. Cái lỗ đã to gần bằng đầu Passepartout.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a shout came from inside the temple. Feet ran. Torches moved.",
+     "vi": "Bỗng trong đền có tiếng quát. Tiếng chân chạy rầm rập. Ánh đuốc nhốn nháo.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Down!\" whispered Mr. Fogg.",
+     "vi": "\"Nằm xuống!\" ông Fogg thì thầm.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now there were guards at the back too. The four men could only crawl away into the bushes.",
+     "vi": "Giờ phía sau cũng có lính canh. Bốn người đành bò trở lại vào bụi rậm.",
+     "audio": "audio/l12.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "👨 ~🤔 🌌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sky in the east turned grey. \"We have lost,\" said the general sadly.",
+     "vi": "Trời phía đông đã chuyển màu xám. \"Ta thua rồi,\" vị tướng buồn bã nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait,\" said Mr. Fogg. \"Something may happen at the last moment.\"",
+     "vi": "\"Khoan đã,\" ông Fogg nói. \"Biết đâu phút chót lại có chuyện.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout sat alone on a low branch. He thought about his years in the circus, when he climbed like a cat.",
+     "vi": "Passepartout ngồi một mình trên cành cây thấp. Anh nhớ những năm ở gánh xiếc, hồi anh leo trèo thoăn thoắt như mèo.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, an idea jumped into his head. It was a wild idea, a mad idea, a terrible idea.",
+     "vi": "Bỗng một ý nghĩ nảy ra trong đầu anh. Một ý nghĩ táo tợn, điên rồ, khủng khiếp.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It will never work,\" he said to himself. He waited a moment. \"But why not try?\"",
+     "vi": "\"Không đời nào thành công đâu,\" anh tự nhủ. Anh ngẫm một lát. \"Nhưng sao không thử?\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the others looked for him a minute later, the branch was empty.",
+     "vi": "Một phút sau, khi mọi người tìm anh, cành cây đã trống không.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌅 🪵 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun rose. Drums began to beat, and the people came out singing.",
+     "vi": "Mặt trời lên. Trống bắt đầu đánh, và đám đông vừa hát vừa đi ra.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the middle of an open place stood a high pile of wood. The old king lay on top.",
+     "vi": "Giữa bãi đất trống là một đống củi cao. Ông vua già nằm trên đỉnh.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two men carried Aouda up and laid her beside him. Her eyes were closed.",
+     "vi": "Hai người đàn ông bế Aouda lên, đặt cô nằm cạnh ông ta. Mắt cô nhắm nghiền.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg stood up. He had a knife in his hand, and his face was white.",
+     "vi": "Ông Fogg đứng bật dậy. Tay ông cầm dao, mặt ông trắng bệch.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The general caught his arm. \"No! There are too many!\"",
+     "vi": "Vị tướng giữ tay ông lại. \"Đừng! Họ đông quá!\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A man put a torch to the wood. Thick smoke rolled up and hid everything.",
+     "vi": "Một người châm đuốc vào củi. Khói dày cuồn cuộn bốc lên, che khuất tất cả.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "👻 🌫️ ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then a great cry came from the crowd. Something was moving in the smoke.",
+     "vi": "Rồi đám đông rú lên. Trong làn khói có cái gì đang cử động.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dead king sat up!",
+     "vi": "Ông vua đã chết ngồi dậy!",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, he stood up. He lifted the young woman in his arms and stepped down through the white clouds.",
+     "vi": "Từ từ, ông ta đứng lên. Ông ta bế cô gái trẻ trên tay và bước xuống giữa những đám khói trắng.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A ghost!\" people screamed. \"The king is alive! He is a ghost!\"",
+     "vi": "\"Ma!\" người ta gào lên. \"Vua sống lại! Vua hóa thành ma!\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone fell to the ground and hid their faces. Even the fierce guards did not dare to look up.",
+     "vi": "Ai nấy phủ phục xuống đất, che mặt. Ngay cả đám lính dữ tợn cũng không dám ngẩng lên.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ghost walked straight to Mr. Fogg. \"Run!\" said the ghost. It spoke with a French accent.",
+     "vi": "Con ma đi thẳng đến chỗ ông Fogg. \"Chạy!\" con ma nói. Giọng nó đặc tiếng Pháp.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐘 🏹 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was Passepartout! In the smoke, he had put on the king's long robe and turban.",
+     "vi": "Là Passepartout! Trong làn khói, anh đã khoác áo bào và đội khăn của nhà vua.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They all climbed onto Kiouni, and the guide shouted, \"Go! Go!\"",
+     "vi": "Cả bọn trèo lên lưng Kiouni, và người dẫn đường hô: \"Đi! Đi!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Behind them, angry voices rose. The trick was discovered.",
+     "vi": "Phía sau, tiếng la giận dữ nổi lên. Trò bịp đã bị phát hiện.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Arrows flew past. One arrow went through Mr. Fogg's hat.",
+     "vi": "Tên bay vèo vèo. Một mũi tên xuyên qua mũ ông Fogg.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took off the hat, looked at the hole and put it on again.",
+     "vi": "Ông bỏ mũ xuống, ngắm cái lỗ thủng rồi đội lại.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiouni crashed through the jungle like a runaway house. Soon the shouting was far, far behind.",
+     "vi": "Kiouni lao băng băng qua rừng như một căn nhà sổng chuồng. Chẳng mấy chốc tiếng hò hét đã lùi xa tít.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well done,\" said Mr. Fogg to Passepartout. From him, this was a very big present.",
+     "vi": "\"Giỏi lắm,\" ông Fogg bảo Passepartout. Lời ấy từ miệng ông là một món quà rất lớn.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "👩 👀 🚉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At ten o'clock, they reached Allahabad, where the trains began again.",
+     "vi": "Mười giờ, họ đến Allahabad, nơi lại có tàu chạy.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There, Aouda slowly opened her eyes. \"Where am I?\" she asked. \"Who are you?\"",
+     "vi": "Ở đó, Aouda từ từ mở mắt. \"Tôi đang ở đâu?\" cô hỏi. \"Các ông là ai?\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She spoke beautiful English, because she went to an English school in Bombay.",
+     "vi": "Cô nói tiếng Anh rất hay, vì cô từng học trường Anh ở Bombay.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The general told her the whole story. Tears ran down her face.",
+     "vi": "Vị tướng kể cho cô nghe đầu đuôi. Nước mắt cô lăn dài.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You did not know me,\" she said to Mr. Fogg. \"Why did you risk your life?\"",
+     "vi": "\"Ông đâu có quen tôi,\" cô nói với ông Fogg. \"Sao ông lại liều mạng vì tôi?\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You needed help,\" he said simply. \"You are not safe in India. Come with us to Hong Kong.\"",
+     "vi": "\"Cô đang cần giúp,\" ông đáp giản dị. \"Ở Ấn Độ cô không an toàn. Hãy đi cùng chúng tôi đến Hồng Kông.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have a cousin there,\" said Aouda. \"Thank you.\"",
+     "vi": "\"Tôi có người anh họ ở đó,\" Aouda nói. \"Cảm ơn ông.\"",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐘 ❤️ 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before the train left, Mr. Fogg paid the guide. Then he looked at the elephant.",
+     "vi": "Trước khi tàu chạy, ông Fogg trả công cho người dẫn đường. Rồi ông nhìn con voi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You were brave and very helpful,\" he told the young man. \"Would you like Kiouni?\"",
+     "vi": "\"Cậu rất dũng cảm và tận tình,\" ông bảo chàng trai. \"Cậu có muốn nhận Kiouni không?\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The guide could hardly speak. \"Sir, this is too much!\"",
+     "vi": "Người dẫn đường nghẹn ngào, nói không ra lời. \"Thưa ông, món quà này lớn quá!\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take good care of him,\" said Mr. Fogg.",
+     "vi": "\"Nhớ chăm sóc nó cho tốt,\" ông Fogg nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old general said goodbye too, and went to join his soldiers.",
+     "vi": "Vị tướng già cũng chia tay để trở về đơn vị của mình.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout gave Kiouni his last lump of sugar. \"Goodbye, my big friend,\" he said, and his voice shook.",
+     "vi": "Passepartout cho Kiouni viên đường cuối cùng. \"Tạm biệt nhé, bạn to xác của tôi,\" anh nói, giọng run run.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiouni wrapped his trunk around Passepartout, lifted him high in the air and put him down very gently.",
+     "vi": "Kiouni quấn vòi quanh người Passepartout, nhấc bổng anh lên cao rồi đặt xuống thật nhẹ nhàng.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🚂 🍚 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the train to Calcutta, Aouda was quiet for a long time. Then she ate a little rice and drank some tea.",
+     "vi": "Trên chuyến tàu đi Calcutta, Aouda im lặng hồi lâu. Rồi cô ăn một chút cơm, uống ít trà.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Passepartout,\" she said, \"were you really the king who carried me? I only remember white smoke.\"",
+     "vi": "\"Anh Passepartout này,\" cô nói, \"ông vua bế tôi đúng là anh thật à? Tôi chỉ nhớ có khói trắng.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout put a blanket over his head and waved his arms. \"Ooooh! I am the king!\"",
+     "vi": "Passepartout trùm chăn lên đầu và khua tay. \"Hu hu hu! Ta là nhà vua đây!\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For the first time, Aouda laughed. \"You were very brave,\" she said.",
+     "vi": "Lần đầu tiên Aouda bật cười. \"Anh dũng cảm lắm,\" cô nói.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was very frightened,\" said Passepartout. \"My knees were playing music. Luckily, the robe was long.\"",
+     "vi": "\"Tôi sợ chết khiếp,\" Passepartout đáp. \"Hai đầu gối tôi va nhau lập cập. May mà cái áo dài.\"",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "⚖️ 👮 👞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the twenty-fifth of October, their train reached Calcutta, exactly on time. But a policeman was waiting.",
+     "vi": "Ngày hai mươi lăm tháng Mười, tàu đến Calcutta đúng giờ. Nhưng một viên cảnh sát đã đợi sẵn.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took Mr. Fogg and Passepartout to a judge. Aouda went with them.",
+     "vi": "Ông ta đưa ông Fogg và Passepartout đến trước quan tòa. Aouda đi cùng họ.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it because of the ghost?\" whispered Passepartout.",
+     "vi": "\"Có phải vì vụ con ma không ạ?\" Passepartout thì thầm.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait and see,\" said Mr. Fogg.",
+     "vi": "\"Cứ chờ xem,\" ông Fogg nói.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the table lay a pair of black shoes.",
+     "vi": "Trên bàn có một đôi giày đen.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My shoes!\" cried Passepartout.",
+     "vi": "\"Giày của tôi!\" Passepartout kêu lên.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Three men from the temple in Bombay stood up. Fix brought them all the way to Calcutta.",
+     "vi": "Ba người ở ngôi đền Bombay đứng dậy. Fix đã đưa họ lặn lội đến tận Calcutta.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You broke the rule of a holy place,\" said the judge.",
+     "vi": "\"Các ông đã phạm quy tắc nơi linh thiêng,\" quan tòa phán.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fifteen days in prison for the servant, and eight days for the master.\"",
+     "vi": "\"Người hầu mười lăm ngày tù, ông chủ tám ngày.\"",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "💰 🚢 👞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Eight days! Fix hid a happy smile. Now the warrant had time to arrive.",
+     "vi": "Tám ngày! Fix giấu nụ cười khoái chí. Giờ thì tờ lệnh bắt đủ thời gian đến nơi.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I would like to pay bail,\" said Mr. Fogg.",
+     "vi": "\"Tôi xin nộp tiền bảo lãnh,\" ông Fogg nói.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bail is money that lets a person go free. If he runs away, he loses it.",
+     "vi": "Tiền bảo lãnh là khoản tiền để một người được tại ngoại. Nếu người đó bỏ trốn thì mất tiền.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Two thousand pounds,\" said the judge.",
+     "vi": "\"Hai nghìn bảng,\" quan tòa nói.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg paid at once, picked up the shoes and walked out. An hour later, they were on the ship Rangoon.",
+     "vi": "Ông Fogg trả ngay, cầm đôi giày lên rồi bước ra. Một giờ sau, họ đã ở trên tàu Rangoon.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gave the shoes to Passepartout. \"Very expensive shoes,\" he said.",
+     "vi": "Ông đưa giày cho Passepartout. \"Đôi giày đắt đấy,\" ông nói.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And they hurt my feet, sir,\" said Passepartout.",
+     "vi": "\"Mà đi còn đau chân nữa, thưa ông,\" Passepartout đáp.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the dock, Fix kicked a post. Then he bought a ticket and ran after them.",
+     "vi": "Trên bến, Fix tức tối đá vào cây cột. Rồi ông ta mua vé và chạy theo.",
+     "audio": "audio/l73.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "eighty-days-4-q1",
+   "type": "choice",
+   "prompt": "Why was it hard to get into the temple?",
+   "promptVi": "Vì sao khó vào được ngôi đền?",
+   "img": "💂",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The temple had no walls."
+    },
+    {
+     "text": "A river was around it."
+    },
+    {
+     "text": "The guards did not go to sleep."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-4-q2",
+   "type": "choice",
+   "prompt": "Who was the \"ghost\" in the smoke?",
+   "promptVi": "\"Con ma\" trong làn khói là ai?",
+   "img": "👻",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Mr. Fogg with a lamp."
+    },
+    {
+     "text": "The old king."
+    },
+    {
+     "text": "Passepartout in the king's clothes."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-4-q3",
+   "type": "choice",
+   "prompt": "What did Mr. Fogg give to the guide at the end of the ride?",
+   "promptVi": "Cuối chuyến đi, ông Fogg tặng người dẫn đường cái gì?",
+   "img": "🐘",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "His gold watch."
+    },
+    {
+     "text": "The elephant Kiouni."
+    },
+    {
+     "text": "His black hat."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-4-q4",
+   "type": "choice",
+   "prompt": "Why did the judge send them to prison?",
+   "promptVi": "Vì sao quan tòa phạt tù họ?",
+   "img": "👞",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They bought an elephant."
+    },
+    {
+     "text": "Passepartout walked into a temple with shoes on."
+    },
+    {
+     "text": "The train was late."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-4-q5",
+   "type": "choice",
+   "prompt": "Why did Fix want them to stay in Calcutta?",
+   "promptVi": "Vì sao Fix muốn họ ở lại Calcutta?",
+   "img": "📜",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He wanted to visit the city with them."
+    },
+    {
+     "text": "He was still waiting for the warrant."
+    },
+    {
+     "text": "He was tired of ships."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

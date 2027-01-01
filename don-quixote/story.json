@@ -1,0 +1,681 @@
+{
+ "id": "don-quixote",
+ "pack": "lib-don-quixote",
+ "title": "Don Quixote and the Windmills",
+ "titleVi": "Đôn Kihôtê và những chiếc cối xay gió",
+ "emoji": "🛡️",
+ "level": "g5",
+ "origin": "Miguel de Cervantes' novel (1605)",
+ "originVi": "Tiểu thuyết của Miguel de Cervantes",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Dreams are wonderful, but we must also see the world as it really is. Good friends help us find the way.",
+  "vi": "Ước mơ thật đẹp, nhưng ta cũng phải nhìn thế giới đúng như nó là. Bạn tốt giúp ta tìm ra lối đi.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "knight",
+   "vi": "hiệp sĩ",
+   "img": "🛡️",
+   "audio": "audio/w-knight.mp3"
+  },
+  {
+   "word": "armour",
+   "vi": "áo giáp",
+   "img": "🦾",
+   "audio": "audio/w-armour.mp3"
+  },
+  {
+   "word": "windmill",
+   "vi": "cối xay gió",
+   "img": "🌬️",
+   "audio": "audio/w-windmill.mp3"
+  },
+  {
+   "word": "giant",
+   "vi": "người khổng lồ",
+   "img": "👹",
+   "audio": "audio/w-giant.mp3"
+  },
+  {
+   "word": "donkey",
+   "vi": "con lừa",
+   "img": "🫏",
+   "audio": "audio/w-donkey.mp3"
+  },
+  {
+   "word": "castle",
+   "vi": "lâu đài",
+   "img": "🏰",
+   "audio": "audio/w-castle.mp3"
+  },
+  {
+   "word": "army",
+   "vi": "đội quân",
+   "img": "⚔️",
+   "audio": "audio/w-army.mp3"
+  },
+  {
+   "word": "sheep",
+   "vi": "con cừu",
+   "img": "🐑",
+   "audio": "audio/w-sheep.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "📚 👴 🕯️ ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In a small village in Spain lived a tall, thin old gentleman. He loved books more than food.",
+     "vi": "Ở một làng nhỏ xứ Tây Ban Nha có một quý ông già cao gầy. Ông mê sách hơn mê ăn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All his books were about brave knights, wicked wizards, beautiful ladies and terrible giants.",
+     "vi": "Sách của ông toàn kể về hiệp sĩ dũng cảm, phù thủy độc ác, tiểu thư xinh đẹp và khổng lồ đáng sợ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He read all night, and then he read all day.",
+     "vi": "Ông đọc thâu đêm, rồi đọc suốt ngày.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He even sold some of his fields to buy more books.",
+     "vi": "Ông còn bán cả mấy thửa ruộng để mua thêm sách.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your supper is cold again, sir!\" said his housekeeper.",
+     "vi": "\"Cơm tối của ông lại nguội ngắt rồi!\" bà quản gia nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Quiet, please!\" he answered. \"A knight is fighting a dragon, and I cannot leave him now!\"",
+     "vi": "\"Xin bà im lặng!\" ông đáp. \"Hiệp sĩ đang đánh rồng, tôi không bỏ anh ấy lúc này được!\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, his head was so full of stories that he believed every one of them.",
+     "vi": "Cuối cùng, đầu ông đầy chuyện đến nỗi ông tin tất cả đều có thật.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🦾 👴 🐴 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The world needs a knight,\" he said one morning, \"and that knight is me!\"",
+     "vi": "\"Thế gian đang cần một hiệp sĩ,\" một sáng nọ ông nói, \"và hiệp sĩ đó chính là ta!\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In a dusty room he found the old armour of his great-grandfather. It was brown with rust.",
+     "vi": "Trong căn phòng bụi bặm, ông tìm thấy bộ áo giáp cũ của cụ cố. Nó nâu xỉn vì gỉ.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The helmet had no front part, so he made one from cardboard.",
+     "vi": "Chiếc mũ sắt thiếu miếng che mặt, nên ông làm một miếng bằng bìa cứng.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "To test it, he hit it with his sword. It broke at once.",
+     "vi": "Để thử, ông vung gươm chém. Nó rách toạc ngay.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He made it again. This time, he decided not to test it.",
+     "vi": "Ông làm cái khác. Lần này, ông quyết định khỏi thử.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he named his thin old horse Rocinante, and he named himself Don Quixote of La Mancha.",
+     "vi": "Rồi ông đặt tên con ngựa già gầy là Rocinante, và tự xưng là Đôn Kihôtê xứ La Mancha.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🧑‍🌾 🫏 👴 🏝️ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every knight needs a helper, called a squire. Don Quixote went to see his neighbour, Sancho Panza.",
+     "vi": "Hiệp sĩ nào cũng cần người hầu cận. Đôn Kihôtê tìm đến bác hàng xóm Sancho Panza.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sancho was a farmer, short and round, who loved two things: eating and sleeping.",
+     "vi": "Sancho là một bác nông dân thấp tròn, thích đúng hai thứ: ăn và ngủ.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come with me,\" said Don Quixote, \"and one day I will make you governor of an island!\"",
+     "vi": "\"Đi theo ta,\" Đôn Kihôtê nói, \"rồi một ngày ta cho ngươi làm thống đốc một hòn đảo!\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sancho scratched his beard. \"An island? With good food on it?\"",
+     "vi": "Sancho gãi râu. \"Hòn đảo ạ? Trên đó có đồ ăn ngon không?\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mountains of it!\"",
+     "vi": "\"Ăn không xuể!\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I will come,\" said Sancho. \"But my donkey comes too.\"",
+     "vi": "\"Thế thì tôi đi,\" Sancho nói. \"Nhưng con lừa của tôi cũng đi.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Knights in books never had donkeys beside them, but Don Quixote agreed. They left at night, without saying goodbye.",
+     "vi": "Trong sách, chẳng hiệp sĩ nào đi cùng lừa, nhưng Đôn Kihôtê vẫn chịu. Họ lên đường giữa đêm, không chào ai.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌬️ 👴 🧑‍🌾 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, they came to a wide plain. Thirty or forty windmills stood there, turning in the wind.",
+     "vi": "Sáng hôm sau, họ đến một cánh đồng rộng. Ba bốn chục chiếc cối xay gió đứng đó, quay đều trong gió.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What luck!\" cried Don Quixote. \"Do you see those giants, Sancho? I will fight them all!\"",
+     "vi": "\"May quá!\" Đôn Kihôtê reo lên. \"Ngươi thấy bọn khổng lồ kia không, Sancho? Ta sẽ đánh hết!\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What giants?\" asked Sancho, looking all around.",
+     "vi": "\"Khổng lồ nào ạ?\" Sancho ngó quanh.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those, with the very long arms!\"",
+     "vi": "\"Kia kìa, bọn có cánh tay dài ngoằng ấy!\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir, those are windmills. The arms are sails. They turn the big stone to make flour.\"",
+     "vi": "\"Thưa ông, đó là cối xay gió. Tay là cánh quạt. Chúng quay cối đá để làm ra bột mì.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is clear,\" said Don Quixote, \"that you know nothing about adventures. If you are afraid, stay here.\"",
+     "vi": "\"Rõ ràng,\" Đôn Kihôtê nói, \"ngươi chẳng biết gì về phiêu lưu cả. Sợ thì cứ đứng đây.\"",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌬️ 🐴 💥 ~😵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He kicked Rocinante. The old horse had not run for years, but he did his best.",
+     "vi": "Ông thúc ngựa. Con Rocinante già đã nhiều năm không chạy, nhưng nó cố hết sức.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not run away, cowards!\" shouted Don Quixote. \"Only one knight is attacking you!\"",
+     "vi": "\"Lũ hèn, đừng chạy!\" Đôn Kihôtê quát. \"Chỉ có một hiệp sĩ đang đánh các ngươi thôi!\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The windmills, of course, did not run anywhere.",
+     "vi": "Dĩ nhiên, mấy chiếc cối xay chẳng chạy đi đâu cả.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, the wind grew stronger. He drove his lance into a great turning sail.",
+     "vi": "Đúng lúc ấy, gió mạnh lên. Ông đâm giáo vào một cánh quạt lớn đang quay.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Crack! The lance broke into pieces. The sail lifted horse and rider and threw them across the field.",
+     "vi": "Rắc! Cây giáo gãy tan. Cánh quạt hất tung cả người lẫn ngựa bay qua cánh đồng.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Don Quixote lay on the grass like a pile of old pots. He did not move.",
+     "vi": "Đôn Kihôtê nằm sóng soài trên cỏ như một đống nồi niêu cũ. Ông không nhúc nhích.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🧑‍🌾 👴 🫏 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Sancho hurried over as fast as his donkey could go. \"Sir! Sir! Are you alive?\"",
+     "vi": "Sancho vội chạy tới, nhanh hết sức con lừa. \"Ông ơi! Ông còn sống không?\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One eye opened. \"A knight never complains,\" said Don Quixote. \"Even when every bone hurts.\"",
+     "vi": "Một con mắt mở ra. \"Hiệp sĩ không bao giờ rên rỉ,\" Đôn Kihôtê nói. \"Kể cả khi đau ê ẩm từng khúc xương.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I told you they were windmills!\" cried Sancho.",
+     "vi": "\"Tôi đã bảo đó là cối xay gió mà!\" Sancho kêu lên.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They were giants,\" said his master calmly. \"A wicked wizard changed them into windmills, to steal my victory.\"",
+     "vi": "\"Chúng là khổng lồ,\" ông chủ điềm nhiên đáp. \"Một tên phù thủy độc ác đã biến chúng thành cối xay để cướp chiến thắng của ta.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sancho sighed. He brushed the grass off his friend and pushed him up onto the horse.",
+     "vi": "Sancho thở dài. Bác phủi cỏ cho bạn rồi đẩy ông lên lưng ngựa.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit up straight, sir. You are leaning like an old fence.\"",
+     "vi": "\"Ông ngồi thẳng lên. Ông nghiêng như cái hàng rào cũ ấy.\"",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏚️ 🏰 👴 🧑‍🌾 ~🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At evening, they saw a poor country inn with a broken roof.",
+     "vi": "Chiều tối, họ thấy một quán trọ nghèo ở miền quê, mái thủng lỗ chỗ.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"At last, a castle!\" said Don Quixote. \"Look at its silver towers!\"",
+     "vi": "\"Cuối cùng cũng có một tòa lâu đài!\" Đôn Kihôtê nói. \"Ngắm những ngọn tháp bạc kìa!\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is an inn, sir. Those are chimneys.\"",
+     "vi": "\"Quán trọ đấy ông. Đó là ống khói.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A man blew a horn to call his pigs home.",
+     "vi": "Một người thổi tù và gọi lợn về chuồng.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hear that? They are playing music to welcome me!\"",
+     "vi": "\"Nghe chưa? Họ tấu nhạc đón ta đấy!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He bowed to the fat innkeeper and called him \"my lord\".",
+     "vi": "Ông cúi chào ông chủ quán béo ú và gọi ông ta là \"lãnh chúa\".",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The innkeeper was surprised, but he liked it very much. Nobody had ever called him that before.",
+     "vi": "Ông chủ quán ngạc nhiên, nhưng khoái lắm. Chưa ai từng gọi ông ta như thế.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he asked for money. Knights in books never paid, so this was a great shock.",
+     "vi": "Rồi ông ta đòi tiền. Hiệp sĩ trong sách chẳng bao giờ trả tiền, nên chuyện này đúng là cú sốc lớn.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐑 🐑 ☁️ 👴 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Two days later, they saw two big clouds of dust on the road.",
+     "vi": "Hai hôm sau, họ thấy hai đám bụi lớn trên đường.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Two armies!\" cried Don Quixote. \"I see the Knight of the Golden Lion! I see the King of the Silver Arm!\"",
+     "vi": "\"Hai đội quân!\" Đôn Kihôtê reo. \"Ta thấy Hiệp sĩ Sư Tử Vàng! Ta thấy Đức Vua Cánh Tay Bạc!\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sancho stood up on his donkey's back and looked very hard.",
+     "vi": "Sancho đứng hẳn lên lưng lừa, căng mắt nhìn.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir, I see no lion and no king. I hear baa, baa, baa.\"",
+     "vi": "\"Thưa ông, tôi chẳng thấy sư tử, chẳng thấy vua. Tôi chỉ nghe be, be, be.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fear has changed your ears,\" said his master, and he charged into the dust.",
+     "vi": "\"Sợ quá nên tai ngươi nghe nhầm đấy,\" ông chủ nói, rồi lao thẳng vào đám bụi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was not an army. It was sheep, hundreds of them, running in all directions!",
+     "vi": "Chẳng phải quân lính nào. Đó là cừu, hàng trăm con, chạy tán loạn khắp nơi!",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐑 🪨 👴 ~😵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The shepherds were very angry. They shouted, and then they began to throw stones.",
+     "vi": "Mấy người chăn cừu nổi giận. Họ quát tháo, rồi bắt đầu ném đá.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One stone hit Don Quixote's side. Another hit him in the mouth, and he lost some teeth.",
+     "vi": "Một hòn trúng mạn sườn Đôn Kihôtê. Hòn khác trúng miệng, làm ông gãy mấy cái răng.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the dust was gone, Sancho found him sitting in the road, holding his jaw.",
+     "vi": "Khi bụi tan, Sancho thấy ông ngồi giữa đường, tay ôm hàm.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The wizard again,\" said the poor knight. \"He turned the soldiers into sheep.\"",
+     "vi": "\"Lại là tên phù thủy,\" chàng hiệp sĩ tội nghiệp nói. \"Hắn biến quân lính thành cừu.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sancho looked at that sad, thin face with its missing teeth.",
+     "vi": "Sancho nhìn gương mặt buồn bã, hốc hác, thiếu răng ấy.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"From today,\" he said, \"I will call you the Knight of the Sad Face.\"",
+     "vi": "\"Từ nay,\" bác nói, \"tôi sẽ gọi ông là Hiệp sĩ Mặt Buồn.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "To his surprise, Don Quixote was delighted. \"A very fine name!\"",
+     "vi": "Bác ngạc nhiên thấy Đôn Kihôtê mừng rơn. \"Tên hay tuyệt!\"",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🛡️ 🥣 👴 🧑‍🌾 ~😅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way, it began to rain. A barber came along with his brass bowl on his head to keep dry.",
+     "vi": "Dọc đường, trời đổ mưa. Một bác thợ cạo đi tới, úp cái chậu đồng lên đầu cho khỏi ướt.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The golden helmet of a great king!\" cried Don Quixote, and he rode at him.",
+     "vi": "\"Mũ vàng của một đại vương!\" Đôn Kihôtê kêu lên, rồi phi ngựa tới.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The poor barber dropped the bowl and ran for his life.",
+     "vi": "Bác thợ cạo tội nghiệp đánh rơi cái chậu, chạy bán sống bán chết.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Don Quixote put it proudly on his head. \"How do I look, Sancho?\"",
+     "vi": "Đôn Kihôtê hãnh diện đội nó lên đầu. \"Trông ta thế nào, Sancho?\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sancho bit his lip. \"Like a man who is ready for a shave, sir.\"",
+     "vi": "Sancho cắn môi nín cười. \"Như một người sắp được cạo râu, thưa ông.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are jealous,\" said the knight, and the bowl slid down over his eyes.",
+     "vi": "\"Ngươi ghen tị đấy,\" chàng hiệp sĩ nói, và cái chậu tụt xuống che cả mắt.",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🔥 🧀 👴 🧑‍🌾 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, they sat by a small fire. Sancho shared his last bread and cheese.",
+     "vi": "Đêm đó, họ ngồi bên đống lửa nhỏ. Sancho chia chỗ bánh mì và pho mát cuối cùng.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You could go home,\" said Don Quixote quietly. \"I have not given you any island.\"",
+     "vi": "\"Ngươi về nhà được rồi đấy,\" Đôn Kihôtê khẽ nói. \"Ta chưa cho ngươi hòn đảo nào cả.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sancho thought about his warm bed.",
+     "vi": "Sancho nghĩ đến chiếc giường ấm của mình.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You see giants where there are none,\" he said. \"But you want to help people, and your heart is good.",
+     "vi": "\"Ông cứ thấy khổng lồ ở chỗ chẳng có gì,\" bác nói. \"Nhưng ông muốn giúp người, và bụng dạ ông tốt.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Who will pick you up if I go?\"",
+     "vi": "Tôi đi rồi thì ai đỡ ông dậy?\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Don Quixote could not answer. He just gave Sancho the bigger piece of cheese.",
+     "vi": "Đôn Kihôtê không nói nên lời. Ông chỉ đẩy miếng pho mát to hơn cho Sancho.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And in the morning, the two friends rode off again.",
+     "vi": "Sáng ra, đôi bạn lại lên đường.",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "don-quixote-q1",
+   "type": "choice",
+   "prompt": "Why did Don Quixote want to be a knight?",
+   "promptVi": "Vì sao Đôn Kihôtê muốn làm hiệp sĩ?",
+   "img": "📚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He read too many books about knights."
+    },
+    {
+     "text": "Sancho told him to."
+    },
+    {
+     "text": "The king asked him."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "don-quixote-q2",
+   "type": "choice",
+   "prompt": "What did he think the windmills were?",
+   "promptVi": "Ông tưởng cối xay gió là gì?",
+   "img": "🌬️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Giants."
+    },
+    {
+     "text": "Towers."
+    },
+    {
+     "text": "Sheep."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "don-quixote-q3",
+   "type": "choice",
+   "prompt": "What did he call the poor inn?",
+   "promptVi": "Ông gọi quán trọ nghèo là gì?",
+   "img": "🏰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A castle."
+    },
+    {
+     "text": "A ship."
+    },
+    {
+     "text": "A church."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "don-quixote-q4",
+   "type": "choice",
+   "prompt": "What were the two armies really?",
+   "promptVi": "Hai \"đội quân\" thật ra là gì?",
+   "img": "🐑",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Sheep."
+    },
+    {
+     "text": "Pigs."
+    },
+    {
+     "text": "Soldiers."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "don-quixote-q5",
+   "type": "choice",
+   "prompt": "Why did Sancho stay with his master?",
+   "promptVi": "Vì sao Sancho ở lại với chủ?",
+   "img": "🧑‍🌾",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He cared about his friend."
+    },
+    {
+     "text": "He already had an island."
+    },
+    {
+     "text": "He loved fighting."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

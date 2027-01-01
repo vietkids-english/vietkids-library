@@ -1,0 +1,642 @@
+{
+ "id": "pp-armstrong",
+ "pack": "lib-pp-armstrong",
+ "title": "First Steps on the Moon",
+ "titleVi": "Những bước chân đầu tiên trên Mặt Trăng",
+ "emoji": "👨‍🚀",
+ "level": "g4",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Big dreams need hard work, a cool head and many people working together.",
+  "vi": "Ước mơ lớn cần chăm chỉ, bình tĩnh và nhiều người chung sức.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "Moon",
+   "vi": "Mặt Trăng",
+   "img": "🌕",
+   "audio": "audio/w-moon.mp3"
+  },
+  {
+   "word": "pilot",
+   "vi": "phi công",
+   "img": "🧑‍✈️",
+   "audio": "audio/w-pilot.mp3"
+  },
+  {
+   "word": "rocket",
+   "vi": "tên lửa",
+   "img": "🚀",
+   "audio": "audio/w-rocket.mp3"
+  },
+  {
+   "word": "astronaut",
+   "vi": "phi hành gia",
+   "img": "👨‍🚀",
+   "audio": "audio/w-astronaut.mp3"
+  },
+  {
+   "word": "computer",
+   "vi": "máy tính",
+   "img": "💻",
+   "audio": "audio/w-computer.mp3"
+  },
+  {
+   "word": "fuel",
+   "vi": "nhiên liệu",
+   "img": "⛽",
+   "audio": "audio/w-fuel.mp3"
+  },
+  {
+   "word": "ladder",
+   "vi": "cái thang",
+   "img": "🪜",
+   "audio": "audio/w-ladder.mp3"
+  },
+  {
+   "word": "footprint",
+   "vi": "dấu chân",
+   "img": "👣",
+   "audio": "audio/w-footprint.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "space",
+   "art": "✈️ 👦 👨 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Neil Armstrong was born in Ohio, in the United States, in 1930.",
+     "vi": "Neil Armstrong sinh năm 1930 tại bang Ohio, nước Mỹ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he was about six, his father took him flying.",
+     "vi": "Khi cậu khoảng sáu tuổi, bố đưa cậu đi máy bay.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old plane shook and roared like an angry buffalo.",
+     "vi": "Chiếc máy bay cũ rung bần bật, gầm như con trâu đang cáu.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little Neil was not scared at all. He pressed his nose to the window.",
+     "vi": "Bé Neil chẳng sợ chút nào. Cậu dí mũi vào cửa kính.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Houses looked like toys, and cows looked like ants.",
+     "vi": "Nhà cửa trông như đồ chơi, còn bò thì bé như kiến.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From that day, he had airplanes in his head.",
+     "vi": "Từ hôm ấy, trong đầu cậu toàn là máy bay.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He made model planes and hung them in his room.",
+     "vi": "Cậu làm máy bay mô hình rồi treo khắp phòng.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some flew well, and some did not.",
+     "vi": "Có chiếc bay rất ngon, có chiếc thì không.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🧹 💵 🛩️ ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Flying lessons cost a lot of money. Neil did not give up.",
+     "vi": "Học lái máy bay tốn rất nhiều tiền. Neil không bỏ cuộc.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He worked after school to pay for them.",
+     "vi": "Tan học là cậu đi làm để trả tiền học.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put things on shelves at a drugstore.",
+     "vi": "Cậu xếp hàng lên kệ ở một hiệu thuốc.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He also did other small jobs around the town.",
+     "vi": "Cậu còn làm thêm nhiều việc vặt trong thị trấn.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One hour of flying cost many hours of hard work.",
+     "vi": "Một giờ bay đổi bằng nhiều giờ làm việc vất vả.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On his sixteenth birthday, he got his student pilot licence.",
+     "vi": "Đúng sinh nhật mười sáu tuổi, cậu nhận bằng phi công học viên.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The funny thing was that he could not drive a car yet.",
+     "vi": "Buồn cười là lúc đó cậu còn chưa có bằng lái ô tô.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He could fly over the roads, but not drive on them!",
+     "vi": "Cậu bay được trên đường cái mà chưa được lái xe trên đó!",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, he studied how to design airplanes at university.",
+     "vi": "Về sau, cậu vào đại học học thiết kế máy bay.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🛩️ 🚀 🌀 ~😰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "As a grown man, Neil became a test pilot.",
+     "vi": "Lớn lên, Neil trở thành phi công lái thử.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He flew new, very fast airplanes that nobody knew well.",
+     "vi": "Anh lái những máy bay mới, cực nhanh, chưa ai hiểu rõ.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he was chosen to be an astronaut.",
+     "vi": "Rồi anh được chọn làm phi hành gia.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1966, he flew into space on a ship called Gemini 8.",
+     "vi": "Năm 1966, anh bay vào vũ trụ trên con tàu Gemini 8.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, everything went well. Suddenly, the ship began to spin.",
+     "vi": "Lúc đầu mọi chuyện êm xuôi. Bỗng con tàu quay tít.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Round and round it went, faster and faster.",
+     "vi": "Nó quay vòng vòng, mỗi lúc một nhanh.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The two men felt dizzy, and they could hardly see.",
+     "vi": "Hai người trên tàu chóng mặt, mắt hoa lên, gần như không nhìn rõ.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Neil did not panic. He used another set of small engines.",
+     "vi": "Neil không hoảng. Anh dùng một bộ động cơ nhỏ khác.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, the spinning stopped. His cool head saved them both.",
+     "vi": "Dần dần, con tàu thôi quay. Cái đầu lạnh của anh đã cứu cả hai.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🚀 🔥 👨‍🚀 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the sixteenth of July, 1969, three men climbed into Apollo 11.",
+     "vi": "Ngày 16 tháng 7 năm 1969, ba người bước vào tàu Apollo 11.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were Neil Armstrong, Buzz Aldrin and Michael Collins.",
+     "vi": "Đó là Neil Armstrong, Buzz Aldrin và Michael Collins.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Under them stood the Saturn V rocket, taller than thirty floors.",
+     "vi": "Bên dưới họ là tên lửa Saturn V, cao hơn tòa nhà ba mươi tầng.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "About four hundred thousand people had worked for the Apollo project.",
+     "vi": "Khoảng bốn trăm nghìn người đã góp sức cho chương trình Apollo.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some built engines. Some sewed spacesuits. Some did long calculations.",
+     "vi": "Người chế động cơ. Người may bộ đồ vũ trụ. Người làm những phép tính dài.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Three, two, one! The ground shook for kilometres around.",
+     "vi": "Ba, hai, một! Mặt đất rung chuyển hàng cây số quanh đó.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Flames burst out, and the giant rocket slowly lifted.",
+     "vi": "Lửa phụt ra, quả tên lửa khổng lồ từ từ nhấc mình lên.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Moon was waiting, about three days away.",
+     "vi": "Mặt Trăng đang chờ, cách đó chừng ba ngày bay.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌕 💻 ⛽ ~😬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the twentieth of July, Neil and Buzz flew down in the Eagle.",
+     "vi": "Ngày 20 tháng 7, Neil và Buzz đáp xuống bằng khoang Đại Bàng.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Michael stayed above them, circling the Moon.",
+     "vi": "Michael ở lại phía trên, bay vòng quanh Mặt Trăng.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, the computer began to sound an alarm. Beep! Beep!",
+     "vi": "Bỗng máy tính réo báo động. Tít! Tít!",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The team on Earth checked quickly and said they could go on.",
+     "vi": "Đội ở Trái Đất kiểm tra thật nhanh và bảo cứ tiếp tục.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Neil looked out. Big rocks covered the landing place.",
+     "vi": "Rồi Neil nhìn ra. Chỗ định đáp đầy đá tảng.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took control with his own hand and flew farther.",
+     "vi": "Anh tự tay cầm lái, bay ra xa hơn.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fuel was getting very low. Everyone on Earth held their breath.",
+     "vi": "Nhiên liệu sắp cạn. Cả dưới Trái Đất nín thở.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, the Eagle touched flat ground. Neil spoke calmly.",
+     "vi": "Cuối cùng, Đại Bàng chạm đất phẳng. Neil bình tĩnh báo về.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Eagle has landed,\" he said.",
+     "vi": "\"Đại Bàng đã hạ cánh,\" anh nói.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🪜 👣 🌍 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A few hours later, Neil opened the door.",
+     "vi": "Vài giờ sau, Neil mở cửa khoang.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He climbed slowly down the ladder in his heavy white suit.",
+     "vi": "Anh chậm rãi leo xuống thang trong bộ đồ trắng nặng nề.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Earth, about six hundred million people watched or listened.",
+     "vi": "Ở Trái Đất, khoảng sáu trăm triệu người đang xem hoặc nghe.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Families sat close to their televisions and radios.",
+     "vi": "Các gia đình quây quần bên ti vi và đài.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children rubbed their sleepy eyes and tried not to blink.",
+     "vi": "Trẻ con dụi mắt buồn ngủ, cố không chớp.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Neil's left boot touched the grey dust.",
+     "vi": "Chiếc ủng trái của Neil chạm xuống lớp bụi xám.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's one small step for a man,\" he said, \"one giant leap for mankind.\"",
+     "vi": "\"Đây là một bước nhỏ của một người,\" anh nói, \"một bước nhảy vĩ đại của cả loài người.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No person had ever stood there before.",
+     "vi": "Trước đó, chưa từng có ai đứng ở nơi ấy.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🪨 🦘 👣 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Buzz came down too. Walking there felt strange and light.",
+     "vi": "Buzz cũng leo xuống. Đi lại ở đó nhẹ bỗng, lạ lắm.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The two men tried hopping like kangaroos.",
+     "vi": "Hai người thử nhảy tưng tưng như chuột túi.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They picked up rocks and set up science tools.",
+     "vi": "Họ nhặt đá và lắp đặt dụng cụ khoa học.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They took photos of the dust, the sky and the lander.",
+     "vi": "Họ chụp ảnh lớp bụi, bầu trời và con tàu.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Far above, Michael flew alone around the Moon.",
+     "vi": "Tít trên cao, Michael một mình bay quanh Mặt Trăng.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he went behind it, he could not talk to anyone.",
+     "vi": "Khi ra phía sau Mặt Trăng, anh chẳng liên lạc được với ai.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Below him, his friends left a clear footprint in the dust.",
+     "vi": "Bên dưới, các bạn anh in dấu chân rõ nét trên bụi.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Moon has no wind and no rain.",
+     "vi": "Mặt Trăng không có gió, cũng chẳng có mưa.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So those footprints may stay there for a very long time.",
+     "vi": "Nên những dấu chân ấy có thể còn đó rất, rất lâu.",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌊 🪟 🌕 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The three men splashed down into the Pacific Ocean on July twenty-fourth.",
+     "vi": "Ngày 24 tháng 7, ba người đáp xuống Thái Bình Dương.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But they could not hug their families yet.",
+     "vi": "Nhưng họ chưa được ôm người thân ngay.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Doctors worried about unknown germs from the Moon.",
+     "vi": "Các bác sĩ lo có mầm bệnh lạ từ Mặt Trăng.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the heroes were locked away for about three weeks.",
+     "vi": "Thế là ba người hùng bị \"nhốt\" cách ly khoảng ba tuần.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They waved through a window like fish in a tank.",
+     "vi": "Họ vẫy tay qua ô kính như cá trong bể.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No germs were found. At last, they went home.",
+     "vi": "Chẳng tìm thấy mầm bệnh nào. Cuối cùng, họ được về nhà.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, Neil taught at a university and lived quietly.",
+     "vi": "Sau này, Neil dạy đại học và sống lặng lẽ.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After he died, his family asked people for something small.",
+     "vi": "Khi ông qua đời, gia đình ông mong mọi người làm một điều nhỏ.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On a clear night, look at the Moon and wink for Neil.",
+     "vi": "Đêm trời trong, hãy ngắm Mặt Trăng và nháy mắt chào Neil.",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-armstrong-q1",
+   "type": "choice",
+   "prompt": "What did Neil get on his sixteenth birthday?",
+   "promptVi": "Sinh nhật mười sáu tuổi, Neil nhận được gì?",
+   "img": "🛩️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A car."
+    },
+    {
+     "text": "A rocket."
+    },
+    {
+     "text": "A student pilot licence."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-armstrong-q2",
+   "type": "choice",
+   "prompt": "What happened to Gemini 8?",
+   "promptVi": "Tàu Gemini 8 gặp chuyện gì?",
+   "img": "🌀",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It lost its door."
+    },
+    {
+     "text": "It fell into the sea at once."
+    },
+    {
+     "text": "It began to spin fast."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-armstrong-q3",
+   "type": "choice",
+   "prompt": "Why did Neil fly the Eagle himself near the end?",
+   "promptVi": "Vì sao gần cuối Neil tự lái khoang Đại Bàng?",
+   "img": "🪨",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He wanted to race."
+    },
+    {
+     "text": "There were big rocks in the landing place."
+    },
+    {
+     "text": "Buzz was asleep."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-armstrong-q4",
+   "type": "choice",
+   "prompt": "Who stayed above and circled the Moon?",
+   "promptVi": "Ai ở lại bay quanh Mặt Trăng?",
+   "img": "🌕",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Michael Collins."
+    },
+    {
+     "text": "Buzz Aldrin."
+    },
+    {
+     "text": "Neil's father."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-armstrong-q5",
+   "type": "choice",
+   "prompt": "Why may the footprints stay for a very long time?",
+   "promptVi": "Vì sao dấu chân có thể còn rất lâu?",
+   "img": "👣",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They are made of stone."
+    },
+    {
+     "text": "Someone cleans around them."
+    },
+    {
+     "text": "There is no wind or rain on the Moon."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

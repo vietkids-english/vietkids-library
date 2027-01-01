@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-mouse-wedding",
+  "strand": "A",
+  "level": "k",
+  "title": "The Mouse Looks for the Strongest",
+  "titleVi": "Chuột tìm chồng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-mouse-wedding",
+  "bytes": 455197,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 528,
+      "sha": "43171bab05069192"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25101,
+      "sha": "14342823bc62ec68"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 31149,
+      "sha": "c30731b8d771994a"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 33069,
+      "sha": "1a4564a94499a893"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 31533,
+      "sha": "53ccbac27e2a9108"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 32109,
+      "sha": "156acbd3caa9a7da"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 11853,
+      "sha": "e5238acf4b2c9c3c"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 17805,
+      "sha": "f4dbb99696989d44"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29613,
+      "sha": "8da1368739e1ee73"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13005,
+      "sha": "1d535be9fc3528ad"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12813,
+      "sha": "09cb551c41f54535"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11565,
+      "sha": "92ffa88ad304745e"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14637,
+      "sha": "7cab56eebe84dbe6"
+    },
+    {
+      "path": "audio/w-cloud.mp3",
+      "bytes": 10892,
+      "sha": "2d9f771fb2555946"
+    },
+    {
+      "path": "audio/w-mouse.mp3",
+      "bytes": 10892,
+      "sha": "bf9b0e7f4d360c83"
+    },
+    {
+      "path": "audio/w-strong.mp3",
+      "bytes": 11468,
+      "sha": "9130a7930b3e4b70"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9452,
+      "sha": "793c9fc75c5398ca"
+    },
+    {
+      "path": "audio/w-wall.mp3",
+      "bytes": 10172,
+      "sha": "90fc24d346c9690c"
+    },
+    {
+      "path": "audio/w-wind.mp3",
+      "bytes": 10316,
+      "sha": "d17ebf7c510e6e23"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 21684,
+      "sha": "e4817f6aab847309"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 11578,
+      "sha": "953e4e9533e1fd78"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 7706,
+      "sha": "fab2d52f1e536ac6"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14942,
+      "sha": "a7a8eb43b3d37197"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16840,
+      "sha": "0d37aed051ab56d0"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 26994,
+      "sha": "8ad159ed6f95165c"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 22958,
+      "sha": "7c823e985f0479ce"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4523,
+      "sha": "ddc90347f43c05d6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

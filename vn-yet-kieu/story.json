@@ -1,0 +1,576 @@
+{
+ "id": "vn-yet-kieu",
+ "pack": "lib-vn-yet-kieu",
+ "title": "Yet Kieu the Underwater Hero",
+ "titleVi": "Yết Kiêu",
+ "emoji": "🌊",
+ "level": "g4",
+ "origin": "Vietnamese legend \"Yet Kieu\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Train your special talent and use it to help your country and others.",
+  "vi": "Hãy rèn luyện tài năng riêng và dùng nó để giúp đất nước, giúp mọi người.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "dive",
+   "vi": "lặn",
+   "img": "🤿",
+   "audio": "audio/w-dive.mp3"
+  },
+  {
+   "word": "breath",
+   "vi": "hơi thở",
+   "img": "💨",
+   "audio": "audio/w-breath.mp3"
+  },
+  {
+   "word": "buffalo",
+   "vi": "con trâu",
+   "img": "🐃",
+   "audio": "audio/w-buffalo.mp3"
+  },
+  {
+   "word": "general",
+   "vi": "vị tướng",
+   "img": "🎖️",
+   "audio": "audio/w-general.mp3"
+  },
+  {
+   "word": "enemy",
+   "vi": "quân giặc",
+   "img": "⚔️",
+   "audio": "audio/w-enemy.mp3"
+  },
+  {
+   "word": "hole",
+   "vi": "lỗ thủng",
+   "img": "🕳️",
+   "audio": "audio/w-hole.mp3"
+  },
+  {
+   "word": "sink",
+   "vi": "chìm",
+   "img": "⚓",
+   "audio": "audio/w-sink.mp3"
+  },
+  {
+   "word": "wait",
+   "vi": "chờ đợi",
+   "img": "⏳",
+   "audio": "audio/w-wait.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sea",
+   "art": "🎣 🐟 👩 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, in a poor fishing village called Ha Bi, there lived a boy named Yet Kieu.",
+     "vi": "Ngày xưa, ở làng chài nghèo Hạ Bì, có một cậu bé tên là Yết Kiêu.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every day, he dived into the river to catch fish for his family.",
+     "vi": "Ngày nào cậu cũng lặn xuống sông bắt cá nuôi nhà.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He could hold his breath for a very, very long time.",
+     "vi": "Cậu nín thở được rất lâu, rất lâu.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, he went down and did not come up.",
+     "vi": "Một sáng nọ, cậu lặn xuống rồi mãi không thấy lên.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Help!\" cried his mother. All the neighbours ran to the river with long poles.",
+     "vi": "\"Cứu với!\" mẹ cậu kêu. Cả xóm vác sào dài chạy ra sông.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, Yet Kieu popped up. \"Why is everybody here?\" he asked.",
+     "vi": "Bỗng Yết Kiêu trồi lên. \"Sao mọi người ra đây đông thế ạ?\" cậu hỏi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You were down there too long!\" said his mother, and she pulled his ear.",
+     "vi": "\"Con ở dưới đó lâu quá!\" mẹ véo tai cậu mắng.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🐃 🐃 🌊 ✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The old legend says that something strange happened one evening.",
+     "vi": "Truyền thuyết kể rằng một chiều nọ đã xảy ra một chuyện lạ.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Yet Kieu saw two buffaloes fighting on the shore.",
+     "vi": "Yết Kiêu thấy hai con trâu đang húc nhau trên bãi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bang! Crash! Sand flew everywhere.",
+     "vi": "Rầm! Rầm! Cát bay mù mịt.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop it!\" he shouted, and he waved his long pole.",
+     "vi": "\"Thôi ngay!\" chàng quát, tay vung chiếc đòn dài.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But they did not stop, so he ran between them.",
+     "vi": "Nhưng chúng không chịu thôi, nên chàng xông vào giữa.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The buffaloes ran into the water and were gone.",
+     "vi": "Hai con trâu chạy xuống nước rồi biến mất.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A few shining hairs were stuck on the pole. Yet Kieu swallowed them.",
+     "vi": "Trên đòn còn dính mấy sợi lông óng ánh. Yết Kiêu nuốt luôn.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From that day, people say, he could walk underwater as easily as on land.",
+     "vi": "Người ta bảo từ hôm ấy, chàng đi dưới nước dễ như đi trên cạn.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "⛵ 🤿 🐟 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then bad news came. A huge enemy army, the Yuan army, was coming to invade.",
+     "vi": "Rồi tin dữ đến. Một đạo quân rất lớn, quân Nguyên, sắp sang xâm lược.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Yet Kieu went to see General Tran Hung Dao. \"I want to fight,\" he said.",
+     "vi": "Yết Kiêu đến gặp tướng Trần Hưng Đạo. \"Tôi xin đi đánh giặc,\" chàng nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What can you do?\" asked the general.",
+     "vi": "\"Anh làm được gì?\" vị tướng hỏi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Watch me,\" said Yet Kieu, and he jumped into the river.",
+     "vi": "\"Xin ngài cứ xem,\" Yết Kiêu đáp, rồi nhảy ùm xuống sông.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They waited and waited. \"He is lost!\" said a soldier.",
+     "vi": "Mọi người chờ mãi, chờ mãi. \"Mất hút rồi!\" một người lính nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, he came up, hugging an enormous fish.",
+     "vi": "Cuối cùng, chàng trồi lên, ôm một con cá to tướng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry I am late, sir,\" he said. \"I was catching your dinner.\"",
+     "vi": "\"Xin lỗi ngài, tôi lên muộn,\" chàng nói. \"Tôi còn mải bắt bữa tối cho ngài ạ.\"",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🐘 🤿 💧 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The general laughed and kept Yet Kieu at his side.",
+     "vi": "Vị tướng cười vang và giữ Yết Kiêu ở lại bên mình.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There, Yet Kieu met Da Tuong, who was very good with elephants.",
+     "vi": "Ở đó, Yết Kiêu gặp Dã Tượng, người rất giỏi dạy voi.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The two soon became close friends, and they loved to tease each other.",
+     "vi": "Hai người mau chóng thành bạn thân, và rất hay trêu nhau.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My elephant is stronger than you,\" said Da Tuong.",
+     "vi": "\"Voi của tớ khỏe hơn cậu,\" Dã Tượng khoe.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then bring him into the deep water,\" said Yet Kieu.",
+     "vi": "\"Thế thì dắt nó ra chỗ nước sâu đi,\" Yết Kiêu bảo.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The elephant looked at the river, turned around and walked home.",
+     "vi": "Con voi nhìn dòng sông, quay ngoắt lại, đủng đỉnh đi về.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Yet Kieu laughed so much that he drank half the river.",
+     "vi": "Yết Kiêu cười sặc sụa, uống đến nửa dòng sông.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is only tired!\" said Da Tuong, and his face turned red.",
+     "vi": "\"Nó mệt thôi mà!\" Dã Tượng chữa, mặt đỏ bừng.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "⛵ 🌙 🕳️ 🔨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon the enemy ships filled the river like a floating town.",
+     "vi": "Chẳng bao lâu, thuyền giặc đậu kín sông như một thị trấn nổi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One dark night, Yet Kieu slipped into the cold water with a drill.",
+     "vi": "Một đêm tối trời, Yết Kiêu mang chiếc khoan lặn xuống dòng nước lạnh.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He made a hole under each ship and closed it with a plug.",
+     "vi": "Chàng khoan một lỗ dưới mỗi chiếc thuyền rồi lấy nút bịt lại.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he went back and pulled out the plugs, one after another.",
+     "vi": "Sau đó chàng quay lại, lần lượt rút hết các nút.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why are my feet wet?\" asked a sleepy soldier.",
+     "vi": "\"Sao chân ta ướt thế này?\" một tên lính ngái ngủ hỏi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop complaining,\" said his friend. Then his own bed floated away.",
+     "vi": "\"Đừng có kêu ca,\" bạn hắn gắt. Rồi chính cái giường của tên này trôi mất.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ships began to sink. The soldiers jumped out and swam to the shore.",
+     "vi": "Thuyền bắt đầu chìm. Quân giặc nhảy ra, bơi vội vào bờ.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "⛓️ ❓ 🌊 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One night, the enemy caught Yet Kieu in a big net.",
+     "vi": "Một đêm nọ, giặc quăng lưới lớn bắt được Yết Kiêu.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They tied him up and took him to their big ship.",
+     "vi": "Chúng trói chàng lại, giải lên chiếc thuyền lớn.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How many men can swim like you?\" asked their commander.",
+     "vi": "\"Có bao nhiêu người bơi lặn được như ngươi?\" tướng giặc hỏi.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Like me? Oh, hundreds!\" said Yet Kieu. \"I am the worst one.\"",
+     "vi": "\"Như tôi ấy à? Ôi, hàng trăm!\" Yết Kiêu đáp. \"Tôi là đứa kém nhất đấy.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The commander's eyes grew big. \"Where are they? Show me!\"",
+     "vi": "Tướng giặc trợn tròn mắt. \"Chúng ở đâu? Chỉ cho ta!\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take me to the side of the ship, and look down,\" said Yet Kieu.",
+     "vi": "\"Cứ đưa tôi ra mạn thuyền rồi nhìn xuống,\" Yết Kiêu bảo.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The commander looked down. Splash! Yet Kieu jumped and was gone.",
+     "vi": "Tướng giặc cúi nhìn xuống. Tõm! Yết Kiêu đã nhảy ùm và mất hút.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "⛵ ⏳ 🐦 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "History books also tell of a day when our army had to move back.",
+     "vi": "Sử sách còn chép về một ngày quân ta phải rút lui.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Yet Kieu was waiting with a boat at Bai Tan for General Tran Hung Dao.",
+     "vi": "Yết Kiêu giữ thuyền ở Bãi Tân để chờ tướng Trần Hưng Đạo.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go now!\" said the other boatmen. \"I will wait,\" said Yet Kieu.",
+     "vi": "\"Đi thôi!\" mấy người chèo thuyền giục. \"Tôi sẽ đợi,\" Yết Kiêu đáp.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Far away, Da Tuong told the general, \"He will not go without you.\"",
+     "vi": "Ở nơi xa, Dã Tượng thưa với vị tướng: \"Chưa thấy ngài, anh ấy sẽ không đi đâu.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was right. The boat was still there.",
+     "vi": "Quả đúng vậy. Con thuyền vẫn đợi ở đó.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The general was deeply moved. A great bird flies high, he said, thanks to strong wing feathers.",
+     "vi": "Vị tướng rất cảm động. Ông nói chim lớn bay cao là nhờ những chiếc lông cánh khỏe.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He meant friends like these two.",
+     "vi": "Ý ông là những người bạn như hai chàng.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🤿 🧒 🛕 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the end, the invaders were defeated.",
+     "vi": "Cuối cùng, quân xâm lược đã bị đánh bại.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People like to imagine that Yet Kieu then went back to his river.",
+     "vi": "Người ta thích hình dung rằng sau đó Yết Kiêu trở về với dòng sông quê.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There he taught the children to swim. \"Blow bubbles first,\" he said.",
+     "vi": "Ở đó chàng dạy bọn trẻ tập bơi. \"Tập thổi bong bóng trước đã,\" chàng bảo.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One small boy asked, \"How long must I hold my breath?\"",
+     "vi": "Một cậu nhóc hỏi: \"Cháu phải nín thở bao lâu ạ?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Until your mother shouts!\" he said. \"And please, do not swallow any buffalo hairs!\"",
+     "vi": "\"Đến khi mẹ cháu gào lên!\" chàng đáp. \"Và làm ơn đừng có nuốt lông trâu đấy!\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, there is a temple for him in his home land of Hai Duong, now part of Hai Phong.",
+     "vi": "Ngày nay, ở quê hương Hải Dương của ông, nay thuộc Hải Phòng, có đền thờ ông.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In Ha Noi, a street carries his name: Yet Kieu Street.",
+     "vi": "Ở Hà Nội, có một con phố mang tên ông: phố Yết Kiêu.",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-yet-kieu-q1",
+   "type": "choice",
+   "prompt": "What was Yet Kieu very good at?",
+   "promptVi": "Yết Kiêu rất giỏi việc gì?",
+   "img": "🤿",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Shooting arrows."
+    },
+    {
+     "text": "Riding elephants."
+    },
+    {
+     "text": "Diving and swimming."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-yet-kieu-q2",
+   "type": "choice",
+   "prompt": "What did he bring up from the river for the general?",
+   "promptVi": "Chàng ôm gì từ dưới sông lên trước mặt vị tướng?",
+   "img": "🐟",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A very big fish."
+    },
+    {
+     "text": "A gold cup."
+    },
+    {
+     "text": "A buffalo."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-yet-kieu-q3",
+   "type": "choice",
+   "prompt": "How did he make the enemy ships sink?",
+   "promptVi": "Chàng làm thuyền giặc chìm bằng cách nào?",
+   "img": "🕳️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He cut their sails."
+    },
+    {
+     "text": "He made holes under them."
+    },
+    {
+     "text": "He set them on fire."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-yet-kieu-q4",
+   "type": "choice",
+   "prompt": "Why did he say there were hundreds of swimmers like him?",
+   "promptVi": "Vì sao chàng nói có hàng trăm người bơi lặn như mình?",
+   "img": "💡",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "To trick the enemy and get away."
+    },
+    {
+     "text": "Because he could not count."
+    },
+    {
+     "text": "To ask for more food."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-yet-kieu-q5",
+   "type": "choice",
+   "prompt": "Where did he wait for the general?",
+   "promptVi": "Chàng chờ vị tướng ở đâu?",
+   "img": "⛵",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "At Bai Tan, with a boat."
+    },
+    {
+     "text": "On a mountain, with an elephant."
+    },
+    {
+     "text": "In a palace, with a horse."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

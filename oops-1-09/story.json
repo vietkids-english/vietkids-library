@@ -1,0 +1,606 @@
+{
+ "id": "oops-1-09",
+ "pack": "lib-oops-1-09",
+ "title": "The Talking Tree",
+ "titleVi": "Cái cây biết nói",
+ "emoji": "🌳",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 9",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Mistakes can make people happy. Keep going!",
+  "vi": "Nhầm lẫn cũng có thể làm người ta vui. Cứ diễn tiếp!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "🌳",
+   "audio": "audio/w-tree.mp3"
+  },
+  {
+   "word": "king",
+   "vi": "ông vua",
+   "img": "🤴",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "crown",
+   "vi": "vương miện",
+   "img": "👑",
+   "audio": "audio/w-crown.mp3"
+  },
+  {
+   "word": "play",
+   "vi": "vở kịch",
+   "img": "🎭",
+   "audio": "audio/w-play.mp3"
+  },
+  {
+   "word": "leaves",
+   "vi": "những chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaves.mp3"
+  },
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🎭 🤴 🌳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today the Oops Class has a play.",
+     "vi": "Hôm nay Lớp học Ối Giời Ơi diễn kịch.",
+     "audio": "audio/a01.mp3",
+     "say": 2.23
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh wrote it. It is a very sad story.",
+     "vi": "Hải Anh viết kịch bản. Chuyện buồn lắm.",
+     "audio": "audio/a02.mp3",
+     "say": 3.23
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam is the king. Cherry is the princess.",
+     "vi": "Minh Nam đóng vua. Cherry đóng công chúa.",
+     "audio": "audio/a03.mp3",
+     "say": 2.9
+    },
+    {
+     "who": "narrator",
+     "en": "And Vu is a tree. A tree cannot talk.",
+     "vi": "Còn Vũ đóng cái cây. Cây thì không được nói.",
+     "audio": "audio/a04.mp3",
+     "say": 3.55
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Not one word? Can a tree eat?",
+     "vi": "Không được nói chữ nào á? Thế cây được ăn không?",
+     "audio": "audio/a05.mp3",
+     "say": 1.89
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "No, it can't!",
+     "vi": "Không, không được!",
+     "audio": "audio/a06.mp3",
+     "say": 1.45
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👧 📒 🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr Hung sits in the front. The play begins.",
+     "vi": "Thầy Hùng ngồi hàng đầu. Vở kịch bắt đầu.",
+     "audio": "audio/a07.mp3",
+     "say": 2.79
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam walks out. He forgets all his words.",
+     "vi": "Minh Nam bước ra. Bạn quên sạch lời thoại.",
+     "audio": "audio/a08.mp3",
+     "say": 2.92
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Um... hello, everybody.",
+     "vi": "Ờm... chào mọi người ạ.",
+     "audio": "audio/a09.mp3",
+     "say": 1.16
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh is behind the curtain. She helps him.",
+     "vi": "Hải Anh ngồi sau cánh gà. Bạn nhắc lời.",
+     "audio": "audio/a10.mp3",
+     "say": 2.75
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👧 🤴 📢",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "I am the king.",
+     "vi": "Ta là vua.",
+     "audio": "audio/a11.mp3",
+     "say": 1.32
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "I am the king!",
+     "vi": "Ta là vua!",
+     "audio": "audio/a12.mp3",
+     "say": 1.16
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Good. But louder.",
+     "vi": "Đúng rồi. Nhưng to lên.",
+     "audio": "audio/a13.mp3",
+     "say": 1.73
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Good! But louder!",
+     "vi": "Đúng rồi! Nhưng to lên!",
+     "audio": "audio/a14.mp3",
+     "say": 1.33
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👑 👧 🤴",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Oh, Father! Where is my golden bird?",
+     "vi": "Ôi phụ vương! Chim vàng của con đâu?",
+     "audio": "audio/a15.mp3",
+     "say": 2.61
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Your crown is falling.",
+     "vi": "Vương miện của cậu sắp rơi.",
+     "audio": "audio/a16.mp3",
+     "say": 1.35
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "My daughter! Your crown is falling!",
+     "vi": "Con gái ta! Vương miện của cậu sắp rơi!",
+     "audio": "audio/a17.mp3",
+     "say": 2.21
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "I don't have a crown.",
+     "vi": "Con làm gì có vương miện.",
+     "audio": "audio/a18.mp3",
+     "say": 1.01
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "No, you! Fix it!",
+     "vi": "Không, là cậu cơ! Sửa lại đi!",
+     "audio": "audio/a19.mp3",
+     "say": 2.07
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "No, you! Fix it!",
+     "vi": "Không, là cậu cơ! Sửa lại đi!",
+     "audio": "audio/a20.mp3",
+     "say": 1.87
+    },
+    {
+     "who": "narrator",
+     "en": "So Cherry fixes her shoe.",
+     "vi": "Thế là Cherry đi sửa giày.",
+     "audio": "audio/a21.mp3",
+     "say": 1.69
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌳 🍰 📢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Behind the leaves, Vu is eating a cake.",
+     "vi": "Sau chùm lá, Vũ đang chén một cái bánh.",
+     "audio": "audio/a22.mp3",
+     "say": 2.43
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Vu, stop eating!",
+     "vi": "Vũ, đừng ăn nữa!",
+     "audio": "audio/a23.mp3",
+     "say": 1.44
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Vu, stop eating!",
+     "vi": "Vũ, đừng ăn nữa!",
+     "audio": "audio/a24.mp3",
+     "say": 1.39
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "I'm not eating! I'm a tree!",
+     "vi": "Tớ có ăn đâu! Tớ là cái cây!",
+     "audio": "audio/a25.mp3",
+     "say": 1.92
+    },
+    {
+     "who": "narrator",
+     "en": "People start to laugh.",
+     "vi": "Khán giả bắt đầu cười.",
+     "audio": "audio/a26.mp3",
+     "say": 1.35
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Trees don't talk!",
+     "vi": "Cây không được nói!",
+     "audio": "audio/a27.mp3",
+     "say": 1.71
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "But the king talks to me!",
+     "vi": "Nhưng vua cứ nói chuyện với tớ mà!",
+     "audio": "audio/a28.mp3",
+     "say": 1.44
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌳 ✨ 🐦",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Quick! Say it is a magic tree.",
+     "vi": "Nhanh! Nói đó là cây thần đi.",
+     "audio": "audio/x01.mp3",
+     "say": 2.32
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Quick! Say it is a magic tree!",
+     "vi": "Nhanh! Nói đó là cây thần đi!",
+     "audio": "audio/x02.mp3",
+     "say": 2.35
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Yes! I am a magic tree. I can talk. And eat!",
+     "vi": "Đúng rồi! Tớ là cây thần. Tớ biết nói. Lại biết ăn nữa!",
+     "audio": "audio/x03.mp3",
+     "say": 4.52
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "A magic tree? That is not in the story!",
+     "vi": "Cây thần á? Trong truyện làm gì có!",
+     "audio": "audio/x04.mp3",
+     "say": 2.53
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Magic tree! Where is my golden bird?",
+     "vi": "Cây thần ơi! Chim vàng của ta đâu?",
+     "audio": "audio/x05.mp3",
+     "say": 2.58
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Um... was it yellow? It was very yummy.",
+     "vi": "Ờm... nó màu vàng à? Ngon lắm luôn.",
+     "audio": "audio/x06.mp3",
+     "say": 2.73
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Father! The tree ate my golden bird!",
+     "vi": "Phụ vương ơi! Cái cây ăn mất chim vàng của con rồi!",
+     "audio": "audio/x07.mp3",
+     "say": 2.64
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Say: oh no.",
+     "vi": "Nói: thôi xong.",
+     "audio": "audio/x08.mp3",
+     "say": 1.8
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Say: oh no!",
+     "vi": "Nói: thôi xong!",
+     "audio": "audio/x09.mp3",
+     "say": 1.97
+    }
+   ],
+   "img": "img/x1.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐜 🌳 🤧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then an ant gets into the tree. It is Khoa's ant.",
+     "vi": "Rồi một con kiến chui vào trong cây. Kiến của Khoa.",
+     "audio": "audio/a29.mp3",
+     "say": 3.3
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Ooh! Ha! It tickles!",
+     "vi": "Á! Ha! Nhột quá!",
+     "audio": "audio/a30.mp3",
+     "say": 2.15
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Don't move! That is my best ant!",
+     "vi": "Đứng yên! Đấy là con kiến xịn nhất của tớ!",
+     "audio": "audio/a31.mp3",
+     "say": 2.44
+    },
+    {
+     "who": "narrator",
+     "en": "The tree sneezes. Every leaf falls down.",
+     "vi": "Cái cây hắt xì. Lá rụng sạch.",
+     "audio": "audio/a32.mp3",
+     "say": 3.12
+    },
+    {
+     "who": "narrator",
+     "en": "Then the tree walks away to find some water.",
+     "vi": "Rồi cái cây bỏ đi tìm nước uống.",
+     "audio": "audio/a33.mp3",
+     "say": 2.3
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Oh no. The tree is gone.",
+     "vi": "Thôi xong. Cái cây đi mất rồi.",
+     "audio": "audio/a34.mp3",
+     "say": 2.12
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Oh no! The tree is gone!",
+     "vi": "Thôi xong! Cái cây đi mất rồi!",
+     "audio": "audio/a35.mp3",
+     "say": 2.49
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👏 👨 📒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone claps and claps.",
+     "vi": "Cả khán phòng vỗ tay rào rào.",
+     "audio": "audio/a36.mp3",
+     "say": 1.99
+    },
+    {
+     "who": "narrator",
+     "en": "Vu comes back with a glass of water.",
+     "vi": "Vũ quay lại, tay cầm cốc nước.",
+     "audio": "audio/a37.mp3",
+     "say": 2.27
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Did I miss the end?",
+     "vi": "Hết mất rồi à?",
+     "audio": "audio/a38.mp3",
+     "say": 1.0
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "This is the funniest play in our school!",
+     "vi": "Đây là vở hài hay nhất trường mình!",
+     "audio": "audio/a39.mp3",
+     "say": 1.66
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "Who wrote it?",
+     "vi": "Ai viết kịch bản thế?",
+     "audio": "audio/a40.mp3",
+     "say": 0.55
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh comes out slowly.",
+     "vi": "Hải Anh từ từ bước ra.",
+     "audio": "audio/a41.mp3",
+     "say": 1.76
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "😢 📒 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "It is a sad story.",
+     "vi": "Đây là chuyện buồn ạ.",
+     "audio": "audio/a42.mp3",
+     "say": 1.21
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "It is a sad story!",
+     "vi": "Đây là chuyện buồn ạ!",
+     "audio": "audio/a43.mp3",
+     "say": 1.94
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "Yes. So sad. Ha ha ha!",
+     "vi": "Ừ. Buồn thật. Ha ha ha!",
+     "audio": "audio/a44.mp3",
+     "say": 2.93
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Minh Nam, the play is over!",
+     "vi": "Minh Nam ơi, hết kịch rồi!",
+     "audio": "audio/a45.mp3",
+     "say": 1.94
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a46.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-09-q1",
+   "type": "choice",
+   "prompt": "What is Vu in the play?",
+   "promptVi": "Vũ đóng vai gì?",
+   "img": "🌳",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A princess"
+    },
+    {
+     "text": "A king"
+    },
+    {
+     "text": "A tree"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "oops-1-09-q2",
+   "type": "choice",
+   "prompt": "Who helps Minh Nam with his words?",
+   "promptVi": "Ai nhắc lời cho Minh Nam?",
+   "img": "📒",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Hai Anh"
+    },
+    {
+     "text": "Mr Hung"
+    },
+    {
+     "text": "Bao Ngoc"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "oops-1-09-q3",
+   "type": "choice",
+   "prompt": "What gets into the tree?",
+   "promptVi": "Con gì chui vào trong cây?",
+   "img": "🐜",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "An ant"
+    },
+    {
+     "text": "A snail"
+    },
+    {
+     "text": "A cat"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "oops"
+}

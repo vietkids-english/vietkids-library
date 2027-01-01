@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-carp-dragon",
+  "strand": "A",
+  "level": "k",
+  "title": "The Carp Becomes a Dragon",
+  "titleVi": "Cá chép hóa rồng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-carp-dragon",
+  "bytes": 445680,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 532,
+      "sha": "a370e21929a260e3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 15789,
+      "sha": "3f714692b12cc002"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14156,
+      "sha": "03cc3d8dfc44ea3b"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 26829,
+      "sha": "c2b64f5a71ac9949"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 43821,
+      "sha": "d232cedb8075e394"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 17133,
+      "sha": "78fda30a2375234c"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26637,
+      "sha": "51b3c4876750f095"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 23277,
+      "sha": "3b435e4a77eb322e"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 23469,
+      "sha": "4cb7a183608fff1c"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12717,
+      "sha": "b31f353cb9a2883a"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13005,
+      "sha": "914f864e42a32dfd"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11757,
+      "sha": "df01243941ae33e6"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14253,
+      "sha": "0f5cbaf519007d78"
+    },
+    {
+      "path": "audio/w-carp.mp3",
+      "bytes": 10172,
+      "sha": "d08346ae0dff4306"
+    },
+    {
+      "path": "audio/w-dragon.mp3",
+      "bytes": 10748,
+      "sha": "203508c5599687e3"
+    },
+    {
+      "path": "audio/w-dream.mp3",
+      "bytes": 10604,
+      "sha": "1f533943580e2ca3"
+    },
+    {
+      "path": "audio/w-jump.mp3",
+      "bytes": 9740,
+      "sha": "2e3b1d9beef52b29"
+    },
+    {
+      "path": "audio/w-try.mp3",
+      "bytes": 10892,
+      "sha": "31129d2f90fd1747"
+    },
+    {
+      "path": "audio/w-waterfall.mp3",
+      "bytes": 11756,
+      "sha": "73d730e2e757af1c"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 33596,
+      "sha": "0fc2b09b6d9bbd6b"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10782,
+      "sha": "dc74d9d4007df54b"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20118,
+      "sha": "069165ba8f1d249e"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 25454,
+      "sha": "4407bdb189d3687f"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 14748,
+      "sha": "acad97dbaab1809c"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 17350,
+      "sha": "7e0c1c073e191589"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 11992,
+      "sha": "a73d1a266ac11fed"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4353,
+      "sha": "e0de69581ccf2a5d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

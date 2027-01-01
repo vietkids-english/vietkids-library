@@ -1,0 +1,759 @@
+{
+ "id": "pp-mlk",
+ "pack": "lib-pp-mlk",
+ "title": "Martin Luther King Jr.'s Dream",
+ "titleVi": "Giấc mơ của Martin Luther King Jr.",
+ "emoji": "🗣️",
+ "level": "g5",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every person is as good as any other. Brave people can change unfair rules without hurting anyone.",
+  "vi": "Không ai thua kém ai. Người dũng cảm có thể thay đổi luật bất công mà không làm đau một ai.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "dream",
+   "vi": "giấc mơ",
+   "img": "💭",
+   "audio": "audio/w-dream.mp3"
+  },
+  {
+   "word": "equal",
+   "vi": "bình đẳng",
+   "img": "⚖️",
+   "audio": "audio/w-equal.mp3"
+  },
+  {
+   "word": "law",
+   "vi": "luật",
+   "img": "📜",
+   "audio": "audio/w-law.mp3"
+  },
+  {
+   "word": "unfair",
+   "vi": "bất công",
+   "img": "💔",
+   "audio": "audio/w-unfair.mp3"
+  },
+  {
+   "word": "bus",
+   "vi": "xe buýt",
+   "img": "🚌",
+   "audio": "audio/w-bus.mp3"
+  },
+  {
+   "word": "march",
+   "vi": "tuần hành",
+   "img": "🚶",
+   "audio": "audio/w-march.mp3"
+  },
+  {
+   "word": "peaceful",
+   "vi": "ôn hòa",
+   "img": "🕊️",
+   "audio": "audio/w-peaceful.mp3"
+  },
+  {
+   "word": "speech",
+   "vi": "bài phát biểu",
+   "img": "🎤",
+   "audio": "audio/w-speech.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "👦🏿 👦 ⚽ ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1929, a baby boy was born in Atlanta, in the south of the United States.",
+     "vi": "Năm 1929, một bé trai chào đời ở Atlanta, miền Nam nước Mỹ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His name was Martin Luther King Jr., but at home people called him M.L.",
+     "vi": "Tên cậu là Martin Luther King Jr., nhưng ở nhà mọi người gọi cậu là M.L.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "M.L. loved playing, singing and using big words.",
+     "vi": "M.L. thích chơi đùa, ca hát và hay dùng những chữ thật kêu.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One of his best friends was a white boy who lived across the street.",
+     "vi": "Một trong những bạn thân nhất của cậu là một cậu bé da trắng ở bên kia đường.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They ran, shouted and played together. Their knees were always dirty.",
+     "vi": "Hai đứa chạy nhảy, hò hét, chơi cùng nhau. Đầu gối lúc nào cũng lấm lem.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, when they were six, they started school. They went to two different schools.",
+     "vi": "Rồi lên sáu, hai đứa đi học. Mỗi đứa vào một trường.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the boy said that his father would not let him play with M.L. anymore.",
+     "vi": "Ít lâu sau, cậu bạn nói bố không cho chơi với M.L. nữa.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The reason was the colour of M.L.'s skin.",
+     "vi": "Lý do là màu da của M.L.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👩🏿 🤱 ❤️ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "M.L. walked home slowly. He did not understand.",
+     "vi": "M.L. lững thững đi về. Cậu không sao hiểu nổi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Had he said something wrong? Had he broken a toy?",
+     "vi": "Mình nói gì sai chăng? Hay mình làm hỏng đồ chơi?",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, his mother sat down with him and held his hands.",
+     "vi": "Tối ấy, mẹ ngồi xuống bên cậu, nắm lấy hai bàn tay cậu.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She told him about a long, sad history. Black people had once been slaves in America.",
+     "vi": "Mẹ kể cho cậu nghe một chuyện dài và buồn. Người da đen từng bị làm nô lệ trên đất Mỹ.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slavery was over, she explained, but many unfair rules were still there.",
+     "vi": "Mẹ giải thích rằng chế độ nô lệ đã hết, nhưng nhiều lề thói bất công vẫn còn.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she told him the most important thing. He was as good as anyone.",
+     "vi": "Rồi mẹ dặn điều quan trọng nhất. Con không thua kém bất cứ ai.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "M.L. listened very carefully. The hurt did not go away that night.",
+     "vi": "M.L. lắng nghe thật chăm chú. Đêm ấy, nỗi buồn vẫn chưa nguôi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But his mother's words stayed inside him, like a small warm light.",
+     "vi": "Nhưng lời mẹ ở lại trong lòng cậu, như một đốm sáng nhỏ và ấm.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚰 🚌 🏫 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "As M.L. grew, he saw those rules everywhere.",
+     "vi": "Càng lớn, M.L. càng thấy những điều luật ấy ở khắp nơi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On hot days, there were two water fountains, one for white people and one for Black people.",
+     "vi": "Ngày nắng, có hai vòi nước uống, một cho người da trắng, một cho người da đen.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On buses, Black people had to sit at the back.",
+     "vi": "Trên xe buýt, người da đen phải ngồi phía sau.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many restaurants would not give them a seat at all.",
+     "vi": "Nhiều quán ăn còn không cho họ một chỗ ngồi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their children went to separate schools, often with older books and poorer rooms.",
+     "vi": "Con em họ học trường riêng, thường là sách cũ hơn, lớp tồi hơn.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "These laws were called segregation. They kept people apart because of skin colour.",
+     "vi": "Những luật đó gọi là phân biệt chủng tộc. Chúng tách con người ra chỉ vì màu da.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The rule was called \"separate but equal.\" It was separate, but it was not equal.",
+     "vi": "Người ta gọi đó là \"tách riêng nhưng bình đẳng\". Tách riêng thì có, bình đẳng thì không.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "M.L. saw it, remembered it and kept asking himself why.",
+     "vi": "M.L. nhìn thấy, ghi nhớ và cứ tự hỏi vì sao.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📚 ⛪ 🕊️ ~📖",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "M.L. studied hard. He was so quick that he went to college at fifteen.",
+     "vi": "M.L. học rất chăm. Cậu sáng dạ đến mức mười lăm tuổi đã vào đại học.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, he became a minister, a leader in a church, like his father.",
+     "vi": "Sau này, ông trở thành mục sư, người dẫn dắt nhà thờ, giống như cha mình.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was called Martin now, and his deep voice filled the whole room.",
+     "vi": "Giờ mọi người gọi ông là Martin, và giọng trầm của ông vang khắp gian phòng.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He also learned about Gandhi, a man in India.",
+     "vi": "Ông còn tìm hiểu về Gandhi, một người ở Ấn Độ.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gandhi had led many people against unfair rule without using weapons.",
+     "vi": "Gandhi đã dẫn dắt rất nhiều người chống lại ách cai trị bất công mà không dùng vũ khí.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Martin thought about this for a long time.",
+     "vi": "Martin suy nghĩ về điều ấy rất lâu.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Could people be strong without hitting back? Could a peaceful answer really change a law?",
+     "vi": "Có thể mạnh mẽ mà không đánh trả chăng? Một lời đáp ôn hòa có thật sự đổi được luật không?",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He believed it could. Soon he would have to show it.",
+     "vi": "Ông tin là được. Chẳng bao lâu, ông phải chứng minh điều đó.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚌 👩🏿 ✋ ~😐",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was December 1955, in the city of Montgomery.",
+     "vi": "Đó là tháng Mười hai năm 1955, tại thành phố Montgomery.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A woman named Rosa Parks got on a bus after a long day of sewing work.",
+     "vi": "Một phụ nữ tên Rosa Parks lên xe buýt sau một ngày dài làm thợ may.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sat down. The bus filled up, and a white man was left standing.",
+     "vi": "Bà ngồi xuống. Xe đông dần, và một ông da trắng không còn chỗ.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The driver told her to get up and give away her seat.",
+     "vi": "Tài xế bảo bà đứng lên nhường ghế.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Other Black riders in her row moved. Rosa Parks did not.",
+     "vi": "Những người da đen khác cùng hàng ghế đứng dậy. Rosa Parks thì không.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She was not loud. She did not push anyone. She simply stayed in her seat.",
+     "vi": "Bà không to tiếng. Bà không xô đẩy ai. Bà chỉ ngồi yên tại chỗ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Police officers came and arrested her.",
+     "vi": "Cảnh sát đến và bắt bà đi.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The news travelled quickly from house to house. Many people said that this was enough.",
+     "vi": "Tin lan rất nhanh từ nhà này sang nhà khác. Nhiều người bảo rằng thế là quá đủ rồi.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👞 🚶 🌧️ ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Black leaders asked everyone to stop riding the city buses. Martin was chosen to lead them.",
+     "vi": "Các vị đứng đầu cộng đồng da đen kêu gọi mọi người thôi đi xe buýt. Martin được chọn làm người dẫn dắt.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So people walked. They walked in the cold, in the rain and in the summer heat.",
+     "vi": "Thế là người ta đi bộ. Đi trong giá rét, trong mưa, trong cái nóng mùa hè.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some shared cars. Old people and young people got up earlier to reach work.",
+     "vi": "Có người đi nhờ xe nhau. Già trẻ đều dậy sớm hơn để kịp đi làm.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Shoes grew thin, and feet hurt. The buses rolled by, almost empty.",
+     "vi": "Giày mòn dần, chân đau nhức. Xe buýt chạy ngang, gần như trống không.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It lasted three hundred and eighty-one days. That is more than a whole year!",
+     "vi": "Chuyện kéo dài ba trăm tám mươi mốt ngày. Hơn cả một năm trời!",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, the highest court in the country said that bus segregation was against the law.",
+     "vi": "Cuối cùng, tòa án cao nhất nước phán rằng phân chia chỗ trên xe buýt là trái luật.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tired feet had won.",
+     "vi": "Những đôi chân mỏi đã chiến thắng.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏠 🌙 🕊️ ~😥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Not everyone was glad. Some people were very angry with Martin.",
+     "vi": "Không phải ai cũng mừng. Có những kẻ rất căm Martin.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One night during the boycott, someone threw a bomb at his house.",
+     "vi": "Một đêm trong thời gian tẩy chay, có kẻ ném bom vào nhà ông.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His wife and their baby daughter were inside. Luckily, nobody was hurt.",
+     "vi": "Vợ ông và con gái bé bỏng đang ở trong. May sao không ai bị thương.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Martin hurried home. A crowd of friends was waiting outside, and they were furious.",
+     "vi": "Martin vội vã trở về. Bạn bè tụ đông trước nhà, ai nấy giận sôi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some wanted to pay back the people who did it.",
+     "vi": "Có người muốn trả đũa kẻ đã làm việc đó.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His own family had just been in great danger.",
+     "vi": "Chính gia đình ông vừa gặp nguy hiểm lớn.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Still, he stood on the porch and asked them not to fight back.",
+     "vi": "Thế mà ông vẫn đứng trên hiên, xin mọi người đừng đánh trả.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He asked them to go home in peace. Slowly, one by one, they did.",
+     "vi": "Ông xin họ bình tĩnh về nhà. Chậm rãi, từng người một, họ ra về.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚶 👧🏿 👦🏿 ~✊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1963, Martin and others worked in Birmingham, a city with very hard segregation.",
+     "vi": "Năm 1963, Martin cùng nhiều người hoạt động ở Birmingham, thành phố phân biệt chủng tộc rất nặng nề.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many adults could not march, because they might lose their jobs.",
+     "vi": "Nhiều người lớn không thể đi tuần hành vì sợ mất việc.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then children and teenagers came out to march. They sang as they walked.",
+     "vi": "Thế rồi trẻ em và thiếu niên xuống đường. Các em vừa đi vừa hát.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Police used dogs and strong water from hoses, and many young people were taken to jail.",
+     "vi": "Cảnh sát dùng chó và vòi nước cực mạnh, nhiều bạn trẻ bị đưa vào trại giam.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People all over the world saw the pictures on television and in newspapers.",
+     "vi": "Người khắp thế giới nhìn thấy những hình ảnh ấy trên ti vi và báo.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many felt shocked and ashamed. How could anyone treat children like that?",
+     "vi": "Nhiều người bàng hoàng và hổ thẹn. Sao người ta có thể đối xử với trẻ em như thế?",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the city's leaders agreed to open more places to everyone.",
+     "vi": "Chẳng bao lâu, giới lãnh đạo thành phố chịu mở cửa thêm nhiều nơi cho tất cả mọi người.",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎤 👥 💭 ~🥺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the twenty-eighth of August, 1963, about two hundred and fifty thousand people came to Washington.",
+     "vi": "Ngày 28 tháng 8 năm 1963, khoảng hai trăm năm mươi nghìn người đổ về Washington.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They came by bus, by train, by car and on foot.",
+     "vi": "Họ đi xe buýt, tàu hỏa, ô tô và cả đi bộ.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Black and white people stood together in the hot sun.",
+     "vi": "Người da đen và da trắng đứng bên nhau dưới nắng gắt.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some put their tired feet in the long pool.",
+     "vi": "Có người thả đôi chân mỏi xuống hồ nước dài.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Near the end of the day, Martin stepped up to speak.",
+     "vi": "Gần cuối ngày, Martin bước lên phát biểu.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His voice rose and fell like a song. The huge crowd grew still.",
+     "vi": "Giọng ông lúc trầm lúc bổng như hát. Biển người lặng đi.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then came four words that the world still remembers: \"I Have a Dream.\"",
+     "vi": "Rồi vang lên bốn chữ mà thế giới còn nhớ mãi: \"I Have a Dream\", nghĩa là \"Tôi có một giấc mơ\".",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a dream of a fair country for every child. That speech is now famous everywhere.",
+     "vi": "Đó là giấc mơ về một đất nước công bằng cho mọi trẻ em. Bài phát biểu ấy nay cả thế giới đều biết.",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📜 🏅 🕯️ ~😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next year, 1964, a new law called the Civil Rights Act was passed.",
+     "vi": "Năm sau, 1964, một đạo luật mới ra đời, gọi là Đạo luật Dân quyền.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It said that restaurants, hotels and other public places must not turn people away because of colour.",
+     "vi": "Luật quy định quán ăn, khách sạn và các nơi công cộng không được xua đuổi ai vì màu da.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That same year, Martin won the Nobel Peace Prize. He was only thirty-five.",
+     "vi": "Cũng năm ấy, Martin được trao giải Nobel Hòa bình. Ông mới ba mươi lăm tuổi.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But his work was not finished. Many people were still poor and treated unfairly.",
+     "vi": "Nhưng công việc của ông chưa xong. Nhiều người vẫn nghèo khổ và bị đối xử bất công.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In April 1968, Martin was shot and killed. He was thirty-nine years old.",
+     "vi": "Tháng Tư năm 1968, Martin bị bắn chết. Năm ấy ông ba mươi chín tuổi.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Families cried in their homes. The whole country lost a brave voice.",
+     "vi": "Bao gia đình ngồi khóc trong nhà. Cả đất nước mất đi một tiếng nói dũng cảm.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But a dream that many people share does not die with one man.",
+     "vi": "Nhưng giấc mơ đã thành của nhiều người thì không mất đi cùng một người.",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "town",
+   "art": "💺 🤝 🏫 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, on a Monday each January, Americans remember him. Many spend the day helping others.",
+     "vi": "Ngày nay, vào một ngày thứ Hai của tháng Một, người Mỹ tưởng nhớ ông. Nhiều người dành ngày đó đi giúp người khác.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In Viet Nam, a girl called Lan heard this story at school.",
+     "vi": "Ở Việt Nam, có một cô bé tên Lan được nghe câu chuyện này ở lớp.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That week, a new girl, Hoa, came to her class.",
+     "vi": "Đúng tuần ấy, lớp em có bạn mới tên Hoa.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa spoke with an accent from far away, and two boys smiled at it.",
+     "vi": "Hoa nói giọng miền xa, và hai bạn trai cười cợt.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At lunch, Hoa stood alone, holding her bag. No one moved over.",
+     "vi": "Giờ ăn trưa, Hoa đứng một mình, ôm cái cặp. Chẳng ai nhích chỗ.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's heart beat fast. It was easier to look at her rice.",
+     "vi": "Tim Lan đập thình thịch. Cúi nhìn bát cơm thì dễ hơn nhiều.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she pulled out the chair beside her. \"Sit with me,\" said Lan.",
+     "vi": "Rồi em kéo chiếc ghế bên cạnh ra. \"Ngồi với tớ này,\" Lan nói.",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa smiled for the first time that day.",
+     "vi": "Lần đầu tiên trong ngày, Hoa mỉm cười.",
+     "audio": "audio/l85.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-mlk-q1",
+   "type": "choice",
+   "prompt": "Why did M.L.'s friend stop playing with him?",
+   "promptVi": "Vì sao bạn của M.L. thôi chơi với cậu?",
+   "img": "👦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "His father did not let him, because of skin colour."
+    },
+    {
+     "text": "His family moved to India."
+    },
+    {
+     "text": "M.L. broke his toy."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-mlk-q2",
+   "type": "choice",
+   "prompt": "What did Rosa Parks do on the bus?",
+   "promptVi": "Rosa Parks đã làm gì trên xe buýt?",
+   "img": "🚌",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "She shouted at everyone."
+    },
+    {
+     "text": "She stayed in her seat."
+    },
+    {
+     "text": "She drove the bus away."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-mlk-q3",
+   "type": "choice",
+   "prompt": "How did people win the bus boycott?",
+   "promptVi": "Người ta thắng cuộc tẩy chay xe buýt bằng cách nào?",
+   "img": "🚶",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They did not ride the buses for more than a year."
+    },
+    {
+     "text": "They bought all the buses."
+    },
+    {
+     "text": "They broke the bus windows."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-mlk-q4",
+   "type": "choice",
+   "prompt": "What did Martin ask people to do after the bomb?",
+   "promptVi": "Sau vụ ném bom, Martin xin mọi người làm gì?",
+   "img": "🕊️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Leave the city forever."
+    },
+    {
+     "text": "Go home in peace and not fight back."
+    },
+    {
+     "text": "Find the man and hit him."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-mlk-q5",
+   "type": "choice",
+   "prompt": "How was Lan like the people in Martin's dream?",
+   "promptVi": "Lan giống những người trong giấc mơ của Martin ở điểm nào?",
+   "img": "🤝",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She made a very long speech."
+    },
+    {
+     "text": "She welcomed someone who was different."
+    },
+    {
+     "text": "She walked to school for a year."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

@@ -1,0 +1,544 @@
+{
+ "id": "oops-1-07",
+ "pack": "lib-oops-1-07",
+ "title": "The Parrot Knows",
+ "titleVi": "Con vẹt biết hết",
+ "emoji": "🦜",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 7",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Keep a friend's happy secret. If a secret scares you, tell a grown-up.",
+  "vi": "Bí mật vui của bạn thì giữ kín. Bí mật làm con sợ thì hãy kể với người lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "parrot",
+   "vi": "con vẹt",
+   "img": "🦜",
+   "audio": "audio/w-parrot.mp3"
+  },
+  {
+   "word": "secret",
+   "vi": "bí mật",
+   "img": "🤫",
+   "audio": "audio/w-secret.mp3"
+  },
+  {
+   "word": "chicken",
+   "vi": "con gà",
+   "img": "🐔",
+   "audio": "audio/w-chicken.mp3"
+  },
+  {
+   "word": "teddy",
+   "vi": "gấu bông",
+   "img": "🧸",
+   "audio": "audio/w-teddy.mp3"
+  },
+  {
+   "word": "glasses",
+   "vi": "cái kính",
+   "img": "👓",
+   "audio": "audio/w-glasses.mp3"
+  },
+  {
+   "word": "biscuit",
+   "vi": "bánh quy",
+   "img": "🍪",
+   "audio": "audio/w-biscuit.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🦜 👩 🚪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Miss My has a parrot. His name is Mango.",
+     "vi": "Cô My có một con vẹt. Tên nó là Xoài.",
+     "audio": "audio/a01.mp3",
+     "say": 3.05
+    },
+    {
+     "who": "narrator",
+     "en": "This morning, Mango is in Mr Hung's room.",
+     "vi": "Sáng nay, Xoài ở trong phòng thầy Hùng.",
+     "audio": "audio/a02.mp3",
+     "say": 2.78
+    },
+    {
+     "who": "narrator",
+     "en": "Now he visits the Oops Class.",
+     "vi": "Giờ nó sang chơi với Lớp học Ối Giời Ơi.",
+     "audio": "audio/a03.mp3",
+     "say": 1.64
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Say hello, Mango.",
+     "vi": "Chào các bạn đi, Xoài.",
+     "audio": "audio/a04.mp3",
+     "say": 1.39
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "Say hello, Mango!",
+     "vi": "Chào các bạn đi, Xoài!",
+     "audio": "audio/a05.mp3",
+     "say": 1.19
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "He says what we say!",
+     "vi": "Mình nói gì nó nói nấy!",
+     "audio": "audio/a06.mp3",
+     "say": 1.2
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Yes. So be careful.",
+     "vi": "Đúng thế. Nên các con cẩn thận nhé.",
+     "audio": "audio/a07.mp3",
+     "say": 2.03
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🤫 🍰 🦜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At break time, everyone goes out. But Vu comes back.",
+     "vi": "Giờ ra chơi, ai cũng ra ngoài. Riêng Vũ quay lại.",
+     "audio": "audio/a08.mp3",
+     "say": 3.78
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Mango, can you keep a secret?",
+     "vi": "Xoài ơi, cậu giữ bí mật được không?",
+     "audio": "audio/a09.mp3",
+     "say": 1.83
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "A secret.",
+     "vi": "Bí mật.",
+     "audio": "audio/a10.mp3",
+     "say": 0.98
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "I ate Bao Ngoc's cake. It was so good.",
+     "vi": "Tớ ăn mất bánh của Bảo Ngọc rồi. Ngon cực.",
+     "audio": "audio/a11.mp3",
+     "say": 2.74
+    },
+    {
+     "who": "narrator",
+     "en": "Mango nods. He looks like a very good friend.",
+     "vi": "Xoài gật đầu. Trông nó đúng là bạn tốt.",
+     "audio": "audio/a12.mp3",
+     "say": 2.9
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐔 🧸 🦜",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Mango, I love bugs. I love snakes. But I am scared of chickens.",
+     "vi": "Xoài ơi, tớ mê sâu bọ, mê cả rắn. Nhưng tớ sợ gà.",
+     "audio": "audio/a13.mp3",
+     "say": 4.7
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "Scared of chickens!",
+     "vi": "Sợ gà!",
+     "audio": "audio/a14.mp3",
+     "say": 1.2
+    },
+    {
+     "who": "narrator",
+     "en": "Then Minh Nam comes. He looks left. He looks right.",
+     "vi": "Rồi đến lượt Minh Nam. Bạn ngó trái. Ngó phải.",
+     "audio": "audio/a15.mp3",
+     "say": 2.83
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "I am a very strong man. But at night...",
+     "vi": "Tớ là đàn ông rất mạnh mẽ. Nhưng buổi tối...",
+     "audio": "audio/a16.mp3",
+     "say": 2.38
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "I sleep with my teddy. His name is Bobo.",
+     "vi": "Tớ ôm gấu bông đi ngủ. Nó tên là Bobo.",
+     "audio": "audio/a17.mp3",
+     "say": 2.29
+    },
+    {
+     "who": "narrator",
+     "en": "Mango nods again.",
+     "vi": "Xoài lại gật đầu.",
+     "audio": "audio/a18.mp3",
+     "say": 1.59
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🦜 🍰 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Hey! Where is my cake?",
+     "vi": "Này! Bánh của tớ đâu rồi?",
+     "audio": "audio/a19.mp3",
+     "say": 1.72
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Cake? What cake? I don't know any cake!",
+     "vi": "Bánh á? Bánh nào? Tớ có biết bánh nào đâu!",
+     "audio": "audio/a20.mp3",
+     "say": 3.32
+    },
+    {
+     "who": "narrator",
+     "en": "Mango opens his mouth.",
+     "vi": "Xoài há mỏ.",
+     "audio": "audio/a21.mp3",
+     "say": 1.11
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "No, no! Say hello, Mango!",
+     "vi": "Đừng, đừng! Chào đi, Xoài!",
+     "audio": "audio/a22.mp3",
+     "say": 2.08
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "Hello, Mango!",
+     "vi": "Xin chào, Xoài!",
+     "audio": "audio/a23.mp3",
+     "say": 1.75
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🦜 📢 😳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now it is maths time. It is very quiet.",
+     "vi": "Đến giờ Toán. Lớp im phăng phắc.",
+     "audio": "audio/a24.mp3",
+     "say": 3.05
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "I ate Bao Ngoc's cake! It was so good!",
+     "vi": "Tớ ăn mất bánh của Bảo Ngọc rồi! Ngon cực!",
+     "audio": "audio/a25.mp3",
+     "say": 2.58
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Vu! That was my cake!",
+     "vi": "Vũ! Bánh đó là của tớ!",
+     "audio": "audio/a26.mp3",
+     "say": 1.96
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "I am scared of chickens!",
+     "vi": "Tớ sợ gà!",
+     "audio": "audio/a27.mp3",
+     "say": 1.51
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa goes under his desk.",
+     "vi": "Khoa chui xuống gầm bàn.",
+     "audio": "audio/a28.mp3",
+     "say": 1.33
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "I sleep with my teddy! Bobo, Bobo!",
+     "vi": "Tớ ôm gấu bông đi ngủ! Bobo, Bobo!",
+     "audio": "audio/a29.mp3",
+     "say": 2.56
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "That bird is lying! ... His name is not Bobo Bobo.",
+     "vi": "Con chim này nói dối! ... Nó tên Bobo thôi, không phải Bobo Bobo.",
+     "audio": "audio/a30.mp3",
+     "say": 3.4
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "😂 🤝 🦜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nobody talks. Then Hai Anh says, very quietly...",
+     "vi": "Cả lớp im re. Rồi Hải Anh nói rất khẽ...",
+     "audio": "audio/a31.mp3",
+     "say": 3.48
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "I have a teddy too.",
+     "vi": "Tớ cũng có gấu bông.",
+     "audio": "audio/a32.mp3",
+     "say": 1.28
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Me too. I have three.",
+     "vi": "Tớ cũng thế. Tớ có ba con.",
+     "audio": "audio/a33.mp3",
+     "say": 1.72
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "And my grandpa is scared of chickens.",
+     "vi": "Ông tớ cũng sợ gà.",
+     "audio": "audio/a34.mp3",
+     "say": 1.93
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Bao Ngoc, I am sorry. Tomorrow I will bring you a cake.",
+     "vi": "Bảo Ngọc ơi, tớ xin lỗi. Mai tớ mang bánh đền cậu.",
+     "audio": "audio/a35.mp3",
+     "say": 3.06
+    },
+    {
+     "who": "narrator",
+     "en": "Now everyone laughs. Everyone has a secret.",
+     "vi": "Giờ cả lớp cười ồ. Ai mà chẳng có bí mật.",
+     "audio": "audio/a36.mp3",
+     "say": 3.39
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👓 🎵 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Mango, that is not nice. We must keep a friend's secret.",
+     "vi": "Xoài, thế là không hay. Bí mật của bạn thì phải giữ kín.",
+     "audio": "audio/a37.mp3",
+     "say": 4.13
+    },
+    {
+     "who": "narrator",
+     "en": "Then Mango talks like Miss My.",
+     "vi": "Thế là Xoài nhại giọng cô My.",
+     "audio": "audio/a38.mp3",
+     "say": 1.81
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "Where are my glasses? Oh! On my head!",
+     "vi": "Kính của tôi đâu? Ôi! Ngay trên đầu!",
+     "audio": "audio/a39.mp3",
+     "say": 3.4
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Mango, no!",
+     "vi": "Xoài, đừng!",
+     "audio": "audio/a40.mp3",
+     "say": 1.16
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "I love pop music! La la la!",
+     "vi": "Tôi mê nhạc trẻ! La la la!",
+     "audio": "audio/a41.mp3",
+     "say": 3.19
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "That is... not me.",
+     "vi": "Cái đó... không phải cô đâu.",
+     "audio": "audio/a42.mp3",
+     "say": 1.58
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👨 🦜 🍪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After school, Mr Hung comes to see Mango.",
+     "vi": "Tan học, thầy Hùng ghé sang xem Xoài.",
+     "audio": "audio/a43.mp3",
+     "say": 3.0
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "What a clever bird. I am happy that I have no secrets.",
+     "vi": "Con chim khôn quá. May mà thầy chẳng có bí mật gì.",
+     "audio": "audio/a44.mp3",
+     "say": 3.66
+    },
+    {
+     "who": "narrator",
+     "en": "Mango looks at him. Then Mango talks like Mr Hung.",
+     "vi": "Xoài nhìn thầy. Rồi nó nhại giọng thầy Hùng.",
+     "audio": "audio/a45.mp3",
+     "say": 3.33
+    },
+    {
+     "who": "narrator",
+     "name": "Mango",
+     "en": "One more biscuit. Nobody can see me. Yum, yum!",
+     "vi": "Thêm một cái bánh quy nữa. Không ai thấy đâu. Ngon, ngon!",
+     "audio": "audio/a46.mp3",
+     "say": 3.89
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "Mango... we can talk about this.",
+     "vi": "Xoài à... mình nói chuyện chút nhé.",
+     "audio": "audio/a47.mp3",
+     "say": 1.99
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a48.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-07-q1",
+   "type": "choice",
+   "prompt": "What is Khoa scared of?",
+   "promptVi": "Khoa sợ con gì?",
+   "img": "🐔",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Bugs"
+    },
+    {
+     "text": "Chickens"
+    },
+    {
+     "text": "Snakes"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-07-q2",
+   "type": "choice",
+   "prompt": "Who sleeps with a teddy called Bobo?",
+   "promptVi": "Ai ôm gấu bông Bobo đi ngủ?",
+   "img": "🧸",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Vu"
+    },
+    {
+     "text": "Minh Nam"
+    },
+    {
+     "text": "Mr Hung"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-07-q3",
+   "type": "choice",
+   "prompt": "Where are Miss My's glasses?",
+   "promptVi": "Kính của cô My ở đâu?",
+   "img": "👓",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "On her head"
+    },
+    {
+     "text": "On the desk"
+    },
+    {
+     "text": "In her bag"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "oops"
+}

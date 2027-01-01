@@ -1,0 +1,644 @@
+{
+ "id": "eighty-days-2",
+ "pack": "lib-eighty-days-2",
+ "title": "Eighty Days 2: The Man in Suez",
+ "titleVi": "80 ngày vòng quanh thế giới 2: Người đàn ông ở Suez",
+ "emoji": "🕵️",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1872)",
+ "originVi": "Tiểu thuyết của Jules Verne (1872) · Chương 2",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Do not be too quick to think that someone is bad.",
+  "vi": "Đừng vội cho rằng ai đó là người xấu.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "passport",
+   "vi": "hộ chiếu",
+   "img": "🛂",
+   "audio": "audio/w-passport.mp3"
+  },
+  {
+   "word": "telegram",
+   "vi": "bức điện tín",
+   "img": "📨",
+   "audio": "audio/w-telegram.mp3"
+  },
+  {
+   "word": "warrant",
+   "vi": "lệnh bắt",
+   "img": "📜",
+   "audio": "audio/w-warrant.mp3"
+  },
+  {
+   "word": "port",
+   "vi": "cảng",
+   "img": "⚓",
+   "audio": "audio/w-port.mp3"
+  },
+  {
+   "word": "passenger",
+   "vi": "hành khách",
+   "img": "🧳",
+   "audio": "audio/w-passenger.mp3"
+  },
+  {
+   "word": "temple",
+   "vi": "ngôi đền",
+   "img": "🛕",
+   "audio": "audio/w-temple.mp3"
+  },
+  {
+   "word": "barefoot",
+   "vi": "chân trần",
+   "img": "🦶",
+   "audio": "audio/w-barefoot.mp3"
+  },
+  {
+   "word": "priest",
+   "vi": "thầy tư tế",
+   "img": "🙏",
+   "audio": "audio/w-priest.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "⚓ 🕵️ 🚢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg was racing around the world in eighty days. But the London police thought he was the bank thief!",
+     "vi": "Ông Fogg đang chạy đua vòng quanh thế giới trong tám mươi ngày. Nhưng cảnh sát Luân Đôn lại tưởng ông là tên trộm ngân hàng!",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the ninth of October, a small thin man was walking up and down the port of Suez, in Egypt.",
+     "vi": "Ngày mùng chín tháng Mười, một người đàn ông nhỏ thó đi đi lại lại ở cảng Suez, Ai Cập.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His name was Fix. He was a detective, and he could not stand still for one second.",
+     "vi": "Tên ông ta là Fix. Ông ta là thám tử, và không thể đứng yên lấy một giây.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The thief will come this way,\" he said to himself. \"I can smell him!\"",
+     "vi": "\"Tên trộm thế nào cũng đi qua đây,\" ông ta lẩm bẩm. \"Ta đánh hơi thấy hắn rồi!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Bank of England promised a big prize to the man who caught the thief. Fix wanted it very badly.",
+     "vi": "Ngân hàng Anh hứa thưởng lớn cho người bắt được tên trộm. Fix thèm món tiền thưởng ấy lắm.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, a black ship came slowly into the port. Fix stared hard at every face.",
+     "vi": "Cuối cùng, một con tàu màu đen từ từ cập cảng. Fix nhìn chằm chằm vào từng khuôn mặt.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🛂 👨 🕵️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One passenger jumped off the ship and pushed through the crowd. It was Passepartout, with a passport in his hand.",
+     "vi": "Một hành khách nhảy xuống tàu và chen qua đám đông. Đó là Passepartout, tay cầm một cuốn hộ chiếu.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Excuse me, sir,\" he said politely to the small man. \"Where can I get a stamp for this passport?\"",
+     "vi": "\"Xin lỗi ông,\" anh lễ phép hỏi người đàn ông nhỏ thó. \"Tôi có thể xin đóng dấu hộ chiếu này ở đâu ạ?\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix took the passport and opened it. There was a short description of its owner inside.",
+     "vi": "Fix cầm lấy cuốn hộ chiếu và mở ra. Bên trong có mấy dòng tả hình dáng người chủ.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tall. About forty years old. Light brown hair. Very calm face.",
+     "vi": "Dáng cao. Chừng bốn mươi tuổi. Tóc nâu nhạt. Vẻ mặt rất điềm tĩnh.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix's hands began to shake. The police used exactly the same words for the bank thief!",
+     "vi": "Tay Fix bắt đầu run. Cảnh sát cũng tả tên trộm ngân hàng giống hệt thế này!",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is this your passport?\" he asked.",
+     "vi": "\"Đây là hộ chiếu của anh à?\" ông ta hỏi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no, it is my master's. He is still on the ship.\"",
+     "vi": "\"Ồ không, của ông chủ tôi. Ông ấy còn ở trên tàu.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then your master must go to the British consul himself,\" said Fix quickly.",
+     "vi": "\"Thế thì ông chủ anh phải tự đến gặp lãnh sự Anh,\" Fix nói vội.",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🛂 🎩 🕵️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Fix ran ahead to the office of the consul, who helped British travellers. \"Do not give that man a stamp!\" he whispered.",
+     "vi": "Fix chạy trước đến phòng làm việc của ông lãnh sự, người giúp đỡ khách du lịch Anh. \"Ngài đừng đóng dấu cho người đó!\" ông ta thì thầm.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is his passport false?\" asked the consul.",
+     "vi": "\"Hộ chiếu của ông ấy giả à?\" ông lãnh sự hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well, no. It is a good passport.\"",
+     "vi": "\"À, không. Hộ chiếu thật.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I cannot say no,\" said the consul, and he shrugged.",
+     "vi": "\"Thế thì tôi không thể từ chối,\" ông lãnh sự nói rồi nhún vai.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A minute later, Mr. Fogg came in. He did not need a stamp, but he wanted to prove that he was here.",
+     "vi": "Một phút sau, ông Fogg bước vào. Ông không bắt buộc phải xin dấu, nhưng ông muốn có bằng chứng mình đã đến đây.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bang! The consul stamped the page. Mr. Fogg thanked him, bowed and walked out.",
+     "vi": "Cộp! Ông lãnh sự đóng dấu lên trang giấy. Ông Fogg cảm ơn, cúi chào rồi đi ra.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did you see his face?\" cried Fix. \"So calm! Only a great thief can be so calm!\"",
+     "vi": "\"Ngài thấy mặt hắn chưa?\" Fix kêu lên. \"Tỉnh bơ! Chỉ có tên trộm siêu hạng mới tỉnh bơ được thế!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Or an honest man,\" said the consul.",
+     "vi": "\"Hoặc một người lương thiện,\" ông lãnh sự đáp.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📨 📜 🕵️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Fix did not listen. He ran to the telegram office and sent a short message to London.",
+     "vi": "Fix chẳng nghe. Ông ta chạy đến phòng điện tín và đánh một bức điện ngắn về Luân Đôn.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have found the bank thief,\" he wrote. \"Send a warrant to Bombay at once.\"",
+     "vi": "\"Tôi đã tìm ra tên trộm ngân hàng,\" ông ta viết. \"Gửi ngay lệnh bắt đến Bombay.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A warrant is a paper from a judge. Without it, Fix could not arrest anyone.",
+     "vi": "Lệnh bắt là tờ giấy do quan tòa cấp. Không có nó, Fix không được phép bắt ai cả.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he bought a ticket, took a small bag and got on the same ship, the Mongolia.",
+     "vi": "Rồi ông ta mua vé, xách một túi nhỏ và lên đúng con tàu ấy, tàu Mongolia.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sail to India, Mr. Fogg,\" he said, and he rubbed his thin hands. \"The law will be waiting for you there!\"",
+     "vi": "\"Cứ đi Ấn Độ đi, ông Fogg,\" ông ta vừa nói vừa xoa đôi tay gầy. \"Pháp luật sẽ đợi ông ở đó!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ship's whistle blew. Suez grew smaller and smaller behind them.",
+     "vi": "Tàu rúc còi. Cảng Suez lùi dần, nhỏ dần phía sau.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚢 👨 🕵️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Passepartout saw the small man on the deck. He was very happy.",
+     "vi": "Sáng hôm sau, Passepartout trông thấy người đàn ông nhỏ thó trên boong. Anh mừng lắm.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My friend from Suez!\" he cried. \"Are you going to Bombay too? What luck!\"",
+     "vi": "\"Ông bạn ở Suez đây rồi!\" anh reo lên. \"Ông cũng đi Bombay à? May quá!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix smiled and ordered two glasses of cold orange juice. Then he began to ask questions.",
+     "vi": "Fix mỉm cười, gọi hai cốc nước cam mát lạnh. Rồi ông ta bắt đầu dò hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your master travels very fast. Does he have important business?\"",
+     "vi": "\"Ông chủ anh đi gấp thế. Chắc có việc quan trọng?\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He says it is a bet. Around the world in eighty days! I think it is a little crazy.\"",
+     "vi": "\"Ông ấy bảo là cá cược. Vòng quanh thế giới trong tám mươi ngày! Tôi thấy cũng hơi điên.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I see. And is he rich?\"",
+     "vi": "\"Ra thế. Ông ấy có giàu không?\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very rich! He carries a bag full of new bank notes. He spends them like water.\"",
+     "vi": "\"Giàu lắm! Ông ấy mang một túi đầy tiền mới tinh. Tiêu như nước.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"New bank notes,\" Fix said slowly. \"How very interesting.\"",
+     "vi": "\"Tiền mới tinh,\" Fix nói chậm rãi. \"Thú vị đấy.\"",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "⌚ 👨 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At noon, the sun was high and hot. Fix looked at Passepartout's big silver watch.",
+     "vi": "Đến trưa, nắng đứng bóng, nóng rực. Fix liếc nhìn chiếc đồng hồ bạc to của Passepartout.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your watch is wrong,\" he said. \"It shows London time. You must put it forward.\"",
+     "vi": "\"Đồng hồ anh sai rồi,\" ông ta nói. \"Nó đang chỉ giờ Luân Đôn. Anh phải vặn nó nhanh lên.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Change my watch? Never!\" cried Passepartout. \"This watch was my great-grandfather's. It is never wrong!\"",
+     "vi": "\"Vặn đồng hồ của tôi ư? Không đời nào!\" Passepartout kêu lên. \"Nó là của cụ nội tôi để lại. Nó chưa sai bao giờ!\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But look at the sun. It is noon here.\"",
+     "vi": "\"Nhưng anh nhìn mặt trời xem. Ở đây đang là giữa trưa.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then the sun is wrong,\" said Passepartout, and he patted his watch.",
+     "vi": "\"Thế thì mặt trời sai,\" Passepartout nói và vỗ nhẹ lên chiếc đồng hồ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One day, the sun will come round and agree with me. You will see!\"",
+     "vi": "\"Rồi sẽ có ngày mặt trời quay lại mà đồng ý với tôi. Ông cứ chờ xem!\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix shook his head. This man would never listen!",
+     "vi": "Fix lắc đầu. Anh chàng này đúng là chẳng chịu nghe ai!",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚢 🌊 🎩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The wind was good and the sea was calm. Mr. Fogg did not look at the sea at all. He played cards.",
+     "vi": "Gió thuận, biển lặng. Ông Fogg chẳng buồn ngắm biển. Ông ngồi chơi bài.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the twentieth of October, the Mongolia reached Bombay. It was two days early!",
+     "vi": "Ngày hai mươi tháng Mười, tàu Mongolia cập bến Bombay. Sớm hẳn hai ngày!",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg opened his notebook and wrote, \"Two days saved.\" He did not smile.",
+     "vi": "Ông Fogg mở sổ và ghi: \"Dôi ra hai ngày.\" Ông không hề mỉm cười.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The train to Calcutta leaves at eight o'clock tonight,\" he told Passepartout. \"Please buy some shirts. Be on time.\"",
+     "vi": "\"Tám giờ tối nay có tàu đi Calcutta,\" ông bảo Passepartout. \"Anh đi mua mấy cái áo sơ mi. Nhớ đúng giờ.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix, meanwhile, ran to the police station. \"Where is my warrant?\" he asked.",
+     "vi": "Trong khi đó, Fix chạy đến đồn cảnh sát. \"Lệnh bắt của tôi đâu?\" ông ta hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What warrant?\" said a policeman. \"Nothing has come from London.\"",
+     "vi": "\"Lệnh bắt nào?\" một viên cảnh sát đáp. \"Chẳng có gì từ Luân Đôn gửi sang cả.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix nearly ate his hat.",
+     "vi": "Fix tức đến mức muốn nhai luôn cái mũ.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🛕 👨 👞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Passepartout bought the shirts. Then he still had some time, so he went for a walk.",
+     "vi": "Passepartout mua áo xong. Vẫn còn thời gian, anh bèn đi dạo.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He saw bright markets, smelled sweet spices and heard drums and bells. Everything was new to him.",
+     "vi": "Anh ngắm những khu chợ rực rỡ, hít mùi gia vị thơm, nghe tiếng trống tiếng chuông. Cái gì cũng mới lạ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he saw a beautiful temple on a hill. Its door was open, and he walked straight in.",
+     "vi": "Rồi anh thấy một ngôi đền tuyệt đẹp trên đồi. Cửa mở, thế là anh đi thẳng vào.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside, it was cool and quiet. There were flowers and little lamps, and gold shone on the walls.",
+     "vi": "Bên trong mát mẻ, yên tĩnh. Có hoa, có những ngọn đèn nhỏ, và vàng lấp lánh trên tường.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How beautiful!\" he whispered. He did not know one important rule.",
+     "vi": "\"Đẹp quá!\" anh thì thầm. Anh không biết một quy tắc quan trọng.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People must take off their shoes before they enter this holy place. Passepartout was still wearing his.",
+     "vi": "Ai vào nơi linh thiêng này cũng phải cởi giày ở ngoài. Passepartout thì vẫn đi nguyên giày.",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🛕 🏃 👞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An old priest saw the shoes. His eyes grew wide. \"Shoes! Shoes in the temple!\" he cried.",
+     "vi": "Một thầy tư tế già trông thấy đôi giày. Mắt thầy mở to. \"Giày! Đi giày vào đền!\" thầy kêu lên.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two young men ran to help the priest. Passepartout did not understand a word, but he understood their faces.",
+     "vi": "Hai thanh niên chạy đến giúp thầy. Passepartout không hiểu một chữ nào, nhưng nhìn mặt họ thì anh hiểu.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry! So sorry!\" he cried. He ran around one column, then around another.",
+     "vi": "\"Xin lỗi! Tôi xin lỗi!\" anh kêu. Anh chạy vòng qua cột này, lại vòng qua cột kia.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One man caught his left foot. Off came one shoe. The other man caught his right foot.",
+     "vi": "Một người chộp được chân trái của anh. Tuột mất một chiếc giày. Người kia chộp chân phải.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout flew down the steps without his shoes, and without his parcel of shirts too.",
+     "vi": "Passepartout phóng xuống bậc thềm, mất cả giày lẫn gói áo sơ mi.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚂 🦶 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At five minutes to eight, Passepartout reached the station. He was hot, dusty and barefoot.",
+     "vi": "Tám giờ kém năm, Passepartout đến được nhà ga. Người nóng hầm hập, đầy bụi và đi chân trần.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg looked at his feet. \"I think you have lost something,\" he said.",
+     "vi": "Ông Fogg nhìn xuống chân anh. \"Hình như anh đánh mất cái gì,\" ông nói.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout told him the whole story. \"I did not know the rule, sir. I feel very bad.\"",
+     "vi": "Passepartout kể hết đầu đuôi. \"Thưa ông, tôi không biết quy tắc ấy. Tôi áy náy lắm.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then remember it,\" said Mr. Fogg. \"Every house has its rules. Please do not do it again.\"",
+     "vi": "\"Vậy thì hãy nhớ lấy,\" ông Fogg nói. \"Nhà nào cũng có phép tắc của nhà ấy. Đừng để tái phạm.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Behind a post, Fix heard every word. A slow smile came to his face.",
+     "vi": "Nấp sau cây cột, Fix nghe không sót một lời. Mặt ông ta từ từ nở một nụ cười.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A broken rule in India,\" he thought. \"Now I have a plan. I can stop them without my London paper!\"",
+     "vi": "\"Phạm luật ngay trên đất Ấn Độ,\" ông ta nghĩ. \"Ta có kế rồi. Chẳng cần tờ lệnh từ Luân Đôn, ta vẫn giữ chân được chúng!\"",
+     "audio": "audio/l67.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "eighty-days-2-q1",
+   "type": "choice",
+   "prompt": "Why did Fix think that Mr. Fogg was the thief?",
+   "promptVi": "Vì sao Fix cho rằng ông Fogg là tên trộm?",
+   "img": "🕵️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He saw Mr. Fogg take money from a bank."
+    },
+    {
+     "text": "The words in the passport matched the thief."
+    },
+    {
+     "text": "The consul told him so."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-2-q2",
+   "type": "choice",
+   "prompt": "What did Fix need before he could arrest Mr. Fogg?",
+   "promptVi": "Fix cần gì thì mới được bắt ông Fogg?",
+   "img": "📜",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A ticket to India."
+    },
+    {
+     "text": "A warrant from a judge."
+    },
+    {
+     "text": "A new passport."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-2-q3",
+   "type": "choice",
+   "prompt": "Why did Passepartout not change his watch?",
+   "promptVi": "Vì sao Passepartout không chỉnh đồng hồ?",
+   "img": "⌚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He believed his watch was never wrong."
+    },
+    {
+     "text": "The watch was broken."
+    },
+    {
+     "text": "Mr. Fogg told him not to."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-2-q4",
+   "type": "choice",
+   "prompt": "What mistake did Passepartout make in the temple?",
+   "promptVi": "Passepartout mắc lỗi gì trong đền?",
+   "img": "🛕",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He walked in with his shoes on."
+    },
+    {
+     "text": "He took a flower."
+    },
+    {
+     "text": "He rang a big bell."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-2-q5",
+   "type": "choice",
+   "prompt": "Why did Fix smile at the station?",
+   "promptVi": "Vì sao Fix mỉm cười ở nhà ga?",
+   "img": "🙂",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "His warrant had arrived."
+    },
+    {
+     "text": "He could use the temple story to stop them."
+    },
+    {
+     "text": "He liked Passepartout's bare feet."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

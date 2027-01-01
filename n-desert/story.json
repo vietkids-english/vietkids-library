@@ -1,0 +1,502 @@
+{
+ "id": "n-desert",
+ "pack": "lib-n-desert",
+ "title": "Life in the Desert",
+ "titleVi": "Sự sống ở sa mạc",
+ "emoji": "🌵",
+ "level": "g3",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The desert is very hot by day and cold at night.",
+  "vi": "Sa mạc ban ngày rất nóng, ban đêm lại lạnh.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "desert",
+   "vi": "sa mạc",
+   "img": "🏜️",
+   "audio": "audio/w-desert.mp3"
+  },
+  {
+   "word": "camel",
+   "vi": "lạc đà",
+   "img": "🐪",
+   "audio": "audio/w-camel.mp3"
+  },
+  {
+   "word": "sweat",
+   "vi": "đổ mồ hôi",
+   "img": "💦",
+   "audio": "audio/w-sweat.mp3"
+  },
+  {
+   "word": "hump",
+   "vi": "cái bướu",
+   "img": "🐫",
+   "audio": "audio/w-hump.mp3"
+  },
+  {
+   "word": "fat",
+   "vi": "mỡ",
+   "img": "🥓",
+   "audio": "audio/w-fat.mp3"
+  },
+  {
+   "word": "sand",
+   "vi": "cát",
+   "img": "⏳",
+   "audio": "audio/w-sand.mp3"
+  },
+  {
+   "word": "fox",
+   "vi": "con cáo",
+   "img": "🦊",
+   "audio": "audio/w-fox.mp3"
+  },
+  {
+   "word": "cactus",
+   "vi": "cây xương rồng",
+   "img": "🌵",
+   "audio": "audio/w-cactus.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "desert",
+   "art": "🌵 🏜️ 🐫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is a hot night, and Leo is in bed.",
+     "vi": "Đêm nóng nực, Leo nằm trên giường.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He closes his eyes. Now he is in the Sahara desert!",
+     "vi": "Bạn nhắm mắt lại. Thế là bạn đã ở sa mạc Sahara!",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sun is big, and the sand is very hot.",
+     "vi": "Mặt trời to đùng, còn cát thì nóng bỏng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hot, hot, hot!\" says Leo. Sweat runs down his nose.",
+     "vi": "\"Nóng, nóng, nóng!\" Leo kêu. Mồ hôi chảy ròng ròng xuống mũi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello,\" says a deep voice. \"I am Camel.\"",
+     "vi": "\"Chào cậu,\" một giọng ồm ồm cất lên. \"Tớ là Lạc Đà.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A camel that can talk!\" says Leo.",
+     "vi": "\"Lạc đà biết nói kìa!\" Leo reo lên.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A boy that can melt!\" says Camel.",
+     "vi": "\"Cậu bé biết tan chảy kìa!\" Lạc Đà đáp.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🐪 ❓ 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo gets on Camel's back. Up and down they go.",
+     "vi": "Leo trèo lên lưng Lạc Đà. Hai bạn đi lắc la lắc lư.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is your hump full of water?\" asks Leo.",
+     "vi": "\"Bướu của cậu chứa đầy nước hả?\" Leo hỏi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Camel stops and rolls its eyes.",
+     "vi": "Lạc Đà đứng lại, đảo mắt một vòng.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everyone asks that!\" says Camel.",
+     "vi": "\"Ai cũng hỏi câu ấy!\" Lạc Đà than.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My hump is full of fat, not water.\"",
+     "vi": "\"Bướu của tớ chứa mỡ, không chứa nước.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When there is no food, my body uses the fat.\"",
+     "vi": "\"Khi không có gì ăn, người tớ lấy mỡ ra dùng.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So it is your lunch box!\" says Leo.",
+     "vi": "\"Vậy đó là hộp cơm của cậu!\" Leo nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, and you are sitting on it.\"",
+     "vi": "\"Đúng, và cậu đang ngồi lên nó đấy.\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🌬️ 🥽 🐫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then a strong wind comes.",
+     "vi": "Bỗng một cơn gió mạnh ập tới.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sand flies everywhere.",
+     "vi": "Cát bay mù mịt khắp nơi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My eyes!\" shouts Leo.",
+     "vi": "\"Mắt tớ!\" Leo hét lên.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Camel just walks on.",
+     "vi": "Lạc Đà vẫn thản nhiên bước đi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have long eyelashes,\" says Camel. \"They keep the sand out.\"",
+     "vi": "\"Tớ có lông mi dài,\" Lạc Đà nói. \"Chúng chắn cát cho tớ.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can close my nose too.\"",
+     "vi": "\"Tớ còn khép được cả lỗ mũi nữa.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo has no long eyelashes.",
+     "vi": "Leo làm gì có lông mi dài.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he puts on his swimming goggles.",
+     "vi": "Thế là bạn đeo kính bơi vào.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now you look like a frog,\" says Camel.",
+     "vi": "\"Trông cậu giống con ếch quá,\" Lạc Đà bảo.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🦊 👂 🌅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the evening, they see a tiny fox with huge ears.",
+     "vi": "Chiều tối, hai bạn gặp một chú cáo bé xíu, tai to tướng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is a fennec fox,\" says Camel.",
+     "vi": "\"Đây là cáo fennec,\" Lạc Đà giới thiệu.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why are your ears so big?\" asks Leo.",
+     "vi": "\"Sao tai cậu to thế?\" Leo hỏi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I hear little animals under the sand,\" says the fox.",
+     "vi": "\"Tớ nghe được những con vật nhỏ dưới cát,\" cáo đáp.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My big ears help me stay cool too.\"",
+     "vi": "\"Đôi tai to còn giúp tớ mát nữa.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo holds his own ears and pulls.",
+     "vi": "Leo nắm lấy hai tai mình mà kéo.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are they bigger now?\" he asks.",
+     "vi": "\"Giờ tai tớ to hơn chưa?\" bạn hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, only red,\" says the fox.",
+     "vi": "\"Chưa, chỉ đỏ hơn thôi,\" cáo trả lời.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🌙 ⭐ 🦎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Night comes, and the desert gets very cold.",
+     "vi": "Đêm xuống, sa mạc lạnh buốt.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cold, cold, cold!\" says Leo.",
+     "vi": "\"Lạnh, lạnh, lạnh!\" Leo xuýt xoa.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sits close to Camel's warm side.",
+     "vi": "Bạn ngồi nép vào sườn ấm của Lạc Đà.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now many animals come out to look for food.",
+     "vi": "Lúc này nhiều con vật ra ngoài đi kiếm ăn.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They hide from the sun all day.",
+     "vi": "Cả ngày chúng trốn nắng.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo sees a lizard, a beetle and the little fox.",
+     "vi": "Leo thấy một con thằn lằn, một con bọ và chú cáo nhỏ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Up in the sky, there are so many stars.",
+     "vi": "Trên trời, ôi chao là nhiều sao.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good night, Camel,\" says Leo.",
+     "vi": "\"Chúc Lạc Đà ngủ ngon,\" Leo nói.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🛏️ 💧 🌵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo wakes up. The fan is off, and he is very hot.",
+     "vi": "Leo tỉnh giấc. Quạt đã tắt, người bạn nóng hầm hập.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mum comes in with a big jug of water.",
+     "vi": "Mẹ bưng vào một bình nước to.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hot, hot, hot!\" says Leo, and he drinks.",
+     "vi": "\"Nóng, nóng, nóng!\" Leo kêu, rồi uống ừng ực.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks at the little cactus by the window.",
+     "vi": "Bạn nhìn cây xương rồng nhỏ bên cửa sổ.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gives it a little water, not too much.",
+     "vi": "Bạn rót cho nó một chút nước, không nhiều quá.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum, is a camel's hump full of water?\" he asks.",
+     "vi": "\"Mẹ ơi, bướu lạc đà có chứa đầy nước không ạ?\" bạn hỏi.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I think so,\" says Mum.",
+     "vi": "\"Mẹ nghĩ là có,\" mẹ đáp.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo rolls his eyes. \"Everyone says that!\"",
+     "vi": "Leo đảo mắt một vòng. \"Ai cũng nói thế!\"",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-desert-q1",
+   "type": "choice",
+   "prompt": "What is in a camel's hump?",
+   "promptVi": "Trong bướu lạc đà có gì?",
+   "img": "🐪",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Water"
+    },
+    {
+     "text": "Fat"
+    },
+    {
+     "text": "Sand"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-desert-q2",
+   "type": "choice",
+   "prompt": "What keeps the sand out of Camel's eyes?",
+   "promptVi": "Cái gì chắn cát cho mắt Lạc Đà?",
+   "img": "👁️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Long eyelashes"
+    },
+    {
+     "text": "Swimming goggles"
+    },
+    {
+     "text": "Big ears"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-desert-q3",
+   "type": "choice",
+   "prompt": "How do big ears help the fennec fox?",
+   "promptVi": "Tai to giúp cáo fennec thế nào?",
+   "img": "🦊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It can carry water."
+    },
+    {
+     "text": "It can fly."
+    },
+    {
+     "text": "It can hear well and stay cool."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-desert-q4",
+   "type": "choice",
+   "prompt": "Why do many desert animals come out at night?",
+   "promptVi": "Vì sao nhiều con vật sa mạc ra ngoài ban đêm?",
+   "img": "🌙",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They want to see Leo."
+    },
+    {
+     "text": "It is not so hot then."
+    },
+    {
+     "text": "The sand is wet then."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-desert-q5",
+   "type": "choice",
+   "prompt": "Where is the little cactus?",
+   "promptVi": "Cây xương rồng nhỏ ở đâu?",
+   "img": "🌵",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "On Camel's back"
+    },
+    {
+     "text": "By the window at home"
+    },
+    {
+     "text": "Under the fox's ears"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

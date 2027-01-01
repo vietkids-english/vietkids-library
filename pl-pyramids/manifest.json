@@ -1,0 +1,133 @@
+{
+  "id": "lib-pl-pyramids",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Pyramids of Egypt",
+  "titleVi": "Kim tự tháp Ai Cập",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách địa danh VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pl-pyramids",
+  "bytes": 351865,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 477,
+      "sha": "3002e018fac02f04"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27213,
+      "sha": "0b0a57d290e322b1"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 31245,
+      "sha": "df38c45861714283"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23181,
+      "sha": "f0527139c1fd5c2b"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 29420,
+      "sha": "71c3ed88c1be2382"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 32589,
+      "sha": "252635901046ec77"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 28557,
+      "sha": "7e16e6423facd4af"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11949,
+      "sha": "2a3d0a21872473f9"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9261,
+      "sha": "fdc3eb9e618c6adb"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13197,
+      "sha": "ecc5850e9b4b2164"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12909,
+      "sha": "cab17059f189da83"
+    },
+    {
+      "path": "audio/w-camel.mp3",
+      "bytes": 10748,
+      "sha": "c11b3e73482d219f"
+    },
+    {
+      "path": "audio/w-desert.mp3",
+      "bytes": 10892,
+      "sha": "a355c3e6b4b948ea"
+    },
+    {
+      "path": "audio/w-egypt.mp3",
+      "bytes": 9308,
+      "sha": "cd05c65bb392c95f"
+    },
+    {
+      "path": "audio/w-king.mp3",
+      "bytes": 10460,
+      "sha": "a7fefa7f35cf46b5"
+    },
+    {
+      "path": "audio/w-pyramid.mp3",
+      "bytes": 10892,
+      "sha": "c82613d065866a9e"
+    },
+    {
+      "path": "audio/w-stone.mp3",
+      "bytes": 10316,
+      "sha": "86ac7f3be188a700"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 9260,
+      "sha": "48d6fc629f8751bd"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10378,
+      "sha": "0e3ed6647dc87da9"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 18446,
+      "sha": "000ee0e276875df8"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15566,
+      "sha": "cde3f31e4875e9e5"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11658,
+      "sha": "2c8756f3a2d670a6"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3943,
+      "sha": "c9bacdcce6fe7974"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,173 @@
+{
+  "id": "lib-red-riding-hood",
+  "strand": "B",
+  "level": "g1",
+  "title": "Little Red Riding Hood",
+  "titleVi": "Cô bé quàng khăn đỏ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ Grimm (1812) (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/red-riding-hood",
+  "bytes": 585213,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 644,
+      "sha": "0b41b20c8081d37e"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 18381,
+      "sha": "395ec8ff7432b80d"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 36045,
+      "sha": "1034c3bc797f05d1"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 22605,
+      "sha": "6429c18ac085d1d3"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15597,
+      "sha": "62750da38b29ca22"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 13965,
+      "sha": "0c8228fe8270247b"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 16845,
+      "sha": "3420e2e14d2887fc"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 18765,
+      "sha": "bde38e4c7eddaecf"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 26829,
+      "sha": "b222fcf2693756e0"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 19437,
+      "sha": "e5ceb16476f7ba92"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 23181,
+      "sha": "32f475cd96195d19"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 37197,
+      "sha": "b64c96874cc2c25b"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 18189,
+      "sha": "8239cb037cabdf80"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12429,
+      "sha": "a77a32b995375778"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13869,
+      "sha": "2c7a494fa8deb267"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13484,
+      "sha": "9b7b4df85d14fe6b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13293,
+      "sha": "7d6648a6a812d15a"
+    },
+    {
+      "path": "audio/w-basket.mp3",
+      "bytes": 11900,
+      "sha": "c655e902fd855aa1"
+    },
+    {
+      "path": "audio/w-flowers.mp3",
+      "bytes": 11036,
+      "sha": "eee418668333df2e"
+    },
+    {
+      "path": "audio/w-grandma.mp3",
+      "bytes": 11324,
+      "sha": "ddbde3a70871c301"
+    },
+    {
+      "path": "audio/w-path.mp3",
+      "bytes": 9164,
+      "sha": "57e27a9bb27cd42f"
+    },
+    {
+      "path": "audio/w-red.mp3",
+      "bytes": 10172,
+      "sha": "86d3a01452d6896e"
+    },
+    {
+      "path": "audio/w-wolf.mp3",
+      "bytes": 9884,
+      "sha": "788c67ec76d9e2c1"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 43430,
+      "sha": "da66484e914f4a2a"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 33426,
+      "sha": "5dbf8f59da1de3c3"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 36716,
+      "sha": "6184bb6b59ac7dfc"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 21662,
+      "sha": "e32b427d8fec37ab"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 17342,
+      "sha": "5f66e35195178540"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 24812,
+      "sha": "04a256119cf78870"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 18550,
+      "sha": "d66cc8320f6b0beb"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5040,
+      "sha": "41dabf1702e2661e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

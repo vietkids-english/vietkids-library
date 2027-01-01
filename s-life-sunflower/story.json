@@ -1,0 +1,563 @@
+{
+ "id": "s-life-sunflower",
+ "pack": "lib-s-life-sunflower",
+ "title": "The Striped Seed",
+ "titleVi": "Hạt giống sọc",
+ "emoji": "🌻",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A sunflower's life goes round in a circle: seed, sprout, plant, flower, and then seeds again.",
+  "vi": "Đời hướng dương đi một vòng tròn: hạt, mầm, cây, hoa, rồi lại đến hạt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "seed",
+   "vi": "hạt giống",
+   "img": "🌰",
+   "audio": "audio/w-seed.mp3"
+  },
+  {
+   "word": "soil",
+   "vi": "đất",
+   "img": "⛰️",
+   "audio": "audio/w-soil.mp3"
+  },
+  {
+   "word": "root",
+   "vi": "cái rễ",
+   "img": "🥕",
+   "audio": "audio/w-root.mp3"
+  },
+  {
+   "word": "shoot",
+   "vi": "mầm cây",
+   "img": "🌱",
+   "audio": "audio/w-shoot.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "bud",
+   "vi": "nụ hoa",
+   "img": "🌷",
+   "audio": "audio/w-bud.mp3"
+  },
+  {
+   "word": "flower",
+   "vi": "bông hoa",
+   "img": "🌻",
+   "audio": "audio/w-flower.mp3"
+  },
+  {
+   "word": "bee",
+   "vi": "con ong",
+   "img": "🐝",
+   "audio": "audio/w-bee.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🌰 💧 🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh has one seed with black and white stripes.",
+     "vi": "Minh có một hạt giống sọc đen trắng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It looks like a tiny zebra,\" he says.",
+     "vi": "\"Trông như con ngựa vằn tí hon,\" bạn nói.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His sister Linh gives him a pot of soil.",
+     "vi": "Chị Linh đưa cho bạn một chậu đất.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, I want the big garden!\"",
+     "vi": "\"Không, em muốn trồng ngoài vườn cơ!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He makes a little hole in the soil.",
+     "vi": "Bạn chọc một cái lỗ nhỏ trong đất.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In goes the seed. Pat, pat, pat.",
+     "vi": "Hạt chui vào lỗ. Vỗ, vỗ, vỗ.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gives it some water.",
+     "vi": "Bạn tưới cho nó chút nước.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now grow!\" he says. \"I am waiting.\"",
+     "vi": "\"Lớn đi!\" bạn bảo. \"Tớ đang chờ đây.\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌱 🥄 ⛔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh waits one morning. Nothing!",
+     "vi": "Minh chờ một buổi sáng. Chẳng có gì!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He waits one afternoon. Still nothing!",
+     "vi": "Bạn chờ một buổi chiều. Vẫn chẳng có gì!",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe my seed is lost,\" says Minh.",
+     "vi": "\"Chắc hạt của em đi lạc rồi,\" Minh nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He takes a spoon to dig it up.",
+     "vi": "Bạn cầm thìa định đào lên xem.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop!\" says Linh. \"It is busy down there.\"",
+     "vi": "\"Dừng!\" chị Linh nói. \"Dưới đó nó đang bận.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The seed drinks water and gets fat.\"",
+     "vi": "\"Hạt uống nước và căng mọng lên.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"First a root grows down.\"",
+     "vi": "\"Đầu tiên, rễ đâm xuống dưới.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then a little shoot pushes up.\"",
+     "vi": "\"Rồi mầm non đội đất chui lên.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh puts the spoon down, very slowly.",
+     "vi": "Minh đặt thìa xuống, chậm ơi là chậm.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌱 🎩 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Some days later, the soil cracks.",
+     "vi": "Vài ngày sau, mặt đất nứt ra.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A green shoot comes up to say hello.",
+     "vi": "Một mầm xanh ngoi lên chào.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It has two thick, round leaves.",
+     "vi": "Nó có hai lá mầm tròn, dày.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On top sits the striped seed shell.",
+     "vi": "Trên đầu đội chiếc vỏ hạt sọc.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My plant is wearing a hat!\" says Minh.",
+     "vi": "\"Cây của em đội mũ này!\" Minh reo.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the funny hat falls off.",
+     "vi": "Chẳng bao lâu, chiếc mũ ngộ nghĩnh rơi xuống.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then real leaves grow, one after another.",
+     "vi": "Rồi lá thật mọc ra, hết lá này đến lá khác.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are big and a little rough.",
+     "vi": "Lá to và hơi ráp.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌿 ☀️ ↔️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The plant grows taller than Minh.",
+     "vi": "Cây mọc cao hơn cả Minh.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A green bud sits on the very top.",
+     "vi": "Một nụ xanh nằm tít trên ngọn.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Guess! Where does your plant look?\" asks Linh.",
+     "vi": "\"Đố em, cây của em đang nhìn đi đâu?\" chị Linh hỏi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, the young plant faces east.",
+     "vi": "Buổi sáng, cây non quay về hướng đông.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the afternoon, it faces west.",
+     "vi": "Buổi chiều, nó quay sang hướng tây.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, it slowly turns back east.",
+     "vi": "Ban đêm, nó từ từ quay lại hướng đông.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Does it have a neck?\" asks Minh.",
+     "vi": "\"Nó có cổ không chị?\" Minh hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. One side of the stem grows faster.\"",
+     "vi": "\"Không. Thân cây mọc nhanh hơn ở một bên.\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌻 🐝 🌅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, the flower opens, big and yellow.",
+     "vi": "Cuối cùng, hoa nở, to và vàng rực.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is as wide as a plate.",
+     "vi": "Nó rộng bằng cái đĩa.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now it stops turning.",
+     "vi": "Giờ thì nó thôi quay.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It always looks to the east.",
+     "vi": "Nó luôn nhìn về phía đông.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The morning sun makes the flower warm.",
+     "vi": "Nắng sớm sưởi cho bông hoa ấm lên.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bees like a warm flower.",
+     "vi": "Ong thích những bông hoa ấm áp.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Buzz!\" says the first guest, a bee.",
+     "vi": "\"Vù vù!\" vị khách đầu tiên, một chú ong, kêu.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Breakfast is ready,\" says Minh, \"and nice and warm!\"",
+     "vi": "\"Bữa sáng xong rồi,\" Minh nói, \"còn nóng hổi!\"",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐝 🌼 🌰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The big flower is really many tiny flowers.",
+     "vi": "Bông hoa to thật ra gồm nhiều hoa tí hon.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bees carry yellow dust from flower to flower.",
+     "vi": "Ong mang bụi vàng từ hoa này sang hoa khác.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This dust is called pollen.",
+     "vi": "Bụi ấy gọi là phấn hoa.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then each tiny flower can make one seed.",
+     "vi": "Nhờ thế mỗi hoa tí hon làm ra một hạt.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The yellow petals get dry and fall.",
+     "vi": "Những cánh vàng khô đi và rụng.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The heavy head bends down.",
+     "vi": "Đầu hoa nặng trĩu cúi xuống.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is my flower sad?\" asks Minh.",
+     "vi": "\"Hoa của em buồn à?\" Minh hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" says Linh. \"It is full of seeds!\"",
+     "vi": "\"Không,\" chị Linh đáp. \"Nó đầy hạt đấy!\"",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🐦 🌰 🌱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is about three months since that first day.",
+     "vi": "Đã khoảng ba tháng kể từ ngày đầu.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A sparrow comes and pecks the seeds.",
+     "vi": "Một chú chim sẻ đến mổ hạt.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hey! Leave some for me!\" says Minh.",
+     "vi": "\"Này! Chừa cho tớ với!\" Minh kêu.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He keeps a handful for next time.",
+     "vi": "Bạn cất một nắm cho lần sau.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One striped seed drops onto the soil.",
+     "vi": "Một hạt sọc rơi xuống đất.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody sees it. It waits quietly.",
+     "vi": "Chẳng ai thấy. Nó lặng lẽ chờ.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In spring, a little shoot comes up.",
+     "vi": "Mùa xuân, một mầm nhỏ nhú lên.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is wearing a striped hat.",
+     "vi": "Nó đội một chiếc mũ sọc.",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-life-sunflower-q1",
+   "type": "choice",
+   "prompt": "What grows from the seed first?",
+   "promptVi": "Cái gì mọc ra từ hạt trước tiên?",
+   "img": "🌱",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A bud"
+    },
+    {
+     "text": "A flower"
+    },
+    {
+     "text": "A root"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-life-sunflower-q2",
+   "type": "choice",
+   "prompt": "What is the hat on the little shoot?",
+   "promptVi": "Cái mũ trên mầm non là gì?",
+   "img": "🎩",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A dry leaf"
+    },
+    {
+     "text": "The seed shell"
+    },
+    {
+     "text": "A yellow petal"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-life-sunflower-q3",
+   "type": "choice",
+   "prompt": "Where does the open flower look?",
+   "promptVi": "Hoa đã nở nhìn về đâu?",
+   "img": "🌻",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "To the soil"
+    },
+    {
+     "text": "To the west"
+    },
+    {
+     "text": "To the east"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-life-sunflower-q4",
+   "type": "choice",
+   "prompt": "Why is it good that bees visit the flower?",
+   "promptVi": "Vì sao ong đến thăm hoa lại tốt?",
+   "img": "🐝",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They carry pollen, so seeds can grow."
+    },
+    {
+     "text": "They turn the flower around."
+    },
+    {
+     "text": "They water the plant."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-life-sunflower-q5",
+   "type": "choice",
+   "prompt": "Why does a new shoot come up in spring?",
+   "promptVi": "Vì sao mùa xuân lại có mầm mới?",
+   "img": "🌰",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A seed fell onto the soil."
+    },
+    {
+     "text": "The old flower walked there."
+    },
+    {
+     "text": "The sparrow planted a leaf."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

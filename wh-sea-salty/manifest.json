@@ -1,0 +1,158 @@
+{
+  "id": "lib-wh-sea-salty",
+  "strand": "B",
+  "level": "g1",
+  "title": "Why Is the Sea Salty?",
+  "titleVi": "Vì sao nước biển mặn?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-sea-salty",
+  "bytes": 483214,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 557,
+      "sha": "c38449a13d781b1b"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 34317,
+      "sha": "b8e611bb6e8ba295"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 21645,
+      "sha": "81efb610cd17f37f"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 37293,
+      "sha": "4715364a678316e9"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15789,
+      "sha": "2087444b67b5dcf2"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 38541,
+      "sha": "9384606348f08b72"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25005,
+      "sha": "3494e49cfbc03009"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 29901,
+      "sha": "3130d54d242f97b2"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 22029,
+      "sha": "e7dbc7898a2bf2ff"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30669,
+      "sha": "2b969f29a4d9a2cc"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13389,
+      "sha": "d6b67afaff22911c"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14445,
+      "sha": "325de65e1601cf01"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11661,
+      "sha": "01625ab0322c2293"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13581,
+      "sha": "9b063d3f9f846af7"
+    },
+    {
+      "path": "audio/w-rain.mp3",
+      "bytes": 9740,
+      "sha": "f36f41ad4c8a3411"
+    },
+    {
+      "path": "audio/w-river.mp3",
+      "bytes": 10604,
+      "sha": "31c51e45053c143b"
+    },
+    {
+      "path": "audio/w-rock.mp3",
+      "bytes": 10172,
+      "sha": "d07754ec2a1d4107"
+    },
+    {
+      "path": "audio/w-salty.mp3",
+      "bytes": 11036,
+      "sha": "2b6c94ab0faf812c"
+    },
+    {
+      "path": "audio/w-sea.mp3",
+      "bytes": 9740,
+      "sha": "8880646c2cb6f40d"
+    },
+    {
+      "path": "audio/w-thirsty.mp3",
+      "bytes": 11900,
+      "sha": "a50153d0fb738e58"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 16272,
+      "sha": "4f54e80b36e4c3f0"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13386,
+      "sha": "d73c2f8b2066ec1d"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17878,
+      "sha": "3ff108d7d1390491"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 9446,
+      "sha": "b1cdec8b9723959c"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 13644,
+      "sha": "a4f7a44de60f44b1"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 14710,
+      "sha": "61df8c44d0780f5b"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 21038,
+      "sha": "a45c5a6f7226b423"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4826,
+      "sha": "016a109133d2ba77"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

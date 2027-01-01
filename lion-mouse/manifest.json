@@ -1,0 +1,168 @@
+{
+  "id": "lib-lion-mouse",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Lion and the Mouse",
+  "titleVi": "Sư tử và chuột nhắt",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Ngụ ngôn Aesop (Hy Lạp) (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/lion-mouse",
+  "bytes": 477071,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 668,
+      "sha": "ba41ee80197088b2"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 13389,
+      "sha": "3e7a2999c846a59f"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16365,
+      "sha": "559fca79f727d2eb"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24429,
+      "sha": "6534a8d0c27d6625"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 10221,
+      "sha": "bf2dcf86c30cabd3"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 34029,
+      "sha": "ae24c753cd0278e5"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 23949,
+      "sha": "eae020c77d360c4c"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 35757,
+      "sha": "10c03d3335e7e1ab"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 12332,
+      "sha": "623f0e431dfed47c"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 28173,
+      "sha": "51d34e5c034f3449"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 12141,
+      "sha": "dbc848cabfd48f5a"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 24909,
+      "sha": "a604d8a053b2c4c6"
+    },
+    {
+      "path": "audio/l12.mp3",
+      "bytes": 13005,
+      "sha": "927ea97d86898f9a"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27789,
+      "sha": "83fd4c06ed261e76"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12620,
+      "sha": "04c79905394d9fbc"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11757,
+      "sha": "beac34cddb070864"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11661,
+      "sha": "db10e85a9fca7a54"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 10221,
+      "sha": "5d991e4440429189"
+    },
+    {
+      "path": "audio/w-friend.mp3",
+      "bytes": 10748,
+      "sha": "ebef3b2ac78cefe0"
+    },
+    {
+      "path": "audio/w-help.mp3",
+      "bytes": 10172,
+      "sha": "4de3bea59bde88f9"
+    },
+    {
+      "path": "audio/w-lion.mp3",
+      "bytes": 10748,
+      "sha": "7c03635fe62984c8"
+    },
+    {
+      "path": "audio/w-mouse.mp3",
+      "bytes": 9884,
+      "sha": "460d38f3dcb1882b"
+    },
+    {
+      "path": "audio/w-net.mp3",
+      "bytes": 9452,
+      "sha": "5e70584d0b16740c"
+    },
+    {
+      "path": "audio/w-sleep.mp3",
+      "bytes": 10460,
+      "sha": "326cad868e6fcf58"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 14372,
+      "sha": "a1a9e1f6669c11fa"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17740,
+      "sha": "42e19e09259065c8"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20014,
+      "sha": "d3e282ae347415fd"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12992,
+      "sha": "0a561d6856e51938"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 22388,
+      "sha": "906fc87556fedb99"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4686,
+      "sha": "43fd239fa6cf2549"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

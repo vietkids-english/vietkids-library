@@ -1,0 +1,753 @@
+{
+ "id": "vn-lady-trieu",
+ "pack": "lib-vn-lady-trieu",
+ "title": "Lady Trieu",
+ "titleVi": "Bà Triệu",
+ "emoji": "🐘",
+ "level": "g5",
+ "origin": "Vietnamese history and legend \"Ba Trieu\"",
+ "originVi": "Lịch sử và truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Dream big and stand up for what is right, no matter who you are.",
+  "vi": "Hãy mơ ước lớn lao và đứng lên vì lẽ phải, dù con là ai.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "elephant",
+   "vi": "con voi",
+   "img": "🐘",
+   "audio": "audio/w-elephant.mp3"
+  },
+  {
+   "word": "armour",
+   "vi": "áo giáp",
+   "img": "🛡️",
+   "audio": "audio/w-armour.mp3"
+  },
+  {
+   "word": "wind",
+   "vi": "gió",
+   "img": "🌬️",
+   "audio": "audio/w-wind.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "sóng",
+   "img": "🌊",
+   "audio": "audio/w-wave.mp3"
+  },
+  {
+   "word": "leader",
+   "vi": "thủ lĩnh",
+   "img": "⭐",
+   "audio": "audio/w-leader.mp3"
+  },
+  {
+   "word": "mountain",
+   "vi": "núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountain.mp3"
+  },
+  {
+   "word": "rice",
+   "vi": "lúa gạo",
+   "img": "🌾",
+   "audio": "audio/w-rice.mp3"
+  },
+  {
+   "word": "brave",
+   "vi": "dũng cảm",
+   "img": "🦁",
+   "audio": "audio/w-brave.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "👧 ⛰️ 🌳 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "About eighteen hundred years ago, a girl called Trieu Thi Trinh lived in the hills of Thanh Hoa.",
+     "vi": "Khoảng một nghìn tám trăm năm trước, có cô gái tên Triệu Thị Trinh sống ở vùng đồi núi Thanh Hóa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her parents had died, so she lived with her elder brother, Trieu Quoc Dat.",
+     "vi": "Cha mẹ mất sớm, nên nàng sống với anh trai là Triệu Quốc Đạt.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trinh was strong and fast. She could climb a mountain like a goat.",
+     "vi": "Trinh khỏe và nhanh. Nàng leo núi thoăn thoắt như sơn dương.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She could shoot an arrow and ride a horse better than the village boys.",
+     "vi": "Bắn cung, cưỡi ngựa, nàng đều hơn hẳn đám con trai trong làng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait for me!\" puffed her brother one day, far below.",
+     "vi": "\"Đợi anh với!\" một hôm anh trai nàng vừa thở hồng hộc vừa gọi từ tít bên dưới.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am waiting,\" said Trinh from a high rock. \"I have already had a nap.\"",
+     "vi": "\"Em vẫn đợi đây,\" Trinh đáp từ trên mỏm đá cao. \"Em ngủ được một giấc rồi.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Little sister,\" he laughed, \"who will ever keep up with you?\"",
+     "vi": "\"Cô em của tôi ơi,\" anh cười, \"rồi ai mà theo kịp cô đây?\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌾 🧺 😢 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In those days, the Wu kingdom from the north ruled the land.",
+     "vi": "Thuở ấy, nước Ngô ở phương Bắc cai trị đất nước ta.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its officials took rice, silver, pearls and ivory from the people.",
+     "vi": "Quan lại của họ vơ vét thóc gạo, bạc, ngọc trai và ngà voi của dân.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, Trinh saw an official emptying a poor family's last basket.",
+     "vi": "Một sáng nọ, Trinh thấy một viên quan đang trút nốt thúng thóc cuối cùng của một nhà nghèo.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What will the children eat?\" she asked.",
+     "vi": "\"Rồi bọn trẻ ăn gì?\" nàng hỏi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They can eat next year,\" said the man, and he walked away.",
+     "vi": "\"Sang năm hẵng ăn,\" hắn đáp rồi bỏ đi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trinh ran after him, but her brother pulled her back.",
+     "vi": "Trinh đuổi theo hắn, nhưng anh trai kéo nàng lại.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A little boy began to cry. Trinh gave him her own rice cake.",
+     "vi": "Một cậu bé òa khóc. Trinh đưa cho em nắm bánh của mình.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, she could not eat at all.",
+     "vi": "Tối hôm đó, nàng không sao nuốt nổi cơm.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One day,\" she told her brother, \"nobody will take their rice away.\"",
+     "vi": "\"Sẽ có ngày,\" nàng bảo anh, \"không ai còn cướp được gạo của bà con.\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🐘 🌾 🟤 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The old story says that a wild white elephant with one tusk came to the fields.",
+     "vi": "Truyện xưa kể rằng có một con voi trắng một ngà hung dữ kéo về phá ruộng.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It broke fences and ate the young rice. Everybody ran away.",
+     "vi": "Nó xô đổ hàng rào, chén sạch lúa non. Ai nấy bỏ chạy.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Run, Trinh!\" shouted the farmers.",
+     "vi": "\"Chạy đi, cô Trinh ơi!\" bà con hét.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Trinh stood still. Then she led the big animal into a deep, muddy place.",
+     "vi": "Nhưng Trinh đứng yên. Rồi nàng nhử con vật khổng lồ xuống một bãi lầy sâu.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Squelch! Its legs sank in the mud.",
+     "vi": "Lép nhép! Bốn chân voi lún sâu trong bùn.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She climbed onto its head and spoke softly. \"Easy, big friend. I will not hurt you.\"",
+     "vi": "Nàng trèo lên đầu voi, thủ thỉ: \"Ngoan nào, bạn to xác. Ta không làm đau bạn đâu.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From that day, the elephant followed her everywhere, even to the kitchen door.",
+     "vi": "Từ hôm ấy, voi theo nàng khắp nơi, đến tận cửa bếp.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Trinh!\" cried her brother. \"Your friend is eating our roof!\"",
+     "vi": "\"Trinh ơi!\" anh nàng kêu. \"Bạn của em đang chén mái nhà mình này!\"",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "💍 🌬️ 🌊 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When Trinh was about twenty, her brother spoke to her.",
+     "vi": "Khi Trinh chừng hai mươi tuổi, anh trai bảo nàng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sister, find a good husband. Stay at home and live in peace.\"",
+     "vi": "\"Em à, tìm một người chồng tốt đi. Ở nhà mà sống cho yên ổn.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trinh shook her head. People still remember what she said next.",
+     "vi": "Trinh lắc đầu. Câu nàng nói sau đó người đời còn nhớ mãi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want to ride the strong wind and walk on the wild waves,\" she said.",
+     "vi": "\"Em muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ,\" nàng nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want to kill the great whales,\" she went on, \"drive out the enemy and free our people!\"",
+     "vi": "\"Em muốn chém cá kình ở biển Đông,\" nàng nói tiếp, \"đánh đuổi quân giặc, cứu dân khỏi ách nô lệ!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she added, \"I will not bow my head and be anyone's servant.\"",
+     "vi": "Rồi nàng nói thêm: \"Em không chịu cúi đầu làm tôi tớ cho người ta.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her brother was silent for a long time. \"You are braver than I am,\" he said.",
+     "vi": "Anh trai lặng đi hồi lâu. \"Em gan dạ hơn anh,\" anh nói.",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "⛰️ 🔨 🗡️ ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Trinh went up Nua Mountain and set up a camp.",
+     "vi": "Trinh lên núi Nưa lập căn cứ.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Young men and women came to join her from many villages.",
+     "vi": "Trai gái từ khắp các làng kéo đến theo nàng.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All day, they practised with bows, spears and shields.",
+     "vi": "Suốt ngày họ tập bắn cung, múa giáo, đỡ khiên.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A young blacksmith proudly showed her his first sword. It was bent like a banana.",
+     "vi": "Một anh thợ rèn trẻ hãnh diện khoe thanh kiếm đầu tay. Nó cong như quả chuối.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it for fighting round a corner?\" asked Trinh.",
+     "vi": "\"Cái này để đánh giặc núp sau góc tường hả?\" Trinh hỏi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Even the elephant came to look, and it took the sword away.",
+     "vi": "Đến con voi cũng ghé xem, rồi cuỗm luôn thanh kiếm.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The blacksmith turned red. \"I will try again!\"",
+     "vi": "Anh thợ rèn đỏ bừng mặt. \"Để tôi rèn lại!\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" she said. \"A brave person always tries again.\" Soon he made the best swords in the camp.",
+     "vi": "\"Tốt,\" nàng bảo. \"Người dũng cảm thì làm lại.\" Ít lâu sau, anh rèn kiếm giỏi nhất trại.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🤝 🚩 ⭐ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the year 248, Trinh and her brother rose up against the Wu rulers together.",
+     "vi": "Năm 248, Trinh cùng anh trai nổi dậy chống quân Ngô.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But soon Trieu Quoc Dat became very ill and died.",
+     "vi": "Nhưng chẳng bao lâu, Triệu Quốc Đạt lâm bệnh nặng rồi qua đời.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Before he closed his eyes, he said, \"Do not stop, little sister.\"",
+     "vi": "Trước khi nhắm mắt, anh dặn: \"Đừng dừng lại, em gái của anh.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trinh sat alone beside the fire and held his old belt.",
+     "vi": "Trinh ngồi một mình bên bếp lửa, ôm chiếc thắt lưng cũ của anh.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, an old man came to her. \"We need a leader,\" he said.",
+     "vi": "Sáng ra, một cụ già đến bên nàng. \"Chúng tôi cần một người cầm đầu,\" cụ nói.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am only a young woman,\" she said quietly. \"Are you sure?\"",
+     "vi": "\"Tôi chỉ là một cô gái trẻ,\" nàng khẽ nói. \"Bà con chắc chứ?\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are sure!\" the whole camp shouted. From then on, she was Lady Trieu.",
+     "vi": "\"Chắc ạ!\" cả trại đồng thanh. Từ đó, nàng được gọi là Bà Triệu.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She tied on her brother's belt and stood up.",
+     "vi": "Bà thắt chiếc đai của anh vào lưng rồi đứng dậy.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🐘 🛡️ 🥁 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lady Trieu rode into battle on her white elephant.",
+     "vi": "Bà Triệu cưỡi voi trắng ra trận.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old stories say she wore golden armour, ivory clogs and a gold hairpin.",
+     "vi": "Chuyện xưa kể bà mặc áo giáp vàng, đi guốc ngà, tóc cài trâm.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bong! Bong! She struck the gong, and her army rushed forward.",
+     "vi": "Boong! Boong! Bà gióng cồng, nghĩa quân ào ào xông lên.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stay close to me!\" she called. \"Nobody fights alone!\"",
+     "vi": "\"Theo sát ta!\" bà hô. \"Không ai phải đánh một mình!\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The enemy soldiers saw her shining in the sun, and their hands shook.",
+     "vi": "Lính giặc thấy bà sáng rực dưới nắng thì tay chân run lẩy bẩy.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say the enemy soldiers told each other: \"It is easier to fight a tiger than to face the Lady King!\"",
+     "vi": "Dân gian truyền rằng giặc bảo nhau: \"Đánh cọp còn dễ, chứ đối mặt vua Bà mới khó!\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One soldier even said, \"I will go and look for a tiger instead.\"",
+     "vi": "Có tên lính còn lẩm bẩm: \"Thà tôi đi tìm cọp còn hơn.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he looked at the elephant and ran the other way.",
+     "vi": "Rồi hắn thấy con voi, liền co giò chạy ngược lại.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏯 🌾 👵 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Town after town rose up, and the Wu officials ran away.",
+     "vi": "Hết thành này đến ấp khác nổi dậy, quan lại nhà Ngô bỏ chạy.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the villages, people put out water and sweet potatoes for her army.",
+     "vi": "Khắp các làng, dân bày nước và khoai lang đón nghĩa quân.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lady Trieu gave her soldiers a clear order. \"Do not take one grain from our people.\"",
+     "vi": "Bà Triệu ra lệnh rõ ràng cho quân lính: \"Không được lấy của dân dù chỉ một hạt thóc.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Imagine one evening. A hungry young soldier carried a basket back to camp.",
+     "vi": "Thử hình dung một buổi chiều. Có anh lính trẻ đói bụng bê một thúng gạo về trại.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old woman came slowly behind him. \"That is my rice,\" she said.",
+     "vi": "Một bà cụ lọm khọm đi theo. \"Gạo của già đấy,\" cụ nói.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lady Trieu took the basket and gave it back with both hands.",
+     "vi": "Bà Triệu đỡ lấy thúng gạo, hai tay trả lại cụ.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Forgive us, grandmother,\" said Lady Trieu. The soldier carried her water for a week.",
+     "vi": "\"Xin bà tha lỗi cho chúng cháu,\" Bà Triệu nói. Anh lính phải gánh nước cho cụ suốt một tuần.",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "💰 🏹 🏯 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Wu king was worried. He sent a clever general, Luc Dan, with a very large army.",
+     "vi": "Vua Ngô lo lắng. Ông sai Lục Dận, một viên tướng khôn ngoan, đem đại quân sang.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Luc Dan did not only bring soldiers. He brought gold, silk and big promises.",
+     "vi": "Lục Dận không chỉ mang quân. Hắn mang theo vàng, lụa và những lời hứa to tát.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Leave the Lady,\" he told the local chiefs, \"and you will be rich.\"",
+     "vi": "\"Bỏ bà ấy đi,\" hắn bảo các hào trưởng, \"rồi các ông sẽ giàu to.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some chiefs took the gold and went home.",
+     "vi": "Một số người nhận vàng rồi bỏ về.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come with us,\" they whispered to her soldiers. \"She cannot win.\"",
+     "vi": "\"Đi với bọn ta,\" họ rỉ tai quân lính. \"Bà ấy không thắng nổi đâu.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lady Trieu did not give up. At Bo Dien, she and her people held on for months.",
+     "vi": "Bà Triệu không nản lòng. Ở Bồ Điền, bà và nghĩa quân cầm cự suốt mấy tháng trời.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If you are tired, rest,\" she told them. \"I will keep watch.\"",
+     "vi": "\"Ai mệt cứ nghỉ,\" bà bảo. \"Để ta canh cho.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But nobody slept while she stood there alone.",
+     "vi": "Nhưng thấy bà đứng đó một mình, chẳng ai nỡ ngủ.",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "⛰️ 🌅 🕯️ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But the enemy army was much too big.",
+     "vi": "Nhưng quân giặc đông hơn gấp bội.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, Lady Trieu had to go back to Tung Mountain with only a few followers.",
+     "vi": "Cuối cùng, Bà Triệu phải lui về núi Tùng, bên mình chỉ còn ít người.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looked down at the green fields that she loved.",
+     "vi": "Bà nhìn xuống những cánh đồng xanh mà bà yêu quý.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The white elephant stood quietly beside her and touched her shoulder.",
+     "vi": "Voi trắng lặng lẽ đứng bên, khẽ chạm vòi vào vai bà.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go home,\" she told her friends. \"Take care of your children. Teach them to stand straight.\"",
+     "vi": "\"Về nhà đi,\" bà dặn các bạn chiến đấu. \"Chăm lo con cái. Dạy chúng sống cho ngay thẳng.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There, on that mountain, she died. She was only in her early twenties.",
+     "vi": "Tại ngọn núi ấy, bà đã qua đời, khi mới ngoài hai mươi tuổi.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But people did not forget her, not after a hundred years, and not after a thousand.",
+     "vi": "Nhưng người dân không quên bà, dù trăm năm, dù nghìn năm sau.",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🛕 🐘 👧 ~🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, Lady Trieu's temple and tomb are in Phu Dien, in Thanh Hoa.",
+     "vi": "Ngày nay, đền và lăng Bà Triệu ở Phú Điền, tỉnh Thanh Hóa.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every spring, people hold a festival there with drums, flags and a long parade.",
+     "vi": "Mỗi độ xuân về, người dân mở hội ở đó, có trống, có cờ và đám rước dài.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some children dress in yellow and pretend to ride elephants.",
+     "vi": "Có đứa trẻ mặc áo vàng, giả làm người cưỡi voi.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A little girl called Linh touched the trunk of a stone elephant.",
+     "vi": "Bé Linh sờ lên vòi một con voi đá.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma, was she never afraid?\"",
+     "vi": "\"Bà ơi, Bà Triệu không bao giờ biết sợ ạ?\"",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I think she was,\" said Grandma. \"But she loved her people, so she did not sit still.\"",
+     "vi": "\"Bà nghĩ là có chứ,\" bà đáp. \"Nhưng Bà Triệu thương dân, nên không chịu ngồi yên.\"",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh stood up very straight. \"Then I will tell the big boys to stop pulling my friend's hair!\"",
+     "vi": "Linh đứng thẳng người. \"Thế thì cháu sẽ bảo mấy anh lớn đừng giật tóc bạn cháu nữa!\"",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-lady-trieu-q1",
+   "type": "choice",
+   "prompt": "Who did Trinh live with?",
+   "promptVi": "Trinh sống với ai?",
+   "img": "🏠",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Her grandmother."
+    },
+    {
+     "text": "A blacksmith."
+    },
+    {
+     "text": "Her elder brother."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-lady-trieu-q2",
+   "type": "choice",
+   "prompt": "How did she catch the white elephant?",
+   "promptVi": "Nàng thuần phục voi trắng bằng cách nào?",
+   "img": "🐘",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "She led it into the mud."
+    },
+    {
+     "text": "She shut it in a house."
+    },
+    {
+     "text": "She gave it bananas."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-lady-trieu-q3",
+   "type": "choice",
+   "prompt": "What did she want to ride, in her famous words?",
+   "promptVi": "Trong câu nói nổi tiếng, bà muốn cưỡi gì?",
+   "img": "🌬️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The strong wind."
+    },
+    {
+     "text": "A white cloud."
+    },
+    {
+     "text": "A golden horse."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-lady-trieu-q4",
+   "type": "choice",
+   "prompt": "Why did she give the rice back to the old woman?",
+   "promptVi": "Vì sao bà trả gạo cho bà cụ?",
+   "img": "🌾",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Her army must not take from the people."
+    },
+    {
+     "text": "The camp had too much rice."
+    },
+    {
+     "text": "The rice was bad."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-lady-trieu-q5",
+   "type": "choice",
+   "prompt": "Why did some chiefs leave her?",
+   "promptVi": "Vì sao vài hào trưởng bỏ bà?",
+   "img": "💰",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The enemy gave them gold."
+    },
+    {
+     "text": "They did not like elephants."
+    },
+    {
+     "text": "The war was over."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

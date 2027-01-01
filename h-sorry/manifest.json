@@ -1,0 +1,153 @@
+{
+  "id": "lib-h-sorry",
+  "strand": "B",
+  "level": "g1",
+  "title": "I'm Sorry",
+  "titleVi": "Tớ xin lỗi",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/h-sorry",
+  "bytes": 394380,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 528,
+      "sha": "7ab12dceeefeec2b"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16173,
+      "sha": "50b60ac25f8a0b0a"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 25677,
+      "sha": "6308bdf08cc3f05a"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 33453,
+      "sha": "9916c0f6246c8086"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 18573,
+      "sha": "ba7936314de40842"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 20973,
+      "sha": "b72594cae3d781d8"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 12141,
+      "sha": "4bbb382ead6133ed"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 25581,
+      "sha": "940b97a7626ec499"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 27309,
+      "sha": "c3a015a0c90e3380"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 25005,
+      "sha": "5a5ff74bbfb0e0a4"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12141,
+      "sha": "9ca2526fb54b9781"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11565,
+      "sha": "bfb6d5afd8926e3c"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13101,
+      "sha": "09c4ce728cf0ff64"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12476,
+      "sha": "0461dc776ebdc858"
+    },
+    {
+      "path": "audio/w-blocks.mp3",
+      "bytes": 10460,
+      "sha": "85164e9f738ce211"
+    },
+    {
+      "path": "audio/w-friends.mp3",
+      "bytes": 9020,
+      "sha": "421f550526f3879b"
+    },
+    {
+      "path": "audio/w-sad.mp3",
+      "bytes": 9596,
+      "sha": "4f97ece3f57d06b8"
+    },
+    {
+      "path": "audio/w-sorry.mp3",
+      "bytes": 10604,
+      "sha": "dbb4ce6a43aaf28a"
+    },
+    {
+      "path": "audio/w-tower.mp3",
+      "bytes": 9884,
+      "sha": "416bf1d5b6b39c73"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17454,
+      "sha": "b979828b7b9fd428"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10814,
+      "sha": "f3150f80714bb2a9"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 9138,
+      "sha": "3795598c2f532293"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14950,
+      "sha": "28b3b7a10f9c622c"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 10966,
+      "sha": "225c8d00e27cc711"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12612,
+      "sha": "3535bd74432e939f"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 10008,
+      "sha": "08c000576d037eb3"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4178,
+      "sha": "57c9c7e3fc5ae409"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

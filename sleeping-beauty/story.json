@@ -1,0 +1,472 @@
+{
+ "id": "sleeping-beauty",
+ "pack": "lib-sleeping-beauty",
+ "title": "Sleeping Beauty",
+ "titleVi": "Người đẹp ngủ trong rừng",
+ "emoji": "🌹",
+ "level": "g3",
+ "origin": "Brothers Grimm & Charles Perrault",
+ "originVi": "Truyện cổ Grimm và Perrault",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Bad times do not stay forever.",
+  "vi": "Chuyện chẳng lành rồi cũng sẽ qua.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "princess",
+   "vi": "công chúa",
+   "img": "👸",
+   "audio": "audio/w-princess.mp3"
+  },
+  {
+   "word": "fairy",
+   "vi": "bà tiên",
+   "img": "🧚",
+   "audio": "audio/w-fairy.mp3"
+  },
+  {
+   "word": "plate",
+   "vi": "cái đĩa",
+   "img": "🍽️",
+   "audio": "audio/w-plate.mp3"
+  },
+  {
+   "word": "tower",
+   "vi": "tòa tháp",
+   "img": "🏰",
+   "audio": "audio/w-tower.mp3"
+  },
+  {
+   "word": "sleep",
+   "vi": "ngủ",
+   "img": "😴",
+   "audio": "audio/w-sleep.mp3"
+  },
+  {
+   "word": "thorn",
+   "vi": "cái gai",
+   "img": "🌵",
+   "audio": "audio/w-thorn.mp3"
+  },
+  {
+   "word": "prince",
+   "vi": "hoàng tử",
+   "img": "🤴",
+   "audio": "audio/w-prince.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "🧚 🍽️ 👶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The King and Queen have a baby girl, and they are very happy.",
+     "vi": "Vua và hoàng hậu sinh được một cô con gái, hai người mừng lắm.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They make a big party for the little princess.",
+     "vi": "Họ mở tiệc lớn mừng công chúa nhỏ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are thirteen fairies in the land.",
+     "vi": "Trong vương quốc có mười ba bà tiên.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the King has only twelve gold plates.",
+     "vi": "Nhưng nhà vua chỉ có mười hai chiếc đĩa vàng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Twelve plates, twelve fairies,\" he says. \"That is easy!\"",
+     "vi": "\"Mười hai đĩa, mười hai bà tiên,\" vua nói. \"Dễ ợt!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So one old fairy gets no card and no plate.",
+     "vi": "Thế là một bà tiên già chẳng được mời, cũng chẳng có đĩa.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She comes to the party, and she is very, very angry.",
+     "vi": "Bà ta vẫn đến dự tiệc, và giận ơi là giận.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "😠 ✨ 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The good fairies give the baby nice gifts.",
+     "vi": "Các bà tiên tốt bụng tặng em bé những món quà đẹp.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can sing,\" says one. \"You can dance,\" says another.",
+     "vi": "\"Con sẽ hát hay,\" một bà nói. \"Con sẽ múa giỏi,\" bà khác nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the angry fairy steps up. \"Where is my plate?\" she shouts.",
+     "vi": "Rồi bà tiên giận dữ bước lên, quát: \"Đĩa của ta đâu?\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One day, the girl will touch a spindle and die!\"",
+     "vi": "\"Một ngày kia, con bé sẽ chạm vào con quay sợi và chết!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Queen cries, but the last fairy has one gift left.",
+     "vi": "Hoàng hậu khóc, nhưng bà tiên cuối cùng vẫn còn một món quà.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She will not die,\" says the little fairy.",
+     "vi": "\"Công chúa không chết đâu,\" bà tiên nhỏ nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She will only sleep for one hundred years.\"",
+     "vi": "\"Nàng chỉ ngủ một trăm năm thôi.\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🔥 🏰 🧵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Burn every spindle!\" says the King.",
+     "vi": "\"Đốt hết con quay sợi đi!\" nhà vua ra lệnh.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His men make a very big fire, and all the spindles burn.",
+     "vi": "Quân lính nhóm một đống lửa thật to, đốt sạch các con quay.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Or so the King thinks.",
+     "vi": "Nhà vua cứ tưởng là thế.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The princess grows up, and now she is fifteen.",
+     "vi": "Công chúa lớn lên, giờ nàng đã mười lăm tuổi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sings, she dances, and she opens every door.",
+     "vi": "Nàng hát, nàng múa, và cửa nào nàng cũng mở ra xem.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, she climbs up an old tower.",
+     "vi": "Một hôm, nàng trèo lên một tòa tháp cũ.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old woman sits there with a spinning wheel.",
+     "vi": "Trên đó có một bà cụ đang ngồi bên chiếc xa quay sợi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is that?\" asks the princess. \"Can I try?\"",
+     "vi": "\"Cái gì thế ạ?\" công chúa hỏi. \"Cháu thử được không?\"",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "😴 🍲 🐱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She touches the spindle. \"Oh!\" she says, and she falls asleep.",
+     "vi": "Nàng chạm vào con quay. \"Ối!\" nàng kêu, rồi ngủ thiếp đi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the King falls asleep, and the Queen falls asleep.",
+     "vi": "Rồi vua ngủ, hoàng hậu cũng ngủ.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The horses sleep, and the dogs sleep.",
+     "vi": "Ngựa ngủ, chó cũng ngủ.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat sleeps on the stairs, with one paw in the air.",
+     "vi": "Con mèo ngủ trên cầu thang, một chân còn giơ lên.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the kitchen, the cook is holding up his big spoon.",
+     "vi": "Trong bếp, ông đầu bếp đang giơ cao chiếc thìa to.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You bad boy, I am going to...\" he says.",
+     "vi": "\"Cái thằng bé này, bác sẽ...\" ông đang nói dở.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And he sleeps too, with his mouth open.",
+     "vi": "Thế là ông cũng ngủ, miệng vẫn há.",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌵 🌹 🤴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Sharp thorns grow all around the castle.",
+     "vi": "Gai nhọn mọc kín quanh lâu đài.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They grow up to the windows and up to the roof.",
+     "vi": "Chúng mọc lên tận cửa sổ, lên tận mái nhà.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People talk about a sleeping princess inside.",
+     "vi": "Người ta đồn trong đó có nàng công chúa đang ngủ.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some men try, but the thorns stop them.",
+     "vi": "Có người thử vào, nhưng bụi gai chặn lại.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Years and years go by.",
+     "vi": "Năm này qua năm khác.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, on the last day of the hundred years, a young prince comes.",
+     "vi": "Rồi đúng ngày cuối của một trăm năm, một chàng hoàng tử đến.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walks up to the thorns, and they turn into pink roses!",
+     "vi": "Chàng bước tới, và bụi gai nở thành hoa hồng!",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The roses move away and make a path for him.",
+     "vi": "Hoa rẽ sang hai bên, mở lối cho chàng.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🤝 👀 🥄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The prince finds the princess in the old tower.",
+     "vi": "Hoàng tử tìm thấy công chúa trong tòa tháp cũ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He holds her hand and calls softly, \"Wake up, Princess!\"",
+     "vi": "Chàng nắm tay nàng, khẽ gọi: \"Dậy đi, công chúa ơi!\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She opens her eyes and smiles. \"You are late,\" she says.",
+     "vi": "Nàng mở mắt, mỉm cười: \"Chàng đến muộn nhé.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The King wakes, the Queen wakes, and the cat puts down its paw.",
+     "vi": "Vua tỉnh, hoàng hậu tỉnh, con mèo hạ chân xuống.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And in the kitchen, the cook waves his big spoon.",
+     "vi": "Còn trong bếp, ông đầu bếp vung chiếc thìa to.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"...tell your mother!\" he shouts, one hundred years later.",
+     "vi": "\"...mách mẹ cháu!\" ông quát nốt, sau đúng một trăm năm.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they all have a party, with thirteen gold plates.",
+     "vi": "Rồi mọi người mở tiệc, lần này có đủ mười ba chiếc đĩa vàng.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "sleeping-beauty-q1",
+   "type": "choice",
+   "prompt": "Why does one fairy get no plate?",
+   "promptVi": "Vì sao một bà tiên không có đĩa?",
+   "img": "🍽️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The cat breaks one plate."
+    },
+    {
+     "text": "The King has only twelve gold plates."
+    },
+    {
+     "text": "The fairy does not like gold."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "sleeping-beauty-q2",
+   "type": "choice",
+   "prompt": "What does the last fairy say?",
+   "promptVi": "Bà tiên cuối cùng nói gì?",
+   "img": "🧚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The girl has no spindle."
+    },
+    {
+     "text": "The girl will only sleep for one hundred years."
+    },
+    {
+     "text": "The girl can fly."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "sleeping-beauty-q3",
+   "type": "choice",
+   "prompt": "What is the cook holding when he falls asleep?",
+   "promptVi": "Ông đầu bếp đang cầm gì khi ngủ?",
+   "img": "🥄",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A gold plate."
+    },
+    {
+     "text": "A big spoon."
+    },
+    {
+     "text": "A pink rose."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "sleeping-beauty-q4",
+   "type": "choice",
+   "prompt": "What happens to the thorns for the prince?",
+   "promptVi": "Bụi gai thế nào khi hoàng tử đến?",
+   "img": "🌹",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They turn into roses."
+    },
+    {
+     "text": "They grow taller."
+    },
+    {
+     "text": "They catch fire."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "sleeping-beauty-q5",
+   "type": "choice",
+   "prompt": "Why are there thirteen plates at the last party?",
+   "promptVi": "Vì sao tiệc cuối có mười ba đĩa?",
+   "img": "🎉",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The cat needs one too."
+    },
+    {
+     "text": "So every fairy gets a plate."
+    },
+    {
+     "text": "The cook wants to eat more."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

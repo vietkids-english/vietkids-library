@@ -1,0 +1,538 @@
+{
+ "id": "cried-wolf",
+ "pack": "lib-cried-wolf",
+ "title": "The Boy Who Cried Wolf",
+ "titleVi": "Cậu bé chăn cừu nói dối",
+ "emoji": "🐑",
+ "level": "g3",
+ "origin": "Aesop's fable",
+ "originVi": "Ngụ ngôn Aesop (Hy Lạp)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Tell the truth. When you lie, people stop believing you.",
+  "vi": "Hãy nói thật. Khi em nói dối, mọi người sẽ không tin em nữa.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "wolf",
+   "vi": "con sói",
+   "img": "🐺",
+   "audio": "audio/w-wolf.mp3"
+  },
+  {
+   "word": "sheep",
+   "vi": "con cừu",
+   "img": "🐑",
+   "audio": "audio/w-sheep.mp3"
+  },
+  {
+   "word": "village",
+   "vi": "ngôi làng",
+   "img": "🏡",
+   "audio": "audio/w-village.mp3"
+  },
+  {
+   "word": "broom",
+   "vi": "cái chổi",
+   "img": "🧹",
+   "audio": "audio/w-broom.mp3"
+  },
+  {
+   "word": "bread",
+   "vi": "bánh mì",
+   "img": "🍞",
+   "audio": "audio/w-bread.mp3"
+  },
+  {
+   "word": "lamp",
+   "vi": "cái đèn",
+   "img": "🏮",
+   "audio": "audio/w-lamp.mp3"
+  },
+  {
+   "word": "truth",
+   "vi": "sự thật",
+   "img": "💬",
+   "audio": "audio/w-truth.mp3"
+  },
+  {
+   "word": "grandpa",
+   "vi": "ông",
+   "img": "👴",
+   "audio": "audio/w-grandpa.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🐑 😴 ⛰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo looks after the sheep on a green hill.",
+     "vi": "Leo chăn cừu trên một ngọn đồi xanh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His village is down below, small and quiet.",
+     "vi": "Ngôi làng của cậu ở phía dưới, nhỏ bé và yên ả.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sheep eat grass, and they eat more grass.",
+     "vi": "Đàn cừu gặm cỏ, rồi lại gặm cỏ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This job is so boring!\" says Leo.",
+     "vi": "\"Việc này chán chết đi được!\" Leo than.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He counts the sheep to have some fun.",
+     "vi": "Cậu đếm cừu cho đỡ buồn.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One sheep, two sheep, three sheep...\"",
+     "vi": "\"Một con cừu, hai con cừu, ba con cừu...\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His eyes close, and his head goes down.",
+     "vi": "Mắt cậu díp lại, đầu gục xuống.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! His head hits a rock, and he wakes up.",
+     "vi": "Cốp! Đầu cậu đụng vào đá, và cậu tỉnh hẳn.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want something to happen,\" he says.",
+     "vi": "\"Mình muốn có chuyện gì đó xảy ra,\" cậu nói.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🐺 🧹 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo stands up and shouts, \"Wolf! Wolf!\"",
+     "vi": "Leo đứng bật dậy hét: \"Sói! Sói!\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The people in the village stop their work.",
+     "vi": "Dân làng vội bỏ dở công việc.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They all run up the hill to help him.",
+     "vi": "Ai nấy chạy lên đồi cứu cậu.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The baker comes with flour all over his hands.",
+     "vi": "Bác thợ bánh chạy tới, tay còn dính đầy bột.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old woman comes with her big broom.",
+     "vi": "Một bà cụ vác theo cây chổi to.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is the wolf?\" she asks.",
+     "vi": "\"Sói đâu?\" bà hỏi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo laughs and laughs. \"There is no wolf!\"",
+     "vi": "Leo cười ngặt nghẽo. \"Làm gì có sói!\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You look so funny with that broom!\"",
+     "vi": "\"Bà cầm chổi trông buồn cười quá!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The people are not happy, and they walk home.",
+     "vi": "Mọi người không vui, lẳng lặng đi về.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🍞 🔥 😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, Leo wants to laugh again.",
+     "vi": "Hôm sau, Leo lại muốn cười một trận nữa.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wolf! Wolf! Help me!\" he shouts.",
+     "vi": "\"Sói! Sói! Cứu cháu với!\" cậu hét.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The people run up the hill again.",
+     "vi": "Mọi người lại tất tả chạy lên đồi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The baker is very hot and very tired.",
+     "vi": "Bác thợ bánh nóng bừng, mệt đứt hơi.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo rolls on the grass and laughs.",
+     "vi": "Leo lăn ra cỏ mà cười.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My bread!\" cries the baker. \"My bread is burning!\"",
+     "vi": "\"Bánh của tôi!\" bác kêu. \"Bánh của tôi cháy mất!\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He runs home, but the bread is as black as coal.",
+     "vi": "Bác chạy về, nhưng bánh đã đen như than.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now everybody is angry with Leo.",
+     "vi": "Giờ thì ai cũng giận Leo.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Next time we stay home,\" they say.",
+     "vi": "\"Lần sau chúng tôi ở nhà,\" họ nói.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌆 👀 🐺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One evening, the sky turns dark.",
+     "vi": "Một buổi chiều, trời sập tối.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo sees two yellow eyes behind a bush.",
+     "vi": "Leo thấy hai con mắt vàng khè sau bụi cây.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he sees a long nose and a grey tail.",
+     "vi": "Rồi cậu thấy cái mõm dài và cái đuôi xám.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a real wolf!",
+     "vi": "Sói thật!",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wolf! Wolf!\" he shouts. \"It is true this time!\"",
+     "vi": "\"Sói! Sói!\" cậu gào. \"Lần này là thật mà!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Down in the village, the baker hears him.",
+     "vi": "Dưới làng, bác thợ bánh nghe thấy.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not again,\" says the baker, and he closes his door.",
+     "vi": "\"Lại nữa à? Thôi,\" bác nói rồi đóng cửa.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old woman puts her broom away.",
+     "vi": "Bà cụ cất chổi đi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody comes up the hill.",
+     "vi": "Chẳng một ai lên đồi.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏮 🐑 😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sheep are afraid, and they run away.",
+     "vi": "Đàn cừu sợ hãi chạy tán loạn.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They run to the river and into the trees.",
+     "vi": "Con chạy ra sông, con chui vào rừng cây.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo cannot stop them, so he sits down and cries.",
+     "vi": "Leo không giữ nổi, đành ngồi phịch xuống khóc.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he sees a small light.",
+     "vi": "Rồi cậu thấy một đốm sáng nhỏ.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is Grandpa with his old lamp.",
+     "vi": "Ông nội xách chiếc đèn cũ đi tìm cậu.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa, I call and call, but nobody comes!\"",
+     "vi": "\"Ông ơi, cháu gọi mãi mà chẳng ai đến!\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa gives him a warm hug.",
+     "vi": "Ông ôm cậu thật ấm.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They think it is a game,\" he says.",
+     "vi": "\"Họ tưởng cháu lại đùa,\" ông nói.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come. Let us find your sheep.\"",
+     "vi": "\"Đi nào. Ta đi tìm cừu cho cháu.\"",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌅 🌧️ 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They look all night and find every sheep.",
+     "vi": "Hai ông cháu tìm suốt đêm và gom đủ cả đàn.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, Leo goes to every house.",
+     "vi": "Sáng ra, Leo đến gõ cửa từng nhà.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am sorry. I will tell the truth,\" he says.",
+     "vi": "\"Cháu xin lỗi. Cháu sẽ nói thật,\" cậu hứa.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he says to the baker, \"It is raining!\"",
+     "vi": "Rồi cậu bảo bác thợ bánh: \"Trời mưa rồi!\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The baker looks at the sky first.",
+     "vi": "Bác thợ bánh ngước nhìn trời trước đã.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He holds out his hand. Plop!",
+     "vi": "Bác chìa tay ra. Tách!",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh, it is true,\" says the baker.",
+     "vi": "\"Ồ, thật này,\" bác nói.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It takes many days before people believe Leo again.",
+     "vi": "Phải nhiều ngày sau, mọi người mới lại tin Leo.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now Leo counts his sheep and never shouts for fun.",
+     "vi": "Giờ Leo chăm đếm cừu, và không bao giờ hét đùa nữa.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "cried-wolf-q1",
+   "type": "choice",
+   "prompt": "Why does Leo shout the first time?",
+   "promptVi": "Sao lần đầu Leo hét?",
+   "img": "😴",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He is very hungry."
+    },
+    {
+     "text": "A wolf takes a sheep."
+    },
+    {
+     "text": "He is bored and wants some fun."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "cried-wolf-q2",
+   "type": "choice",
+   "prompt": "What happens to the baker's bread?",
+   "promptVi": "Bánh của bác thợ bánh bị sao?",
+   "img": "🍞",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It falls in the river."
+    },
+    {
+     "text": "It burns."
+    },
+    {
+     "text": "The wolf eats it."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "cried-wolf-q3",
+   "type": "choice",
+   "prompt": "Why does nobody come the last time?",
+   "promptVi": "Sao lần cuối chẳng ai đến?",
+   "img": "🚪",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They cannot hear anything."
+    },
+    {
+     "text": "They are on holiday."
+    },
+    {
+     "text": "They think Leo is lying again."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "cried-wolf-q4",
+   "type": "choice",
+   "prompt": "Who comes to help Leo at night?",
+   "promptVi": "Ai đến giúp Leo ban đêm?",
+   "img": "🏮",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Grandpa."
+    },
+    {
+     "text": "The baker."
+    },
+    {
+     "text": "The old woman."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cried-wolf-q5",
+   "type": "choice",
+   "prompt": "Why does the baker look at the sky first?",
+   "promptVi": "Sao bác thợ bánh nhìn trời trước?",
+   "img": "🌧️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He does not fully trust Leo yet."
+    },
+    {
+     "text": "He wants to see the wolf."
+    },
+    {
+     "text": "He likes the stars."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "fable"
+}

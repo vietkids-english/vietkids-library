@@ -1,0 +1,696 @@
+{
+ "id": "n-mushrooms",
+ "pack": "lib-n-mushrooms",
+ "title": "The Secret Life of Mushrooms",
+ "titleVi": "Bí mật của nấm",
+ "emoji": "🍄",
+ "level": "g4",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Fungi clean the forest and help trees. Never eat a wild mushroom.",
+  "vi": "Nấm dọn dẹp khu rừng và giúp cây cối. Không bao giờ ăn nấm dại.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mushroom",
+   "vi": "cây nấm",
+   "img": "🍄",
+   "audio": "audio/w-mushroom.mp3"
+  },
+  {
+   "word": "fungi",
+   "vi": "các loài nấm",
+   "img": "🍄",
+   "audio": "audio/w-fungi.mp3"
+  },
+  {
+   "word": "thread",
+   "vi": "sợi",
+   "img": "🧵",
+   "audio": "audio/w-thread.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "lá cây",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "root",
+   "vi": "rễ cây",
+   "img": "🌱",
+   "audio": "audio/w-root.mp3"
+  },
+  {
+   "word": "spore",
+   "vi": "bào tử",
+   "img": "💨",
+   "audio": "audio/w-spore.mp3"
+  },
+  {
+   "word": "poison",
+   "vi": "chất độc",
+   "img": "☠️",
+   "audio": "audio/w-poison.mp3"
+  },
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🌧️ 🐜 ☂️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The rain stopped, and Hoa pulled on her green boots.",
+     "vi": "Mưa tạnh, Hoa xỏ ngay đôi ủng xanh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She went into the forest with Dr. Kim.",
+     "vi": "Bạn theo tiến sĩ Kim vào rừng.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Under a big tree, Hoa saw something tiny and orange.",
+     "vi": "Dưới gốc cây to, Hoa thấy một thứ bé xíu màu cam.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a mushroom, and an ant stood under it.",
+     "vi": "Đó là một cây nấm, bên dưới có chú kiến đang đứng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look!\" she said. \"The ant has an umbrella!\"",
+     "vi": "\"Cô xem này!\" bạn reo. \"Kiến có ô kìa!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim bent down and looked very seriously.",
+     "vi": "Tiến sĩ Kim cúi xuống, ngắm nghía rất nghiêm túc.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A good umbrella,\" she said. \"Where did he buy it?\"",
+     "vi": "\"Ô tốt đấy,\" cô nói. \"Nó mua ở đâu nhỉ?\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He did not buy it. It grew!\"",
+     "vi": "\"Nó có mua đâu. Ô tự mọc mà!\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then let's find out how it grew,\" said Dr. Kim.",
+     "vi": "\"Thế thì mình đi tìm xem ô mọc thế nào,\" tiến sĩ Kim rủ.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌿 ❓ 🍄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"So it is a little plant,\" said Hoa.",
+     "vi": "\"Thế thì nó là cây nhỏ rồi,\" Hoa nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it?\" Dr. Kim held up a green leaf.",
+     "vi": "\"Có thật không?\" Tiến sĩ Kim giơ một chiếc lá xanh lên.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A plant uses its green leaf to make food from sunlight.\"",
+     "vi": "\"Cây dùng lá xanh để làm ra thức ăn từ ánh nắng.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you find a leaf on the mushroom?\"",
+     "vi": "\"Cháu tìm xem cây nấm có lá không?\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa looked on top. She looked underneath.",
+     "vi": "Hoa soi phía trên. Bạn lại nhòm phía dưới.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No leaf. Not even a baby one.\"",
+     "vi": "\"Chẳng có lá nào. Lá tí hon cũng không.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It cannot make food from sunshine,\" said Dr. Kim.",
+     "vi": "\"Nó không làm được thức ăn từ ánh nắng,\" tiến sĩ Kim bảo.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is not a plant, and it is not an animal.\"",
+     "vi": "\"Nó không phải cây, cũng chẳng phải con vật.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then what is it?\"",
+     "vi": "\"Vậy nó là gì ạ?\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Something of its own. We call them fungi.\"",
+     "vi": "\"Một loài riêng hẳn. Người ta gọi là giới nấm.\"",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🧵 🍎 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now for the big secret,\" Dr. Kim whispered.",
+     "vi": "\"Giờ đến bí mật lớn đây,\" tiến sĩ Kim thì thầm.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gently lifted some wet leaves near the mushroom.",
+     "vi": "Cô nhẹ nhàng lật đám lá ướt cạnh cây nấm.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa saw thin white threads in the dark soil.",
+     "vi": "Hoa thấy những sợi trắng mảnh trong đất đen.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did someone drop some string?\"",
+     "vi": "\"Ai đánh rơi chỉ ở đây ạ?\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That string is the fungus. It is the main part.\"",
+     "vi": "\"Chỉ ấy chính là nấm. Phần chính của nó đấy.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But the mushroom is the main part!\" said Hoa.",
+     "vi": "\"Nhưng cây nấm mới là phần chính chứ!\" Hoa cãi.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Think of an apple tree. The mushroom is only like one apple.\"",
+     "vi": "\"Cháu nghĩ đến cây táo nhé. Cây nấm chỉ giống một quả táo thôi.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa stared at the ground.",
+     "vi": "Hoa nhìn chằm chằm xuống đất.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the whole tree is hiding under my boots?\"",
+     "vi": "\"Vậy là cả cái cây đang trốn dưới ủng cháu ạ?\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. Please don't stamp on it!\"",
+     "vi": "\"Đúng thế. Đừng giẫm mạnh lên nó nhé!\"",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🍂 🐛 🌳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hoa picked up a brown leaf. It was full of holes.",
+     "vi": "Hoa nhặt một chiếc lá nâu. Lá thủng lỗ chỗ.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who ate this?\" she asked.",
+     "vi": "\"Ai ăn lá này thế ạ?\" bạn hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The threads help to eat it, very slowly,\" said Dr. Kim.",
+     "vi": "\"Mấy sợi kia cũng góp phần ăn, ăn rất chậm,\" cô đáp.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They eat old leaves and dead wood.\"",
+     "vi": "\"Chúng ăn lá rụng và gỗ mục.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yuck,\" said Hoa. \"What a bad dinner.\"",
+     "vi": "\"Eo ôi,\" Hoa nhăn mặt. \"Cơm thế thì chán chết.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is good for us! The old things turn into rich soil.\"",
+     "vi": "\"Nhưng lại lợi cho ta! Đồ cũ biến thành đất màu mỡ.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"New trees eat from that soil.\"",
+     "vi": "\"Cây mới lại lớn lên nhờ đất ấy.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And without fungi?\" asked Hoa.",
+     "vi": "\"Nếu không có nấm thì sao ạ?\" Hoa hỏi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Leaves would pile up and up. We might swim in them!\"",
+     "vi": "\"Lá cứ chồng chất mãi. Khéo mình phải bơi trong lá!\"",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌳 🤝 🍬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dr. Kim showed Hoa a thick root of the big tree.",
+     "vi": "Tiến sĩ Kim chỉ cho Hoa một cái rễ to của cây cổ thụ.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "White threads were wrapped around its tiny ends.",
+     "vi": "Những sợi trắng quấn quanh các đầu rễ con.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are they hurting the tree?\" Hoa was worried.",
+     "vi": "\"Chúng đang làm cây đau ạ?\" Hoa lo lắng.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. These two are trading.\"",
+     "vi": "\"Không đâu. Hai bên đang đổi hàng.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The threads bring water and minerals to the tree.\"",
+     "vi": "\"Sợi nấm mang nước và chất khoáng đến cho cây.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And the tree gives them sweet sugar.\"",
+     "vi": "\"Còn cây trả cho nấm chất đường ngọt.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Like me and Minh,\" said Hoa. \"I give Minh a mango. Minh helps with my maths.\"",
+     "vi": "\"Giống cháu với Minh,\" Hoa nói. \"Cháu cho Minh xoài. Minh giúp cháu làm toán.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Exactly. Many trees could not grow well without their friends.\"",
+     "vi": "\"Chính thế. Nhiều cây thiếu bạn thì lớn không nổi.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa hugged the tree. \"You have good friends,\" she told it.",
+     "vi": "Hoa ôm lấy thân cây. \"Cậu có bạn tốt đấy,\" bạn bảo nó.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "💨 🤧 😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, they found a round, pale ball on the ground.",
+     "vi": "Đi tiếp, hai cô cháu gặp một quả tròn màu nhạt trên đất.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A puffball,\" said Dr. Kim. \"Use a long stick. Be gentle.\"",
+     "vi": "\"Nấm trứng đấy,\" cô nói. \"Lấy que dài mà chạm. Nhẹ thôi.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa gave it one small poke.",
+     "vi": "Hoa khẽ chọc một cái.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puff! A cloud of brown smoke jumped out.",
+     "vi": "Phụt! Một làn khói nâu bật ra.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is on fire!\" cried Hoa.",
+     "vi": "\"Nó cháy rồi!\" Hoa la lên.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is not smoke. It is millions of spores.\"",
+     "vi": "\"Không phải khói đâu. Hàng triệu bào tử đấy.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each spore is tiny. It may grow into a new fungus.\"",
+     "vi": "\"Mỗi bào tử bé tí. Nó có thể mọc thành nấm mới.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Like seeds?\" asked Hoa.",
+     "vi": "\"Như hạt giống ạ?\" Hoa hỏi.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, very, very small ones.\"",
+     "vi": "\"Ừ, mà là hạt cực kỳ bé.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa tried to answer, but she said, \"Achoo! Achoo!\"",
+     "vi": "Hoa định nói tiếp, nhưng chỉ bật ra: \"Hắt xì! Hắt xì!\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bless you,\" said Dr. Kim. \"Now don't breathe the cloud.\"",
+     "vi": "\"Cơm muối,\" cô cười. \"Đừng hít làn bụi ấy nhé.\"",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "☠️ 🍞 🛒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way home, Hoa saw a pretty red mushroom.",
+     "vi": "Trên đường về, Hoa thấy một cây nấm đỏ rất xinh.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can we cook that one?\" she asked.",
+     "vi": "\"Mình nấu cây này được không ạ?\" bạn hỏi.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim stopped. Her voice was serious now.",
+     "vi": "Tiến sĩ Kim dừng lại. Giọng cô nghiêm hẳn.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never. Some mushrooms have a poison that can kill.\"",
+     "vi": "\"Không bao giờ. Có loại nấm độc chết người đấy.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some safe ones look almost the same as bad ones.\"",
+     "vi": "\"Có nấm lành trông y hệt nấm độc.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never pick a wild mushroom to eat. We buy ours at the market.\"",
+     "vi": "\"Tuyệt đối không hái nấm dại về ăn. Nhà mình mua nấm ở chợ.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa put her hands behind her back.",
+     "vi": "Hoa giấu tay ra sau lưng.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are all fungi scary?\"",
+     "vi": "\"Nấm nào cũng đáng sợ ạ?\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No! Yeast is a tiny fungus that makes bread soft.\"",
+     "vi": "\"Không! Men là một loại nấm tí hon làm bánh mì mềm xốp.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And penicillin, a famous medicine, first came from a mould.\"",
+     "vi": "\"Còn pê-ni-xi-lin, thứ thuốc nổi tiếng, ban đầu lấy từ nấm mốc.\"",
+     "audio": "audio/l68.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🍲 🌧️ ☂️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, Dr. Kim made soup with mushrooms from the market.",
+     "vi": "Tối ấy, tiến sĩ Kim nấu canh bằng nấm mua ở chợ.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa looked into her bowl for a long time.",
+     "vi": "Hoa nhìn vào bát canh thật lâu.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, fungi,\" she said.",
+     "vi": "\"Cảm ơn họ nhà nấm nhé,\" bạn nói.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"For cleaning the forest, and helping the trees, and for bread.\"",
+     "vi": "\"Vì đã dọn rừng, giúp cây, và cho bánh mì nữa.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And for soup?\" asked Dr. Kim.",
+     "vi": "\"Còn canh thì sao?\" tiến sĩ Kim hỏi.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Especially for soup.\"",
+     "vi": "\"Canh thì càng phải cảm ơn.\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then drops began to tap on the roof.",
+     "vi": "Bỗng mưa lộp độp trên mái.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa ran to the window and smiled.",
+     "vi": "Hoa chạy ra cửa sổ, mỉm cười.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Down in the wet soil, the white threads were drinking.",
+     "vi": "Dưới lớp đất ướt, những sợi trắng đang uống nước.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good news for the ant,\" she said. \"Tomorrow, he gets a new umbrella!\"",
+     "vi": "\"Tin vui cho chú kiến,\" bạn nói. \"Mai chú có ô mới rồi!\"",
+     "audio": "audio/l78.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-mushrooms-q1",
+   "type": "choice",
+   "prompt": "What did Hoa first call the mushroom?",
+   "promptVi": "Lúc đầu Hoa gọi cây nấm là gì?",
+   "img": "☂️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The ant's table."
+    },
+    {
+     "text": "The ant's hat."
+    },
+    {
+     "text": "The ant's umbrella."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-mushrooms-q2",
+   "type": "choice",
+   "prompt": "Where is the main part of the fungus?",
+   "promptVi": "Phần chính của nấm ở đâu?",
+   "img": "🧵",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In thin threads under the ground."
+    },
+    {
+     "text": "In the red top."
+    },
+    {
+     "text": "High in the tree."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-mushrooms-q3",
+   "type": "choice",
+   "prompt": "What does the tree give the fungus?",
+   "promptVi": "Cây cho nấm cái gì?",
+   "img": "🍬",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Sugar."
+    },
+    {
+     "text": "Water."
+    },
+    {
+     "text": "Old leaves."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-mushrooms-q4",
+   "type": "choice",
+   "prompt": "What came out of the puffball?",
+   "promptVi": "Cái gì phụt ra từ nấm trứng?",
+   "img": "💨",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Smoke from a fire."
+    },
+    {
+     "text": "Little ants."
+    },
+    {
+     "text": "Spores."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-mushrooms-q5",
+   "type": "choice",
+   "prompt": "Why must we never pick wild mushrooms to eat?",
+   "promptVi": "Vì sao không được hái nấm dại về ăn?",
+   "img": "☠️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They are all too small."
+    },
+    {
+     "text": "Ants need every one."
+    },
+    {
+     "text": "Bad ones can look like safe ones."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

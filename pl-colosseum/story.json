@@ -1,0 +1,702 @@
+{
+ "id": "pl-colosseum",
+ "pack": "lib-pl-colosseum",
+ "title": "The Colosseum",
+ "titleVi": "Đấu trường La Mã",
+ "emoji": "🏟️",
+ "level": "g4",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A great building can tell both proud stories and sad ones. We should remember both.",
+  "vi": "Một công trình vĩ đại kể cả chuyện đáng tự hào lẫn chuyện buồn. Ta nên nhớ cả hai.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "arch",
+   "vi": "cổng vòm",
+   "img": "⛩️",
+   "audio": "audio/w-arch.mp3"
+  },
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "🐈",
+   "audio": "audio/w-cat.mp3"
+  },
+  {
+   "word": "gate",
+   "vi": "cổng",
+   "img": "🚪",
+   "audio": "audio/w-gate.mp3"
+  },
+  {
+   "word": "gladiator",
+   "vi": "võ sĩ giác đấu",
+   "img": "🛡️",
+   "audio": "audio/w-gladiator.mp3"
+  },
+  {
+   "word": "slave",
+   "vi": "nô lệ",
+   "img": "⛓️",
+   "audio": "audio/w-slave.mp3"
+  },
+  {
+   "word": "tunnel",
+   "vi": "đường hầm",
+   "img": "🕳️",
+   "audio": "audio/w-tunnel.mp3"
+  },
+  {
+   "word": "stone",
+   "vi": "đá",
+   "img": "🧱",
+   "audio": "audio/w-stone.mp3"
+  },
+  {
+   "word": "emperor",
+   "vi": "hoàng đế",
+   "img": "👑",
+   "audio": "audio/w-emperor.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🐈 ⛩️ 🏃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia and Dad were in Rome, a very old city in Italy.",
+     "vi": "Mia và bố đang ở Rome, thành phố rất cổ của nước Ý.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad was busy reading about old stones. Mia was bored.",
+     "vi": "Bố mải đọc về đá cổ. Mia thì chán.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then an orange cat walked past her feet.",
+     "vi": "Bỗng một chú mèo cam đi ngang qua chân bạn.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had one torn ear and a very proud tail.",
+     "vi": "Chú bị rách một bên tai, đuôi dựng rất vênh váo.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, sir,\" said Mia.",
+     "vi": "\"Chào ngài ạ,\" Mia nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat did not answer. It walked under a tall stone arch.",
+     "vi": "Mèo chẳng đáp. Nó chui qua một cổng vòm đá cao.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mia! Wait!\" called Dad.",
+     "vi": "\"Mia! Đợi đã!\" bố gọi.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot wait, Dad. I have a guide!\"",
+     "vi": "\"Con không đợi được bố ơi. Con có hướng dẫn viên rồi!\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Arch after arch rose above them, like a giant stone cake.",
+     "vi": "Vòm chồng lên vòm, như cái bánh đá khổng lồ.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👑 🏗️ 👥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dad caught up, puffing and red.",
+     "vi": "Bố đuổi kịp, thở phì phò, mặt đỏ gay.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is the Colosseum,\" he said.",
+     "vi": "\"Đây là Đấu trường La Mã,\" bố nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Romans built it almost two thousand years ago.\"",
+     "vi": "\"Người La Mã xây nó gần hai nghìn năm trước.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"An emperor called Vespasian started it. His son Titus opened it.\"",
+     "vi": "\"Hoàng đế Vespasian cho khởi công. Con trai ngài là Titus khánh thành.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How big was it?\" asked Mia.",
+     "vi": "\"Nó to cỡ nào ạ?\" Mia hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It had seats for about fifty thousand people.\"",
+     "vi": "\"Đủ chỗ cho khoảng năm mươi nghìn người.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked at all the empty steps.",
+     "vi": "Mia nhìn những bậc đá trống trơn.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fifty thousand people and only one toilet for me?\"",
+     "vi": "\"Năm mươi nghìn người, thế đi vệ sinh chắc xếp hàng đến tối?\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They had toilets. But please do not test them.\"",
+     "vi": "\"Họ có nhà vệ sinh đấy. Nhưng con đừng đòi dùng thử.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat yawned. It had heard this before.",
+     "vi": "Mèo ngáp. Chuyện này chú nghe rồi.",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚪 8️⃣ 👣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The cat led them along the outside wall.",
+     "vi": "Mèo dẫn hai bố con đi men theo tường ngoài.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why are there so many doors?\" said Mia.",
+     "vi": "\"Sao lắm cửa thế ạ?\" Mia hỏi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Count them,\" said Dad.",
+     "vi": "\"Con đếm đi,\" bố bảo.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia counted to twelve, lost her place, and started again.",
+     "vi": "Mia đếm đến mười hai thì lạc, lại đếm từ đầu.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There were eighty arched gates,\" said Dad.",
+     "vi": "\"Tất cả có tám mươi cổng vòm,\" bố nói.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Most had a number cut in the stone above.\"",
+     "vi": "\"Phần lớn có con số khắc trên đá phía trên.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People had tickets with a gate number on them.\"",
+     "vi": "\"Người xem cầm vé có ghi số cổng.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So nobody got lost?\"",
+     "vi": "\"Thế là không ai bị lạc ạ?\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A big crowd could get in and out quite fast.\"",
+     "vi": "\"Cả biển người vào ra khá nhanh.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Better than my school gate at home time,\" said Mia.",
+     "vi": "\"Còn nhanh hơn cổng trường con lúc tan học,\" Mia nhận xét.",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🛡️ ⛓️ 😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Inside, the cat sat down and washed its face.",
+     "vi": "Vào bên trong, mèo ngồi xuống rửa mặt.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What did people watch here?\" asked Mia.",
+     "vi": "\"Ngày xưa người ta xem gì ở đây ạ?\" Mia hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad thought for a moment before he answered.",
+     "vi": "Bố nghĩ một lát rồi mới trả lời.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many shows. In some, men called gladiators had to fight.\"",
+     "vi": "\"Nhiều trò lắm. Có trò, những người gọi là võ sĩ giác đấu phải đánh nhau.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many of them were slaves or prisoners. Some got badly hurt.\"",
+     "vi": "\"Nhiều người trong số họ là nô lệ hay tù nhân. Có người bị thương rất nặng.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did they want to do it?\"",
+     "vi": "\"Họ có muốn làm thế không ạ?\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many had no choice.\"",
+     "vi": "\"Nhiều người không được quyền chọn.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And people clapped?\"",
+     "vi": "\"Mà người ta vẫn vỗ tay ạ?\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, many did.\"",
+     "vi": "\"Ừ, nhiều người vỗ tay.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia was quiet for a long time.",
+     "vi": "Mia im lặng rất lâu.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is not a game,\" she said.",
+     "vi": "\"Thế thì đâu phải trò chơi,\" bạn nói.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🕳️ 🦁 ⚙️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The floor in the middle was mostly gone.",
+     "vi": "Sàn đấu ở giữa giờ gần như không còn.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Under it, Mia saw many stone walls and dark tunnels.",
+     "vi": "Bên dưới, Mia thấy chằng chịt tường đá và đường hầm tối om.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who lived down there? Giant mice?\"",
+     "vi": "\"Ai ở dưới đó thế ạ? Chuột khổng lồ à?\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is where animals and workers waited,\" said Dad.",
+     "vi": "\"Đó là chỗ thú và người làm đứng chờ,\" bố đáp.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Men pulled ropes and turned big wheels.\"",
+     "vi": "\"Người ta kéo dây, quay những bánh xe lớn.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lifts went up, and a door opened in the floor.\"",
+     "vi": "\"Thang máy đi lên, một cánh cửa trên sàn bật mở.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Surprise! A lion!\" said Dad in a deep voice.",
+     "vi": "\"Bất ngờ chưa! Sư tử đây!\" bố giả giọng ồm ồm.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The orange cat jumped up and hissed at him.",
+     "vi": "Chú mèo cam giật mình, xù lông gầm gừ với bố.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry,\" said Dad. \"Not a real lion. Please sit down.\"",
+     "vi": "\"Xin lỗi,\" bố nói. \"Sư tử giả thôi. Mời ngài ngồi.\"",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "⛵ ☀️ 🧵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun grew very hot. Dad wiped his head.",
+     "vi": "Nắng gắt lên. Bố lau mồ hôi đầu.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Poor Romans,\" said Mia. \"They must have cooked.\"",
+     "vi": "\"Tội người La Mã,\" Mia nói. \"Chắc chín hết.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They had a giant roof of cloth,\" said Dad.",
+     "vi": "\"Họ có một mái che bằng vải khổng lồ,\" bố bảo.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ropes held it high on wooden poles.\"",
+     "vi": "\"Dây thừng căng nó trên những cột gỗ.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sailors pulled it open, because they were good with ropes.\"",
+     "vi": "\"Thủy thủ được gọi đến kéo, vì họ rất thạo dây buồm.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia shut her eyes. She saw it.",
+     "vi": "Mia nhắm mắt. Bạn hình dung ra ngay.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big cloth opened like a sail, and cool shadow came.",
+     "vi": "Tấm vải lớn xoè ra như cánh buồm, bóng mát ùa về.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When she opened her eyes, there was only hot blue sky.",
+     "vi": "Mở mắt ra, chỉ còn trời xanh chang chang.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please put it back,\" said Mia.",
+     "vi": "\"Làm ơn căng lại mái đi,\" Mia xin.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat had already found the only shade: under Dad.",
+     "vi": "Chú mèo đã kiếm được bóng mát duy nhất: dưới chân bố.",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌍 🧱 🏠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On one side, a big part of the outer wall was missing.",
+     "vi": "Một phía, cả mảng tường ngoài to tướng đã biến mất.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did a gladiator break it?\" asked Mia.",
+     "vi": "\"Võ sĩ nào làm vỡ đấy ạ?\" Mia hỏi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. Earthquakes shook it down.\"",
+     "vi": "\"Không phải. Động đất làm nó đổ.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Later, people took the fallen stone away.\"",
+     "vi": "\"Sau đó người ta chở đá rơi đi.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They used it to build houses, churches and bridges.\"",
+     "vi": "\"Họ lấy xây nhà, nhà thờ và cầu.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So a piece of this is in somebody's kitchen?\"",
+     "vi": "\"Vậy là có mẩu đấu trường đang nằm trong bếp nhà ai ạ?\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe in a wall,\" said Dad.",
+     "vi": "\"Có khi nằm trong bức tường nào đó,\" bố cười.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After that, Mia looked closely at every old wall.",
+     "vi": "Từ đó Mia nhìn bức tường cũ nào cũng thấy nghi.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she laid her hand on a warm old stone.",
+     "vi": "Rồi bạn áp tay lên một tảng đá cũ ấm sực.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You stayed,\" she told it. \"Good job.\"",
+     "vi": "\"Cậu ở lại được,\" bạn bảo nó. \"Giỏi lắm.\"",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🐈 👑 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the evening, the stones turned gold.",
+     "vi": "Chiều muộn, đá nhuộm vàng.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, nobody has to fight here.",
+     "vi": "Ngày nay không còn ai phải đánh nhau ở đây.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People come from all over the world to look and learn.",
+     "vi": "Người khắp thế giới đến ngắm và tìm hiểu.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children laugh on the old steps. Cameras click.",
+     "vi": "Trẻ con cười trên bậc đá cũ. Máy ảnh bấm tanh tách.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some cats live around these ruins too.",
+     "vi": "Cũng có những chú mèo sống quanh khu di tích này.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The orange one lay on a flat stone in the last sun.",
+     "vi": "Chú mèo cam nằm trên phiến đá phẳng, hứng chút nắng cuối.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It stretched out its legs and shut its eyes.",
+     "vi": "Chú duỗi chân, lim dim mắt.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He looks like an emperor,\" said Dad.",
+     "vi": "\"Trông như hoàng đế ấy,\" bố nói.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia bowed low. \"Goodbye, Your Majesty.\"",
+     "vi": "Mia cúi thật thấp. \"Tạm biệt Bệ hạ.\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The emperor did not open even one eye.",
+     "vi": "Hoàng đế chẳng buồn hé lấy một mắt.",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-colosseum-q1",
+   "type": "choice",
+   "prompt": "Who led Mia into the Colosseum?",
+   "promptVi": "Ai dẫn Mia vào Đấu trường?",
+   "img": "🐈",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "An orange cat."
+    },
+    {
+     "text": "A guard."
+    },
+    {
+     "text": "A little dog."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-colosseum-q2",
+   "type": "choice",
+   "prompt": "Why did the gates have numbers?",
+   "promptVi": "Vì sao cổng có đánh số?",
+   "img": "🚪",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To help people find their way in and out."
+    },
+    {
+     "text": "To show how old it was."
+    },
+    {
+     "text": "To count the cats."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-colosseum-q3",
+   "type": "choice",
+   "prompt": "Why was Mia sad about the gladiators?",
+   "promptVi": "Vì sao Mia buồn về các võ sĩ?",
+   "img": "🛡️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Many had to fight and had no choice."
+    },
+    {
+     "text": "They were too hot."
+    },
+    {
+     "text": "They lost their tickets."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-colosseum-q4",
+   "type": "choice",
+   "prompt": "What gave people shade long ago?",
+   "promptVi": "Ngày xưa cái gì che nắng?",
+   "img": "⛵",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Big umbrellas."
+    },
+    {
+     "text": "A huge cloth roof."
+    },
+    {
+     "text": "Tall trees."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-colosseum-q5",
+   "type": "choice",
+   "prompt": "Why is part of the outer wall missing?",
+   "promptVi": "Vì sao mất một phần tường ngoài?",
+   "img": "🧱",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Lions ate it."
+    },
+    {
+     "text": "Earthquakes, and people took the stone."
+    },
+    {
+     "text": "It was never built."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

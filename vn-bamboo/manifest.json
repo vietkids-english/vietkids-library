@@ -1,0 +1,173 @@
+{
+  "id": "lib-vn-bamboo",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Hundred-Knot Bamboo",
+  "titleVi": "Cây tre trăm đốt",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-bamboo",
+  "bytes": 650738,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 593,
+      "sha": "8ed7ec7e80733c49"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 18957,
+      "sha": "4037e2127f3351c5"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 28269,
+      "sha": "f51bff23473c6742"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 27597,
+      "sha": "ebd3969ffe3338b8"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 26445,
+      "sha": "f16fe872d5c8d2f5"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 41613,
+      "sha": "1c6a1d044285cabf"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 40173,
+      "sha": "f96786c61759bc96"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 25197,
+      "sha": "4c4c668c58a09991"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 29613,
+      "sha": "b6da5881190a51e5"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 40269,
+      "sha": "2fe25334c511c0ec"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30477,
+      "sha": "f895bd95bea718e0"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14349,
+      "sha": "99191f07c16bcb12"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12813,
+      "sha": "ee5706fcdb06c5bb"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14061,
+      "sha": "0b8d2cc8c996695d"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16940,
+      "sha": "a458c6d0072a8fb6"
+    },
+    {
+      "path": "audio/w-bamboo.mp3",
+      "bytes": 11324,
+      "sha": "7c3222239a2561e3"
+    },
+    {
+      "path": "audio/w-hundred.mp3",
+      "bytes": 10604,
+      "sha": "7a6b7cef7daa54f0"
+    },
+    {
+      "path": "audio/w-knot.mp3",
+      "bytes": 9740,
+      "sha": "a2a76c228a0e0500"
+    },
+    {
+      "path": "audio/w-magic.mp3",
+      "bytes": 10316,
+      "sha": "45eed970ea718640"
+    },
+    {
+      "path": "audio/w-promise.mp3",
+      "bytes": 11612,
+      "sha": "26b73511948b58e6"
+    },
+    {
+      "path": "audio/w-wedding.mp3",
+      "bytes": 10892,
+      "sha": "8ca048bef8f4f176"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 31668,
+      "sha": "6231c62d520e1bd8"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 35216,
+      "sha": "ddfdf5ccb6f86525"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 30156,
+      "sha": "4d98f4a31bb85eb7"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 13496,
+      "sha": "e4b5810f1957d24d"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 28966,
+      "sha": "7077abe7ed0bf068"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 19100,
+      "sha": "dc99c771be8ffad5"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 14878,
+      "sha": "2dc4c9daeae8d3f3"
+    },
+    {
+      "path": "img/v07.webp",
+      "bytes": 17492,
+      "sha": "8cf8ce4a820e9476"
+    },
+    {
+      "path": "img/v08.webp",
+      "bytes": 22536,
+      "sha": "edddd4f7a3bd1c2b"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5376,
+      "sha": "3310c57d4a3b9276"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,678 @@
+{
+ "id": "pl-machu-picchu",
+ "pack": "lib-pl-machu-picchu",
+ "title": "Machu Picchu, the City in the Clouds",
+ "titleVi": "Machu Picchu, thành phố trên mây",
+ "emoji": "⛰️",
+ "level": "g4",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "People long ago built with great care. Their work can still surprise us today.",
+  "vi": "Người xưa xây dựng rất công phu. Đến nay công trình của họ vẫn làm ta kinh ngạc.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "Inca",
+   "vi": "người Inca",
+   "img": "🏔️",
+   "audio": "audio/w-inca.mp3"
+  },
+  {
+   "word": "llama",
+   "vi": "lạc đà không bướu",
+   "img": "🐫",
+   "audio": "audio/w-llama.mp3"
+  },
+  {
+   "word": "cloud",
+   "vi": "đám mây",
+   "img": "☁️",
+   "audio": "audio/w-cloud.mp3"
+  },
+  {
+   "word": "city",
+   "vi": "thành phố",
+   "img": "🏘️",
+   "audio": "audio/w-city.mp3"
+  },
+  {
+   "word": "stone",
+   "vi": "đá",
+   "img": "🧱",
+   "audio": "audio/w-stone.mp3"
+  },
+  {
+   "word": "terrace",
+   "vi": "ruộng bậc thang",
+   "img": "🌾",
+   "audio": "audio/w-terrace.mp3"
+  },
+  {
+   "word": "knot",
+   "vi": "nút thắt",
+   "img": "🎗️",
+   "audio": "audio/w-knot.mp3"
+  },
+  {
+   "word": "hat",
+   "vi": "cái mũ",
+   "img": "🧢",
+   "audio": "audio/w-hat.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🐫 🧢 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo climbed the last steps to Machu Picchu with his guide, Quilla.",
+     "vi": "Leo leo nốt mấy bậc cuối lên Machu Picchu cùng chị hướng dẫn Quilla.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wore his new yellow hat. He was very proud of it.",
+     "vi": "Bạn đội chiếc mũ vàng mới tinh, lấy làm hãnh diện lắm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the top, he met a llama.",
+     "vi": "Lên tới nơi, bạn gặp một con lạc đà.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had a long neck, tall ears and soft white wool.",
+     "vi": "Nó cổ dài, tai dựng cao, lông trắng xốp.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, fluffy friend,\" said Leo, and he bent down.",
+     "vi": "\"Chào bạn bông xù,\" Leo nói rồi cúi xuống.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The llama took the hat in its teeth.",
+     "vi": "Con lạc đà ngoạm luôn cái mũ.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hey! Give it back!\"",
+     "vi": "\"Ê! Trả đây!\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The llama dropped the hat, spat into it, and picked it up again.",
+     "vi": "Nó nhả mũ ra, nhổ một bãi vào trong, rồi lại ngoạm lên.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She likes you,\" said Quilla.",
+     "vi": "\"Nó thích em đấy,\" chị Quilla bảo.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "☁️ 🌫️ 😞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The llama walked away into the white.",
+     "vi": "Con lạc đà bỏ đi, mất hút vào màn trắng.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked for the old city. He saw nothing.",
+     "vi": "Leo ngó tìm thành phố cổ. Chẳng thấy gì.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was cloud in front, cloud behind and cloud under his feet.",
+     "vi": "Trước mặt là mây, sau lưng là mây, dưới chân cũng mây.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is it?\" he asked.",
+     "vi": "\"Thành phố đâu rồi chị?\" bạn hỏi.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Right in front of you,\" said Quilla.",
+     "vi": "\"Ngay trước mặt em đấy,\" chị đáp.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I flew for a whole day to see soup!\"",
+     "vi": "\"Em bay cả ngày trời để ngắm nồi cháo à!\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quilla smiled and sat down on a low wall.",
+     "vi": "Chị cười, ngồi xuống bức tường thấp.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mountains don't hurry,\" she said. \"Sit with me.\"",
+     "vi": "\"Núi không vội đâu,\" chị bảo. \"Ngồi với chị nào.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo sat. He counted to one hundred, then to two hundred.",
+     "vi": "Leo ngồi. Bạn đếm đến một trăm, rồi hai trăm.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a little wind touched his ear.",
+     "vi": "Bỗng một làn gió nhẹ chạm vào tai.",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌤️ 🏘️ 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The cloud began to move, like a big curtain.",
+     "vi": "Mây bắt đầu dạt đi, như tấm rèm khổng lồ.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First came a tall green peak.",
+     "vi": "Đầu tiên hiện ra một đỉnh núi xanh cao vút.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then walls, steps and little houses without roofs.",
+     "vi": "Rồi tường đá, bậc thang và những ngôi nhà nhỏ không mái.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a whole city, sitting high between the mountains.",
+     "vi": "Rồi cả một thành phố, vắt vẻo giữa núi non.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo forgot his hat. He forgot to close his mouth too.",
+     "vi": "Leo quên cả mũ. Quên luôn khép miệng.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who put a city up here?\"",
+     "vi": "\"Ai đem thành phố đặt tận đây thế ạ?\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Inca people,\" said Quilla. \"They built it around the year 1450.\"",
+     "vi": "\"Người Inca,\" chị nói. \"Họ xây nó vào khoảng năm 1450.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are about 2,430 metres above the sea.\"",
+     "vi": "\"Mình đang ở cao chừng 2.430 mét so với mặt biển.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is why my legs are so tired,\" said Leo.",
+     "vi": "\"Bảo sao chân em mỏi rã rời,\" Leo nói.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🧱 🔨 🛷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Quilla took him to a smooth stone wall.",
+     "vi": "Chị dẫn bạn đến một bức tường đá nhẵn lì.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Try to push this leaf between two stones,\" she said.",
+     "vi": "\"Em thử nhét chiếc lá này vào giữa hai viên xem,\" chị bảo.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo pushed. The leaf bent, but it did not go in.",
+     "vi": "Leo ấn. Lá gập cong mà không lọt.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did they use very good glue?\"",
+     "vi": "\"Họ dùng keo xịn lắm ạ?\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No glue and no cement. They shaped each stone to fit the next.\"",
+     "vi": "\"Không keo, không xi măng. Họ đẽo từng viên cho khít với viên bên cạnh.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"With machines?\"",
+     "vi": "\"Bằng máy ạ?\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"With hard hammer stones, and a lot of patience.\"",
+     "vi": "\"Bằng búa đá cứng, và rất nhiều kiên nhẫn.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And they did not use wheels to carry them.\"",
+     "vi": "\"Mà họ cũng không dùng bánh xe để chở đá.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo tried to lift a small stone. \"I quit,\" he said.",
+     "vi": "Leo thử bê một viên nhỏ. \"Em xin nghỉ việc,\" bạn nói.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌽 🥔 🌾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Down the slope, there were green steps as wide as roads.",
+     "vi": "Dưới sườn núi là những bậc thang xanh rộng như con đường.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stairs for a giant!\" said Leo.",
+     "vi": "\"Cầu thang cho người khổng lồ!\" Leo reo.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Terraces,\" said Quilla. \"Farm fields on a mountain.\"",
+     "vi": "\"Ruộng bậc thang đấy,\" chị nói. \"Ruộng làm trên núi.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The stone walls hold the soil, so rain cannot wash it away.\"",
+     "vi": "\"Tường đá giữ đất, mưa không cuốn trôi được.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They grew corn here, and maybe potatoes too.\"",
+     "vi": "\"Ở đây họ trồng ngô, có lẽ cả khoai tây nữa.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo stopped and looked again.",
+     "vi": "Leo đứng lại ngắm kỹ.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have seen this! In Sa Pa, in Viet Nam!\"",
+     "vi": "\"Em thấy cái này rồi! Ở Sa Pa, Việt Nam!\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My grandpa's friends grow rice there on steps like these.\"",
+     "vi": "\"Bạn của ông em trồng lúa ở đó, trên những bậc y như thế.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then your people are clever too,\" said Quilla.",
+     "vi": "\"Thế thì người nước em cũng giỏi đấy,\" chị khen.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏃 🎗️ 🔢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"How did they send news?\" asked Leo. \"No phones!\"",
+     "vi": "\"Thế họ báo tin kiểu gì ạ?\" Leo hỏi. \"Làm gì có điện thoại!\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fast runners,\" said Quilla. \"One ran, then passed the message to the next.\"",
+     "vi": "\"Người chạy nhanh,\" chị đáp. \"Người này chạy, rồi truyền tin cho người kế.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo ran to a rock and back, then gave Quilla a stick.",
+     "vi": "Leo chạy tới tảng đá rồi chạy về, đưa chị một cái que.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Message! I am hungry!\"",
+     "vi": "\"Tin khẩn! Em đói rồi!\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quilla showed him a cord with many coloured strings.",
+     "vi": "Chị cho bạn xem một sợi dây treo nhiều dây màu.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is a copy of a khipu,\" she said.",
+     "vi": "\"Đây là bản làm lại của dây khipu,\" chị nói.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Incas tied knots to keep numbers.\"",
+     "vi": "\"Người Inca thắt nút để ghi số.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo tied three knots.",
+     "vi": "Leo thắt ba cái nút.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is that number?\"",
+     "vi": "\"Số mấy đấy?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three sandwiches,\" said Leo.",
+     "vi": "\"Ba cái bánh mì kẹp,\" Leo đáp.",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🍂 📰 🌍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They walked past a wall with ferns in its cracks.",
+     "vi": "Hai chị em đi ngang bức tường có dương xỉ mọc trong kẽ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where did all the people go?\"",
+     "vi": "\"Người ở đây đi đâu hết rồi ạ?\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"About a hundred years after it was built, they left,\" said Quilla.",
+     "vi": "\"Xây được chừng một trăm năm thì họ bỏ đi,\" chị nói.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Spanish soldiers came to Peru then. There were wars and new sickness.\"",
+     "vi": "\"Hồi ấy lính Tây Ban Nha kéo đến Peru. Có chiến tranh và bệnh lạ.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The soldiers never found this place.\"",
+     "vi": "\"Lính không hề tìm ra chỗ này.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Green plants slowly covered many walls.\"",
+     "vi": "\"Cây cỏ dần phủ kín nhiều bức tường.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the city was lost?\"",
+     "vi": "\"Thế là thành phố bị mất tích ạ?\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not to everyone. Local people still knew about it.\"",
+     "vi": "\"Không phải với tất cả. Người trong vùng vẫn biết.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 1911, an American, Hiram Bingham, came and told the world.\"",
+     "vi": "\"Năm 1911, một người Mỹ tên Hiram Bingham đến, rồi kể cho cả thế giới.\"",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🧢 ☁️ 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was nearly time to go.",
+     "vi": "Sắp đến giờ về.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Something soft bumped Leo from behind.",
+     "vi": "Có cái gì mềm mềm huých sau lưng Leo.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was the white llama.",
+     "vi": "Là con lạc đà trắng.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She dropped the yellow hat at his feet.",
+     "vi": "Nó thả chiếc mũ vàng xuống chân bạn.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was wet and green, and it smelled terrible.",
+     "vi": "Mũ ướt nhẹp, xanh lè, hôi không chịu nổi.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you,\" said Leo politely. \"You can keep it.\"",
+     "vi": "\"Cảm ơn nhé,\" Leo lịch sự nói. \"Tớ tặng bạn luôn đấy.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The llama pushed it back to him.",
+     "vi": "Con lạc đà ủi mũ trả lại.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Behind them, the cloud came down again.",
+     "vi": "Sau lưng, mây lại sà xuống.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It closed over the steps and the walls, like a big soft door.",
+     "vi": "Mây khép lại trên bậc thang, tường đá, như cánh cửa lớn êm ru.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo waved. \"Good night, city,\" he said.",
+     "vi": "Leo vẫy tay. \"Ngủ ngon nhé, thành phố,\" bạn nói.",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-machu-picchu-q1",
+   "type": "choice",
+   "prompt": "What did the llama take from Leo?",
+   "promptVi": "Con lạc đà lấy gì của Leo?",
+   "img": "🧢",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "His sandwich."
+    },
+    {
+     "text": "His hat."
+    },
+    {
+     "text": "His shoe."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-machu-picchu-q2",
+   "type": "choice",
+   "prompt": "Why could Leo not see the city at first?",
+   "promptVi": "Vì sao lúc đầu Leo không thấy thành phố?",
+   "img": "☁️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Clouds covered it."
+    },
+    {
+     "text": "It was night."
+    },
+    {
+     "text": "It was under the ground."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-machu-picchu-q3",
+   "type": "choice",
+   "prompt": "How did the stones stay together?",
+   "promptVi": "Đá ghép với nhau bằng cách nào?",
+   "img": "🧱",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "With strong glue."
+    },
+    {
+     "text": "With iron nails."
+    },
+    {
+     "text": "They were shaped to fit each other."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-machu-picchu-q4",
+   "type": "choice",
+   "prompt": "What did the Incas use knots for?",
+   "promptVi": "Người Inca thắt nút để làm gì?",
+   "img": "🎗️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "To close doors."
+    },
+    {
+     "text": "To catch llamas."
+    },
+    {
+     "text": "To keep numbers."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-machu-picchu-q5",
+   "type": "choice",
+   "prompt": "Why do terraces help on a mountain?",
+   "promptVi": "Vì sao ruộng bậc thang có ích trên núi?",
+   "img": "🌾",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They stop rain from washing soil away."
+    },
+    {
+     "text": "They keep llamas out."
+    },
+    {
+     "text": "They make the mountain taller."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

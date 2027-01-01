@@ -1,0 +1,513 @@
+{
+ "id": "oops-1-01",
+ "pack": "lib-oops-1-01",
+ "title": "The Wrong Bag",
+ "titleVi": "Nhầm cặp",
+ "emoji": "🎒",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 1",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Everyone says oops sometimes. Laugh, say sorry, and help each other.",
+  "vi": "Ai cũng có lúc nhầm lẫn. Cứ cười, xin lỗi rồi giúp đỡ nhau.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "late",
+   "vi": "muộn",
+   "img": "⏰",
+   "audio": "audio/w-late.mp3"
+  },
+  {
+   "word": "heavy",
+   "vi": "nặng",
+   "img": "🏋️",
+   "audio": "audio/w-heavy.mp3"
+  },
+  {
+   "word": "wrench",
+   "vi": "cờ lê",
+   "img": "🔧",
+   "audio": "audio/w-wrench.mp3"
+  },
+  {
+   "word": "ruler",
+   "vi": "thước kẻ",
+   "img": "📏",
+   "audio": "audio/w-ruler.mp3"
+  },
+  {
+   "word": "sink",
+   "vi": "bồn rửa",
+   "img": "🚰",
+   "audio": "audio/w-sink.mp3"
+  },
+  {
+   "word": "sock",
+   "vi": "chiếc tất",
+   "img": "🧦",
+   "audio": "audio/w-sock.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "👦 🎒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is Monday morning. Minh Nam is late. Minh Nam is always late.",
+     "vi": "Sáng thứ Hai. Minh Nam bị muộn. Minh Nam lúc nào cũng muộn.",
+     "audio": "audio/a01.mp3",
+     "say": 4.38
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Where is my bag? Where is my bag?!",
+     "vi": "Cặp của con đâu? Cặp của con đâu rồi?!",
+     "audio": "audio/a02.mp3",
+     "say": 2.28
+    },
+    {
+     "who": "narrator",
+     "en": "He sees a big black bag by the door. He grabs it and runs.",
+     "vi": "Bạn thấy một chiếc cặp đen to cạnh cửa. Bạn vớ lấy rồi chạy.",
+     "audio": "audio/a03.mp3",
+     "say": 3.92
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Bye, Dad!",
+     "vi": "Con chào bố!",
+     "audio": "audio/a04.mp3",
+     "say": 0.84
+    },
+    {
+     "who": "narrator",
+     "en": "But there are two black bags in this house. One is Minh Nam's. And one is Dad's.",
+     "vi": "Nhưng nhà này có hai chiếc cặp đen. Một chiếc của Minh Nam. Và một chiếc của bố.",
+     "audio": "audio/a05.mp3",
+     "say": 6.27
+    },
+    {
+     "who": "narrator",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a06.mp3",
+     "say": 0.66
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👧 👦 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "This is Class 3A8. Everyone calls it the Oops Class. You will soon see why.",
+     "vi": "Đây là lớp 3A8. Ai cũng gọi là Lớp học Ối Giời Ơi. Lát nữa bạn sẽ hiểu vì sao.",
+     "audio": "audio/a07.mp3",
+     "say": 5.62
+    },
+    {
+     "who": "narrator",
+     "en": "Bao Ngoc puts her pencils in a neat line. Khoa is talking to an ant.",
+     "vi": "Bảo Ngọc xếp bút chì thành hàng ngay ngắn. Khoa đang nói chuyện với một con kiến.",
+     "audio": "audio/a08.mp3",
+     "say": 4.01
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh is drawing quietly. Vu is making a funny face. And Cherry is new. She is from Canada.",
+     "vi": "Hải Anh lặng lẽ vẽ tranh. Vũ đang làm mặt hề. Còn Cherry là bạn mới. Bạn đến từ Canada.",
+     "audio": "audio/a09.mp3",
+     "say": 7.07
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👦 🔧 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Good morning, class! Take out your pencils, please.",
+     "vi": "Chào cả lớp! Các con lấy bút chì ra nhé.",
+     "audio": "audio/a10.mp3",
+     "say": 3.01
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam puts his hand in the bag. It is cold. It is heavy. It is not a pencil.",
+     "vi": "Minh Nam thò tay vào cặp. Nó lạnh. Nó nặng. Nó không phải bút chì.",
+     "audio": "audio/a11.mp3",
+     "say": 5.42
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Um... Miss My? My pencil is very big today.",
+     "vi": "Ừm... Cô My ơi? Hôm nay bút chì của con to lắm ạ.",
+     "audio": "audio/a12.mp3",
+     "say": 3.09
+    },
+    {
+     "who": "narrator",
+     "en": "It is a wrench!",
+     "vi": "Đó là một cái cờ lê!",
+     "audio": "audio/a13.mp3",
+     "say": 2.05
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Wow! Do you write with that, or do you fight robots?",
+     "vi": "Oa! Cậu viết bằng cái đó, hay đánh nhau với rô-bốt?",
+     "audio": "audio/a14.mp3",
+     "say": 2.77
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Minh Nam! That is not your bag!",
+     "vi": "Minh Nam! Đó không phải cặp của cậu!",
+     "audio": "audio/a15.mp3",
+     "say": 2.13
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📏 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "It's OK, Minh Nam. Can you find a ruler?",
+     "vi": "Không sao, Minh Nam. Con tìm được thước kẻ không?",
+     "audio": "audio/a16.mp3",
+     "say": 2.72
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam pulls out a yellow tape. He pulls, and pulls, and pulls.",
+     "vi": "Minh Nam kéo ra một cuộn thước dây màu vàng. Bạn kéo, kéo nữa, kéo mãi.",
+     "audio": "audio/a17.mp3",
+     "say": 4.99
+    },
+    {
+     "who": "narrator",
+     "en": "It goes past Bao Ngoc. It goes past Khoa. It goes out of the door!",
+     "vi": "Thước đi qua Bảo Ngọc. Đi qua Khoa. Đi ra tận ngoài cửa!",
+     "audio": "audio/a18.mp3",
+     "say": 3.59
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Five metres! That is the best ruler in the world!",
+     "vi": "Năm mét! Đây là cái thước tuyệt nhất thế giới!",
+     "audio": "audio/a19.mp3",
+     "say": 3.32
+    },
+    {
+     "who": "narrator",
+     "en": "Then the tape flies back. And it takes Vu's hat!",
+     "vi": "Rồi thước bay vụt trở lại. Và cuốn luôn cái mũ của Vũ!",
+     "audio": "audio/a20.mp3",
+     "say": 3.01
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Hey! My hat!",
+     "vi": "Này! Mũ của tớ!",
+     "audio": "audio/a21.mp3",
+     "say": 1.66
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👧 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Minh Nam, is there anything normal in that bag?",
+     "vi": "Minh Nam ơi, trong cặp có thứ gì bình thường không con?",
+     "audio": "audio/a22.mp3",
+     "say": 3.1
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam looks again. He takes out a stick with a red rubber cup.",
+     "vi": "Minh Nam tìm lại. Bạn lấy ra một cái gậy có chụp cao su đỏ.",
+     "audio": "audio/a23.mp3",
+     "say": 3.73
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Ooh! Is it a hat?",
+     "vi": "Ồ! Đây là cái mũ à?",
+     "audio": "audio/a24.mp3",
+     "say": 1.92
+    },
+    {
+     "who": "narrator",
+     "en": "Cherry puts it on her head. Nobody talks. Then Hai Anh says, very quietly...",
+     "vi": "Cherry đội nó lên đầu. Không ai nói gì. Rồi Hải Anh nói rất khẽ...",
+     "audio": "audio/a25.mp3",
+     "say": 5.18
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "Cherry... that is for the toilet.",
+     "vi": "Cherry ơi... cái đó để thông bồn cầu.",
+     "audio": "audio/a26.mp3",
+     "say": 1.9
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Eeew! Yuck, yuck, yuck!",
+     "vi": "Eo ôi! Ghê quá, ghê quá, ghê quá!",
+     "audio": "audio/a27.mp3",
+     "say": 2.68
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Don't worry! It's new! ... I think.",
+     "vi": "Đừng lo! Đồ mới mà! ... Chắc thế.",
+     "audio": "audio/a28.mp3",
+     "say": 2.34
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🧔 🍌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the same time, Dad is at work. He fixes sinks. There is water everywhere!",
+     "vi": "Cùng lúc đó, bố đang đi làm. Bố sửa bồn rửa. Nước tràn khắp nơi!",
+     "audio": "audio/a29.mp3",
+     "say": 5.46
+    },
+    {
+     "who": "narrator",
+     "en": "Dad opens his bag. He finds a dinosaur lunch box, a maths book, and one old banana.",
+     "vi": "Bố mở cặp. Bố thấy một hộp cơm khủng long, một quyển sách Toán và một quả chuối cũ.",
+     "audio": "audio/a30.mp3",
+     "say": 6.23
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "Oh no. I can't fix a sink with a banana!",
+     "vi": "Ôi không. Bố không sửa bồn rửa bằng chuối được!",
+     "audio": "audio/a31.mp3",
+     "say": 3.82
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👦 🚰 🧦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back at school, there is a new problem. The classroom sink is full. The water is coming up!",
+     "vi": "Ở trường lại có chuyện mới. Bồn rửa của lớp bị đầy. Nước đang dâng lên!",
+     "audio": "audio/a32.mp3",
+     "say": 4.97
+    },
+    {
+     "who": "narrator",
+     "name": "Miss My",
+     "en": "Oh dear! Who can help?",
+     "vi": "Ôi trời! Ai giúp được đây?",
+     "audio": "audio/a33.mp3",
+     "say": 2.01
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone looks at Minh Nam. Minh Nam looks at the funny hat.",
+     "vi": "Cả lớp nhìn Minh Nam. Minh Nam nhìn cái mũ kỳ cục.",
+     "audio": "audio/a34.mp3",
+     "say": 3.68
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "I can! Push, pull! Push, pull! Push...",
+     "vi": "Con làm được ạ! Ấn, kéo! Ấn, kéo! Ấn...",
+     "audio": "audio/a35.mp3",
+     "say": 3.29
+    },
+    {
+     "who": "narrator",
+     "en": "The water goes down. And something wet flies out.",
+     "vi": "Nước rút xuống. Và một thứ ướt sũng bay ra.",
+     "audio": "audio/a36.mp3",
+     "say": 3.82
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "My sock! I looked for it all week!",
+     "vi": "Tất của tớ! Tớ tìm nó cả tuần nay!",
+     "audio": "audio/a37.mp3",
+     "say": 2.26
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👟 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Just then, Dad runs in.",
+     "vi": "Đúng lúc đó, bố chạy vào.",
+     "audio": "audio/a38.mp3",
+     "say": 1.58
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "Minh Nam! You have my bag!",
+     "vi": "Minh Nam! Con cầm cặp của bố rồi!",
+     "audio": "audio/a39.mp3",
+     "say": 2.44
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Dad! You have my banana!",
+     "vi": "Bố! Bố cầm chuối của con rồi!",
+     "audio": "audio/a40.mp3",
+     "say": 1.93
+    },
+    {
+     "who": "narrator",
+     "en": "On Tuesday, Minh Nam checks his bag. Pencils? Yes. Ruler? Yes. Books? Yes.",
+     "vi": "Thứ Ba, Minh Nam kiểm tra cặp. Bút chì? Có. Thước? Có. Sách? Có.",
+     "audio": "audio/a41.mp3",
+     "say": 6.39
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Ha! No oops today!",
+     "vi": "Ha! Hôm nay không có \"ối\" nào nhé!",
+     "audio": "audio/a42.mp3",
+     "say": 1.7
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Um, Minh Nam? Look at your feet.",
+     "vi": "Ừm, Minh Nam ơi? Nhìn chân cậu kìa.",
+     "audio": "audio/a43.mp3",
+     "say": 2.51
+    },
+    {
+     "who": "narrator",
+     "en": "One shoe is small and blue. The other shoe is very, very big.",
+     "vi": "Một chiếc giày nhỏ màu xanh. Chiếc kia thì rất, rất to.",
+     "audio": "audio/a44.mp3",
+     "say": 5.05
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a45.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-01-q1",
+   "type": "choice",
+   "prompt": "Whose bag does Minh Nam take to school?",
+   "promptVi": "Minh Nam mang cặp của ai đến trường?",
+   "img": "🎒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Cherry's bag"
+    },
+    {
+     "text": "His dad's bag"
+    },
+    {
+     "text": "Miss My's bag"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-01-q2",
+   "type": "choice",
+   "prompt": "What does Cherry put on her head?",
+   "promptVi": "Cherry đội cái gì lên đầu?",
+   "img": "👧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A stick with a red rubber cup"
+    },
+    {
+     "text": "Vu's green hat"
+    },
+    {
+     "text": "A dinosaur lunch box"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "oops-1-01-q3",
+   "type": "choice",
+   "prompt": "What flies out of the sink?",
+   "promptVi": "Cái gì bay ra khỏi bồn rửa?",
+   "img": "🚰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A yellow tape"
+    },
+    {
+     "text": "An old banana"
+    },
+    {
+     "text": "Vu's sock"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "series": "oops"
+}

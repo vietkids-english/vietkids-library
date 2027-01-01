@@ -1,0 +1,389 @@
+{
+  "id": "lib-vn-golden-buffalo",
+  "strand": "B",
+  "level": "g3",
+  "title": "The Golden Buffalo of West Lake",
+  "titleVi": "Trâu vàng Hồ Tây",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m",
+    "flux-2-klein"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyền thuyết Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-golden-buffalo",
+  "bytes": 1755384,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 1856,
+      "sha": "0ee47d64eb549704"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 17996,
+      "sha": "2267040e7401edee"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13676,
+      "sha": "cabb02658e85c3ea"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 13388,
+      "sha": "9c7e59603ee541f5"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 21260,
+      "sha": "7d17c76c3af498a8"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 9836,
+      "sha": "e621bf3c3a68e5b7"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 14348,
+      "sha": "124ce865073366fc"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 16076,
+      "sha": "08b30ce6423b875d"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 16460,
+      "sha": "0285a9f9485d25c2"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 17708,
+      "sha": "984557aab9213675"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 18572,
+      "sha": "17992247f428af7c"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 18764,
+      "sha": "9f23d773746e61c7"
+    },
+    {
+      "path": "audio/l12.mp3",
+      "bytes": 13580,
+      "sha": "285696c557d9a944"
+    },
+    {
+      "path": "audio/l13.mp3",
+      "bytes": 17900,
+      "sha": "4825cbeda789b909"
+    },
+    {
+      "path": "audio/l14.mp3",
+      "bytes": 10892,
+      "sha": "de13f011639dda9f"
+    },
+    {
+      "path": "audio/l15.mp3",
+      "bytes": 16748,
+      "sha": "56883855a0d324f8"
+    },
+    {
+      "path": "audio/l16.mp3",
+      "bytes": 18860,
+      "sha": "2bec2733e1846f69"
+    },
+    {
+      "path": "audio/l17.mp3",
+      "bytes": 15212,
+      "sha": "510c466f2063bba5"
+    },
+    {
+      "path": "audio/l18.mp3",
+      "bytes": 15692,
+      "sha": "1d7834ec76999e28"
+    },
+    {
+      "path": "audio/l19.mp3",
+      "bytes": 14924,
+      "sha": "1d985da37a60cd4b"
+    },
+    {
+      "path": "audio/l20.mp3",
+      "bytes": 14348,
+      "sha": "835ef48e801ca11d"
+    },
+    {
+      "path": "audio/l21.mp3",
+      "bytes": 11372,
+      "sha": "3661cd9258ec7a1b"
+    },
+    {
+      "path": "audio/l22.mp3",
+      "bytes": 14540,
+      "sha": "5793632f00aa2847"
+    },
+    {
+      "path": "audio/l23.mp3",
+      "bytes": 17612,
+      "sha": "372602c7d358536c"
+    },
+    {
+      "path": "audio/l24.mp3",
+      "bytes": 20588,
+      "sha": "1743273a610d74df"
+    },
+    {
+      "path": "audio/l25.mp3",
+      "bytes": 15692,
+      "sha": "35bef572df94b7c3"
+    },
+    {
+      "path": "audio/l26.mp3",
+      "bytes": 17516,
+      "sha": "76ff0c2e62e37f2a"
+    },
+    {
+      "path": "audio/l27.mp3",
+      "bytes": 16076,
+      "sha": "9e8498a4f6632cd3"
+    },
+    {
+      "path": "audio/l28.mp3",
+      "bytes": 15788,
+      "sha": "65571529430de707"
+    },
+    {
+      "path": "audio/l29.mp3",
+      "bytes": 16940,
+      "sha": "06246141226fe5c7"
+    },
+    {
+      "path": "audio/l30.mp3",
+      "bytes": 17900,
+      "sha": "55ce5bb973bf6698"
+    },
+    {
+      "path": "audio/l31.mp3",
+      "bytes": 9932,
+      "sha": "499562d0bcc4486e"
+    },
+    {
+      "path": "audio/l32.mp3",
+      "bytes": 12236,
+      "sha": "fc508abdfc086073"
+    },
+    {
+      "path": "audio/l33.mp3",
+      "bytes": 12908,
+      "sha": "91721be8c5cfa6a8"
+    },
+    {
+      "path": "audio/l34.mp3",
+      "bytes": 18476,
+      "sha": "e6eeb455c2f90cb7"
+    },
+    {
+      "path": "audio/l35.mp3",
+      "bytes": 18476,
+      "sha": "e9ecfc40ab279557"
+    },
+    {
+      "path": "audio/l36.mp3",
+      "bytes": 14636,
+      "sha": "f53675116d278716"
+    },
+    {
+      "path": "audio/l37.mp3",
+      "bytes": 13964,
+      "sha": "044ed76cd65e75fc"
+    },
+    {
+      "path": "audio/l38.mp3",
+      "bytes": 18188,
+      "sha": "2747e5ef73e43cb0"
+    },
+    {
+      "path": "audio/l39.mp3",
+      "bytes": 10028,
+      "sha": "6c1cb72f8523ddfe"
+    },
+    {
+      "path": "audio/l40.mp3",
+      "bytes": 15308,
+      "sha": "0ae9d71be579f071"
+    },
+    {
+      "path": "audio/l41.mp3",
+      "bytes": 15500,
+      "sha": "e18797e142e17dca"
+    },
+    {
+      "path": "audio/l42.mp3",
+      "bytes": 14732,
+      "sha": "4d227e0d00db71ea"
+    },
+    {
+      "path": "audio/l43.mp3",
+      "bytes": 19916,
+      "sha": "ddec614868a45c36"
+    },
+    {
+      "path": "audio/l44.mp3",
+      "bytes": 21452,
+      "sha": "3b3a45c7b55f3134"
+    },
+    {
+      "path": "audio/l45.mp3",
+      "bytes": 16364,
+      "sha": "85a2f9f6b4819409"
+    },
+    {
+      "path": "audio/l46.mp3",
+      "bytes": 17228,
+      "sha": "793d109da844253e"
+    },
+    {
+      "path": "audio/l47.mp3",
+      "bytes": 14444,
+      "sha": "f13f9cfe2f162951"
+    },
+    {
+      "path": "audio/l48.mp3",
+      "bytes": 20684,
+      "sha": "c4f91b7ee001f8c3"
+    },
+    {
+      "path": "audio/l49.mp3",
+      "bytes": 16748,
+      "sha": "530ba95b8b45cc6b"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 20492,
+      "sha": "6187d1b6fd564ac9"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12908,
+      "sha": "c0ecbf05c599d6fb"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12428,
+      "sha": "4826fca882e1cf61"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14348,
+      "sha": "aeb03d2da898ac26"
+    },
+    {
+      "path": "audio/q4.mp3",
+      "bytes": 9644,
+      "sha": "473990f625f1f4d1"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "bytes": 10412,
+      "sha": "ddc19166a28e2878"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15405,
+      "sha": "85da8e7a50f45529"
+    },
+    {
+      "path": "audio/w-bag.mp3",
+      "bytes": 9164,
+      "sha": "db1b23308ead9bb9"
+    },
+    {
+      "path": "audio/w-bell.mp3",
+      "bytes": 9884,
+      "sha": "c3366a9e944bc106"
+    },
+    {
+      "path": "audio/w-bronze.mp3",
+      "bytes": 10604,
+      "sha": "b365b4af587d5861"
+    },
+    {
+      "path": "audio/w-buffalo.mp3",
+      "bytes": 10604,
+      "sha": "b11403a730e1e7e9"
+    },
+    {
+      "path": "audio/w-emperor.mp3",
+      "bytes": 10316,
+      "sha": "ef07b675b08fa0b1"
+    },
+    {
+      "path": "audio/w-gold.mp3",
+      "bytes": 10460,
+      "sha": "d414789450705d66"
+    },
+    {
+      "path": "audio/w-lake.mp3",
+      "bytes": 9020,
+      "sha": "9503e21b68138683"
+    },
+    {
+      "path": "audio/w-monk.mp3",
+      "bytes": 8732,
+      "sha": "55426f38b9ffa4c8"
+    },
+    {
+      "path": "audio/w-sound.mp3",
+      "bytes": 10460,
+      "sha": "e3380add556cbfa9"
+    },
+    {
+      "path": "img/p01.webp",
+      "bytes": 104944,
+      "sha": "f538d54b000fb0e9"
+    },
+    {
+      "path": "img/p02.webp",
+      "bytes": 67010,
+      "sha": "d5a938628e5262c1"
+    },
+    {
+      "path": "img/p03.webp",
+      "bytes": 139382,
+      "sha": "e3e45b1c079282fd"
+    },
+    {
+      "path": "img/p04.webp",
+      "bytes": 113712,
+      "sha": "2ef76ce8bf93d4bc"
+    },
+    {
+      "path": "img/p05.webp",
+      "bytes": 140506,
+      "sha": "74c0c16cf0c96434"
+    },
+    {
+      "path": "img/p06.webp",
+      "bytes": 132972,
+      "sha": "c3f1aa7e193d747a"
+    },
+    {
+      "path": "img/t.webp",
+      "bytes": 75540,
+      "sha": "d02ca1c5c6e3b6a4"
+    },
+    {
+      "path": "story.json",
+      "bytes": 13097,
+      "sha": "eef3e34eea1baa59"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

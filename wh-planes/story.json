@@ -1,0 +1,756 @@
+{
+ "id": "wh-planes",
+ "pack": "lib-wh-planes",
+ "title": "How Do Planes Fly?",
+ "titleVi": "Máy bay bay như thế nào?",
+ "emoji": "✈️",
+ "level": "g4",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Ideas that seem impossible can come true with science, patience and many tries.",
+  "vi": "Những ý tưởng tưởng như không thể vẫn có thể thành thật nhờ khoa học, kiên nhẫn và nhiều lần thử.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "plane",
+   "vi": "máy bay",
+   "img": "✈️",
+   "audio": "audio/w-plane.mp3"
+  },
+  {
+   "word": "wing",
+   "vi": "cánh",
+   "img": "🕊️",
+   "audio": "audio/w-wing.mp3"
+  },
+  {
+   "word": "engine",
+   "vi": "động cơ",
+   "img": "⚙️",
+   "audio": "audio/w-engine.mp3"
+  },
+  {
+   "word": "lift",
+   "vi": "lực nâng",
+   "img": "⬆️",
+   "audio": "audio/w-lift.mp3"
+  },
+  {
+   "word": "pilot",
+   "vi": "phi công",
+   "img": "👩‍✈️",
+   "audio": "audio/w-pilot.mp3"
+  },
+  {
+   "word": "runway",
+   "vi": "đường băng",
+   "img": "🛫",
+   "audio": "audio/w-runway.mp3"
+  },
+  {
+   "word": "seat belt",
+   "vi": "dây an toàn",
+   "img": "💺",
+   "audio": "audio/w-seat-belt.mp3"
+  },
+  {
+   "word": "ears",
+   "vi": "tai",
+   "img": "👂",
+   "audio": "audio/w-ears.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sky",
+   "art": "✈️ 👵 😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo was flying to Da Nang for the first time. So was Grandma.",
+     "vi": "Leo lần đầu đi máy bay ra Đà Nẵng. Bà cũng lần đầu.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She held his hand so hard that his fingers turned white.",
+     "vi": "Bà nắm tay cháu chặt đến nỗi ngón tay trắng bệch.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you scared, Grandma?\"",
+     "vi": "\"Bà sợ ạ?\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Grandma, with her eyes shut. \"I am just holding you.\"",
+     "vi": "\"Đâu có,\" bà đáp, mắt nhắm nghiền. \"Bà giữ cháu thôi.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked out of the window at the huge wing.",
+     "vi": "Leo nhìn qua cửa sổ, thấy chiếc cánh khổng lồ.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This plane is very big,\" he said.",
+     "vi": "\"Máy bay này to thật,\" cậu nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And heavy!\" said Grandma. \"My hens are much lighter.\"",
+     "vi": "\"Mà nặng nữa!\" bà kêu. \"Gà nhà bà nhẹ hơn nhiều.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And still they can't fly!\" she said.",
+     "vi": "\"Thế mà chúng có bay được đâu!\" bà nói.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "How could something so heavy stay up?",
+     "vi": "Nặng thế thì làm sao ở trên trời được nhỉ?",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🛫 ⚙️ 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The plane rolled slowly to the runway. Then it stopped.",
+     "vi": "Máy bay từ từ lăn ra đường băng. Rồi nó đứng lại.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" said Grandma. \"Let's go home.\"",
+     "vi": "\"May quá,\" bà nói. \"Mình về thôi.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the engines roared.",
+     "vi": "Đúng lúc ấy, động cơ gầm lên.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo's back was pushed into the seat.",
+     "vi": "Lưng Leo bị ép sát vào ghế.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Houses and trees rushed past, faster and faster.",
+     "vi": "Nhà cửa, cây cối vùn vụt trôi qua, mỗi lúc một nhanh.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The woman next to them helped.",
+     "vi": "Cô ngồi bên giải thích giúp.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The engines push us forward,\" she said.",
+     "vi": "\"Động cơ đang đẩy mình về phía trước đấy,\" cô bảo.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A big plane must go very fast before it can fly.\"",
+     "vi": "\"Máy bay lớn phải chạy thật nhanh mới bay được.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Often more than two hundred kilometres an hour!\"",
+     "vi": "\"Thường là hơn hai trăm ki-lô-mét một giờ!\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the ground dropped away.",
+     "vi": "Chẳng mấy chốc mặt đất tụt xuống dưới.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are flying!\" shouted Leo.",
+     "vi": "\"Mình bay rồi!\" Leo reo lên.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't tell me,\" said Grandma.",
+     "vi": "\"Đừng nói cho bà biết,\" bà bảo.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🕊️ ⬆️ 🌬️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo knew about wings, thanks to Dad.",
+     "vi": "Chuyện cái cánh thì Leo biết chút ít, nhờ bố.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad put a flat card in front of the table fan.",
+     "vi": "Bố đưa một tấm bìa phẳng ra trước quạt bàn.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tilted it, with the front edge a little higher.",
+     "vi": "Bố để nó nghiêng, mép trước cao hơn một chút.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The card jumped up in Dad's fingers!",
+     "vi": "Tấm bìa nhấc hẳn lên trong tay bố!",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The card pushes the air down,\" said Dad.",
+     "vi": "\"Tấm bìa đẩy không khí xuống,\" bố giải thích.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the air pushes the card up.\"",
+     "vi": "\"Thế là không khí đẩy tấm bìa lên.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A wing does the same. We call that push lift.\"",
+     "vi": "\"Cánh máy bay cũng vậy. Lực đẩy lên ấy gọi là lực nâng.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Wings are curved too, and that helps.",
+     "vi": "Cánh còn hơi cong, cũng giúp thêm.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo told Grandma all of this.",
+     "vi": "Leo kể hết cho bà nghe.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So we are sitting on air?\" she asked.",
+     "vi": "\"Thế là mình đang ngồi trên không khí à?\" bà hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very fast air!\" said Leo.",
+     "vi": "\"Không khí chạy nhanh lắm ạ!\" Leo đáp.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "⬆️ ⬇️ ➡️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo held up four fingers on his free hand.",
+     "vi": "Leo giơ bốn ngón của bàn tay còn rảnh lên.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Dad says four things pull and push a plane.\"",
+     "vi": "\"Bố bảo có bốn lực kéo và đẩy máy bay.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One. Its weight pulls it down.\"",
+     "vi": "\"Một. Sức nặng kéo nó xuống.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is the one I worry about,\" said Grandma.",
+     "vi": "\"Bà lo đúng cái ấy đấy,\" bà nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Two. Lift from the wings holds it up.\"",
+     "vi": "\"Hai. Lực nâng ở cánh giữ nó lên.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three. The engines push it forward.\"",
+     "vi": "\"Ba. Động cơ đẩy nó tới.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Four. The air tries to slow it down.\"",
+     "vi": "\"Bốn. Không khí cản, muốn làm nó chậm đi.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When the plane is fast, the wings make enough lift.\"",
+     "vi": "\"Máy bay đủ nhanh thì cánh tạo đủ lực nâng.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So engines first, then wings,\" said Grandma slowly.",
+     "vi": "\"Tức là động cơ trước, rồi mới đến cánh,\" bà nói chậm rãi.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes!\"",
+     "vi": "\"Đúng rồi ạ!\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My hens have wings,\" she said. \"They have no engines.\"",
+     "vi": "\"Gà nhà bà có cánh,\" bà ngẫm nghĩ. \"Mà không có động cơ.\"",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "👂 😮 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon Leo felt something strange. His ears were full.",
+     "vi": "Một lúc sau, Leo thấy là lạ. Tai cậu cứ ù đặc.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma shook her head. \"My ears have closed their doors!\"",
+     "vi": "Bà lắc đầu quầy quậy. \"Tai bà đóng cửa mất rồi!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What?\" said Leo.",
+     "vi": "\"Sao ạ?\" Leo hỏi.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The woman next to them smiled.",
+     "vi": "Cô ngồi bên mỉm cười.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The air pressure changes when we go up or down,\" she said.",
+     "vi": "\"Máy bay lên hay xuống thì áp suất không khí thay đổi,\" cô nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your ears need time to catch up.\"",
+     "vi": "\"Tai cần một lúc mới theo kịp.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Swallow, or give a big yawn.\"",
+     "vi": "\"Cứ nuốt nước bọt, hoặc ngáp thật to.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo swallowed twice. Pop!",
+     "vi": "Leo nuốt hai cái. Bụp!",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma chose the yawn.",
+     "vi": "Bà thì chọn cách ngáp.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was so big that a man in front turned around.",
+     "vi": "Bà ngáp to đến mức chú ngồi trước phải ngoái lại.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he yawned too, and so did a baby.",
+     "vi": "Rồi chú cũng ngáp, một em bé ngáp theo.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Much better,\" said Grandma proudly.",
+     "vi": "\"Dễ chịu hẳn,\" bà nói, vẻ rất tự hào.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🌧️ 💺 🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Suddenly, the plane shook and shook.",
+     "vi": "Bỗng máy bay rung lên bần bật.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A light came on with a soft ding.",
+     "vi": "Một ngọn đèn bật sáng, kèm tiếng \"tinh\" khẽ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma's face turned as grey as the clouds outside.",
+     "vi": "Mặt bà xám như đám mây ngoài cửa sổ.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are we falling?\" she whispered.",
+     "vi": "\"Mình rơi hả cháu?\" bà thì thào.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo was a bit scared too.",
+     "vi": "Leo cũng hơi sợ.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a calm voice spoke. It was the pilot.",
+     "vi": "Rồi một giọng điềm tĩnh vang lên. Đó là cô phi công.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The air is a bit rough. Please keep your seat belt on.\"",
+     "vi": "\"Không khí hơi nhiễu động. Xin quý khách thắt dây an toàn.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is like a bus on a bumpy road,\" Leo said.",
+     "vi": "\"Giống xe khách đi qua ổ gà thôi bà ạ,\" Leo nói.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He checked Grandma's seat belt, and then his own.",
+     "vi": "Cậu kiểm tra dây an toàn cho bà, rồi đến của mình.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now he was the one holding her hand.",
+     "vi": "Giờ đến lượt cậu nắm tay bà.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am just holding you,\" said Leo.",
+     "vi": "\"Cháu giữ bà thôi mà,\" Leo nói.",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🛩️ ⏱️ 🌬️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "To stop Grandma worrying, Leo told her a story.",
+     "vi": "Để bà khỏi lo, Leo kể chuyện.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, two brothers in America wanted to fly.\"",
+     "vi": "\"Ngày xưa, ở Mỹ có hai anh em muốn bay.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They were the Wright brothers. They had a bicycle shop.\"",
+     "vi": "\"Họ là anh em nhà Wright, chủ một tiệm xe đạp.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They tried and failed many times. Things broke.\"",
+     "vi": "\"Họ thử và hỏng không biết bao nhiêu lần. Đồ đạc gãy vỡ.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did they stop?\"",
+     "vi": "\"Thế họ có bỏ không?\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. They fixed them and tried again.\"",
+     "vi": "\"Không ạ. Họ sửa lại rồi thử tiếp.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 1903, their plane flew for about twelve seconds.\"",
+     "vi": "\"Năm 1903, máy bay của họ bay được chừng mười hai giây.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only twelve seconds?\"",
+     "vi": "\"Có mười hai giây thôi à?\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. But it really flew, with an engine and a pilot.\"",
+     "vi": "\"Vâng. Nhưng nó bay thật, có động cơ, có người lái.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma counted to twelve on her fingers.",
+     "vi": "Bà bấm đốt ngón tay đếm đến mười hai.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Brave boys,\" she said. \"Their family must have been very worried.\"",
+     "vi": "\"Gan thật,\" bà nói. \"Người nhà các cậu ấy chắc lo sốt vó.\"",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🛬 👩‍✈️ 😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last the wheels touched the ground. Bump!",
+     "vi": "Cuối cùng bánh xe chạm đất. Phịch!",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The engines roared again, and the plane slowed down.",
+     "vi": "Động cơ lại gầm lên, máy bay chậm dần.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma opened both eyes wide.",
+     "vi": "Bà mở to cả hai mắt.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the door, the pilot said goodbye to everyone.",
+     "vi": "Ở cửa ra, cô phi công chào từng người.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma took the pilot's hand.",
+     "vi": "Bà nắm tay cô.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You drive very well,\" she said, \"for such a high road.\"",
+     "vi": "\"Cô lái giỏi thật,\" bà nói, \"đường cao thế mà.\"",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pilot laughed and thanked her.",
+     "vi": "Cô phi công cười và cảm ơn bà.",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Outside, the air smelled of the sea.",
+     "vi": "Bên ngoài, gió thoảng mùi biển.",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well, Grandma, will you fly again?\" asked Leo.",
+     "vi": "\"Thế bà còn dám đi máy bay nữa không?\" Leo hỏi.",
+     "audio": "audio/l86.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She thought for a long time.",
+     "vi": "Bà nghĩ một lúc lâu.",
+     "audio": "audio/l87.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" she said. \"But next time, I want the window seat.\"",
+     "vi": "\"Có,\" bà đáp. \"Nhưng lần sau bà ngồi cạnh cửa sổ.\"",
+     "audio": "audio/l88.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-planes-q1",
+   "type": "choice",
+   "prompt": "What do the engines do at take-off?",
+   "promptVi": "Lúc cất cánh, động cơ làm gì?",
+   "img": "⚙️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Flap the wings."
+    },
+    {
+     "text": "Push the plane forward fast."
+    },
+    {
+     "text": "Make the plane lighter."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-planes-q2",
+   "type": "choice",
+   "prompt": "What is lift?",
+   "promptVi": "Lực nâng là gì?",
+   "img": "⬆️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The weight of the plane."
+    },
+    {
+     "text": "The push of the air that holds the wings up."
+    },
+    {
+     "text": "The noise of the engines."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-planes-q3",
+   "type": "choice",
+   "prompt": "What helps when your ears feel full?",
+   "promptVi": "Tai bị ù thì làm gì?",
+   "img": "👂",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Stand up and jump."
+    },
+    {
+     "text": "Shout loudly."
+    },
+    {
+     "text": "Swallow or yawn."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-planes-q4",
+   "type": "choice",
+   "prompt": "How long was the Wright brothers' first flight in 1903?",
+   "promptVi": "Chuyến bay đầu năm 1903 của anh em Wright dài bao lâu?",
+   "img": "⏱️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A whole day."
+    },
+    {
+     "text": "About one hour."
+    },
+    {
+     "text": "About twelve seconds."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-planes-q5",
+   "type": "choice",
+   "prompt": "How did Grandma feel about flying at the end?",
+   "promptVi": "Cuối truyện, bà thấy sao về chuyện đi máy bay?",
+   "img": "😊",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She was ready to try again."
+    },
+    {
+     "text": "She would never fly again."
+    },
+    {
+     "text": "She wanted to be a pilot."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

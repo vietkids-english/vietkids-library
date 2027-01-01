@@ -1,0 +1,138 @@
+{
+  "id": "lib-dog-shadow",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Dog and His Reflection",
+  "titleVi": "Chú chó và cái bóng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện ngụ ngôn Aesop (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/dog-shadow",
+  "bytes": 384366,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 501,
+      "sha": "eb4912b9a20ccfb4"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 21453,
+      "sha": "5edb832d656a56a5"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 26349,
+      "sha": "8f649e3ee16dd707"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17037,
+      "sha": "acfc1347d3976f64"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15789,
+      "sha": "5309c44c5d25d338"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 37101,
+      "sha": "7dc209ffdf869c34"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 32205,
+      "sha": "e2723db7edc5c7ee"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 21549,
+      "sha": "9b96c36b36ea06b2"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12045,
+      "sha": "14bf8d97d11861c0"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12909,
+      "sha": "2828efde785252ff"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13005,
+      "sha": "a7ff540f0c32c26b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14253,
+      "sha": "0270b7e0ffdd69ed"
+    },
+    {
+      "path": "audio/w-bone.mp3",
+      "bytes": 9884,
+      "sha": "ca6889976eb7bbb5"
+    },
+    {
+      "path": "audio/w-bridge.mp3",
+      "bytes": 11180,
+      "sha": "a8be944a04e2cf78"
+    },
+    {
+      "path": "audio/w-dog.mp3",
+      "bytes": 9884,
+      "sha": "ce0f006c76e7bab4"
+    },
+    {
+      "path": "audio/w-greedy.mp3",
+      "bytes": 10172,
+      "sha": "c304451038d09ad7"
+    },
+    {
+      "path": "audio/w-lose.mp3",
+      "bytes": 10460,
+      "sha": "37021301331d726f"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10460,
+      "sha": "3e3920faa4d5f871"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 14784,
+      "sha": "fde0b461ebe64749"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22742,
+      "sha": "c335754d8161a010"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15986,
+      "sha": "d70219749a3a6076"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 17828,
+      "sha": "243af66b90a5a206"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 22870,
+      "sha": "f8cb5d3608fe4afc"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3920,
+      "sha": "11c8adac838ba0db"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

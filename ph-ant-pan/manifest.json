@@ -1,0 +1,153 @@
+{
+  "id": "lib-ph-ant-pan",
+  "strand": "A",
+  "level": "k",
+  "title": "The Ant and the Pan",
+  "titleVi": "Kiến và cái chảo",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc phonics VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/ph-ant-pan",
+  "bytes": 294300,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 549,
+      "sha": "b79104ccc8a01782"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16365,
+      "sha": "80d5d9a35b50b313"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16749,
+      "sha": "ecc2259723cb9f97"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 10604,
+      "sha": "0d4e6ad041abfe96"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 10604,
+      "sha": "3a0fe16d68a3b144"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 10893,
+      "sha": "7ea33ae534ab9e34"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 13916,
+      "sha": "4546b8832881c402"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 14060,
+      "sha": "a999a5f6c5b32ac5"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 17421,
+      "sha": "ced625debf04fdea"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11661,
+      "sha": "65d2485696b33658"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11565,
+      "sha": "dcc267c4d9c861b0"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12813,
+      "sha": "44a6496fc76df10d"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 10893,
+      "sha": "f8f261bbb12449b4"
+    },
+    {
+      "path": "audio/w-ant.mp3",
+      "bytes": 9164,
+      "sha": "93621fe8491de17c"
+    },
+    {
+      "path": "audio/w-nap.mp3",
+      "bytes": 8732,
+      "sha": "414e5a2e99748af9"
+    },
+    {
+      "path": "audio/w-pan.mp3",
+      "bytes": 8444,
+      "sha": "ce0b489bdf82b3d9"
+    },
+    {
+      "path": "audio/w-pin.mp3",
+      "bytes": 9596,
+      "sha": "14416dfe6e1ab1c5"
+    },
+    {
+      "path": "audio/w-pit.mp3",
+      "bytes": 9596,
+      "sha": "f069654dcac2aadb"
+    },
+    {
+      "path": "audio/w-sat.mp3",
+      "bytes": 9596,
+      "sha": "2024b29bb88a8f4b"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 7582,
+      "sha": "0cda4af53886d882"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 6128,
+      "sha": "e5b8323c9a8ba3e3"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 12532,
+      "sha": "925cf537dcf5e9b9"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 10280,
+      "sha": "c45bb473a6bc0a4f"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 15634,
+      "sha": "1ab5ad8caff89b4c"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 11602,
+      "sha": "3164eea7d03cbfcb"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 13702,
+      "sha": "e83e488d71637117"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3619,
+      "sha": "ea73bcedd8076e72"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

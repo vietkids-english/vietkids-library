@@ -1,0 +1,188 @@
+{
+  "id": "lib-red-hen",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Little Red Hen",
+  "titleVi": "Cô Gà Mái Đỏ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện dân gian Mỹ (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/red-hen",
+  "bytes": 466912,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 774,
+      "sha": "48175a254e4029c3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 15117,
+      "sha": "daa964595a9dc29b"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14445,
+      "sha": "166987a1d44170b6"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 13389,
+      "sha": "5b0b1d2a4a1c9189"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13773,
+      "sha": "231ddf4a3fbb50a9"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 13581,
+      "sha": "9df81e976b742605"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 13869,
+      "sha": "063885e016c329d9"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 12141,
+      "sha": "824f37e43c84cb6a"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 13677,
+      "sha": "e8178f4f418a7b96"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 24045,
+      "sha": "ec98900ef025624b"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 16077,
+      "sha": "12154c089abc545e"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 10893,
+      "sha": "67045cc4c045770d"
+    },
+    {
+      "path": "audio/l12.mp3",
+      "bytes": 13773,
+      "sha": "8758fecfe5110c0c"
+    },
+    {
+      "path": "audio/l13.mp3",
+      "bytes": 13773,
+      "sha": "4bc78cb80227831a"
+    },
+    {
+      "path": "audio/l14.mp3",
+      "bytes": 10989,
+      "sha": "482ac81b5c63fb55"
+    },
+    {
+      "path": "audio/l15.mp3",
+      "bytes": 13340,
+      "sha": "01749cf08a22fb9d"
+    },
+    {
+      "path": "audio/l16.mp3",
+      "bytes": 26541,
+      "sha": "a3e91bfc17d7bd01"
+    },
+    {
+      "path": "audio/l17.mp3",
+      "bytes": 21069,
+      "sha": "cd530a4200274647"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 22989,
+      "sha": "4745e8f1e332520a"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11949,
+      "sha": "8d0572f209c50950"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9069,
+      "sha": "906803e9cee5ed26"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11565,
+      "sha": "c3eb1a0040534e03"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11757,
+      "sha": "5887f8349d64e777"
+    },
+    {
+      "path": "audio/w-bread.mp3",
+      "bytes": 10460,
+      "sha": "a9dfda6571414afc"
+    },
+    {
+      "path": "audio/w-duck.mp3",
+      "bytes": 8156,
+      "sha": "5393d8c96f407ce4"
+    },
+    {
+      "path": "audio/w-eat.mp3",
+      "bytes": 9020,
+      "sha": "02d703808748bfb8"
+    },
+    {
+      "path": "audio/w-hen.mp3",
+      "bytes": 9452,
+      "sha": "260f3f2452015c58"
+    },
+    {
+      "path": "audio/w-seeds.mp3",
+      "bytes": 10172,
+      "sha": "95809cd14d62351b"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 15382,
+      "sha": "b5953fed8ac4d2ad"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 28168,
+      "sha": "048c7bc692c328f6"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15860,
+      "sha": "3e61c5acd0bb4ac9"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 10114,
+      "sha": "73b67341b63fef61"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16066,
+      "sha": "eff2fcbe9a2f04f9"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5467,
+      "sha": "3b12951f63f45c3e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

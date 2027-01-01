@@ -1,0 +1,173 @@
+{
+  "id": "lib-frog-prince",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Frog Prince",
+  "titleVi": "Hoàng tử Ếch",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ Grimm (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/frog-prince",
+  "bytes": 588151,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 674,
+      "sha": "acac0964e620cdab"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 21261,
+      "sha": "9981302dab6ef9eb"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 26253,
+      "sha": "5d083b448f590df3"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 22989,
+      "sha": "e620cc52f8df0442"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15693,
+      "sha": "c702ce536bab6b83"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 24333,
+      "sha": "c2122451ba576ec3"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 33165,
+      "sha": "e88859ab7f9288ec"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 19629,
+      "sha": "295652a4f346e194"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 24237,
+      "sha": "5b7246edcc272a8f"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 19437,
+      "sha": "141132bab86ce06b"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 26157,
+      "sha": "b8b6827586e22028"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 15405,
+      "sha": "31177e82aaca1c54"
+    },
+    {
+      "path": "audio/l12.mp3",
+      "bytes": 32205,
+      "sha": "2c6d7d30db99ae41"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 22989,
+      "sha": "847ef478f82a6c17"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12237,
+      "sha": "21edfaf0cb63a626"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13005,
+      "sha": "6db2d8d1028454ee"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13581,
+      "sha": "5f0a7660b6369d48"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12908,
+      "sha": "94958d347e651d81"
+    },
+    {
+      "path": "audio/w-ball.mp3",
+      "bytes": 9020,
+      "sha": "1a70bc8d6a90672c"
+    },
+    {
+      "path": "audio/w-frog.mp3",
+      "bytes": 10604,
+      "sha": "318ab14d27c3e6c5"
+    },
+    {
+      "path": "audio/w-prince.mp3",
+      "bytes": 10892,
+      "sha": "055b55b851ce826c"
+    },
+    {
+      "path": "audio/w-princess.mp3",
+      "bytes": 10604,
+      "sha": "f2815e88fab176e3"
+    },
+    {
+      "path": "audio/w-promise.mp3",
+      "bytes": 11612,
+      "sha": "ea80ce5270c56b63"
+    },
+    {
+      "path": "audio/w-well.mp3",
+      "bytes": 9596,
+      "sha": "3141ed06c5bccca3"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 35280,
+      "sha": "35f5a91c985edfbc"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 26964,
+      "sha": "724521a14e6fb319"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21296,
+      "sha": "39aa47562143d2f9"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 29264,
+      "sha": "c002bc8fbf261dd7"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 29028,
+      "sha": "0d2a8b12ab9347b9"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 22566,
+      "sha": "04965c268b7e3646"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5267,
+      "sha": "f01eb314b894a0c4"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

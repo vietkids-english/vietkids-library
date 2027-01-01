@@ -1,0 +1,210 @@
+{
+ "id": "r-beach",
+ "pack": "lib-r-beach",
+ "title": "A Day at the Beach",
+ "titleVi": "Một ngày ở biển",
+ "emoji": "🏖️",
+ "level": "g2",
+ "origin": "VietKids English Easy Reader (original)",
+ "originVi": "Sách tập đọc VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Have fun at the beach, and always swim with a grown-up.",
+  "vi": "Đi biển thật vui, và luôn bơi cùng người lớn nhé.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "beach",
+   "vi": "bãi biển",
+   "img": "🏖️",
+   "audio": "audio/w-beach.mp3"
+  },
+  {
+   "word": "sand",
+   "vi": "cát",
+   "img": "⏳",
+   "audio": "audio/w-sand.mp3"
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ sò",
+   "img": "🐚",
+   "audio": "audio/w-shell.mp3"
+  },
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "🦀",
+   "audio": "audio/w-crab.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "con sóng",
+   "img": "🌊",
+   "audio": "audio/w-wave.mp3"
+  },
+  {
+   "word": "sandcastle",
+   "vi": "lâu đài cát",
+   "img": "🏰",
+   "audio": "audio/w-sandcastle.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "👦🏾 👧🏼 ~😄 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is summer. Leo and Mia go to the beach with Mia's dad.",
+     "vi": "Mùa hè. Leo và Mia đi biển cùng bố của Mia.",
+     "audio": "audio/l01.mp3"
+    }
+   ],
+   "img": "img/v00.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👦🏾 🏰+ 👧🏼",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They make a sandcastle.",
+     "vi": "Hai bạn xây lâu đài cát.",
+     "audio": "audio/l02.mp3"
+    }
+   ],
+   "img": "img/v01.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🐚 🐚 👧🏼 ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia finds three pretty shells.",
+     "vi": "Mia nhặt được ba vỏ sò xinh.",
+     "audio": "audio/l03.mp3"
+    }
+   ],
+   "img": "img/v02.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👦🏾 ~😮 🦀+",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo sees a little crab. It walks sideways!",
+     "vi": "Leo thấy một chú cua nhỏ. Nó đi ngang!",
+     "audio": "audio/l04.mp3"
+    }
+   ],
+   "img": "img/v03.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🌊+ 🏰-",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Oh no! A big wave comes. The sandcastle falls down.",
+     "vi": "Ôi không! Một con sóng to ập tới. Lâu đài cát đổ mất.",
+     "audio": "audio/l05.mp3"
+    }
+   ],
+   "img": "img/v04.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👦🏾 ~😢 👧🏼",
+   "lines": [
+    {
+     "who": "pu",
+     "en": "My castle!",
+     "vi": "Lâu đài của tớ!",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/v05.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👧🏼 ~😊 👦🏾 🏰+",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Don't worry. Let's make a new one, a bigger one!",
+     "vi": "Đừng lo. Mình xây cái mới, to hơn nhé!",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/v06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "r-beach-q1",
+   "type": "choice",
+   "prompt": "Where are Leo and Mia?",
+   "promptVi": "Leo và Mia ở đâu?",
+   "img": "👦🏾",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "🏖️"
+    },
+    {
+     "img": "🌲"
+    },
+    {
+     "img": "🏫"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r-beach-q2",
+   "type": "choice",
+   "prompt": "What does Mia find?",
+   "promptVi": "Mia nhặt được gì?",
+   "img": "👧🏼",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "🌊"
+    },
+    {
+     "img": "🦀"
+    },
+    {
+     "img": "🐚"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "r-beach-q3",
+   "type": "choice",
+   "prompt": "What knocks down the sandcastle?",
+   "promptVi": "Cái gì làm đổ lâu đài cát?",
+   "img": "🏰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "🦀"
+    },
+    {
+     "img": "🌊"
+    },
+    {
+     "img": "🐠"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "series": "reader"
+}

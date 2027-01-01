@@ -1,0 +1,693 @@
+{
+ "id": "s-photosynthesis",
+ "pack": "lib-s-photosynthesis",
+ "title": "How Plants Make Food",
+ "titleVi": "Cây làm ra thức ăn thế nào?",
+ "emoji": "🍃",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A plant makes its own food from light, water and air. Look after it, and remember where your dinner begins.",
+  "vi": "Cây tự làm ra thức ăn từ ánh sáng, nước và không khí. Hãy chăm sóc cây, và nhớ xem bữa cơm của mình bắt đầu từ đâu.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "root",
+   "vi": "rễ cây",
+   "img": "🌱",
+   "audio": "audio/w-root.mp3"
+  },
+  {
+   "word": "sunlight",
+   "vi": "ánh nắng",
+   "img": "☀️",
+   "audio": "audio/w-sunlight.mp3"
+  },
+  {
+   "word": "oxygen",
+   "vi": "khí oxy",
+   "img": "🫧",
+   "audio": "audio/w-oxygen.mp3"
+  },
+  {
+   "word": "sugar",
+   "vi": "đường",
+   "img": "🍬",
+   "audio": "audio/w-sugar.mp3"
+  },
+  {
+   "word": "chlorophyll",
+   "vi": "chất diệp lục",
+   "img": "🟢",
+   "audio": "audio/w-chlorophyll.mp3"
+  },
+  {
+   "word": "experiment",
+   "vi": "thí nghiệm",
+   "img": "🧪",
+   "audio": "audio/w-experiment.mp3"
+  },
+  {
+   "word": "chef",
+   "vi": "đầu bếp",
+   "img": "🧑‍🍳",
+   "audio": "audio/w-chef.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🪴 😱 🌑 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Minty!\" cried Linh. She pulled a small pot out from under the stairs.",
+     "vi": "\"Bạc Hà ơi!\" Linh kêu lên. Cô bé kéo một chậu cây nhỏ ra khỏi gầm cầu thang.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One week ago, she hid her mint there to save it from a naughty cat. Then she forgot it.",
+     "vi": "Một tuần trước, cô giấu chậu bạc hà ở đó để tránh con mèo nghịch ngợm. Rồi cô quên khuấy mất.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the leaves were pale and yellow. The stem was long, thin and tired.",
+     "vi": "Giờ lá cây đã nhợt nhạt, vàng vọt. Thân thì dài ngoằng, mảnh khảnh và ủ rũ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa, come quickly! Minty is sick!\" she shouted. \"But I gave it lots of water before I left it!\"",
+     "vi": "\"Ông ơi, ông lại đây nhanh lên! Bạc Hà ốm rồi!\" cô gọi to. \"Mà trước khi cất, cháu tưới bao nhiêu là nước cơ mà!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa looked at the pot, and then at the dark corner. \"Water is only part of its dinner,\" he said.",
+     "vi": "Ông nhìn chậu cây, rồi nhìn cái góc tối om. \"Nước mới chỉ là một phần bữa cơm của nó thôi,\" ông nói.",
+     "audio": "audio/l05.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "❓ 👄 🍳 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They carried Minty up to the roof, where Grandpa grew vegetables.",
+     "vi": "Hai ông cháu bưng Bạc Hà lên sân thượng, nơi ông trồng rau.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh turned a leaf over. \"What does it eat? Where is its mouth?\"",
+     "vi": "Linh lật một chiếc lá lên. \"Thế nó ăn gì hả ông? Mồm nó đâu ạ?\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has thousands of tiny mouths, but it doesn't eat rice with them,\" said Grandpa. \"A plant cooks its own food.\"",
+     "vi": "\"Nó có hàng nghìn cái miệng tí hon, nhưng không dùng để ăn cơm,\" ông đáp. \"Cây tự nấu lấy thức ăn.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It cooks?\" Linh laughed. \"Where is the stove? Where are the pots?\"",
+     "vi": "\"Nấu ấy ạ?\" Linh bật cười. \"Thế bếp đâu? Nồi đâu hả ông?\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In the leaves. But Minty's kitchen had no light for a whole week, so the cooking stopped.\"",
+     "vi": "\"Ở trong lá. Nhưng cả tuần nay bếp của Bạc Hà không có ánh sáng, nên phải nghỉ nấu.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh bit her lip. \"Poor Minty. I starved my own plant.\"",
+     "vi": "Linh cắn môi. \"Tội Bạc Hà quá. Cháu bỏ đói chính cây của mình rồi.\"",
+     "audio": "audio/l11.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌳 ⚖️ 💧 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Don't be sad,\" said Grandpa. \"For a long time, even clever people didn't know how plants eat.\"",
+     "vi": "\"Đừng buồn,\" ông nói. \"Suốt một thời gian dài, người thông thái cũng chẳng biết cây ăn gì.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He told her about Jan van Helmont, who lived in the sixteen hundreds.",
+     "vi": "Ông kể cho cô nghe về Jan van Helmont, một người sống ở thế kỷ mười bảy.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He planted a young willow tree in a big pot and weighed the dry soil.",
+     "vi": "\"Ông ấy trồng một cây liễu non vào chậu lớn và cân đất khô.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For five years, he gave it only water.",
+     "vi": "Suốt năm năm, ông chỉ tưới nước.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he weighed everything again. The tree was about seventy-four kilos heavier. The soil was only about fifty-seven grams lighter!\"",
+     "vi": "Rồi ông cân lại tất cả. Cái cây nặng thêm khoảng bảy mươi tư ký. Đất chỉ nhẹ đi chừng năm mươi bảy gam!\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the tree didn't eat the soil!\" said Linh.",
+     "vi": "\"Thế là cây không ăn đất!\" Linh nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Right. He thought the whole tree was made from water. He was partly right, but something was missing.\"",
+     "vi": "\"Đúng. Ông ấy cho rằng cả cái cây được làm từ nước. Ông đúng một phần, nhưng còn thiếu một thứ.\"",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🕯️ 🫙 🌿 ~🤯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What was missing?\" asked Linh.",
+     "vi": "\"Thiếu gì ạ?\" Linh hỏi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Something you can't see. In 1771, an Englishman called Joseph Priestley burned a candle in a closed jar. Soon the flame died.",
+     "vi": "\"Một thứ mắt không thấy được. Năm 1771, một người Anh tên Joseph Priestley đốt nến trong bình kín. Chẳng mấy chốc ngọn lửa tắt.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A new flame could not burn in that old air. Then he put a mint plant inside and waited.\"",
+     "vi": "Không khí cũ ấy không nuôi được ngọn lửa mới. Ông bèn đặt một nhánh bạc hà vào và chờ.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mint? Like Minty?\"",
+     "vi": "\"Bạc hà ạ? Như Bạc Hà nhà mình ấy ạ?\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes! Ten days later, a candle could burn in the jar again.\"",
+     "vi": "\"Đúng! Mười ngày sau, nến lại cháy được trong bình.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh stared at her weak little plant. \"So Minty's family can fix the air?\"",
+     "vi": "Linh nhìn trân trân cái cây ốm yếu của mình. \"Vậy họ hàng nhà Bạc Hà biết sửa không khí ạ?\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Green plants put a gas into it. We call that gas oxygen.\"",
+     "vi": "\"Cây xanh thả vào không khí một chất khí. Ta gọi nó là khí oxy.\"",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🔍 🚪 🫧 ~✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Close your eyes,\" said Grandpa. \"You are smaller than an ant, and you are standing under a leaf.\"",
+     "vi": "\"Cháu nhắm mắt lại,\" ông bảo. \"Cháu bé hơn con kiến, và đang đứng dưới một chiếc lá.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh shut her eyes tight. \"Ooh, it's like a huge green roof!\"",
+     "vi": "Linh nhắm tịt mắt. \"Ôi, như một mái nhà xanh khổng lồ!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look for little holes. They are called stomata. They open and close like windows.\"",
+     "vi": "\"Hãy tìm những cái lỗ nhỏ. Chúng gọi là khí khổng. Chúng đóng mở như cửa sổ.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who comes in?\"",
+     "vi": "\"Ai đi vào thế ạ?\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A gas called carbon dioxide. You breathe some out every time you talk.\"",
+     "vi": "\"Một chất khí tên là khí cacbonic. Mỗi lần nói chuyện là cháu lại thở ra một ít.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I'm sending Minty food right now! Hello, Minty! Hello! Hello!\"",
+     "vi": "\"Thế thì cháu đang gửi đồ ăn cho Bạc Hà đây! Chào Bạc Hà! Chào nhé! Chào nhé!\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa laughed. \"Meanwhile, water is climbing up from each root through thin tubes in the stem.\"",
+     "vi": "Ông cười. \"Trong lúc đó, nước đang từ từng cái rễ leo lên qua những ống nhỏ trong thân.\"",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🟢 ☀️ 🍳 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa tied on an old apron and picked up a spoon. \"Welcome to the Green Kitchen!\"",
+     "vi": "Ông buộc cái tạp dề cũ, cầm cái thìa lên. \"Mời quý khách vào Bếp Xanh!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Today's cooks are tiny green parts inside the leaf. They hold a green colour called chlorophyll.\"",
+     "vi": "\"Đầu bếp hôm nay là những hạt xanh tí xíu trong lá. Chúng chứa một chất màu xanh gọi là diệp lục.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What does chlorophyll do?\" asked Linh.",
+     "vi": "\"Diệp lục làm gì ạ?\" Linh hỏi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It catches sunlight. That is the fire for the stove. The cooks take water and carbon dioxide, and they use the light.\"",
+     "vi": "\"Nó hứng ánh nắng. Nắng chính là lửa bếp. Các đầu bếp lấy nước và khí cacbonic, rồi dùng ánh sáng.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And what is on the menu?\"",
+     "vi": "\"Thế thực đơn có món gì ạ?\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sugar!\" Grandpa banged the spoon on a bucket. \"And the extra oxygen goes out through the little windows.\"",
+     "vi": "\"Đường!\" Ông gõ cái thìa vào xô đánh keng. \"Còn khí oxy thừa thì ra ngoài qua mấy cái cửa sổ nhỏ.\"",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🧪 🫧 🌿 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Linh folded her arms. \"I can't see any cooking. How do I know it's true?\"",
+     "vi": "Linh khoanh tay. \"Cháu chả thấy nấu nướng gì. Sao biết là thật ạ?\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good question. A scientist would do an experiment.\"",
+     "vi": "\"Hỏi hay đấy. Nhà khoa học sẽ làm thí nghiệm.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa took some green water weed from his fish tank. He put it in a clear glass of water, in bright sun.",
+     "vi": "Ông vớt một ít rong xanh trong chậu cá. Ông thả vào cốc nước trong, đặt giữa nắng.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They waited. Linh yawned. Suddenly, a tiny silver bubble climbed up, then another, and another.",
+     "vi": "Hai ông cháu chờ. Linh ngáp. Bỗng một bọt khí bạc li ti nổi lên, rồi một bọt, rồi bọt nữa.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's burping!\" she cried.",
+     "vi": "\"Nó đang ợ kìa!\" cô reo lên.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those bubbles are mostly oxygen,\" said Grandpa. \"Now move the glass into the shade.\"",
+     "vi": "\"Mấy bọt đó phần lớn là oxy,\" ông nói. \"Giờ cháu đưa cốc vào chỗ râm xem.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, the bubbles nearly stopped. Linh's mouth fell open.",
+     "vi": "Dần dần, bọt gần như ngừng hẳn. Linh há hốc miệng.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🍚 🥭 🥔 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At lunch, Grandpa gave Linh a bowl of rice. She didn't eat. She just looked at it.",
+     "vi": "Bữa trưa, ông xới cho Linh bát cơm. Cô không ăn mà cứ ngồi ngắm.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What happens to all the sugar in the leaves?\" she asked.",
+     "vi": "\"Thế đường trong lá rồi đi đâu hả ông?\" cô hỏi.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The plant uses some to grow new leaves and roots. It saves the rest for later.",
+     "vi": "\"Cây dùng một phần để mọc lá và rễ mới. Phần còn lại nó để dành.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A potato plant stores food under the ground. A mango tree puts sweet sugar into its fruit.",
+     "vi": "Cây khoai tây cất thức ăn dưới đất. Cây xoài dồn đường ngọt vào quả.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And a rice plant packs food into every grain.\"",
+     "vi": "Còn cây lúa gói thức ăn vào từng hạt.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh lifted one grain on her chopsticks. \"So this began with sunshine?\"",
+     "vi": "Linh gắp một hạt cơm lên. \"Vậy hạt này bắt đầu từ ánh nắng ạ?\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. You are eating saved sunlight.\"",
+     "vi": "\"Đúng. Cháu đang ăn nắng cất dành đấy.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then my sunshine is getting cold!\" she said, and ate it all.",
+     "vi": "\"Thế thì nắng của cháu sắp nguội mất!\" cô nói rồi ăn sạch.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌙 😮‍💨 🌿 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, Linh ran into Grandpa's room in her pyjamas.",
+     "vi": "Đêm đó, Linh mặc nguyên đồ ngủ chạy sang phòng ông.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa! It's dark. Minty can't cook. Is it holding its breath?\"",
+     "vi": "\"Ông ơi! Trời tối rồi. Bạc Hà không nấu được. Nó có đang nín thở không ạ?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa opened one eye. \"No. Plants breathe day and night, just like us, and they use oxygen too.\"",
+     "vi": "Ông hé một mắt. \"Không. Cây thở cả ngày lẫn đêm, giống mình, và cũng dùng oxy.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no! Is Minty stealing my air?\"",
+     "vi": "\"Thôi chết! Bạc Hà có lấy mất không khí của cháu không?\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only a tiny bit. Your cat takes much more. In bright light, a healthy plant makes much more oxygen than it uses.\"",
+     "vi": "\"Chỉ một tẹo. Con mèo dùng còn nhiều hơn hẳn. Khi đủ sáng, cây khỏe làm ra nhiều oxy hơn hẳn số nó dùng.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the night is for breathing, and the day is for breathing and cooking?\"",
+     "vi": "\"Vậy ban đêm thì chỉ thở, còn ban ngày vừa thở vừa nấu ạ?\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Exactly. Now let this old plant sleep.\"",
+     "vi": "\"Chính xác. Giờ cho cái cây già này ngủ đã.\"",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌊 🌳 🌍 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, they looked out from the roof. Green mountains stood on one side, and the blue sea on the other.",
+     "vi": "Sáng hôm sau, hai ông cháu đứng trên sân thượng nhìn ra. Một bên là núi xanh, bên kia là biển biếc.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those forests must make all our oxygen,\" said Linh.",
+     "vi": "\"Chắc mấy khu rừng kia làm ra hết oxy cho mình ạ,\" Linh nói.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not all of it. About half of the oxygen made on Earth comes from the ocean.\"",
+     "vi": "\"Không phải tất cả. Khoảng một nửa lượng oxy làm ra trên Trái Đất là từ đại dương.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh squinted. \"But I can't see any trees in the water!\"",
+     "vi": "Linh nheo mắt. \"Nhưng cháu có thấy cái cây nào dưới nước đâu!\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Most of the cooks there are too small to see.",
+     "vi": "\"Đầu bếp ngoài đó phần lớn bé quá, không nhìn thấy được.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are tiny living things that drift in the sea and use light.\"",
+     "vi": "Đó là những sinh vật li ti trôi trong biển và dùng ánh sáng.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh waved at the water. \"Thank you, little cooks!\"",
+     "vi": "Linh vẫy tay ra biển. \"Cảm ơn các đầu bếp tí hon nhé!\"",
+     "audio": "audio/l67.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌱 ☀️ 🧑‍🍳 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every morning, Linh put Minty in the gentle early sun. She gave it water, but not too much.",
+     "vi": "Sáng nào Linh cũng đặt Bạc Hà dưới nắng sớm dịu nhẹ. Cô tưới nước, nhưng không tưới quá tay.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some things in the soil help too,\" said Grandpa. \"They are like vitamins.\"",
+     "vi": "\"Một số chất trong đất cũng có ích,\" ông nói. \"Giống như vi-ta-min ấy.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Days passed. Then one morning she screamed so loudly that the cat jumped.",
+     "vi": "Ngày lại ngày. Rồi một sáng cô hét to đến nỗi con mèo nhảy dựng.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two new leaves! They were small, bright and very green.",
+     "vi": "Hai chiếc lá mới! Chúng nhỏ xíu, mơn mởn và xanh mướt.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa, look! The kitchen is open again!\"",
+     "vi": "\"Ông ơi, xem này! Bếp mở cửa lại rồi!\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She bent close to the pot and whispered, \"Good morning, chef. I'm sorry about the stairs. What are you cooking today?\"",
+     "vi": "Cô ghé sát chậu cây thì thầm: \"Chào buổi sáng, bếp trưởng. Xin lỗi vụ gầm cầu thang nhé. Hôm nay bếp nấu món gì thế?\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A new leaf moved in the wind, as if it were busy.",
+     "vi": "Một chiếc lá non khẽ đung đưa trong gió, như đang bận lắm.",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-photosynthesis-q1",
+   "type": "choice",
+   "prompt": "What was wrong with Minty at the start?",
+   "promptVi": "Lúc đầu Bạc Hà bị làm sao?",
+   "img": "🌑",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It had no light for a week."
+    },
+    {
+     "text": "It had too much sun."
+    },
+    {
+     "text": "The cat ate all its leaves."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-photosynthesis-q2",
+   "type": "choice",
+   "prompt": "What surprised people about van Helmont's willow?",
+   "promptVi": "Cây liễu của van Helmont có gì đáng ngạc nhiên?",
+   "img": "🌳",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It grew much heavier, but the soil hardly changed."
+    },
+    {
+     "text": "It grew without any water."
+    },
+    {
+     "text": "It ate almost all the soil."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-photosynthesis-q3",
+   "type": "choice",
+   "prompt": "What does a plant need to make sugar?",
+   "promptVi": "Cây cần gì để làm ra đường?",
+   "img": "🍬",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Water, carbon dioxide and light."
+    },
+    {
+     "text": "Only water and darkness."
+    },
+    {
+     "text": "Soil, rice and oxygen."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-photosynthesis-q4",
+   "type": "choice",
+   "prompt": "Why did the bubbles almost stop in the shade?",
+   "promptVi": "Vì sao vào chỗ râm thì bọt khí gần ngừng?",
+   "img": "🫧",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The water had too much light."
+    },
+    {
+     "text": "The glass had no more water."
+    },
+    {
+     "text": "The plant had less light to make food."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-photosynthesis-q5",
+   "type": "choice",
+   "prompt": "What do plants do at night?",
+   "promptVi": "Ban đêm cây làm gì?",
+   "img": "🌙",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They make sugar in the dark."
+    },
+    {
+     "text": "They stop breathing."
+    },
+    {
+     "text": "They breathe and use oxygen."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

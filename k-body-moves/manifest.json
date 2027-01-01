@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-body-moves",
+  "strand": "A",
+  "level": "k",
+  "title": "Clap and Stamp!",
+  "titleVi": "Vỗ tay và dậm chân!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-body-moves",
+  "bytes": 319840,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 497,
+      "sha": "f3f3d0e61225d1c3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 13484,
+      "sha": "9d94d2327577caa6"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13484,
+      "sha": "251de9d9be8ca40c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 13916,
+      "sha": "bd9dd1de3378c541"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13052,
+      "sha": "679855afc99e3b14"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 13196,
+      "sha": "d9761f2ef03475f0"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 12045,
+      "sha": "8f4f6bed644cfced"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 16749,
+      "sha": "08ae1370c35628a5"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 8397,
+      "sha": "6f633be559194b3c"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 10797,
+      "sha": "d989bbe7acec1c22"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 8013,
+      "sha": "5355c5bb655e20b7"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13628,
+      "sha": "673ebd5c46554222"
+    },
+    {
+      "path": "audio/w-clap.mp3",
+      "bytes": 9884,
+      "sha": "226f7ab62679842c"
+    },
+    {
+      "path": "audio/w-jump.mp3",
+      "bytes": 9740,
+      "sha": "2e3b1d9beef52b29"
+    },
+    {
+      "path": "audio/w-nod.mp3",
+      "bytes": 10316,
+      "sha": "6f4d12ee9f138c51"
+    },
+    {
+      "path": "audio/w-spin.mp3",
+      "bytes": 10604,
+      "sha": "d4eaf2f3fa3ca3a1"
+    },
+    {
+      "path": "audio/w-stamp.mp3",
+      "bytes": 10748,
+      "sha": "f50ef68a62dc0dae"
+    },
+    {
+      "path": "audio/w-wave.mp3",
+      "bytes": 10604,
+      "sha": "e3ac1de87cecb6c9"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 22054,
+      "sha": "39fbd99618cf5056"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15786,
+      "sha": "86142b265211028d"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17230,
+      "sha": "152cc404db5bf623"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 31232,
+      "sha": "ccc92f0e56e7bf16"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 12020,
+      "sha": "eb4d5f1b759f1578"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 18836,
+      "sha": "a4cca8532a47c8bc"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3528,
+      "sha": "3e6a93d1e9c8748f"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

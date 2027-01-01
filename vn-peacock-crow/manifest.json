@@ -1,0 +1,158 @@
+{
+  "id": "lib-vn-peacock-crow",
+  "strand": "A",
+  "level": "k",
+  "title": "The Peacock and the Crow",
+  "titleVi": "Sự tích con công và con quạ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-peacock-crow",
+  "bytes": 460881,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 562,
+      "sha": "accd614288c86145"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 21645,
+      "sha": "2ea7b55a42821123"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16077,
+      "sha": "336240efc0e1afa0"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23853,
+      "sha": "40e29987f714d35d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13869,
+      "sha": "6847fc10ea965754"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 26349,
+      "sha": "87aa294cea85a8dc"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 17229,
+      "sha": "aab948455b2e7053"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 30861,
+      "sha": "69e91421c365acfb"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 16077,
+      "sha": "9dedd7a92149428f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32685,
+      "sha": "76c7c2e4d4375f30"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13869,
+      "sha": "952b6b77027ace82"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14253,
+      "sha": "5b890cb1d84fe826"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12429,
+      "sha": "cf713b25e416c2f2"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 10989,
+      "sha": "2cfcb17baa30c94f"
+    },
+    {
+      "path": "audio/w-black.mp3",
+      "bytes": 9884,
+      "sha": "782185efabde5edb"
+    },
+    {
+      "path": "audio/w-crow.mp3",
+      "bytes": 10748,
+      "sha": "f0dc3151ea543d1f"
+    },
+    {
+      "path": "audio/w-feathers.mp3",
+      "bytes": 10748,
+      "sha": "bf61d4eab0e0c035"
+    },
+    {
+      "path": "audio/w-paint.mp3",
+      "bytes": 9596,
+      "sha": "4d132dc8364652e7"
+    },
+    {
+      "path": "audio/w-peacock.mp3",
+      "bytes": 11468,
+      "sha": "5a1ee7fdbfa3771c"
+    },
+    {
+      "path": "audio/w-rush.mp3",
+      "bytes": 10604,
+      "sha": "9b97d23d74f24ab2"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 8652,
+      "sha": "f18a0b43bd691fb1"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 11136,
+      "sha": "ba1e806d257b1ef6"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 24170,
+      "sha": "6668031d24112ef2"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28956,
+      "sha": "047ac389e14b6377"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 13266,
+      "sha": "a4777ad00008c339"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 33736,
+      "sha": "dd5430cb9cbb3f1f"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 22606,
+      "sha": "5edb114a00d7ba3a"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4564,
+      "sha": "58088f325f3d8f43"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

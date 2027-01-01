@@ -1,0 +1,138 @@
+{
+  "id": "lib-s-seasons",
+  "strand": "B",
+  "level": "g1",
+  "title": "Four Seasons",
+  "titleVi": "Bốn mùa",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-seasons",
+  "bytes": 426788,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 507,
+      "sha": "37530bdfd2776451"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 35373,
+      "sha": "8611b30e21d77503"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 24141,
+      "sha": "23c7787237b6dbfd"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 37389,
+      "sha": "6f27b1761f461ea2"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25965,
+      "sha": "c6e281c4c650ef70"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25197,
+      "sha": "ae9bc0aaac1320e9"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 28173,
+      "sha": "ea71eff80705fbf7"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 21837,
+      "sha": "bca8b7c4dadeda96"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 8877,
+      "sha": "905a8990c3e41ad9"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12621,
+      "sha": "dc02f03c60e0b6b2"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11949,
+      "sha": "7f5dfb929983fab8"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13772,
+      "sha": "9baa369a87c4d448"
+    },
+    {
+      "path": "audio/w-autumn.mp3",
+      "bytes": 9884,
+      "sha": "3e607591207ca88b"
+    },
+    {
+      "path": "audio/w-season.mp3",
+      "bytes": 11036,
+      "sha": "bd0d175d05cbb950"
+    },
+    {
+      "path": "audio/w-spring.mp3",
+      "bytes": 11180,
+      "sha": "8bc7edd99537ee5e"
+    },
+    {
+      "path": "audio/w-summer.mp3",
+      "bytes": 10604,
+      "sha": "0ed2da22b2b3a9a4"
+    },
+    {
+      "path": "audio/w-warm.mp3",
+      "bytes": 10604,
+      "sha": "8135cd15d00cbff9"
+    },
+    {
+      "path": "audio/w-winter.mp3",
+      "bytes": 11180,
+      "sha": "197d574b4f181967"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 26990,
+      "sha": "d5b4f42139bcbf8d"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17974,
+      "sha": "140e07d26618a946"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 27026,
+      "sha": "22e962516a3d545a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 20386,
+      "sha": "b534b32ea81f1578"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 20344,
+      "sha": "b5d40380bfc5329e"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3779,
+      "sha": "00f91e8ad3e87165"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

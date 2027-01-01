@@ -1,0 +1,753 @@
+{
+ "id": "pl-stonehenge",
+ "pack": "lib-pl-stonehenge",
+ "title": "The Mystery of Stonehenge",
+ "titleVi": "Bí ẩn Stonehenge",
+ "emoji": "🗿",
+ "level": "g5",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Good detectives look for clues and say honestly what they don't know. Old places are safe when we take care of them.",
+  "vi": "Thám tử giỏi đi tìm manh mối và thật thà nói điều mình chưa biết. Di tích cổ được an toàn khi ta cùng giữ gìn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mystery",
+   "vi": "bí ẩn",
+   "img": "❓",
+   "audio": "audio/w-mystery.mp3"
+  },
+  {
+   "word": "clue",
+   "vi": "manh mối",
+   "img": "🔍",
+   "audio": "audio/w-clue.mp3"
+  },
+  {
+   "word": "ancient",
+   "vi": "cổ xưa",
+   "img": "🏛️",
+   "audio": "audio/w-ancient.mp3"
+  },
+  {
+   "word": "enormous",
+   "vi": "khổng lồ",
+   "img": "🐘",
+   "audio": "audio/w-enormous.mp3"
+  },
+  {
+   "word": "ditch",
+   "vi": "cái hào",
+   "img": "⛏️",
+   "audio": "audio/w-ditch.mp3"
+  },
+  {
+   "word": "sledge",
+   "vi": "xe trượt",
+   "img": "🛷",
+   "audio": "audio/w-sledge.mp3"
+  },
+  {
+   "word": "sunrise",
+   "vi": "bình minh",
+   "img": "🌅",
+   "audio": "audio/w-sunrise.mp3"
+  },
+  {
+   "word": "feast",
+   "vi": "bữa tiệc",
+   "img": "🍖",
+   "audio": "audio/w-feast.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🗿 🌧️ 👦 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Rain fell sideways on a wide green plain in England. Mia and Leo stared at enormous grey stones.",
+     "vi": "Mưa tạt ngang trên đồng cỏ xanh mênh mông ở nước Anh. Mia và Leo nhìn chằm chằm những tảng đá xám khổng lồ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some stones stood tall. Some lay flat on the grass, and some had other stones on top.",
+     "vi": "Có tảng đứng sừng sững. Có tảng nằm dài trên cỏ, có tảng lại đội một tảng khác trên đầu.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo wiped his wet nose. \"Is it finished?\" he asked.",
+     "vi": "Leo quệt cái mũi ướt. \"Người ta xây xong chưa vậy?\" cậu hỏi.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old guard in a flat cap laughed. \"It was, a very long time ago,\" said Mr. Tom.",
+     "vi": "Một ông thủ vườn đội mũ bê rê bật cười. \"Xong rồi, từ lâu lắm lắm,\" ông Tom nói.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then someone broke it!\" said Leo.",
+     "vi": "\"Thế thì có người làm vỡ rồi!\" Leo kêu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe. This place is Stonehenge, and it is a mystery. Do you two want to be detectives?\"",
+     "vi": "\"Có thể. Đây là Stonehenge, một bí ẩn đấy. Hai cháu có muốn làm thám tử không?\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia pulled out her notebook at once. Leo pulled out a biscuit.",
+     "vi": "Mia rút ngay sổ tay ra. Leo thì rút ra một cái bánh quy.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⛏️ ⭕ 🦌 ~🔍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Clue number one is under your feet,\" said Mr. Tom. He pointed to a long low dip in the grass.",
+     "vi": "\"Manh mối số một nằm ngay dưới chân các cháu,\" ông Tom nói. Ông chỉ vào một rãnh trũng dài trên cỏ.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This was a round ditch. People dug it about five thousand years ago.\"",
+     "vi": "\"Đây từng là một cái hào tròn. Người ta đào nó khoảng năm nghìn năm trước.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"With machines?\" asked Leo.",
+     "vi": "\"Đào bằng máy ạ?\" Leo hỏi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"With deer antlers,\" said Mr. Tom. \"Diggers found old ones near the bottom.\"",
+     "vi": "\"Bằng gạc hươu,\" ông đáp. \"Người ta đào được mấy chiếc gạc cổ gần đáy hào.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia wrote it down carefully. Leo tried digging with his biscuit. It broke.",
+     "vi": "Mia cẩn thận ghi lại. Leo thử đào bằng bánh quy, bánh gãy đôi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The big stones came later,\" the old man said. \"Many families worked here, one after another.\"",
+     "vi": "\"Mấy tảng đá lớn về sau mới có,\" ông già kể. \"Nhiều đời người nối tiếp nhau làm ở đây.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So some grandpas never saw the end?\" Mia asked softly.",
+     "vi": "\"Vậy có những người ông không kịp thấy nó xong ạ?\" Mia khẽ hỏi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"None of the first builders did,\" said Mr. Tom.",
+     "vi": "\"Lớp thợ đầu tiên thì không ai thấy cả,\" ông Tom nói.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🗿 🐘 📏 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They walked to the tallest stones. Mia had to bend her neck to see the top.",
+     "vi": "Họ đi tới những tảng đá cao nhất. Mia phải ngửa cổ mới nhìn thấy đỉnh.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clue number two,\" said Mr. Tom. \"This hard stone is called sarsen.\"",
+     "vi": "\"Manh mối số hai,\" ông Tom nói. \"Loại đá cứng này gọi là sarsen.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How heavy is it?\" asked Leo.",
+     "vi": "\"Nó nặng bao nhiêu ạ?\" Leo hỏi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many of the big ones weigh about twenty-five tonnes. That's like about four big elephants.\"",
+     "vi": "\"Nhiều tảng lớn nặng chừng hai mươi lăm tấn. Bằng chừng bốn con voi to.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo pushed hard on a fence post. It did not move at all.",
+     "vi": "Leo đẩy thật mạnh một cái cọc rào. Cái cọc chẳng nhúc nhích.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where did they find such giants?\" asked Mia.",
+     "vi": "\"Người ta tìm đâu ra mấy ông khổng lồ này ạ?\" Mia hỏi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Scientists studied tiny things inside the rock. Most of them came from woods about twenty-five kilometres away.\"",
+     "vi": "\"Các nhà khoa học soi những thứ li ti bên trong đá. Phần lớn đá đến từ một khu rừng cách đây khoảng hai mươi lăm kilômét.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo groaned. He did not even like carrying his school bag.",
+     "vi": "Leo rên lên. Cậu đến cái cặp sách còn chẳng muốn đeo.",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🗿 ⛰️ 🗺️ ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, Mr. Tom showed them smaller, darker stones. In the rain, they looked a little blue.",
+     "vi": "Tiếp đó, ông Tom chỉ cho hai đứa mấy tảng nhỏ hơn, sẫm hơn. Dưới mưa, trông chúng hơi xanh.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These are the bluestones. Their home is in Wales, more than two hundred kilometres from here.\"",
+     "vi": "\"Đây là đá xanh. Quê của chúng ở xứ Wales, cách đây hơn hai trăm kilômét.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did they walk?\" asked Leo.",
+     "vi": "\"Chúng tự đi bộ đến ạ?\" Leo hỏi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People moved them,\" said Mr. Tom. \"But wait, there is a bigger surprise.\"",
+     "vi": "\"Người ta chở đến,\" ông Tom nói. \"Nhưng khoan, còn một bất ngờ lớn hơn.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pointed to a flat stone in the middle, half hidden.",
+     "vi": "Ông chỉ một phiến đá nằm dẹt ở giữa, bị che khuất một nửa.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is the Altar Stone. A study in 2024 says it came from north-east Scotland.\"",
+     "vi": "\"Đó là Đá Bàn Thờ. Một nghiên cứu năm 2024 cho rằng nó đến từ vùng đông bắc Scotland.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is more than seven hundred kilometres away!\"",
+     "vi": "\"Xa tận hơn bảy trăm kilômét đấy!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia underlined it twice, and her pencil made a hole in the wet page.",
+     "vi": "Mia gạch chân hai lần, bút chì đâm thủng cả trang giấy ướt.",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🛷 🧵 💺 ~🤣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"How did they move them without trucks?\" asked Mia.",
+     "vi": "\"Không có xe tải, họ chở đá bằng cách nào ạ?\" Mia hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody saw it, so we can only test ideas. Maybe they used wooden sledges and strong ropes.\"",
+     "vi": "\"Chẳng ai được chứng kiến, nên ta chỉ thử đoán thôi. Có lẽ họ dùng xe trượt gỗ và dây thừng chắc.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They tried it with an old chair. Leo sat on it and said he was a stone.",
+     "vi": "Hai đứa thử với một chiếc ghế cũ. Leo ngồi lên và tự xưng là tảng đá.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia pulled the rope. The chair did not move.",
+     "vi": "Mia kéo dây. Chiếc ghế trơ ra.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Heavy stone,\" she said. \"Too many biscuits.\"",
+     "vi": "\"Đá gì nặng thế,\" cô bé nói. \"Ăn lắm bánh quy quá.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then two children from a tour group came to help. They all pulled together.",
+     "vi": "Rồi hai bạn trong đoàn tham quan chạy tới giúp. Cả bọn cùng kéo.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The chair shot forward, and the stone fell off into a puddle.",
+     "vi": "Chiếc ghế phóng vọt đi, còn \"tảng đá\" rơi tõm xuống vũng nước.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clue number three,\" said Mr. Tom. \"You need a team.\"",
+     "vi": "\"Manh mối số ba,\" ông Tom nói. \"Phải có đồng đội.\"",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌲 🗿 🔨 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo dried his trousers as well as he could. Then he looked up at a stone lying on two others.",
+     "vi": "Leo lau quần cho đỡ ướt. Rồi cậu ngước nhìn một tảng đá nằm vắt ngang trên hai tảng kia.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why doesn't that one fall off?\" he asked.",
+     "vi": "\"Sao tảng kia không rơi xuống ạ?\" cậu hỏi.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good detective question,\" said Mr. Tom. \"The builders made a bump on top of each standing stone.\"",
+     "vi": "\"Câu hỏi đúng kiểu thám tử,\" ông Tom khen. \"Thợ xưa làm một cái mấu trên đỉnh mỗi tảng đứng.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then they made a hole under the top stone, so the bump fitted inside.\"",
+     "vi": "\"Rồi họ đục một cái lỗ dưới tảng nằm ngang, cho cái mấu lọt khít vào.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia pushed her thumb into her fist. \"Like building blocks!\"",
+     "vi": "\"Giống đồ chơi xếp hình ạ!\" Mia nói, ấn ngón cái vào nắm tay.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Like carpenters with wood,\" he said. \"But this is very hard rock.\"",
+     "vi": "\"Giống thợ mộc làm với gỗ,\" ông bảo. \"Nhưng đây là đá cực cứng.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They probably hit the rock with other hard stones, again and again, for days and days.",
+     "vi": "Có lẽ họ cầm đá cứng khác mà gõ, gõ mãi, hết ngày này sang ngày khác.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌅 ☀️ ❄️ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The clouds opened, and a warm line of sunlight ran across the grass.",
+     "vi": "Mây hé ra, một vệt nắng ấm chạy ngang bãi cỏ.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clue number four,\" said Mr. Tom. \"The stones look toward the sun.\"",
+     "vi": "\"Manh mối số bốn,\" ông Tom nói. \"Vòng đá quay về phía mặt trời.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"On the longest day of summer, the sunrise lines up with the entrance of the circle.\"",
+     "vi": "\"Vào ngày dài nhất mùa hè, mặt trời mọc thẳng hàng với lối vào vòng đá.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And in winter?\" asked Mia.",
+     "vi": "\"Còn mùa đông ạ?\" Mia hỏi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"On the shortest day, the sun goes down in line with it, on the other side.\"",
+     "vi": "\"Vào ngày ngắn nhất, mặt trời lặn cũng thẳng hàng như thế, ở phía đối diện.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every summer, thousands of people still come to watch that sunrise. Some sing, and many just wait quietly.",
+     "vi": "Mùa hè nào cũng có hàng nghìn người đến ngắm bình minh ấy. Người thì hát, nhiều người chỉ lặng lẽ chờ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo stood in the light with his eyes closed. For once, he did not say anything funny.",
+     "vi": "Leo đứng trong nắng, mắt nhắm lại. Lần hiếm hoi cậu không pha trò.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🍖 🐖 🏘️ ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Detectives, are you hungry?\" asked Mr. Tom. Leo nodded before he finished.",
+     "vi": "\"Các thám tử đói chưa?\" ông Tom hỏi. Ông chưa dứt lời Leo đã gật.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So were the builders. Not far from here, at Durrington Walls, experts found an old village.\"",
+     "vi": "\"Thợ xây ngày xưa cũng thế. Cách đây không xa, ở Durrington Walls, người ta tìm thấy một làng cổ.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They found floors of small houses, broken pots and a great many pig bones.",
+     "vi": "Họ tìm thấy nền những ngôi nhà nhỏ, nồi niêu vỡ và rất nhiều xương lợn.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clue number five,\" said Mia. \"They loved meat!\"",
+     "vi": "\"Manh mối số năm,\" Mia nói. \"Họ mê thịt!\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They had big feasts, especially in winter. Some animals were brought from very far away.\"",
+     "vi": "\"Họ mở tiệc lớn, nhất là vào mùa đông. Có con vật được đưa đến từ rất xa.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So people came from far away, too?\"",
+     "vi": "\"Vậy người ta cũng từ xa đến ạ?\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It seems so. Imagine the fires, the smoke, and people who had never met sharing dinner.\"",
+     "vi": "\"Có vẻ thế. Cứ tưởng tượng bếp lửa, khói bay, những người chưa từng gặp nhau cùng ăn tối.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo sighed happily. \"I would carry one very small stone for that.\"",
+     "vi": "Leo khoan khoái thở ra. \"Được ăn thế thì cháu chịu vác một hòn đá bé tí.\"",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "field",
+   "art": "❓ 🧙 🌙 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, Mia asked the biggest question. \"What was it for?\"",
+     "vi": "Cuối cùng, Mia hỏi câu to nhất. \"Người ta dựng nó để làm gì ạ?\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Tom took off his cap and thought. \"People were buried here, so it was a place to remember them.\"",
+     "vi": "Ông Tom bỏ mũ ra, ngẫm nghĩ. \"Có người được chôn ở đây, nên đó là nơi tưởng nhớ.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some think it was a temple or a calendar. Others think it was a meeting place.\"",
+     "vi": "\"Có người cho là đền thờ hay tờ lịch. Người khác lại nghĩ đó là chỗ tụ họp.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Which one is true?\" asked Leo.",
+     "vi": "\"Thế cái nào đúng ạ?\" Leo hỏi.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody is sure yet,\" he said.",
+     "vi": "\"Chưa ai dám chắc,\" ông đáp.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"An old story says a wizard, Merlin, brought the stones. Another story says giants did it.\"",
+     "vi": "\"Chuyện xưa kể phù thủy Merlin mang đá tới. Chuyện khác lại bảo là người khổng lồ.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I choose giants,\" said Leo.",
+     "vi": "\"Cháu chọn người khổng lồ,\" Leo nói.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you have any evidence?\" asked Mia. Leo looked at his empty biscuit bag and shook his head.",
+     "vi": "\"Cậu có bằng chứng không?\" Mia hỏi. Leo nhìn túi bánh rỗng rồi lắc đầu.",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🚧 ✋ 🗿 ~🛡️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo stepped toward the closest stone with his hand out. He only wanted to touch it.",
+     "vi": "Leo chìa tay bước về phía tảng đá gần nhất. Cậu chỉ định sờ một cái.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop there, detective,\" said Mr. Tom gently. A low rope ran along the path.",
+     "vi": "\"Dừng lại nào, thám tử,\" ông Tom nhẹ nhàng nhắc. Một sợi dây thấp chăng dọc lối đi.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, some visitors broke off little pieces to take home.\"",
+     "vi": "\"Ngày xưa, có du khách đập lấy mẩu đá mang về.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now we look, but we don't touch or climb. These stones must last for children after you.\"",
+     "vi": "\"Giờ ta chỉ ngắm, không sờ, không trèo. Đá này còn phải để dành cho trẻ con đời sau.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo put his hand in his pocket. He looked at the ancient rock for a long time.",
+     "vi": "Leo đút tay vào túi. Cậu nhìn tảng đá cổ thật lâu.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry, old stone,\" he whispered.",
+     "vi": "\"Xin lỗi nhé, cụ đá,\" cậu thì thầm.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Tom smiled and gave each of them a small nod. \"Now you are real detectives.\"",
+     "vi": "Ông Tom mỉm cười, gật đầu với từng đứa. \"Giờ thì các cháu đúng là thám tử rồi.\"",
+     "audio": "audio/l76.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🗿 🏡 🔍 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A week later, Mia visited Leo's house. She found him on his knees in the garden.",
+     "vi": "Một tuần sau, Mia sang nhà Leo chơi. Cô bé thấy cậu đang quỳ ngoài vườn.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had made a circle of pebbles. One flat pebble lay across two others.",
+     "vi": "Cậu đã xếp một vòng đá cuội. Một viên dẹt nằm vắt ngang trên hai viên khác.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is it for?\" asked Mia.",
+     "vi": "\"Cái này để làm gì?\" Mia hỏi.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm not telling,\" said Leo.",
+     "vi": "\"Tớ không nói,\" Leo đáp.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it a clock? A house for ants? A place for biscuits?\"",
+     "vi": "\"Đồng hồ à? Nhà cho kiến? Hay chỗ cất bánh quy?\"",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo smiled and put the last pebble in place.",
+     "vi": "Leo cười tủm, đặt nốt viên cuối cùng.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some detective will find it in five thousand years. They can look for clues.\"",
+     "vi": "\"Năm nghìn năm nữa sẽ có thám tử tìm thấy nó. Lúc ấy tha hồ mà tìm manh mối.\"",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia picked up her magnifying glass. She did not want to wait that long.",
+     "vi": "Mia cầm kính lúp lên. Cô bé chẳng muốn đợi lâu đến thế.",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-stonehenge-q1",
+   "type": "choice",
+   "prompt": "What did people use to dig the old ditch?",
+   "promptVi": "Người xưa dùng gì để đào hào?",
+   "img": "⛏️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Deer antlers."
+    },
+    {
+     "text": "Metal machines."
+    },
+    {
+     "text": "Glass cups."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-stonehenge-q2",
+   "type": "choice",
+   "prompt": "Where did the bluestones come from?",
+   "promptVi": "Đá xanh đến từ đâu?",
+   "img": "🗿",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The bottom of the sea."
+    },
+    {
+     "text": "The garden near the circle."
+    },
+    {
+     "text": "Wales."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-stonehenge-q3",
+   "type": "choice",
+   "prompt": "What stops the top stones from sliding off?",
+   "promptVi": "Điều gì giữ tảng đá nằm ngang không trượt xuống?",
+   "img": "🔨",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Long ropes."
+    },
+    {
+     "text": "Strong glue."
+    },
+    {
+     "text": "A bump that fits into a hole."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-stonehenge-q4",
+   "type": "choice",
+   "prompt": "What did the chair game show?",
+   "promptVi": "Trò kéo ghế cho thấy điều gì?",
+   "img": "🛷",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Rain makes stones blue."
+    },
+    {
+     "text": "Chairs are older than stones."
+    },
+    {
+     "text": "Moving heavy things needs a team."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-stonehenge-q5",
+   "type": "choice",
+   "prompt": "Why can't visitors touch or climb the stones?",
+   "promptVi": "Vì sao du khách không được sờ hay trèo lên đá?",
+   "img": "✋",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Because a giant still lives there."
+    },
+    {
+     "text": "To keep them safe for people in the future."
+    },
+    {
+     "text": "Because the stones are very hot."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

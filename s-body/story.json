@@ -1,0 +1,526 @@
+{
+ "id": "s-body",
+ "pack": "lib-s-body",
+ "title": "Our Amazing Body",
+ "titleVi": "Cơ thể kỳ diệu",
+ "emoji": "💪",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Your body is a team, and sleep helps the whole team.",
+  "vi": "Cơ thể em là một đội, và giấc ngủ giúp cả đội.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "brain",
+   "vi": "bộ não",
+   "img": "🧠",
+   "audio": "audio/w-brain.mp3"
+  },
+  {
+   "word": "heart",
+   "vi": "trái tim",
+   "img": "💓",
+   "audio": "audio/w-heart.mp3"
+  },
+  {
+   "word": "lungs",
+   "vi": "phổi",
+   "img": "💨",
+   "audio": "audio/w-lungs.mp3"
+  },
+  {
+   "word": "bone",
+   "vi": "xương",
+   "img": "🦴",
+   "audio": "audio/w-bone.mp3"
+  },
+  {
+   "word": "muscle",
+   "vi": "cơ bắp",
+   "img": "💪",
+   "audio": "audio/w-muscle.mp3"
+  },
+  {
+   "word": "feather",
+   "vi": "lông vũ",
+   "img": "🐔",
+   "audio": "audio/w-feather.mp3"
+  },
+  {
+   "word": "sleep",
+   "vi": "ngủ",
+   "img": "😴",
+   "audio": "audio/w-sleep.mp3"
+  },
+  {
+   "word": "team",
+   "vi": "đội",
+   "img": "🤝",
+   "audio": "audio/w-team.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🏫 😴 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today Teacher Lan has a new game.",
+     "vi": "Hôm nay cô Lan có trò chơi mới.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your body is a team,\" she says.",
+     "vi": "\"Cơ thể các con là một đội,\" cô nói.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is in this team? Let's find out!\"",
+     "vi": "\"Trong đội có những ai? Mình cùng tìm nhé!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Nam does not answer.",
+     "vi": "Nhưng Nam không trả lời.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is asleep on his desk.",
+     "vi": "Bạn ấy đang ngủ gục trên bàn.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Last night, he played with his toys until very late.",
+     "vi": "Tối qua bạn chơi đồ chơi đến khuya lắc.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nam!\" says the teacher. \"Are you in the team?\"",
+     "vi": "\"Nam!\" cô gọi. \"Con có trong đội không?\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam jumps up. \"Yes! I want noodles!\"",
+     "vi": "Nam bật dậy. \"Có ạ! Cho con bát mì!\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone laughs.",
+     "vi": "Cả lớp cười ồ.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🧠 👑 🖐️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"First, the captain,\" says the teacher.",
+     "vi": "\"Đầu tiên là đội trưởng,\" cô nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She taps her head. \"The captain is your brain.\"",
+     "vi": "Cô gõ nhẹ lên đầu. \"Đội trưởng là bộ não.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your brain tells your body what to do.\"",
+     "vi": "\"Não bảo cơ thể các con phải làm gì.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now stand on one foot, Nam!\"",
+     "vi": "\"Nam, giờ đứng một chân nào!\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam stands on one foot.",
+     "vi": "Nam đứng co một chân.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wobbles to the left. He wobbles to the right.",
+     "vi": "Bạn lảo đảo sang trái. Rồi lảo đảo sang phải.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My captain is sleepy,\" says Nam.",
+     "vi": "\"Đội trưởng của con buồn ngủ quá,\" Nam nói.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sleepy captain, sleepy team!\" says the class.",
+     "vi": "\"Đội trưởng ngủ gật, cả đội gật gù!\" cả lớp nói.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "💓 🏃 🤚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Next, the heart,\" says the teacher.",
+     "vi": "\"Tiếp theo là trái tim,\" cô nói.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Put your hand on your chest.\"",
+     "vi": "\"Các con đặt tay lên ngực nào.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom, boom. Boom, boom.",
+     "vi": "Thình thịch. Thình thịch.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now run on the spot!\"",
+     "vi": "\"Giờ chạy tại chỗ nào!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The class runs and runs next to the desks.",
+     "vi": "Cả lớp chạy, chạy mãi bên bàn học.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam's face turns red like a tomato.",
+     "vi": "Mặt Nam đỏ như quả cà chua.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My heart is going very fast!\" he says.",
+     "vi": "\"Tim con đập nhanh quá!\" bạn nói.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" says the teacher. \"Your heart sends blood to your body.\"",
+     "vi": "\"Đúng rồi,\" cô nói. \"Tim đưa máu đi khắp cơ thể.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your running legs need more blood, so it works fast.\"",
+     "vi": "\"Đôi chân đang chạy cần nhiều máu hơn, nên tim đập nhanh.\"",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐔 💨 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now, the lungs,\" says the teacher.",
+     "vi": "\"Bây giờ đến hai lá phổi,\" cô nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You have two. They take in air.\"",
+     "vi": "\"Các con có hai lá. Phổi hít không khí vào.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gives Nam a small white chicken feather.",
+     "vi": "Cô đưa cho Nam một chiếc lông gà trắng nhỏ.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Blow and keep it up in the air!\"",
+     "vi": "\"Thổi cho nó bay trên không nhé!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam takes a big, big breath.",
+     "vi": "Nam hít một hơi thật là sâu.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puff! The feather flies up.",
+     "vi": "Phù! Chiếc lông bay vút lên.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puff! It flies over the desks.",
+     "vi": "Phù! Nó bay qua mấy dãy bàn.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puff! It lands on the teacher's nose.",
+     "vi": "Phù! Nó đậu ngay lên mũi cô.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ah... choo!\" says the teacher. \"Good lungs, Nam!\"",
+     "vi": "\"Hắt... xì!\" cô hắt hơi. \"Phổi khỏe đấy, Nam!\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🦴 💪 📏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"An adult has two hundred and six bones,\" says the teacher.",
+     "vi": "\"Người lớn có hai trăm linh sáu cái xương,\" cô nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bones help us stand up tall.\"",
+     "vi": "\"Xương giúp chúng ta đứng thẳng và vững.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But bones cannot move alone.\"",
+     "vi": "\"Nhưng xương không tự cử động được.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Muscles pull them.\"",
+     "vi": "\"Cơ bắp kéo xương.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam lifts his arm.",
+     "vi": "Nam giơ cánh tay lên.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at my big muscle!\" he says.",
+     "vi": "\"Cô xem bắp tay to của con này!\" bạn khoe.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The teacher looks and looks.",
+     "vi": "Cô nhìn mãi, nhìn mãi.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is it?\" she asks.",
+     "vi": "\"Đâu nhỉ?\" cô hỏi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is small today,\" says Nam. \"It is sleepy too.\"",
+     "vi": "\"Hôm nay nó bé,\" Nam nói. \"Nó cũng buồn ngủ ạ.\"",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌙 🛏️ 😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Last, we need sleep,\" says the teacher.",
+     "vi": "\"Cuối cùng, chúng ta cần ngủ,\" cô nói.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When you sleep, your brain saves your lessons.\"",
+     "vi": "\"Khi các con ngủ, não cất giữ bài học.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sleep well. Tomorrow you can tell me everything.\"",
+     "vi": "\"Ngủ ngon nhé. Mai con kể lại hết cho cô.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, Nam does not play late.",
+     "vi": "Tối đó, Nam không chơi khuya nữa.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bedtime!\" says Mum.",
+     "vi": "\"Đi ngủ thôi!\" mẹ nói.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mum waits for him to say, \"Five more minutes!\"",
+     "vi": "Mẹ chờ bạn kêu: \"Năm phút nữa thôi!\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But Nam is in bed already, under his blue blanket.",
+     "vi": "Nhưng Nam đã nằm trong chăn xanh trên giường rồi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" he says. \"My team needs it.\"",
+     "vi": "\"Hay quá,\" bạn nói. \"Đội của con cần ngủ.\"",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-body-q1",
+   "type": "choice",
+   "prompt": "What is the captain of the team?",
+   "promptVi": "Đội trưởng của đội là gì?",
+   "img": "🧠",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The nose"
+    },
+    {
+     "text": "The foot"
+    },
+    {
+     "text": "The brain"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-body-q2",
+   "type": "choice",
+   "prompt": "Why does Nam's heart beat fast?",
+   "promptVi": "Vì sao tim Nam đập nhanh?",
+   "img": "💓",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He is sleeping."
+    },
+    {
+     "text": "He is eating noodles."
+    },
+    {
+     "text": "He is running on the spot."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-body-q3",
+   "type": "choice",
+   "prompt": "What pulls our bones?",
+   "promptVi": "Cái gì kéo xương?",
+   "img": "💪",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Lungs"
+    },
+    {
+     "text": "Muscles"
+    },
+    {
+     "text": "Feathers"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-body-q4",
+   "type": "choice",
+   "prompt": "How many bones does an adult have?",
+   "promptVi": "Người lớn có bao nhiêu xương?",
+   "img": "🦴",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Two thousand"
+    },
+    {
+     "text": "Two hundred and six"
+    },
+    {
+     "text": "Twenty"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-body-q5",
+   "type": "choice",
+   "prompt": "Why does Nam go to bed early?",
+   "promptVi": "Vì sao Nam đi ngủ sớm?",
+   "img": "😴",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He wants noodles."
+    },
+    {
+     "text": "He has no toys."
+    },
+    {
+     "text": "His brain needs sleep to save his lessons."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

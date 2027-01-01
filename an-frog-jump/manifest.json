@@ -1,0 +1,143 @@
+{
+  "id": "lib-an-frog-jump",
+  "strand": "A",
+  "level": "k",
+  "title": "I Can Jump!",
+  "titleVi": "Tớ nhảy được!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện động vật VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/an-frog-jump",
+  "bytes": 393382,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 500,
+      "sha": "3f8778b228a1f740"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 26733,
+      "sha": "78593c2ab9caf02e"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 21165,
+      "sha": "34279f8dcb21e5ea"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17325,
+      "sha": "61ac34f58c6ad68d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 26061,
+      "sha": "4bed84d5260b9562"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27501,
+      "sha": "0c27da554e2f6cb9"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 38349,
+      "sha": "a6716f5d096b160b"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30957,
+      "sha": "d7527ae385445a49"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15213,
+      "sha": "3ccd3b77d07ebde4"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12717,
+      "sha": "15fce4a86fa5dd4d"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13869,
+      "sha": "ef8acc8e649013b8"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13772,
+      "sha": "a1136ad61197af8e"
+    },
+    {
+      "path": "audio/w-climb.mp3",
+      "bytes": 11324,
+      "sha": "b1b0404d29072d16"
+    },
+    {
+      "path": "audio/w-fly.mp3",
+      "bytes": 10892,
+      "sha": "a02900fbc5a8e29e"
+    },
+    {
+      "path": "audio/w-frog.mp3",
+      "bytes": 11036,
+      "sha": "6a4c7dd2b6024268"
+    },
+    {
+      "path": "audio/w-jump.mp3",
+      "bytes": 9740,
+      "sha": "2e3b1d9beef52b29"
+    },
+    {
+      "path": "audio/w-special.mp3",
+      "bytes": 11324,
+      "sha": "a05518b9f1e07137"
+    },
+    {
+      "path": "audio/w-swim.mp3",
+      "bytes": 10892,
+      "sha": "5213b3337d0911a1"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 11202,
+      "sha": "bbac7e64bdd3affb"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 6900,
+      "sha": "5f24ae242ade1835"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 13236,
+      "sha": "b97870b255732832"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14730,
+      "sha": "72025d8351693d69"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 9360,
+      "sha": "9d674eb6ce9c57fa"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 24670,
+      "sha": "54fc0df2d56e7295"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3914,
+      "sha": "e868cd0456ff6a03"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

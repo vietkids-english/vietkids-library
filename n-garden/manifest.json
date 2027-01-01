@@ -1,0 +1,163 @@
+{
+  "id": "lib-n-garden",
+  "strand": "B",
+  "level": "g2",
+  "title": "Our Vegetable Garden",
+  "titleVi": "Vườn rau nhà em",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-garden",
+  "bytes": 562757,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 618,
+      "sha": "00cf74294e91945b"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 17325,
+      "sha": "de5082a152895136"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 17421,
+      "sha": "0d8762ce7d23ad68"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18381,
+      "sha": "f93cadd9519cce98"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23661,
+      "sha": "62c3598ccb4eb123"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27693,
+      "sha": "5bb2fce383100a79"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25005,
+      "sha": "1ea129133ef74063"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 20205,
+      "sha": "6ccb6bc084f4c030"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 23757,
+      "sha": "fcf01aa0490a8bd7"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 24813,
+      "sha": "6db19f496c2629a3"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 28557,
+      "sha": "3e63acae8c196378"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30285,
+      "sha": "f78d54d620c37bbd"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14445,
+      "sha": "63059803e4f0ba38"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12909,
+      "sha": "e495f0902a56bfee"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14349,
+      "sha": "3d7c091cbdadea81"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16508,
+      "sha": "534098f51586e972"
+    },
+    {
+      "path": "audio/w-compost.mp3",
+      "bytes": 12044,
+      "sha": "bd2ffc0b31733e6d"
+    },
+    {
+      "path": "audio/w-garden.mp3",
+      "bytes": 11180,
+      "sha": "74fc4b84fc415ae1"
+    },
+    {
+      "path": "audio/w-harvest.mp3",
+      "bytes": 10460,
+      "sha": "0e0e1f21476d7448"
+    },
+    {
+      "path": "audio/w-soil.mp3",
+      "bytes": 10028,
+      "sha": "87b5d7680aa59ee2"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10028,
+      "sha": "2b84a430961259e3"
+    },
+    {
+      "path": "audio/w-weed.mp3",
+      "bytes": 9740,
+      "sha": "432da6f7c107dd46"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 33098,
+      "sha": "783c05fa1c611ef2"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 24108,
+      "sha": "3a768bdefc2a3075"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 38656,
+      "sha": "78e40c6a21f9d961"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28198,
+      "sha": "90f48636ed518994"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 33108,
+      "sha": "0f06826fbc282680"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 21282,
+      "sha": "fdc4a668cb5996af"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4895,
+      "sha": "79ebba352c03019e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

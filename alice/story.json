@@ -1,0 +1,606 @@
+{
+ "id": "alice",
+ "pack": "lib-alice",
+ "title": "Alice in Wonderland",
+ "titleVi": "A-li-xơ ở xứ sở thần tiên",
+ "emoji": "🐇",
+ "level": "g4",
+ "origin": "Lewis Carroll's novel (1865)",
+ "originVi": "Tiểu thuyết của Lewis Carroll (1865)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Curious people find wonders, and brave people speak up when something is unfair.",
+  "vi": "Người tò mò tìm thấy điều kỳ diệu; người can đảm dám lên tiếng khi thấy bất công.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rabbit",
+   "vi": "con thỏ",
+   "img": "🐇",
+   "audio": "audio/w-rabbit.mp3"
+  },
+  {
+   "word": "late",
+   "vi": "muộn",
+   "img": "⏰",
+   "audio": "audio/w-late.mp3"
+  },
+  {
+   "word": "key",
+   "vi": "chìa khóa",
+   "img": "🔑",
+   "audio": "audio/w-key.mp3"
+  },
+  {
+   "word": "tear",
+   "vi": "nước mắt",
+   "img": "💧",
+   "audio": "audio/w-tear.mp3"
+  },
+  {
+   "word": "caterpillar",
+   "vi": "con sâu bướm",
+   "img": "🐛",
+   "audio": "audio/w-caterpillar.mp3"
+  },
+  {
+   "word": "smile",
+   "vi": "nụ cười",
+   "img": "😁",
+   "audio": "audio/w-smile.mp3"
+  },
+  {
+   "word": "queen",
+   "vi": "nữ hoàng",
+   "img": "👑",
+   "audio": "audio/w-queen.mp3"
+  },
+  {
+   "word": "dream",
+   "vi": "giấc mơ",
+   "img": "💤",
+   "audio": "audio/w-dream.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🐇 ⏰ 🕳️ 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Alice sat by the river. Her sister was reading a book with no pictures.",
+     "vi": "A-li-xơ ngồi bên bờ sông. Chị cô bé đang đọc một cuốn sách chẳng có tranh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is the use of that?\" thought Alice. She began to yawn.",
+     "vi": "\"Sách thế thì đọc làm gì?\" A-li-xơ nghĩ. Cô bé bắt đầu ngáp.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a White Rabbit ran by. It pulled a watch out of its waistcoat.",
+     "vi": "Bỗng một chú Thỏ Trắng chạy ngang qua. Thỏ móc đồng hồ từ túi áo gi-lê ra.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh dear! Oh dear! I am late!\" cried the rabbit.",
+     "vi": "\"Ôi chao! Ôi chao! Muộn mất rồi!\" Thỏ kêu lên.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A rabbit with a watch? Alice jumped up and ran after it.",
+     "vi": "Thỏ mà có đồng hồ ư? A-li-xơ bật dậy đuổi theo.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The rabbit dived into a big hole under a hedge. Alice dived in too.",
+     "vi": "Thỏ lao vào một cái hang to dưới bờ giậu. A-li-xơ cũng lao theo.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She fell and fell. She had time to think about her cat.",
+     "vi": "Cô bé rơi, rơi mãi. Rơi lâu đến nỗi còn kịp nghĩ về con mèo ở nhà.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🚪 🔑 🧃 🍰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, she landed on a pile of dry leaves. She was in a long hall.",
+     "vi": "Cuối cùng, cô bé rơi bịch xuống đống lá khô, giữa một hành lang dài.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was a tiny door, and behind it was a lovely garden.",
+     "vi": "Ở đó có một cánh cửa bé xíu, sau cửa là khu vườn tuyệt đẹp.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On a glass table, she found a little golden key and a bottle.",
+     "vi": "Trên chiếc bàn kính, cô thấy một chìa khóa vàng nhỏ và một cái chai.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She drank from the bottle. \"What a funny feeling!\" she said.",
+     "vi": "Cô uống một ngụm. \"Người cứ là lạ thế nào ấy!\" cô nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She shrank until she was only as tall as a pencil.",
+     "vi": "Cô bé teo dần, teo dần, chỉ còn cao bằng cây bút chì.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now she could fit through the door. But the key was up on the table!",
+     "vi": "Giờ thì cô chui lọt cửa. Nhưng chìa khóa lại nằm tít trên mặt bàn!",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She ate a small cake, and she shot up like a tall tree.",
+     "vi": "Cô ăn chiếc bánh nhỏ, và người vọt lên như một cái cây.",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💧 🌊 🐭 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Goodbye, feet!\" said Alice. They were so far away now.",
+     "vi": "\"Tạm biệt nhé, đôi chân!\" A-li-xơ nói. Giờ chân cô ở xa quá.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her head hit the ceiling. She began to cry. Big tears fell.",
+     "vi": "Đầu cô chạm trần nhà. Cô òa khóc. Những giọt nước mắt to tướng rơi xuống.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon there was a salty pool all around her.",
+     "vi": "Chẳng mấy chốc, xung quanh cô đã thành một vũng nước mặn chát.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she grew small again, and splash! She was swimming in her own tears.",
+     "vi": "Rồi cô lại bé đi, và tõm! Cô bơi trong chính nước mắt của mình.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A wet mouse swam past. \"Excuse me,\" said Alice politely.",
+     "vi": "Một chú chuột ướt nhẹp bơi ngang. \"Xin lỗi ạ,\" A-li-xơ lễ phép nói.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you like cats? My cat is very good at catching mice.\"",
+     "vi": "\"Bạn có thích mèo không? Mèo nhà mình bắt chuột giỏi lắm.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mouse swam away so fast that it made big waves.",
+     "vi": "Chuột bơi vọt đi, nhanh đến nỗi nước nổi sóng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh dear,\" said Alice. \"I said the wrong thing again.\"",
+     "vi": "\"Ôi,\" A-li-xơ nói. \"Mình lại nói nhầm mất rồi.\"",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🍄 🐛 👧 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, she met a blue Caterpillar on a mushroom.",
+     "vi": "Sau đó, cô gặp một chú Sâu Bướm xanh ngồi trên cây nấm.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at her for a long time. \"Who are you?\" he asked slowly.",
+     "vi": "Sâu nhìn cô thật lâu rồi chậm rãi hỏi: \"Cô là ai?\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I hardly know, sir,\" said Alice. \"I have changed so many times today.\"",
+     "vi": "\"Cháu cũng chẳng biết nữa ạ,\" A-li-xơ đáp. \"Hôm nay cháu thay đổi mấy lần rồi.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Explain yourself!\" said the Caterpillar. He did not sound very kind.",
+     "vi": "\"Giải thích đi!\" Sâu nói. Giọng nghe chẳng dễ chịu chút nào.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot,\" said Alice. \"I want to be my own size.\"",
+     "vi": "\"Cháu không giải thích được,\" A-li-xơ nói. \"Cháu chỉ muốn cao bằng cỡ cũ thôi.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One side makes you bigger,\" he said, pointing at the mushroom.",
+     "vi": "\"Một bên làm cô to ra,\" Sâu chỉ cây nấm nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The other side makes you smaller.\" Then he crawled away.",
+     "vi": "\"Bên kia làm cô bé lại.\" Nói rồi chú bò đi mất.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Alice nibbled both sides very carefully, like a mouse.",
+     "vi": "A-li-xơ gặm mỗi bên một tí, cẩn thận như chuột nhắt.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐱 🌳 😁 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In a dark wood, a striped cat was grinning from a tree.",
+     "vi": "Trong khu rừng tối, một con mèo vằn ngồi trên cây cười toe toét.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Which way should I go?\" asked Alice.",
+     "vi": "\"Cháu nên đi đường nào ạ?\" A-li-xơ hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That depends on where you want to get to,\" said the Cat.",
+     "vi": "\"Cái đó còn tùy cô muốn tới đâu,\" Mèo đáp.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I don't much care where,\" said Alice.",
+     "vi": "\"Đi đâu cũng được ạ,\" A-li-xơ nói.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then it doesn't matter which way you go,\" said the Cat.",
+     "vi": "\"Thế thì đi đường nào chẳng được,\" Mèo nói.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Over there lives a Hatter,\" it added. \"He is quite mad.\"",
+     "vi": "\"Đằng kia có một ông Thợ Mũ,\" Mèo nói thêm. \"Ông ấy điên điên đấy.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the Cat disappeared slowly, from its tail to its ears.",
+     "vi": "Rồi Mèo biến mất từ từ, từ đuôi lên đến tai.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its smile stayed in the air for a long time after the rest.",
+     "vi": "Riêng nụ cười còn lơ lửng trên không rất lâu sau đó.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have never seen a smile without a cat!\" said Alice.",
+     "vi": "\"Mình chưa từng thấy nụ cười nào không có mèo!\" A-li-xơ nói.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🫖 🎩 🐰 🐭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Hatter and the March Hare were having tea outside.",
+     "vi": "Ông Thợ Mũ và Thỏ Tháng Ba đang uống trà ngoài vườn.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A Dormouse sat between them, fast asleep.",
+     "vi": "Con chuột sóc ngồi giữa, ngủ khì khì.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No room! No room!\" they shouted, although there were many chairs.",
+     "vi": "\"Hết chỗ! Hết chỗ rồi!\" họ hét, dù ghế còn trống đầy.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Alice sat down anyway. The Hatter looked at his watch and sighed.",
+     "vi": "A-li-xơ cứ ngồi xuống. Ông Thợ Mũ nhìn đồng hồ rồi thở dài.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is always six o'clock here,\" he said. \"So it is always tea time.\"",
+     "vi": "\"Ở đây lúc nào cũng sáu giờ,\" ông nói. \"Nên lúc nào cũng là giờ uống trà.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why is a raven like a writing desk?\" asked the Hatter.",
+     "vi": "\"Vì sao con quạ lại giống cái bàn viết?\" ông Thợ Mũ hỏi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Alice thought and thought. \"I give up. What is the answer?\"",
+     "vi": "A-li-xơ nghĩ mãi. \"Cháu chịu. Đáp án là gì ạ?\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I haven't the slightest idea,\" said the Hatter happily.",
+     "vi": "\"Ta cũng chẳng biết tí gì,\" ông Thợ Mũ vui vẻ đáp.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌹 🦩 👑 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Alice walked into the Queen's garden.",
+     "vi": "Rồi A-li-xơ bước vào vườn của Nữ hoàng.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Card soldiers were painting white roses red, very quickly.",
+     "vi": "Mấy anh lính quân bài đang cuống cuồng sơn hoa hồng trắng thành đỏ.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We planted the wrong colour,\" one whispered. \"She will be angry!\"",
+     "vi": "\"Chúng tôi lỡ trồng nhầm màu,\" một anh thì thầm. \"Bà ấy mà biết thì giận lắm!\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Queen came and shouted, \"Off with their heads!\"",
+     "vi": "Nữ hoàng tới và quát: \"Chém đầu chúng nó!\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The quiet King whispered to the soldiers, \"You are all free.\"",
+     "vi": "Ông Vua hiền lành thì thầm với lính: \"Ta tha cho hết.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They played croquet with pink flamingos as the sticks.",
+     "vi": "Họ chơi bóng vồ, lấy chim hồng hạc làm vồ.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Keep your head still!\" said Alice to her bird.",
+     "vi": "\"Giữ yên cái đầu nào!\" A-li-xơ bảo con chim.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every time Alice got ready, her bird turned round and looked at her.",
+     "vi": "Lần nào A-li-xơ vừa nhắm, con chim lại ngoái cổ nhìn cô.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🥧 ⚖️ 🃏 💤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, there was a trial. Somebody had stolen the Queen's tarts.",
+     "vi": "Cuối cùng là một phiên tòa. Có kẻ đã lấy trộm bánh tart của Nữ hoàng.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Alice felt herself growing bigger and bigger.",
+     "vi": "A-li-xơ thấy mình cứ to dần, to dần.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Punishment first, and then we will decide!\" said the Queen.",
+     "vi": "\"Phạt trước, xử sau!\" Nữ hoàng nói.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's not fair!\" said Alice. \"You're only a pack of cards!\"",
+     "vi": "\"Thế là không công bằng!\" A-li-xơ nói. \"Các người chỉ là một cỗ bài thôi!\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All the cards flew up into the air and fell on her face.",
+     "vi": "Cả cỗ bài bay tung lên rồi rơi lả tả xuống mặt cô.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She opened her eyes. Her sister was brushing dead leaves from her face.",
+     "vi": "Cô mở mắt. Chị đang phủi mấy chiếc lá khô trên mặt cô.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a curious dream!\" said Alice, and told her everything.",
+     "vi": "\"Giấc mơ lạ quá!\" A-li-xơ nói, rồi kể hết cho chị nghe.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then something white hopped behind a bush. Was it late again?",
+     "vi": "Bỗng có gì trắng trắng nhảy sau bụi cây. Hay là lại muộn rồi?",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "alice-q1",
+   "type": "choice",
+   "prompt": "Why did Alice follow the rabbit?",
+   "promptVi": "Vì sao A-li-xơ đuổi theo con thỏ?",
+   "img": "🐇",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It took her book."
+    },
+    {
+     "text": "It had a watch and talked."
+    },
+    {
+     "text": "It was her pet."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "alice-q2",
+   "type": "choice",
+   "prompt": "What was behind the tiny door?",
+   "promptVi": "Sau cánh cửa bé xíu có gì?",
+   "img": "🌹",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A lovely garden."
+    },
+    {
+     "text": "A river."
+    },
+    {
+     "text": "A tea table."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "alice-q3",
+   "type": "choice",
+   "prompt": "What did the Caterpillar ask?",
+   "promptVi": "Sâu Bướm hỏi gì?",
+   "img": "🐛",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "What time is it?"
+    },
+    {
+     "text": "Who are you?"
+    },
+    {
+     "text": "Where is my hat?"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "alice-q4",
+   "type": "choice",
+   "prompt": "Why was it always tea time?",
+   "promptVi": "Vì sao lúc nào cũng là giờ uống trà?",
+   "img": "🫖",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The Queen ordered it."
+    },
+    {
+     "text": "It was always six o'clock."
+    },
+    {
+     "text": "The Dormouse was hungry."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "alice-q5",
+   "type": "choice",
+   "prompt": "Why did Alice speak up at the trial?",
+   "promptVi": "Vì sao A-li-xơ lên tiếng ở phiên tòa?",
+   "img": "⚖️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She wanted a tart."
+    },
+    {
+     "text": "She was very sleepy."
+    },
+    {
+     "text": "She thought it was unfair."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

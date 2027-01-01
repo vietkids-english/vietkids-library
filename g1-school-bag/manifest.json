@@ -1,0 +1,153 @@
+{
+  "id": "lib-g1-school-bag",
+  "strand": "B",
+  "level": "g1",
+  "title": "In My School Bag",
+  "titleVi": "Trong cặp sách của tớ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/g1-school-bag",
+  "bytes": 409844,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 531,
+      "sha": "0c526dfc99d9d58d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 23565,
+      "sha": "fbe1f176c888a509"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 21452,
+      "sha": "43e16ce6e994646f"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 12909,
+      "sha": "49248a8cd0170026"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 16749,
+      "sha": "40a9ab77c203c59a"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22029,
+      "sha": "8684fc757e04af3f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26637,
+      "sha": "930fec6051a48002"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 24333,
+      "sha": "2b867aac1b328e90"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 22893,
+      "sha": "1638df48728462a5"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13197,
+      "sha": "258e59f0b731abe2"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13197,
+      "sha": "8b676a9e03a85318"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 9165,
+      "sha": "9811f787c665c90d"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12141,
+      "sha": "299c6fe6041253a1"
+    },
+    {
+      "path": "audio/w-bag.mp3",
+      "bytes": 8876,
+      "sha": "eea934023564d273"
+    },
+    {
+      "path": "audio/w-book.mp3",
+      "bytes": 9596,
+      "sha": "6bce4bee794d8446"
+    },
+    {
+      "path": "audio/w-crayon.mp3",
+      "bytes": 11468,
+      "sha": "62662bdfe53427e7"
+    },
+    {
+      "path": "audio/w-eraser.mp3",
+      "bytes": 11324,
+      "sha": "f14e53571910a513"
+    },
+    {
+      "path": "audio/w-pencil.mp3",
+      "bytes": 11180,
+      "sha": "31ad7edbf2664f30"
+    },
+    {
+      "path": "audio/w-ruler.mp3",
+      "bytes": 10748,
+      "sha": "0e698bdcbd526e8e"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 16588,
+      "sha": "62a70c3279ccfdab"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15956,
+      "sha": "cefcaa9de62f20b8"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15544,
+      "sha": "b34702a71417e7bd"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15268,
+      "sha": "434aa593f2aa16e5"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16782,
+      "sha": "dade590fae8365a9"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 25284,
+      "sha": "6cd0c8a006a2ee19"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 18232,
+      "sha": "b7e01a6323bf3864"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4200,
+      "sha": "2bf523100255c522"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

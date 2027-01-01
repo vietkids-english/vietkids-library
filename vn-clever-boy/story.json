@@ -1,0 +1,594 @@
+{
+ "id": "vn-clever-boy",
+ "pack": "lib-vn-clever-boy",
+ "title": "The Clever Boy",
+ "titleVi": "Em bé thông minh",
+ "emoji": "🧒",
+ "level": "g4",
+ "origin": "Vietnamese folk tale \"Em be thong minh\"",
+ "originVi": "Truyện cổ tích Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A clear head can solve big problems, and good friends should learn together.",
+  "vi": "Đầu óc sáng suốt gỡ được việc khó, và bạn bè nên được học cùng nhau.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "clever",
+   "vi": "thông minh",
+   "img": "💡",
+   "audio": "audio/w-clever.mp3"
+  },
+  {
+   "word": "village",
+   "vi": "ngôi làng",
+   "img": "🏡",
+   "audio": "audio/w-village.mp3"
+  },
+  {
+   "word": "buffalo",
+   "vi": "con trâu",
+   "img": "🐃",
+   "audio": "audio/w-buffalo.mp3"
+  },
+  {
+   "word": "riddle",
+   "vi": "câu đố",
+   "img": "❓",
+   "audio": "audio/w-riddle.mp3"
+  },
+  {
+   "word": "official",
+   "vi": "quan",
+   "img": "📜",
+   "audio": "audio/w-official.mp3"
+  },
+  {
+   "word": "palace",
+   "vi": "cung điện",
+   "img": "🏯",
+   "audio": "audio/w-palace.mp3"
+  },
+  {
+   "word": "needle",
+   "vi": "cây kim",
+   "img": "🧵",
+   "audio": "audio/w-needle.mp3"
+  },
+  {
+   "word": "sparrow",
+   "vi": "chim sẻ",
+   "img": "🐦",
+   "audio": "audio/w-sparrow.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "👑 🔍 🤷 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, a king wanted to find a very clever person.",
+     "vi": "Ngày xưa, có ông vua muốn tìm người thật thông minh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My country needs clever people,\" he told an official. \"Go and find one!\"",
+     "vi": "\"Nước ta đang cần người tài,\" vua bảo một viên quan. \"Khanh đi tìm đi!\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The official rode from village to village. He asked very hard questions.",
+     "vi": "Viên quan cưỡi ngựa đi hết làng này sang làng khác, hỏi toàn câu hóc búa.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How many leaves are on that tree?\" The farmer scratched his head.",
+     "vi": "\"Cây kia có bao nhiêu lá?\" Bác nông dân gãi đầu.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How heavy is a cloud?\" The old teacher scratched his head, too.",
+     "vi": "\"Một đám mây nặng bao nhiêu?\" Cụ đồ cũng gãi đầu nốt.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After one month, the official was very tired.",
+     "vi": "Sau một tháng, viên quan mệt rã rời.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have found many scratched heads,\" he said, \"and no clever one!\"",
+     "vi": "\"Đầu bị gãi thì ta gặp nhiều,\" ông than, \"đầu thông minh thì chưa thấy!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌾 🐃 🐴 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day he saw a father and a little son in a field.",
+     "vi": "Một hôm, ông thấy hai cha con đang làm ruộng.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The father was ploughing with a big grey buffalo.",
+     "vi": "Người cha đang cày với một con trâu xám to tướng.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The official stopped his horse. \"Hey! How many lines does your buffalo plough each day?\"",
+     "vi": "Viên quan dừng ngựa. \"Này! Trâu nhà anh một ngày cày được mấy đường?\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The poor father opened his mouth, but nothing came out.",
+     "vi": "Người cha há miệng mà không nói được gì.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the boy spoke. \"Sir, how many steps does your horse take each day?\"",
+     "vi": "Cậu bé liền lên tiếng: \"Thưa quan, ngựa của quan một ngày đi được mấy bước?\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tell me that,\" he went on, \"and I will tell you how many lines we plough.\"",
+     "vi": "\"Quan nói được số bước,\" cậu nói tiếp, \"thì cháu xin thưa số đường cày.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The official nearly fell off his horse. \"I have found him!\"",
+     "vi": "Viên quan suýt ngã ngựa. \"Tìm thấy rồi!\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🐃 🍚 📜 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The king heard about the boy and wanted to test him.",
+     "vi": "Vua nghe chuyện cậu bé, liền muốn thử tài.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sent the village three male buffaloes and three baskets of sticky rice.",
+     "vi": "Vua gửi cho làng ba con trâu đực và ba thúng gạo nếp.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His letter said, \"Next year, these three buffaloes must have nine babies.\"",
+     "vi": "Lệnh vua viết: \"Sang năm, ba con trâu này phải đẻ đủ chín con.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The whole village was afraid. \"Male buffaloes cannot have babies!\" people cried.",
+     "vi": "Cả làng sợ xanh mặt. \"Trâu đực làm sao đẻ được!\" người ta kêu.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the boy was not worried at all.",
+     "vi": "Riêng cậu bé chẳng lo tí nào.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's cook the sticky rice and have a big buffalo feast,\" he said.",
+     "vi": "\"Ta cứ đồ xôi, mổ trâu mà đánh chén một bữa,\" cậu nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Eat the king's gift?\" His father turned white.",
+     "vi": "\"Ăn lộc vua ban á?\" Mặt người cha trắng bệch.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't worry, Dad. I will talk to the king.\"",
+     "vi": "\"Bố đừng lo. Con sẽ thưa chuyện với vua.\"",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏯 😭 👶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The father and son walked many days to the palace.",
+     "vi": "Hai cha con đi bộ nhiều ngày mới tới hoàng cung.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the gate, the boy sat down and began to cry very loudly.",
+     "vi": "Đến cổng, cậu bé ngồi phệt xuống, khóc ầm lên.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Waa! Waa!\" The king came out to see.",
+     "vi": "\"Oa! Oa!\" Vua bước ra xem.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Little boy, why are you crying?\"",
+     "vi": "\"Này cậu bé, sao cháu khóc?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your Majesty, my mother died long ago,\" said the boy.",
+     "vi": "\"Muôn tâu bệ hạ, mẹ cháu mất lâu rồi,\" cậu đáp.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And my father will not have a new baby for me!\" he cried.",
+     "vi": "\"Thế mà bố cháu không chịu đẻ em bé cho cháu!\" cậu gào lên.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want someone to play with. I even washed Dad's feet, but he still says no!\"",
+     "vi": "\"Cháu muốn có em chơi cùng. Cháu rửa cả chân cho bố rồi mà bố vẫn lắc đầu!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His father wished he could hide under a stone.",
+     "vi": "Người cha chỉ ước chui được xuống đất.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "😂 🐃 👶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The king laughed until his crown shook.",
+     "vi": "Vua cười đến rung cả vương miện.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Silly child! Your father is a man. Men cannot have babies!\"",
+     "vi": "\"Ngốc ơi là ngốc! Bố cháu là đàn ông. Đàn ông sao đẻ được!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy stopped crying at once. His eyes were perfectly dry.",
+     "vi": "Cậu bé nín ngay. Mắt ráo hoảnh.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then, Your Majesty,\" he asked, \"how can male buffaloes have babies?\"",
+     "vi": "\"Vậy tâu bệ hạ,\" cậu hỏi, \"trâu đực làm sao mà đẻ con ạ?\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king opened his mouth and closed it again.",
+     "vi": "Vua há miệng rồi lại ngậm vào.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he clapped his hands. \"You clever little fox!\"",
+     "vi": "Rồi vua vỗ tay: \"Cái thằng cáo con thông minh này!\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was only testing you,\" said the king. \"What did your village do with them?\"",
+     "vi": "\"Ta chỉ thử thôi,\" vua nói. \"Thế làng cháu làm gì với mấy con trâu?\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We had a lovely feast. Thank you!\"",
+     "vi": "\"Làng cháu được bữa cỗ ngon lắm. Đội ơn bệ hạ!\"",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🐦 🧵 🔪 ~😎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The king was still not finished. He wanted one more test.",
+     "vi": "Vua vẫn chưa chịu thôi. Vua muốn thử thêm một lần.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next morning, the official brought the boy a tiny sparrow.",
+     "vi": "Sáng hôm sau, viên quan mang đến cho cậu bé một con chim sẻ tí xíu.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The king says you must make three trays of food from this bird.\"",
+     "vi": "\"Vua lệnh cho cháu làm ba mâm cỗ từ con chim này.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy looked at the sparrow. The sparrow looked at the boy.",
+     "vi": "Cậu bé nhìn con sẻ. Con sẻ nhìn cậu bé.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he took a sewing needle out of his bag.",
+     "vi": "Rồi cậu lấy trong tay nải ra một cây kim.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please give this to the king,\" he said.",
+     "vi": "\"Nhờ quan dâng cây kim này lên vua,\" cậu nói.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ask him to make me a knife from it. Then I can cut the bird.\"",
+     "vi": "\"Xin vua rèn nó thành con dao cho cháu làm thịt chim.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king laughed again, and the lucky sparrow flew home.",
+     "vi": "Vua lại cười, còn chim sẻ may mắn được bay về tổ.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌳 🌊 💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then a visitor came from another land with a smooth round log.",
+     "vi": "Rồi một sứ giả từ nước ngoài đến, mang theo một khúc gỗ tròn nhẵn.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Both ends looked the same. \"Which end grew near the roots?\" he asked.",
+     "vi": "Hai đầu giống hệt nhau. \"Đầu nào là đầu gốc?\" sứ giả hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wise men turned it and smelled it. They had no idea.",
+     "vi": "Các quan thông thái xoay, rồi ngửi. Họ chịu cứng.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who can answer this riddle?\" asked the king. Everyone looked at the floor.",
+     "vi": "\"Ai giải được câu đố này?\" vua hỏi. Ai nấy cúi gằm xuống đất.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king ran to the boy by the pond.",
+     "vi": "Vua vội ra bờ ao tìm cậu bé.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy set his leaf boat down. \"Put the log in the water. The root end is heavier.\"",
+     "vi": "Cậu bé đặt chiếc thuyền lá xuống. \"Cứ thả khúc gỗ xuống nước. Đầu gốc nặng hơn.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash! One end sank a little lower. The boy was right!",
+     "vi": "Bõm! Một đầu chìm thấp hơn. Cậu bé nói đúng!",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏠 📚 👧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The visitor bowed low. The king was very proud.",
+     "vi": "Sứ giả cúi chào thật thấp. Vua hãnh diện lắm.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He built a house beside the palace, so the boy could study.",
+     "vi": "Vua cho dựng một ngôi nhà cạnh cung để cậu bé ăn học.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy got a new brush, a soft bed and lots of rice.",
+     "vi": "Cậu bé được phát bút mới, giường êm và cơm ăn thoả thích.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is there anything else you want?\" asked the king.",
+     "vi": "\"Cháu còn muốn gì nữa không?\" vua hỏi.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said the boy. \"Please let the children in my village study, too. They are clever!\"",
+     "vi": "\"Dạ còn,\" cậu đáp. \"Xin cho bọn trẻ làng cháu cũng được đi học. Các bạn thông minh lắm!\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king agreed happily.",
+     "vi": "Vua vui vẻ bằng lòng.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Years passed, and the boy still asked grown-ups funny questions.",
+     "vi": "Năm tháng trôi qua, cậu vẫn thích hỏi vặn người lớn những câu ngộ nghĩnh.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sometimes even the king could not answer.",
+     "vi": "Đôi khi đến vua cũng chịu thua.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-clever-boy-q1",
+   "type": "choice",
+   "prompt": "What did the official see the boy's father doing?",
+   "promptVi": "Viên quan thấy bố cậu bé đang làm gì?",
+   "img": "🌾",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Catching fish."
+    },
+    {
+     "text": "Ploughing a field."
+    },
+    {
+     "text": "Selling rice."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-clever-boy-q2",
+   "type": "choice",
+   "prompt": "How many male buffaloes did the king send?",
+   "promptVi": "Vua gửi mấy con trâu đực?",
+   "img": "🐃",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "One."
+    },
+    {
+     "text": "Nine."
+    },
+    {
+     "text": "Three."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-clever-boy-q3",
+   "type": "choice",
+   "prompt": "What did the boy give the official for the king?",
+   "promptVi": "Cậu bé nhờ quan dâng vua cái gì?",
+   "img": "🎁",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A knife."
+    },
+    {
+     "text": "A leaf boat."
+    },
+    {
+     "text": "A needle."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-clever-boy-q4",
+   "type": "choice",
+   "prompt": "Why did the boy cry at the palace?",
+   "promptVi": "Vì sao cậu bé khóc ở cung điện?",
+   "img": "💡",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Because he lost his way."
+    },
+    {
+     "text": "Because he was hungry."
+    },
+    {
+     "text": "To make the king see his own order was impossible."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-clever-boy-q5",
+   "type": "choice",
+   "prompt": "What did the boy ask for at the end?",
+   "promptVi": "Cuối truyện cậu bé xin điều gì?",
+   "img": "📚",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A golden horse."
+    },
+    {
+     "text": "Nine buffaloes."
+    },
+    {
+     "text": "School for the village children."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

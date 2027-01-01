@@ -1,0 +1,148 @@
+{
+  "id": "lib-n-night-animals",
+  "strand": "B",
+  "level": "g1",
+  "title": "Who Is Awake at Night?",
+  "titleVi": "Ai thức ban đêm?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-night-animals",
+  "bytes": 439778,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 529,
+      "sha": "5213138612ead3da"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 28173,
+      "sha": "b0a66eaaec68f800"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16941,
+      "sha": "3dd09e443cb99575"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 36141,
+      "sha": "98016a035ea052b2"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25869,
+      "sha": "53157136bd46ce4a"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 14445,
+      "sha": "a62554778abca6da"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 17133,
+      "sha": "a5b7efdeea1c7714"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 21645,
+      "sha": "3c5bfcc3687a8198"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 20205,
+      "sha": "7a08c8a9c7aa749a"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14349,
+      "sha": "40e55a5a1c2aa9d5"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12045,
+      "sha": "b1836087fdbae34c"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12045,
+      "sha": "b6027a7e994c7646"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13005,
+      "sha": "4dc5db2258807d7b"
+    },
+    {
+      "path": "audio/w-awake.mp3",
+      "bytes": 10604,
+      "sha": "16628fbe5a23e028"
+    },
+    {
+      "path": "audio/w-dark.mp3",
+      "bytes": 10460,
+      "sha": "51c00f8064fa3db3"
+    },
+    {
+      "path": "audio/w-firefly.mp3",
+      "bytes": 11756,
+      "sha": "e0a8e677c6d75ab1"
+    },
+    {
+      "path": "audio/w-moth.mp3",
+      "bytes": 9740,
+      "sha": "02dc556b8d4d2304"
+    },
+    {
+      "path": "audio/w-night.mp3",
+      "bytes": 10028,
+      "sha": "52004ce113500f8d"
+    },
+    {
+      "path": "audio/w-owl.mp3",
+      "bytes": 9308,
+      "sha": "7ddcd5c7ce565e72"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 24352,
+      "sha": "ac26e4af4a8339d5"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15260,
+      "sha": "7bd9e9ce820e3966"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 34702,
+      "sha": "862c14546e606c4a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 21278,
+      "sha": "c992ded70ea4c4b2"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 24566,
+      "sha": "bbd813e51402815b"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 21030,
+      "sha": "21e9a40a451b403d"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4169,
+      "sha": "1b4f5469f4fae726"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

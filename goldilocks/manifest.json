@@ -1,0 +1,208 @@
+{
+  "id": "lib-goldilocks",
+  "strand": "B",
+  "level": "g1",
+  "title": "Goldilocks and the Three Bears",
+  "titleVi": "Cô bé Tóc Vàng và ba chú gấu",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ Anh (Robert Southey, 1837) (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/goldilocks",
+  "bytes": 611189,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 833,
+      "sha": "d23d9712a74b6011"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 31821,
+      "sha": "e9e676e82ba28fcd"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14733,
+      "sha": "1ac75ab54ac41ca0"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18861,
+      "sha": "1cb16ef0f54cc5cb"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 26829,
+      "sha": "e6731c4ac2fe6d9d"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 11181,
+      "sha": "59e89918cba918ba"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 11756,
+      "sha": "00addf6d43e9271e"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 10989,
+      "sha": "40f7b96b6a290b3e"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 12476,
+      "sha": "617f4a0e023b1d94"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 11661,
+      "sha": "6e568ad535f559ed"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 12620,
+      "sha": "c9257187cb5875f1"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 9453,
+      "sha": "f0e13a6952688b71"
+    },
+    {
+      "path": "audio/l12.mp3",
+      "bytes": 25293,
+      "sha": "baf94ff03671bbc4"
+    },
+    {
+      "path": "audio/l13.mp3",
+      "bytes": 23181,
+      "sha": "8debaa602c6c631f"
+    },
+    {
+      "path": "audio/l14.mp3",
+      "bytes": 10221,
+      "sha": "e4a5786d1b09d0bf"
+    },
+    {
+      "path": "audio/l15.mp3",
+      "bytes": 19437,
+      "sha": "3caecac6cb1f6d71"
+    },
+    {
+      "path": "audio/l16.mp3",
+      "bytes": 12045,
+      "sha": "73f77811ff69369b"
+    },
+    {
+      "path": "audio/l17.mp3",
+      "bytes": 13197,
+      "sha": "dfb3f3f1488bc02f"
+    },
+    {
+      "path": "audio/l18.mp3",
+      "bytes": 27213,
+      "sha": "aa3b7fc0139625e3"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27117,
+      "sha": "ec7af527fdc062b3"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11757,
+      "sha": "75e9e7ff61636dbf"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12476,
+      "sha": "ad70852fd382f5d6"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13485,
+      "sha": "0d2e9aa31f5be4cd"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15117,
+      "sha": "6d09068811b192ae"
+    },
+    {
+      "path": "audio/w-bear.mp3",
+      "bytes": 9596,
+      "sha": "3b80892db9a10542"
+    },
+    {
+      "path": "audio/w-bed.mp3",
+      "bytes": 9740,
+      "sha": "7af2fc4365f28b2b"
+    },
+    {
+      "path": "audio/w-bowl.mp3",
+      "bytes": 9884,
+      "sha": "bf620b23b5189c06"
+    },
+    {
+      "path": "audio/w-chair.mp3",
+      "bytes": 8444,
+      "sha": "52339653655c0e96"
+    },
+    {
+      "path": "audio/w-hot.mp3",
+      "bytes": 9308,
+      "sha": "6ecd04364fbfaf6e"
+    },
+    {
+      "path": "audio/w-house.mp3",
+      "bytes": 9884,
+      "sha": "66229d6968447212"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 27004,
+      "sha": "eb180ca5ea4a6a0a"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 25306,
+      "sha": "54c11bebe4cf891f"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21812,
+      "sha": "def141a04ffb3e20"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 32636,
+      "sha": "e8aa173c31927ef9"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 18222,
+      "sha": "8cecbc67ca404d1b"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 17054,
+      "sha": "49c2af31fe0a522a"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 22788,
+      "sha": "ec0ef50ff4c57f37"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5759,
+      "sha": "ae68d751a1041cfc"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

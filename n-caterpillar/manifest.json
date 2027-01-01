@@ -1,0 +1,143 @@
+{
+  "id": "lib-n-caterpillar",
+  "strand": "A",
+  "level": "k",
+  "title": "The Little Caterpillar",
+  "titleVi": "Chú sâu nhỏ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-caterpillar",
+  "bytes": 347875,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 509,
+      "sha": "1474f45486cd742c"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 13965,
+      "sha": "193d4362e1f1b9fd"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 18573,
+      "sha": "2ea71d7e77cde26e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 26349,
+      "sha": "5b8c4753455db65a"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 13005,
+      "sha": "44c64bb580550165"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 12141,
+      "sha": "0efafc8c8287d9b9"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 27021,
+      "sha": "40967c9df98cec0a"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 37677,
+      "sha": "f3168ab7ec71b46f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11469,
+      "sha": "4952513c06aef5f7"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13773,
+      "sha": "589e1d63b87fb906"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13581,
+      "sha": "9ed2b47bbf492c10"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 16076,
+      "sha": "4a9172a3956085d7"
+    },
+    {
+      "path": "audio/w-butterfly.mp3",
+      "bytes": 12620,
+      "sha": "6067207c5ca8ad39"
+    },
+    {
+      "path": "audio/w-caterpillar.mp3",
+      "bytes": 12620,
+      "sha": "ff7ad36ffca3c386"
+    },
+    {
+      "path": "audio/w-cocoon.mp3",
+      "bytes": 10172,
+      "sha": "bb5b5de1da5caee7"
+    },
+    {
+      "path": "audio/w-eat.mp3",
+      "bytes": 9164,
+      "sha": "e81b145ccca0ecf7"
+    },
+    {
+      "path": "audio/w-egg.mp3",
+      "bytes": 9452,
+      "sha": "112b64091e321bd0"
+    },
+    {
+      "path": "audio/w-leaf.mp3",
+      "bytes": 9884,
+      "sha": "601a67e43f1f02c7"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 8826,
+      "sha": "98db1587c37e1ca2"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 12476,
+      "sha": "4421c62d2a26c950"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15486,
+      "sha": "64630335e7c3dc5a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14348,
+      "sha": "ba13181305dc372e"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11668,
+      "sha": "e6fb3955b37bdc09"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 13196,
+      "sha": "8f7c2f754ed32356"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3824,
+      "sha": "f6df833a43b61255"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

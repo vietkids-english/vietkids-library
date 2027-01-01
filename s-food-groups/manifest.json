@@ -1,0 +1,153 @@
+{
+  "id": "lib-s-food-groups",
+  "strand": "B",
+  "level": "g2",
+  "title": "A Rainbow Plate",
+  "titleVi": "Đĩa cơm cầu vồng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-food-groups",
+  "bytes": 409507,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 535,
+      "sha": "37d18a49e698ccb2"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 14445,
+      "sha": "9297b9b889c13f3c"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 17133,
+      "sha": "c47fe20479887022"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 20013,
+      "sha": "c37d8c249280f1aa"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 26637,
+      "sha": "b4e1c9289f218eb1"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 17037,
+      "sha": "36eeb348ba019eb1"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 14445,
+      "sha": "78067d4c617f8cdd"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 20685,
+      "sha": "a3bc58a7588e79c0"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 23757,
+      "sha": "d0da03a095fbb4e6"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12045,
+      "sha": "996ee0f7d8b7c80f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11373,
+      "sha": "968faea494488928"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13293,
+      "sha": "86bee837bc6f7aa2"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14636,
+      "sha": "1f812554365f11dc"
+    },
+    {
+      "path": "audio/w-fruit.mp3",
+      "bytes": 10460,
+      "sha": "fdb8763a91b23e88"
+    },
+    {
+      "path": "audio/w-healthy.mp3",
+      "bytes": 10316,
+      "sha": "27f25d85a50c936f"
+    },
+    {
+      "path": "audio/w-meat.mp3",
+      "bytes": 9452,
+      "sha": "880f613d0e99c4f0"
+    },
+    {
+      "path": "audio/w-milk.mp3",
+      "bytes": 10316,
+      "sha": "f49c5612889fb14e"
+    },
+    {
+      "path": "audio/w-rice.mp3",
+      "bytes": 10460,
+      "sha": "2c825e0107ab50ee"
+    },
+    {
+      "path": "audio/w-vegetables.mp3",
+      "bytes": 12188,
+      "sha": "d96470dddb486e75"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 32382,
+      "sha": "71f57afacdfd7280"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19368,
+      "sha": "4b2d68755dc0fa25"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 9818,
+      "sha": "4fb20f7d09a215e3"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15940,
+      "sha": "72bfd8453b1c0fc2"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 24276,
+      "sha": "73db9c8f73c6689d"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 8956,
+      "sha": "b371d45481ae2436"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 25338,
+      "sha": "f189178abe585746"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4203,
+      "sha": "16454c82f19b99d6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

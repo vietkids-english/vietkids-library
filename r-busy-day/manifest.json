@@ -1,0 +1,163 @@
+{
+  "id": "lib-r-busy-day",
+  "strand": "B",
+  "level": "g2",
+  "title": "Minh's Busy Day",
+  "titleVi": "Một ngày bận rộn của Minh",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/r-busy-day",
+  "bytes": 525448,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 567,
+      "sha": "6b631055342c73ba"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 22029,
+      "sha": "fc822eeac9bf8be0"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 18093,
+      "sha": "e9ae132a9a27312c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 22989,
+      "sha": "2974e2325915de31"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23181,
+      "sha": "f7f057841afc4a83"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25101,
+      "sha": "7540e8bb23fc341c"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 22893,
+      "sha": "c4bab3cdc51df488"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 25485,
+      "sha": "d37ba257fa4d877f"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 33069,
+      "sha": "c4166b5eb8104d00"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 28173,
+      "sha": "710e90f77c519b40"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11181,
+      "sha": "83df079dea1e4909"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14349,
+      "sha": "4b8ac4cc240fc39d"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13965,
+      "sha": "710d60e91d1eb106"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15212,
+      "sha": "47753f61cb91491a"
+    },
+    {
+      "path": "audio/w-bed.mp3",
+      "bytes": 8300,
+      "sha": "4b06fc92f931da5e"
+    },
+    {
+      "path": "audio/w-breakfast.mp3",
+      "bytes": 10460,
+      "sha": "5602a8fe133276b3"
+    },
+    {
+      "path": "audio/w-dinner.mp3",
+      "bytes": 10604,
+      "sha": "a5076a6b6337b595"
+    },
+    {
+      "path": "audio/w-get-up.mp3",
+      "bytes": 10748,
+      "sha": "fcd9b09045da805e"
+    },
+    {
+      "path": "audio/w-homework.mp3",
+      "bytes": 10316,
+      "sha": "2db1e01bfe0e4be0"
+    },
+    {
+      "path": "audio/w-school.mp3",
+      "bytes": 10748,
+      "sha": "2c9826f5f78096aa"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 15008,
+      "sha": "3b701cd76a027808"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15594,
+      "sha": "ed07506d2678fb0e"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 25434,
+      "sha": "d2f1a6cae1006d01"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 36488,
+      "sha": "78b320f1e2b72dd1"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21450,
+      "sha": "842dc3bbbeb4e4eb"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 19834,
+      "sha": "b297cf66ab66aa49"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 32994,
+      "sha": "398dfe0abb474edd"
+    },
+    {
+      "path": "img/v07.webp",
+      "bytes": 16690,
+      "sha": "e90661a9dc748ddd"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4493,
+      "sha": "a6ab583b7c55f12e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

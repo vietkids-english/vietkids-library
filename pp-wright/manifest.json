@@ -1,0 +1,133 @@
+{
+  "id": "lib-pp-wright",
+  "strand": "A",
+  "level": "k",
+  "title": "The Wright Brothers Fly",
+  "titleVi": "Anh em nhà Wright bay lên trời",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách người nổi tiếng VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pp-wright",
+  "bytes": 385954,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 471,
+      "sha": "a4e81ac3fd3dcbb9"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27885,
+      "sha": "98ada802f70134f8"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 24621,
+      "sha": "5bc888ff9253dad2"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 35181,
+      "sha": "486e833f8594eb89"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 31341,
+      "sha": "31b6c7a7495671ef"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25197,
+      "sha": "498cfedda5d59d35"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27693,
+      "sha": "8b974780fedd55d8"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12237,
+      "sha": "56da1a3feb9d8d95"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11277,
+      "sha": "12332ae15ff16f12"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 8493,
+      "sha": "e035158b9ca739c7"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12717,
+      "sha": "227b273db437d3a4"
+    },
+    {
+      "path": "audio/w-bike.mp3",
+      "bytes": 9452,
+      "sha": "b1ef97c4c0652c73"
+    },
+    {
+      "path": "audio/w-brother.mp3",
+      "bytes": 10460,
+      "sha": "3315b295f05afb2d"
+    },
+    {
+      "path": "audio/w-fly.mp3",
+      "bytes": 10892,
+      "sha": "5a60e86a37fb0b99"
+    },
+    {
+      "path": "audio/w-plane.mp3",
+      "bytes": 11324,
+      "sha": "7e2624f19096097a"
+    },
+    {
+      "path": "audio/w-try.mp3",
+      "bytes": 10892,
+      "sha": "77c0aab1493052eb"
+    },
+    {
+      "path": "audio/w-wind.mp3",
+      "bytes": 10316,
+      "sha": "d17ebf7c510e6e23"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 37226,
+      "sha": "1e730cb2e32a5be5"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19924,
+      "sha": "4a2437b8e42a146c"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 11658,
+      "sha": "6b3173b70f521be1"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 17576,
+      "sha": "8f637c9a5c109e71"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 15426,
+      "sha": "d41908386413a1df"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3695,
+      "sha": "d5f5e9a3346c81df"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

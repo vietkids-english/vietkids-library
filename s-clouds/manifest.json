@@ -1,0 +1,158 @@
+{
+  "id": "lib-s-clouds",
+  "strand": "B",
+  "level": "g2",
+  "title": "Clouds in the Sky",
+  "titleVi": "Những đám mây",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-clouds",
+  "bytes": 432049,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 613,
+      "sha": "47de8ea1c4642df6"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 21261,
+      "sha": "04d492201c39daa0"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16173,
+      "sha": "128db35f49107704"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24909,
+      "sha": "8b7e4c8786e9e93f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 28653,
+      "sha": "210a79ac0091f8b0"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 24141,
+      "sha": "fe17908fe80bbdcb"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 16173,
+      "sha": "24c03aaa4688f4e0"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 32589,
+      "sha": "a1ae90cdd4ff801c"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 20397,
+      "sha": "3246bb15a7352022"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 14541,
+      "sha": "05c62067306d9e97"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 15597,
+      "sha": "a189034502338c7e"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32877,
+      "sha": "25680d855e39af14"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11949,
+      "sha": "059421d1b0f4bb62"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13485,
+      "sha": "c56da29ce597d5cd"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12476,
+      "sha": "ceb19833304e75cd"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9261,
+      "sha": "bd6140791789888e"
+    },
+    {
+      "path": "audio/w-cloud.mp3",
+      "bytes": 9740,
+      "sha": "dcedd8f92950e8f4"
+    },
+    {
+      "path": "audio/w-drop.mp3",
+      "bytes": 9740,
+      "sha": "1b9ee9f16bb9dec2"
+    },
+    {
+      "path": "audio/w-fluffy.mp3",
+      "bytes": 9740,
+      "sha": "f1ea87a6599ba1c2"
+    },
+    {
+      "path": "audio/w-fog.mp3",
+      "bytes": 10172,
+      "sha": "4c4c0a8dfed64e65"
+    },
+    {
+      "path": "audio/w-shape.mp3",
+      "bytes": 9740,
+      "sha": "cd5254dabec9fc76"
+    },
+    {
+      "path": "audio/w-storm.mp3",
+      "bytes": 10604,
+      "sha": "784bce337f127cc0"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 13482,
+      "sha": "2f0d5476dfa338d4"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17490,
+      "sha": "64a8302e3b6b0796"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 6832,
+      "sha": "0915531f757b0593"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28560,
+      "sha": "401b316a97b28bd7"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 6124,
+      "sha": "d4fc772a98b29146"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4730,
+      "sha": "dd24859d30e5f4e3"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

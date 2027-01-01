@@ -1,0 +1,702 @@
+{
+ "id": "n-river",
+ "pack": "lib-n-river",
+ "title": "From Mountain to Sea",
+ "titleVi": "Từ núi cao ra biển lớn",
+ "emoji": "🏞️",
+ "level": "g4",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A river joins the mountain, the farms, the city and the sea. What we drop in it travels far.",
+  "vi": "Dòng sông nối núi, ruộng, phố và biển. Thứ ta thả xuống sông sẽ đi rất xa.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "river",
+   "vi": "dòng sông",
+   "img": "🏞️",
+   "audio": "audio/w-river.mp3"
+  },
+  {
+   "word": "boat",
+   "vi": "chiếc thuyền",
+   "img": "⛵",
+   "audio": "audio/w-boat.mp3"
+  },
+  {
+   "word": "stream",
+   "vi": "con suối",
+   "img": "💧",
+   "audio": "audio/w-stream.mp3"
+  },
+  {
+   "word": "waterfall",
+   "vi": "thác nước",
+   "img": "🌊",
+   "audio": "audio/w-waterfall.mp3"
+  },
+  {
+   "word": "buffalo",
+   "vi": "con trâu",
+   "img": "🐃",
+   "audio": "audio/w-buffalo.mp3"
+  },
+  {
+   "word": "dam",
+   "vi": "đập nước",
+   "img": "⚡",
+   "audio": "audio/w-dam.mp3"
+  },
+  {
+   "word": "mud",
+   "vi": "bùn, phù sa",
+   "img": "🌱",
+   "audio": "audio/w-mud.mp3"
+  },
+  {
+   "word": "cloud",
+   "vi": "đám mây",
+   "img": "☁️",
+   "audio": "audio/w-cloud.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "⛰️ 💧 ⛵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "High in the mountains, Grandpa showed Minh a very small stream.",
+     "vi": "Trên núi cao, ông chỉ cho Minh một con suối bé xíu.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is where our river begins,\" he said.",
+     "vi": "\"Sông nhà mình bắt đầu từ đây,\" ông nói.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This? I can jump over it!\"",
+     "vi": "\"Cái này á? Cháu nhảy qua được!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh jumped. He almost made it. One foot went splash.",
+     "vi": "Minh nhảy. Suýt thì qua. Một chân rơi tõm.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ooh! It is as cold as ice!\"",
+     "vi": "\"Ối! Lạnh như đá!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Minh took out a little wooden boat.",
+     "vi": "Rồi Minh lấy ra chiếc thuyền gỗ nhỏ.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa tied a note to it, with their address.",
+     "vi": "Ông buộc vào đó một mẩu thư, có ghi địa chỉ nhà.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The note said, \"Please send me to the sea. Love, Minh.\"",
+     "vi": "Thư viết: \"Nhờ đưa thuyền ra biển giúp. Cảm ơn, Minh.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will it really get there?\" Minh asked.",
+     "vi": "\"Liệu thuyền có tới nơi không ạ?\" Minh hỏi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The water knows the way,\" said Grandpa.",
+     "vi": "\"Nước biết đường đấy,\" ông đáp.",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌊 🐟 ⛵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The boat raced away between the rocks.",
+     "vi": "Thuyền lao vun vút giữa những tảng đá.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh and Grandpa walked beside it.",
+     "vi": "Hai ông cháu đi bộ men theo.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, the stream dropped over a waterfall.",
+     "vi": "Bỗng con suối đổ xuống một cái thác.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My boat!\" Minh shut his eyes.",
+     "vi": "\"Thuyền của cháu!\" Minh nhắm tịt mắt.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he opened them, the boat popped up like a cork.",
+     "vi": "Lúc mở ra, thuyền đã nổi bật lên như cái nút chai.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Below the fall, the stones were round and smooth.",
+     "vi": "Dưới chân thác, đá tròn và nhẵn thín.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who polished all these?\" asked Minh.",
+     "vi": "\"Ai mài đá nhẵn thế ạ?\" Minh hỏi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The water. It rubs them day and night, for many, many years.\"",
+     "vi": "\"Nước đấy. Nước cọ đá ngày đêm, qua rất nhiều năm.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is a long bath,\" said Minh.",
+     "vi": "\"Tắm gì mà lâu thế,\" Minh bảo.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the boat turned a corner and was gone.",
+     "vi": "Rồi thuyền rẽ qua khúc quanh và mất hút.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🏞️ 🐃 👒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Down the valley, other streams came in from left and right.",
+     "vi": "Xuống thung lũng, những con suối khác đổ vào từ hai bên.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, they made a real river.",
+     "vi": "Góp lại thành một dòng sông thực sự.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A girl called Hoa was washing her buffalo there.",
+     "vi": "Bạn gái tên Hoa đang tắm trâu ở đó.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The buffalo saw the boat first and opened his mouth.",
+     "vi": "Chú trâu thấy thuyền trước và há mồm ra.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No! That is not grass!\" Hoa shouted.",
+     "vi": "\"Không! Không phải cỏ đâu!\" Hoa hét.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She grabbed the boat just in time and read the note.",
+     "vi": "Bạn chộp được thuyền vừa kịp, rồi mở thư ra đọc.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sea? That is very far, little boat.\"",
+     "vi": "\"Ra biển cơ à? Xa lắm đấy, thuyền ơi.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She dried it and tied the note again.",
+     "vi": "Bạn lau khô thuyền, buộc lại lá thư.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she put it back in the river.",
+     "vi": "Rồi bạn thả thuyền xuống sông.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go on,\" she said. \"Say hello to the sea from me.\"",
+     "vi": "\"Đi đi,\" bạn nói. \"Cho tớ gửi lời chào biển nhé.\"",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌾 🎋 🚜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon there were rice fields on both sides.",
+     "vi": "Chẳng bao lâu, hai bờ toàn là ruộng lúa.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Farmers took water from the river for their young rice.",
+     "vi": "Các bác nông dân lấy nước sông tưới lúa non.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A big bamboo wheel was turning slowly.",
+     "vi": "Một guồng nước bằng tre to đang chầm chậm quay.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It lifted water up and poured it into the fields.",
+     "vi": "Guồng múc nước lên rồi đổ vào ruộng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little boat floated too close.",
+     "vi": "Chiếc thuyền nhỏ trôi lại quá gần.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Up it went, round and round, like a child on a ride.",
+     "vi": "Thế là thuyền được nhấc bổng, quay vòng vòng như trẻ con chơi đu quay.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A farmer saw it on the third turn.",
+     "vi": "Đến vòng thứ ba thì một bác nông dân trông thấy.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What kind of fish is this?\" he laughed.",
+     "vi": "\"Cá gì lạ thế này?\" bác cười.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He picked the boat out of the wheel.",
+     "vi": "Bác gỡ thuyền ra khỏi guồng.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he walked past the fields and set it free in the river.",
+     "vi": "Rồi bác đi qua ruộng, thả nó xuống sông.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⚡ 👷 🚶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, a huge grey wall stood across the river.",
+     "vi": "Tiếp đó, một bức tường xám khổng lồ chắn ngang sông.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a dam.",
+     "vi": "Đó là một con đập.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Water behind it goes through big machines and makes electricity.",
+     "vi": "Nước sau đập chảy qua những cỗ máy lớn, làm ra điện.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boat could not go through those machines.",
+     "vi": "Thuyền không thể chui qua mấy cỗ máy đó được.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It bumped against the wall. Bump. Bump.",
+     "vi": "Nó cứ va vào tường. Cộp. Cộp.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A worker with a yellow helmet fished it out with a net.",
+     "vi": "Chú công nhân đội mũ vàng lấy vợt vớt lên.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He read the note and scratched his head.",
+     "vi": "Chú đọc thư rồi gãi đầu.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have a lot of work today,\" he said.",
+     "vi": "\"Hôm nay chú nhiều việc lắm,\" chú nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he looked at the note again.",
+     "vi": "Rồi chú lại nhìn lá thư.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At lunchtime, he carried the boat all the way around the dam.",
+     "vi": "Đến trưa, chú cầm thuyền đi bộ vòng qua cả con đập.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌉 🛍️ 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then the river reached a big city.",
+     "vi": "Rồi sông chảy tới một thành phố lớn.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bridges went over it, and motorbikes crossed them all day.",
+     "vi": "Cầu bắc ngang sông, xe máy chạy qua suốt ngày.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Here the water was darker, and it smelled bad.",
+     "vi": "Nước ở đây sẫm hơn và bốc mùi khó chịu.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cups, bags and bits of food floated past.",
+     "vi": "Cốc nhựa, túi ni lông và thức ăn thừa trôi lềnh bềnh.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A plastic bag caught the boat like a net.",
+     "vi": "Một cái túi ni lông chụp lấy thuyền như lưới.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It could not move. It waited for two days.",
+     "vi": "Thuyền không nhúc nhích được. Nó chờ suốt hai ngày.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, a boy called Nam saw it.",
+     "vi": "Cuối cùng, bạn Nam trông thấy.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Poor thing,\" he said. \"You look sick.\"",
+     "vi": "\"Tội nghiệp,\" bạn nói. \"Trông cậu ốm yếu quá.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pulled off the bag and put it in a bin.",
+     "vi": "Bạn gỡ cái túi ra, bỏ vào thùng rác.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he sent the boat on its way.",
+     "vi": "Rồi bạn cho thuyền đi tiếp.",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🛶 🍉 🍍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After the city, the river grew very wide and slow.",
+     "vi": "Qua khỏi thành phố, sông rộng ra mênh mông và chảy chậm rì.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water was brown now. It was full of soft mud from far away.",
+     "vi": "Giờ nước màu nâu. Trong đó đầy phù sa mịn từ nơi xa đến.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The river leaves this mud on the flat land, and fruit trees love it.",
+     "vi": "Sông bồi phù sa lên đất bằng, cây ăn trái mê lắm.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boat came to a floating market.",
+     "vi": "Thuyền trôi đến một khu chợ nổi.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were boats full of watermelons, pineapples and hot noodle soup.",
+     "vi": "Ghe nào cũng đầy dưa hấu, dứa và bún nóng.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiny boat looked like a baby among them.",
+     "vi": "Thuyền con đứng giữa đám ghe trông như em bé.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you selling anything?\" a seller joked.",
+     "vi": "\"Em bán gì đấy?\" một cô bán hàng đùa.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gave it a small push with her hand.",
+     "vi": "Cô lấy tay đẩy nhẹ cho nó đi.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not far now,\" she said.",
+     "vi": "\"Sắp tới nơi rồi,\" cô nói.",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌊 ✉️ 🌧️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, the river met the sea.",
+     "vi": "Cuối cùng, sông gặp biển.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Here, fresh water and salty water mix together.",
+     "vi": "Ở đây, nước ngọt và nước mặn hoà vào nhau.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fisherwoman called Lan found the boat in her net.",
+     "vi": "Cô đánh cá tên Lan thấy thuyền mắc trong lưới.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She wrote to Minh. \"Your boat is here. It is tired but happy.\"",
+     "vi": "Cô viết cho Minh: \"Thuyền của cháu đây rồi. Nó mệt nhưng vui.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh read the letter again and again.",
+     "vi": "Minh đọc đi đọc lại lá thư.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My boat stopped. What about the water?\" asked Minh.",
+     "vi": "\"Thuyền dừng rồi. Còn nước thì sao ạ?\" Minh hỏi.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Sun warms the sea,\" said Grandpa. \"Some water rises and makes clouds.\"",
+     "vi": "\"Mặt Trời sưởi ấm biển,\" ông nói. \"Một phần nước bay lên thành mây.\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The clouds rain on the mountains.\"",
+     "vi": "\"Mây lại đổ mưa xuống núi.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, it began to rain.",
+     "vi": "Đúng lúc ấy, trời đổ mưa.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh held out his hands. \"Welcome home!\" he said.",
+     "vi": "Minh xoè tay hứng. \"Mừng bạn về nhà!\" bạn nói.",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-river-q1",
+   "type": "choice",
+   "prompt": "What did Minh send down the stream?",
+   "promptVi": "Minh thả gì xuống suối?",
+   "img": "⛵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A wooden boat with a note."
+    },
+    {
+     "text": "A paper bag."
+    },
+    {
+     "text": "A yellow duck."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-river-q2",
+   "type": "choice",
+   "prompt": "Why were the stones round and smooth?",
+   "promptVi": "Vì sao đá tròn nhẵn?",
+   "img": "🌊",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Grandpa polished them."
+    },
+    {
+     "text": "The water rubbed them for many years."
+    },
+    {
+     "text": "The buffalo licked them."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-river-q3",
+   "type": "choice",
+   "prompt": "How did the boat get past the dam?",
+   "promptVi": "Thuyền qua đập bằng cách nào?",
+   "img": "👷",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It went through a machine."
+    },
+    {
+     "text": "It flew over."
+    },
+    {
+     "text": "A worker carried it around."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-river-q4",
+   "type": "choice",
+   "prompt": "What stopped the boat in the city?",
+   "promptVi": "Cái gì giữ thuyền lại ở thành phố?",
+   "img": "🛍️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A water wheel."
+    },
+    {
+     "text": "A big rock."
+    },
+    {
+     "text": "A plastic bag."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-river-q5",
+   "type": "choice",
+   "prompt": "Why did Minh say \"Welcome home\" to the rain?",
+   "promptVi": "Vì sao Minh chào mưa \"mừng về nhà\"?",
+   "img": "🌧️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The rain brought his boat."
+    },
+    {
+     "text": "The sea water had come back as rain."
+    },
+    {
+     "text": "It was Grandpa's birthday."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

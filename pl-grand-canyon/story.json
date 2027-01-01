@@ -1,0 +1,660 @@
+{
+ "id": "pl-grand-canyon",
+ "pack": "lib-pl-grand-canyon",
+ "title": "The Grand Canyon",
+ "titleVi": "Hẻm núi Grand Canyon",
+ "emoji": "🏜️",
+ "level": "g4",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A little water, for a very long time, can do a very big job.",
+  "vi": "Một chút nước, trong thời gian rất dài, có thể làm nên việc rất lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "canyon",
+   "vi": "hẻm núi",
+   "img": "🏜️",
+   "audio": "audio/w-canyon.mp3"
+  },
+  {
+   "word": "river",
+   "vi": "dòng sông",
+   "img": "🏞️",
+   "audio": "audio/w-river.mp3"
+  },
+  {
+   "word": "layer",
+   "vi": "lớp đá",
+   "img": "🍰",
+   "audio": "audio/w-layer.mp3"
+  },
+  {
+   "word": "fossil",
+   "vi": "hóa thạch",
+   "img": "🐚",
+   "audio": "audio/w-fossil.mp3"
+  },
+  {
+   "word": "mule",
+   "vi": "con la",
+   "img": "🐴",
+   "audio": "audio/w-mule.mp3"
+  },
+  {
+   "word": "edge",
+   "vi": "mép vực",
+   "img": "⚠️",
+   "audio": "audio/w-edge.mp3"
+  },
+  {
+   "word": "sunset",
+   "vi": "hoàng hôn",
+   "img": "🌇",
+   "audio": "audio/w-sunset.mp3"
+  },
+  {
+   "word": "sand",
+   "vi": "cát",
+   "img": "⏳",
+   "audio": "audio/w-sand.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "desert",
+   "art": "🏜️ 🙈 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo flew to America with Grandma to see the Grand Canyon.",
+     "vi": "Leo cùng bà bay sang Mỹ để xem hẻm núi Grand Canyon.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was snow by the path, and the air bit his nose.",
+     "vi": "Bên lối đi còn tuyết, không khí lạnh buốt mũi.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the ground just stopped.",
+     "vi": "Rồi mặt đất bỗng cụt ngang.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma! Look! Look!\" Leo shouted.",
+     "vi": "\"Bà ơi! Nhìn kìa! Nhìn kìa!\" Leo hét toáng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was huge, with red walls going down and down.",
+     "vi": "Hẻm núi mênh mông, vách đỏ sâu hun hút.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma did not look. She covered her eyes.",
+     "vi": "Bà không nhìn. Bà lấy tay bịt mắt.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am looking,\" she said, \"with my ears.\"",
+     "vi": "\"Bà đang nhìn đây,\" bà nói, \"nhìn bằng tai.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But you flew across the whole world for this!\"",
+     "vi": "\"Bà bay nửa vòng trái đất để xem cái này mà!\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, and I am very high,\" said Grandma. \"Too high.\"",
+     "vi": "\"Ừ, mà bà đang ở cao quá,\" bà đáp. \"Cao quá thể.\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🕳️ 🏞️ ⏳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Who dug this giant hole?\" asked Leo.",
+     "vi": "\"Ai đào cái hố khổng lồ này thế ạ?\" Leo hỏi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A thin green line shone at the very bottom.",
+     "vi": "Tận dưới đáy có một đường xanh mảnh lấp lánh.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is the Colorado River,\" said Grandma, with eyes shut.",
+     "vi": "\"Sông Colorado đấy,\" bà nói, mắt vẫn nhắm tịt.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She had read about it on the plane.",
+     "vi": "Trên máy bay bà đã đọc kỹ rồi.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That tiny thing? It is like a shoelace!\"",
+     "vi": "\"Cái bé tí ấy á? Trông như sợi dây giày!\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is wide and fast when you stand beside it.\"",
+     "vi": "\"Đứng cạnh mới thấy nó rộng và chảy xiết.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It carries sand and stones, like sandpaper.\"",
+     "vi": "\"Nó cuốn theo cát và đá, mài như giấy nhám.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It cut down slowly, for about five or six million years.\"",
+     "vi": "\"Nó khoét sâu dần, suốt khoảng năm, sáu triệu năm.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo counted on his fingers, then gave up.",
+     "vi": "Leo xoè ngón tay ra đếm, rồi chịu thua.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🍰 🥞 ⏰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At snack time, Grandma took out a layer cake.",
+     "vi": "Đến giờ ăn nhẹ, bà lấy ra một miếng bánh nhiều tầng.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at his cake, then at the rock walls.",
+     "vi": "Leo nhìn bánh, rồi nhìn vách đá.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The walls had stripes too: red, brown, cream and pink.",
+     "vi": "Vách đá cũng có sọc: đỏ, nâu, kem và hồng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The canyon is a cake!\" he said.",
+     "vi": "\"Hẻm núi là cái bánh!\" bạn reo.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A very old one,\" said Grandma. \"Don't bite it.\"",
+     "vi": "\"Bánh cũ lắm rồi,\" bà bảo. \"Đừng cắn.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each stripe is a layer of rock. The bottom ones came first.\"",
+     "vi": "\"Mỗi sọc là một lớp đá. Lớp dưới có trước.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some rocks down there are nearly two billion years old.\"",
+     "vi": "\"Có đá dưới đáy đã gần hai tỉ năm tuổi.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Older than you, Grandma?\"",
+     "vi": "\"Già hơn cả bà ạ?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma opened one eye. \"Just a little,\" she said.",
+     "vi": "Bà hé một mắt. \"Hơn một tí thôi,\" bà đáp.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🐚 🌊 🔎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the path, Leo saw a funny shape in a pale rock.",
+     "vi": "Trên lối đi, Leo thấy một hình ngộ ngộ trên tảng đá nhạt màu.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma, somebody left a shell here!\"",
+     "vi": "\"Bà ơi, ai bỏ quên vỏ sò này!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tried to pick it up. It did not move.",
+     "vi": "Bạn thử nhặt lên. Nó chẳng nhúc nhích.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is part of the stone,\" said Grandma.",
+     "vi": "\"Nó dính liền với đá rồi,\" bà nói.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a fossil, a very old sign of life.\"",
+     "vi": "\"Đó là hóa thạch, dấu vết sự sống thời rất xưa.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But the sea is far, far away.\"",
+     "vi": "\"Nhưng biển ở xa tít cơ mà.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now it is. Long ago, this high place was under the sea.\"",
+     "vi": "\"Bây giờ thì xa. Ngày xửa ngày xưa, chỗ cao này nằm dưới biển.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo touched the shell gently with one finger.",
+     "vi": "Leo khẽ chạm ngón tay vào vỏ sò.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello,\" he whispered. \"You missed a lot.\"",
+     "vi": "\"Chào cậu,\" bạn thì thầm. \"Cậu lỡ nhiều chuyện lắm đấy.\"",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "📏 ❄️ 🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandma liked numbers. Numbers were not high up.",
+     "vi": "Bà thích những con số. Con số thì không ở trên cao.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The canyon is about four hundred and forty-seven kilometres long,\" she said.",
+     "vi": "\"Hẻm núi dài khoảng bốn trăm bốn mươi bảy cây số,\" bà nói.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is more than one and a half kilometres deep.\"",
+     "vi": "\"Nó sâu hơn một cây số rưỡi.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo stretched his arms as wide as he could.",
+     "vi": "Leo dang tay rộng hết cỡ.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is longer than this!\"",
+     "vi": "\"Dài hơn thế này nhiều!\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Much longer,\" said Grandma.",
+     "vi": "\"Hơn nhiều,\" bà gật đầu.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And look, there is snow up here. It can be hot down there.\"",
+     "vi": "\"Mà này, trên này có tuyết. Dưới đáy lại có thể nóng.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Two seasons in one place?\"",
+     "vi": "\"Một chỗ mà hai mùa ạ?\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. So walkers need lots of water and a hat.\"",
+     "vi": "\"Ừ. Vì thế đi bộ xuống phải mang nhiều nước và đội mũ.\"",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🐴 🥞 😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, they rode mules a little way down.",
+     "vi": "Hôm sau, hai bà cháu cưỡi la đi xuống một đoạn.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A mule is like a horse with very long ears.",
+     "vi": "La giống ngựa nhưng tai rất dài.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo's mule was called Biscuit. Grandma's was called Pancake.",
+     "vi": "La của Leo tên Bánh Quy. La của bà tên Bánh Kếp.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pancake is very calm,\" said the guide.",
+     "vi": "\"Bánh Kếp hiền lắm,\" chú hướng dẫn bảo.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Calm, yes. But Pancake liked to walk right on the edge.",
+     "vi": "Hiền thì có hiền. Nhưng Bánh Kếp thích đi sát mép vực.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pancake! The middle!\" cried Grandma.",
+     "vi": "\"Bánh Kếp! Đi vào giữa!\" bà kêu.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Pancake did not care about the middle.",
+     "vi": "Bánh Kếp chẳng thèm biết giữa là đâu.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma held on tight and stared down at its ears.",
+     "vi": "Bà bám chặt cổ, mắt dán vào đôi tai nó.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she saw the view past the ears. She did not scream.",
+     "vi": "Rồi qua đôi tai, bà thấy cảnh phía xa. Bà không hét nữa.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🏞️ 👨‍👩‍👧 🙏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At a rest stop, the guide pointed far away.",
+     "vi": "Đến chỗ nghỉ, chú hướng dẫn chỉ ra xa.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Havasupai people live in a part of this canyon,\" he said.",
+     "vi": "\"Người Havasupai sống ở một góc hẻm núi này,\" chú nói.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They have lived here for many hundreds of years.\"",
+     "vi": "\"Họ đã ở đây nhiều trăm năm.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do they have a school?\" asked Leo.",
+     "vi": "\"Ở đó có trường học không ạ?\" Leo hỏi.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, and homes, farms and beautiful blue-green water.\"",
+     "vi": "\"Có chứ, có nhà, có vườn và dòng nước xanh ngọc rất đẹp.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can we just walk in?\"",
+     "vi": "\"Mình cứ thế đi vào được không ạ?\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. It is their home. Visitors need to ask first.\"",
+     "vi": "\"Không. Đó là nhà của họ. Khách phải xin phép trước.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo nodded. \"I do not like people walking into my room.\"",
+     "vi": "Leo gật gù. \"Cháu cũng chẳng thích ai tự tiện vào phòng cháu.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody can find your floor,\" said Grandma.",
+     "vi": "\"Phòng cháu thì ai tìm ra được sàn,\" bà nói.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "desert",
+   "art": "🌇 👀 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At sunset, the walls turned gold, then red, then purple.",
+     "vi": "Hoàng hôn xuống, vách đá đổi sang vàng, rồi đỏ, rồi tím.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma sat on a bench, far from the edge.",
+     "vi": "Bà ngồi trên ghế đá, cách xa mép vực.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, she opened both eyes and did not close them.",
+     "vi": "Từ từ, bà mở cả hai mắt và không nhắm lại nữa.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh,\" she said softly. \"Oh, Leo.\"",
+     "vi": "\"Ôi,\" bà khẽ thốt lên. \"Ôi, Leo ơi.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo was busy. He poured water on a small pile of sand.",
+     "vi": "Leo đang bận. Bạn đổ nước lên một đống cát nhỏ.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water cut a tiny path down the side.",
+     "vi": "Nước rạch một đường bé xíu chạy xuống.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What are you doing?\"",
+     "vi": "\"Cháu làm gì thế?\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am making a canyon.\"",
+     "vi": "\"Cháu đang làm hẻm núi.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" said Grandma. \"Call me in five million years.\"",
+     "vi": "\"Tốt,\" bà nói. \"Năm triệu năm nữa xong thì gọi bà.\"",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-grand-canyon-q1",
+   "type": "choice",
+   "prompt": "Why did Grandma cover her eyes?",
+   "promptVi": "Vì sao bà bịt mắt?",
+   "img": "🙈",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "She was afraid of high places."
+    },
+    {
+     "text": "The sun was too bright."
+    },
+    {
+     "text": "She was sleepy."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-grand-canyon-q2",
+   "type": "choice",
+   "prompt": "What cut the Grand Canyon?",
+   "promptVi": "Cái gì đã khoét nên hẻm núi?",
+   "img": "🏞️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A mule."
+    },
+    {
+     "text": "The Colorado River."
+    },
+    {
+     "text": "Big machines."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-grand-canyon-q3",
+   "type": "choice",
+   "prompt": "Why is there a sea shell fossil high up?",
+   "promptVi": "Vì sao trên cao có hóa thạch vỏ sò?",
+   "img": "🐚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A bird carried it there."
+    },
+    {
+     "text": "A visitor dropped it."
+    },
+    {
+     "text": "The place was under the sea long ago."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-grand-canyon-q4",
+   "type": "choice",
+   "prompt": "What did Pancake like to do?",
+   "promptVi": "Con la Bánh Kếp thích làm gì?",
+   "img": "🐴",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Eat cake."
+    },
+    {
+     "text": "Run very fast."
+    },
+    {
+     "text": "Walk near the edge."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-grand-canyon-q5",
+   "type": "choice",
+   "prompt": "What did Leo learn about the Havasupai home?",
+   "promptVi": "Leo hiểu gì về nơi ở của người Havasupai?",
+   "img": "🙏",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Nobody lives there now."
+    },
+    {
+     "text": "Visitors must ask before going in."
+    },
+    {
+     "text": "Anyone can walk in."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

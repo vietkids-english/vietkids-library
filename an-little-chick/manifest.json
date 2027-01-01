@@ -1,0 +1,153 @@
+{
+  "id": "lib-an-little-chick",
+  "strand": "A",
+  "level": "k",
+  "title": "Where Is Mama Hen?",
+  "titleVi": "Mẹ gà đâu rồi?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện động vật VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/an-little-chick",
+  "bytes": 419158,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 523,
+      "sha": "ff530a4dc19ea37b"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 17037,
+      "sha": "081621b9c73e12b8"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27405,
+      "sha": "66f7ddb6f56d115e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 27309,
+      "sha": "eb7eef1e9ee15a74"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27021,
+      "sha": "98829db65bca5209"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 17517,
+      "sha": "f4d1c619e4788d3f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 30573,
+      "sha": "f61141037ea8f403"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 21549,
+      "sha": "35224a353ecf402b"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 39789,
+      "sha": "7dc3cf8e9f39fecb"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12621,
+      "sha": "4314b9da03996e4d"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9357,
+      "sha": "50bee1c3c6910646"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15213,
+      "sha": "6df3c06fec96f658"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12237,
+      "sha": "44ea509537105f47"
+    },
+    {
+      "path": "audio/w-chick.mp3",
+      "bytes": 9308,
+      "sha": "fa57a002b6808690"
+    },
+    {
+      "path": "audio/w-cow.mp3",
+      "bytes": 9164,
+      "sha": "00ed529530000d5b"
+    },
+    {
+      "path": "audio/w-help.mp3",
+      "bytes": 10460,
+      "sha": "287c16fed392522f"
+    },
+    {
+      "path": "audio/w-hen.mp3",
+      "bytes": 9596,
+      "sha": "258d35b4efff0f5b"
+    },
+    {
+      "path": "audio/w-lost.mp3",
+      "bytes": 9308,
+      "sha": "7f0cf2ec9b356074"
+    },
+    {
+      "path": "audio/w-pig.mp3",
+      "bytes": 9884,
+      "sha": "258382a5ca43d7a5"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 16100,
+      "sha": "4cd98586908bbed2"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10532,
+      "sha": "61d14274c2fad836"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 9736,
+      "sha": "8cb633bc56e1980e"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18236,
+      "sha": "3f9761a14a074034"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16090,
+      "sha": "4f46eaba13897946"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 12594,
+      "sha": "eca9541674ab454b"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 15606,
+      "sha": "5c9c2aa216159a38"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4393,
+      "sha": "597e76d5229635af"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

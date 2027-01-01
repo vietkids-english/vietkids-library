@@ -1,0 +1,668 @@
+{
+ "id": "s-gravity",
+ "pack": "lib-s-gravity",
+ "title": "The Invisible Pull",
+ "titleVi": "Lực hút vô hình",
+ "emoji": "🍎",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Asking \"why\" about everyday things can lead to big discoveries. Test your ideas and look carefully.",
+  "vi": "Hỏi \"vì sao\" về những chuyện hằng ngày có thể dẫn đến phát hiện lớn. Hãy thử ý tưởng của mình và quan sát kỹ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "gravity",
+   "vi": "lực hấp dẫn, trọng lực",
+   "img": "⬇️",
+   "audio": "audio/w-gravity.mp3"
+  },
+  {
+   "word": "pull",
+   "vi": "lực hút, kéo",
+   "img": "🧲",
+   "audio": "audio/w-pull.mp3"
+  },
+  {
+   "word": "weight",
+   "vi": "cân nặng",
+   "img": "⚖️",
+   "audio": "audio/w-weight.mp3"
+  },
+  {
+   "word": "mass",
+   "vi": "khối lượng",
+   "img": "🪨",
+   "audio": "audio/w-mass.mp3"
+  },
+  {
+   "word": "feather",
+   "vi": "lông chim",
+   "img": "🪶",
+   "audio": "audio/w-feather.mp3"
+  },
+  {
+   "word": "orbit",
+   "vi": "quỹ đạo",
+   "img": "🔄",
+   "audio": "audio/w-orbit.mp3"
+  },
+  {
+   "word": "tide",
+   "vi": "thủy triều",
+   "img": "🌊",
+   "audio": "audio/w-tide.mp3"
+  },
+  {
+   "word": "experiment",
+   "vi": "thí nghiệm",
+   "img": "🧪",
+   "audio": "audio/w-experiment.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "👦 🥭 💥 ~😫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bonk! A green mango fell from the tree and landed right on Ben's head.",
+     "vi": "Cốp! Một quả xoài xanh rơi từ trên cây xuống trúng ngay đầu Ben.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ouch!\" He rubbed his hair and looked up angrily. \"Why did it do that?\"",
+     "vi": "\"Ui da!\" Cậu xoa đầu, ngước lên bực bội. \"Sao nó lại làm thế?\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Ha was reading on a mat. She was a scientist, and she loved the word \"why\".",
+     "vi": "Cô Hà đang đọc sách trên chiếu. Cô là nhà khoa học, và cô mê chữ \"vì sao\".",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why did it fall? Or why did it hit you?\"",
+     "vi": "\"Vì sao nó rơi? Hay vì sao nó trúng cháu?\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why did it fall!\" cried Ben. \"Why not fly up? Why not go sideways, into the neighbour's garden?\"",
+     "vi": "\"Vì sao nó rơi ạ!\" Ben kêu lên. \"Sao nó không bay lên? Sao không bay ngang sang vườn hàng xóm?\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Ha closed her book at once. \"Ben,\" she said happily, \"a very famous man asked the same thing.\"",
+     "vi": "Cô Hà gập sách lại ngay. \"Ben,\" cô vui vẻ nói, \"một người rất nổi tiếng cũng từng hỏi đúng câu ấy.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🍎 🌳 🌙 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"His name was Isaac Newton,\" said Aunt Ha. \"More than three hundred and fifty years ago, he saw an apple fall.\"",
+     "vi": "\"Ông ấy tên là Isaac Newton,\" cô Hà nói. \"Cách đây hơn ba trăm năm mươi năm, ông thấy một quả táo rơi.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know!\" cried Ben. \"It hit him on the head, and he shouted, 'Gravity!'\"",
+     "vi": "\"Cháu biết rồi!\" Ben reo lên. \"Táo rơi trúng đầu ông, và ông hét lên: 'Trọng lực!'\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That part is only a legend,\" said Aunt Ha. \"He saw the apple, but we don't think it hit him.",
+     "vi": "\"Đoạn đó chỉ là truyền thuyết,\" cô Hà nói. \"Ông có thấy quả táo rơi, nhưng người ta không cho là nó trúng ông.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wondered why it went straight down. Something must pull it toward the Earth.",
+     "vi": "Ông thắc mắc sao nó rơi thẳng xuống. Hẳn phải có gì đó kéo nó về phía Trái Đất.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he had a bigger idea. If the pull reaches the top of a tree, does it reach the Moon?\"",
+     "vi": "Rồi ông nảy ra một ý lớn hơn. Nếu lực kéo ấy với tới ngọn cây, liệu nó có với tới Mặt Trăng không?\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben looked at the pale Moon above the roof. He had never thought of that.",
+     "vi": "Ben nhìn vầng trăng nhạt phía trên mái nhà. Cậu chưa từng nghĩ đến chuyện đó.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We call that pull gravity,\" said Aunt Ha.",
+     "vi": "\"Lực hút đó gọi là lực hấp dẫn, hay trọng lực,\" cô Hà nói.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🪨 🍃 🤔 ~🙋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Let's do an experiment,\" said Aunt Ha. \"Drop a stone and a leaf together. Which lands first?\"",
+     "vi": "\"Mình làm thí nghiệm nhé,\" cô Hà nói. \"Thả cùng lúc một hòn đá và một chiếc lá. Cái nào chạm đất trước?\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The stone, of course,\" said Ben. \"It is heavier.\"",
+     "vi": "\"Hòn đá, tất nhiên rồi,\" Ben nói. \"Nó nặng hơn mà.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben dropped them. The stone went thud. The leaf danced slowly to the ground.",
+     "vi": "Ben thả tay. Hòn đá rơi bịch. Chiếc lá chao liệng từ từ xuống đất.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"See?\" said Ben. \"Heavy things fall faster!\"",
+     "vi": "\"Cô thấy chưa?\" Ben nói. \"Vật nặng rơi nhanh hơn!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many clever people believed that for almost two thousand years,\" said Aunt Ha. \"An Italian called Galileo did not.",
+     "vi": "\"Suốt gần hai nghìn năm, nhiều người thông thái đã tin như thế,\" cô Hà nói. \"Một người Ý tên Galileo thì không.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He said the air slows the leaf down. Without air, a heavy thing and a light thing would fall together.\"",
+     "vi": "Ông bảo không khí đã cản chiếc lá lại. Không có không khí thì vật nặng và vật nhẹ sẽ rơi như nhau.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Without air?\" Ben laughed. \"Where can you find a place without air?\"",
+     "vi": "\"Không có không khí?\" Ben cười. \"Đào đâu ra chỗ không có không khí hả cô?\"",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🧑‍🚀 🔨 🪶 🌕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Aunt Ha pointed up. \"There. The Moon has almost no air.",
+     "vi": "Cô Hà chỉ lên trời. \"Kia kìa. Trên Mặt Trăng gần như không có không khí.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1971, an astronaut called David Scott was standing on the Moon, on the Apollo 15 trip.",
+     "vi": "Năm 1971, một phi hành gia tên David Scott đứng trên Mặt Trăng, trong chuyến bay Apollo 15.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had a hammer in one hand and a falcon feather in the other. Millions could watch on television.",
+     "vi": "Một tay ông cầm búa, tay kia cầm một chiếc lông chim cắt. Hàng triệu người có thể xem qua ti vi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He held them out at the same height. Then he let go.\"",
+     "vi": "Ông giơ hai thứ ngang nhau. Rồi ông buông tay.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben held his breath. \"What happened?\"",
+     "vi": "Ben nín thở. \"Rồi sao ạ?\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The hammer and the feather fell side by side. They touched the ground at the same moment.\"",
+     "vi": "\"Búa và lông chim rơi song song. Chúng chạm đất cùng một lúc.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No!\" said Ben. \"A feather? As fast as a hammer?\"",
+     "vi": "\"Không thể nào!\" Ben kêu lên. \"Lông chim mà rơi nhanh bằng búa á?\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. Galileo was right, and it took the Moon to show it so clearly.\"",
+     "vi": "\"Đúng thế. Galileo đã đúng, và phải lên tận Mặt Trăng mới thấy rõ đến vậy.\"",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "📕 📄 🧪 ~🤯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I don't have a Moon,\" said Ben. \"Can I test it here?\"",
+     "vi": "\"Cháu làm gì có Mặt Trăng,\" Ben nói. \"Ở đây thử được không ạ?\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can. Take a big book and a small piece of paper. Drop them side by side.\"",
+     "vi": "\"Được chứ. Lấy một cuốn sách to và một mẩu giấy nhỏ. Thả cạnh nhau.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The book hit the ground first. The paper floated down like a lazy butterfly.",
+     "vi": "Cuốn sách chạm đất trước. Mẩu giấy lững lờ rơi như con bướm lười.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now put the paper flat on top of the book. Don't let it stick out.\"",
+     "vi": "\"Giờ đặt mẩu giấy nằm phẳng trên cuốn sách. Đừng để thò ra ngoài.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The paper will stay behind,\" said Ben. He dropped the book.",
+     "vi": "\"Giấy sẽ bị bỏ lại cho xem,\" Ben nói. Cậu thả cuốn sách.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The paper rode all the way down on top of it. They landed together.",
+     "vi": "Mẩu giấy cứ nằm trên sách suốt đường rơi. Cả hai chạm đất cùng nhau.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why?\" asked Ben.",
+     "vi": "\"Vì sao ạ?\" Ben hỏi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The book pushes the air out of the way. So nothing slows the paper down.\"",
+     "vi": "\"Cuốn sách đã gạt không khí sang bên. Nên chẳng còn gì cản mẩu giấy.\"",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⚖️ 👦 🌕 🦘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Aunt Ha brought out a scale. Ben weighed thirty-six kilos.",
+     "vi": "Cô Hà đem cân ra. Ben nặng ba mươi sáu ki-lô.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"On the Moon, this scale would show only about six,\" she said.",
+     "vi": "\"Lên Mặt Trăng, cái cân này chỉ còn khoảng sáu thôi,\" cô nói.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Six!\" cried Ben. \"Would I become thin?\"",
+     "vi": "\"Sáu ấy ạ!\" Ben kêu lên. \"Cháu sẽ gầy tong teo ạ?\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. You would still have the same arms, legs and tummy. That amount of stuff is your mass.",
+     "vi": "\"Không. Vẫn tay đó, chân đó, bụng đó. Lượng chất tạo nên cháu gọi là khối lượng.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Your weight is how hard gravity pulls it. The Moon has much less mass, so its pull is weaker.\"",
+     "vi": "Còn cân nặng là trọng lực kéo khối ấy mạnh đến đâu. Mặt Trăng có khối lượng nhỏ hơn nhiều nên hút yếu hơn.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben bent his knees and jumped. \"So on the Moon I could jump much higher!\"",
+     "vi": "Ben chùng gối nhảy. \"Thế lên Mặt Trăng cháu nhảy cao hơn nhiều!\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Much higher, and you would come down slowly. In a heavy spacesuit, astronauts hopped like kangaroos.\"",
+     "vi": "\"Cao hơn nhiều, mà rơi xuống lại chậm. Mặc bộ đồ nặng trịch, các phi hành gia nhảy như chuột túi.\"",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💣 🌍 🔄 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Wait,\" said Ben. \"If the Earth pulls the Moon, why doesn't the Moon fall on us?\"",
+     "vi": "\"Khoan đã,\" Ben nói. \"Trái Đất hút Mặt Trăng, sao Mặt Trăng không rơi vào đầu mình ạ?\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Ha picked up a stick and drew a hill on a round Earth.",
+     "vi": "Cô Hà nhặt cái que, vẽ một ngọn đồi trên Trái Đất tròn.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Newton imagined a cannon on a very high mountain. It shoots a ball sideways.",
+     "vi": "\"Newton tưởng tượng một khẩu đại bác trên núi thật cao. Nó bắn ngang một viên đạn.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A slow ball curves down and hits the ground. A faster ball lands farther away.",
+     "vi": "Đạn chậm thì bay vòng xuống rồi chạm đất. Đạn nhanh hơn thì rơi xa hơn.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now shoot it really, really fast. It falls, but the round ground curves away under it.\"",
+     "vi": "Giờ bắn thật là nhanh. Nó vẫn rơi, nhưng mặt đất tròn cũng cong đi bên dưới.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So it never arrives!\" said Ben.",
+     "vi": "\"Thế là nó chẳng bao giờ tới đất!\" Ben nói.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Exactly. It goes round and round. That path is an orbit. The Moon is falling around us all the time.\"",
+     "vi": "\"Đúng vậy. Nó cứ quay vòng mãi. Đường đó gọi là quỹ đạo. Mặt Trăng lúc nào cũng đang rơi vòng quanh ta.\"",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌊 🌙 🏖️ ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, they walked to the beach. The sea was far away, and little crabs ran on the wet sand.",
+     "vi": "Chiều tối, hai cô cháu ra biển. Nước đã rút ra xa, lũ còng gió chạy trên cát ướt.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This morning the water was up here!\" said Ben. \"Who took the sea?\"",
+     "vi": "\"Sáng nay nước còn lên tận đây cơ!\" Ben nói. \"Ai lấy biển đi mất rồi?\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Ha smiled and pointed at the Moon.",
+     "vi": "Cô Hà mỉm cười chỉ Mặt Trăng.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Moon pulls on the Earth too, and on all the water in the oceans.",
+     "vi": "\"Mặt Trăng cũng hút Trái Đất, và hút cả nước ở các đại dương.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It pulls harder on the side near it. So the water gently rises in some places and falls in others.",
+     "vi": "Phía nào gần nó thì bị hút mạnh hơn. Thế là nước khẽ dâng lên ở nơi này và hạ xuống ở nơi khác.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "As the Earth turns, the sea goes up and down. We call this the tide. The Sun helps a little too.\"",
+     "vi": "Trái Đất quay nên biển lên rồi xuống. Đó là thủy triều. Mặt Trời cũng góp một chút.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben looked at the small white Moon. It was moving a whole sea!",
+     "vi": "Ben nhìn vầng trăng trắng nhỏ. Nó đang xê dịch cả một biển nước!",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "field",
+   "art": "☀️ 🪐 👣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Does the Sun have gravity?\" asked Ben.",
+     "vi": "\"Mặt Trời có lực hấp dẫn không ạ?\" Ben hỏi.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, very strong gravity. It holds the Earth and all the other planets in their orbits.\"",
+     "vi": "\"Có, mạnh lắm. Nó giữ Trái Đất và các hành tinh khác trên quỹ đạo.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Ha tied a shell to a string. Ben swung it round above his head.",
+     "vi": "Cô Hà buộc một vỏ ốc vào sợi dây. Ben quay nó vòng vòng trên đầu.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your hand pulls the string, a bit like the Sun pulls a planet. Now what if the pull stops?\"",
+     "vi": "\"Tay cháu kéo sợi dây, hơi giống Mặt Trời kéo hành tinh. Thế nếu hết kéo thì sao?\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben let go. The shell flew straight off and splashed into the sea.",
+     "vi": "Ben buông tay. Vỏ ốc bay thẳng đi và rơi tõm xuống biển.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh,\" said Ben. \"So without gravity, the Earth would sail away into the dark.\"",
+     "vi": "\"Ồ,\" Ben nói. \"Vậy không có lực hấp dẫn thì Trái Đất sẽ trôi tuột vào bóng tối.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And you would lose more than a shell.\"",
+     "vi": "\"Và cháu sẽ mất nhiều hơn một cái vỏ ốc.\"",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌙 🥭 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Ben stood under the mango tree again. The Moon was bright now.",
+     "vi": "Về đến nhà, Ben lại đứng dưới gốc xoài. Trăng giờ đã sáng rõ.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He thought about the hammer and the feather, the cannon ball and the moving sea.",
+     "vi": "Cậu nghĩ đến cái búa và chiếc lông chim, đến viên đại bác và biển nước dâng.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Aunt Ha,\" he said, \"why does gravity pull at all?\"",
+     "vi": "\"Cô Hà ơi,\" cậu hỏi, \"nhưng sao lại có lực hấp dẫn ạ?\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She thought for a long time. \"That is a very hard one. Scientists are still studying it.\"",
+     "vi": "Cô nghĩ rất lâu. \"Câu này khó đấy. Các nhà khoa học vẫn còn đang nghiên cứu.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So maybe I can find out?\"",
+     "vi": "\"Thế biết đâu cháu tìm ra được ạ?\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe you can. But first, please move.\"",
+     "vi": "\"Biết đâu đấy. Nhưng trước hết, cháu tránh ra đã.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bonk! Ben rubbed his head, picked up the second mango and grinned. \"Thank you, gravity,\" he said. \"I was hungry.\"",
+     "vi": "Cốp! Ben xoa đầu, nhặt quả xoài thứ hai rồi toe toét. \"Cảm ơn trọng lực,\" cậu nói. \"Cháu đang đói.\"",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-gravity-q1",
+   "type": "choice",
+   "prompt": "What did David Scott show on the Moon?",
+   "promptVi": "David Scott cho thấy điều gì trên Mặt Trăng?",
+   "img": "🪶",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A hammer was too heavy to drop."
+    },
+    {
+     "text": "A hammer and a feather fell together."
+    },
+    {
+     "text": "A feather flew away."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-gravity-q2",
+   "type": "choice",
+   "prompt": "What would be different about Ben on the Moon?",
+   "promptVi": "Lên Mặt Trăng, Ben sẽ khác ở điểm nào?",
+   "img": "⚖️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "His weight would be much smaller."
+    },
+    {
+     "text": "His body would become thin."
+    },
+    {
+     "text": "His mass would be zero."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-gravity-q3",
+   "type": "choice",
+   "prompt": "Why does the Moon not fall on us?",
+   "promptVi": "Vì sao Mặt Trăng không rơi vào chúng ta?",
+   "img": "🔄",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The air holds it up."
+    },
+    {
+     "text": "It moves sideways and keeps falling around the Earth."
+    },
+    {
+     "text": "Gravity does not reach the Moon."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-gravity-q4",
+   "type": "choice",
+   "prompt": "What mainly causes the tides?",
+   "promptVi": "Thủy triều chủ yếu do đâu?",
+   "img": "🌊",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Crabs digging in the sand."
+    },
+    {
+     "text": "The pull of the Moon."
+    },
+    {
+     "text": "The wind on the beach."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-gravity-q5",
+   "type": "choice",
+   "prompt": "Why did the paper fall with the book when it was on top?",
+   "promptVi": "Vì sao mẩu giấy đặt trên sách lại rơi cùng sách?",
+   "img": "📕",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The paper was glued to the book."
+    },
+    {
+     "text": "The paper became heavier than the book."
+    },
+    {
+     "text": "The book kept the air from slowing the paper."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

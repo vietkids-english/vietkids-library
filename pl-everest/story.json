@@ -1,0 +1,556 @@
+{
+ "id": "pl-everest",
+ "pack": "lib-pl-everest",
+ "title": "Mount Everest, the Top of the World",
+ "titleVi": "Đỉnh Everest, nóc nhà thế giới",
+ "emoji": "🏔️",
+ "level": "g3",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Big mountains and long stairs begin with one small step.",
+  "vi": "Núi cao hay cầu thang dài đều bắt đầu từ một bước nhỏ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "mountain",
+   "vi": "ngọn núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountain.mp3"
+  },
+  {
+   "word": "stairs",
+   "vi": "cầu thang",
+   "img": "⬆️",
+   "audio": "audio/w-stairs.mp3"
+  },
+  {
+   "word": "step",
+   "vi": "bước chân",
+   "img": "👣",
+   "audio": "audio/w-step.mp3"
+  },
+  {
+   "word": "breathe",
+   "vi": "thở",
+   "img": "💨",
+   "audio": "audio/w-breathe.mp3"
+  },
+  {
+   "word": "air",
+   "vi": "không khí",
+   "img": "🌬️",
+   "audio": "audio/w-air.mp3"
+  },
+  {
+   "word": "top",
+   "vi": "đỉnh",
+   "img": "🔝",
+   "audio": "audio/w-top.mp3"
+  },
+  {
+   "word": "rubbish",
+   "vi": "rác",
+   "img": "🗑️",
+   "audio": "audio/w-rubbish.mp3"
+  },
+  {
+   "word": "flag",
+   "vi": "lá cờ",
+   "img": "🚩",
+   "audio": "audio/w-flag.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "snow",
+   "art": "🔝 😫 👴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam lives on the fifth floor.",
+     "vi": "Nhà Nam ở tầng năm.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today the lift does not work.",
+     "vi": "Hôm nay thang máy bị hỏng.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam climbs the stairs. One floor. Two floors.",
+     "vi": "Nam leo cầu thang. Tầng một. Tầng hai.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he sits down with a bump.",
+     "vi": "Rồi cậu ngồi phịch xuống.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My legs are noodles!\" says Nam.",
+     "vi": "\"Chân cháu thành sợi mì rồi!\" Nam kêu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa climbs up with a big bag.",
+     "vi": "Ông xách túi to leo lên.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you on Everest?\" he asks.",
+     "vi": "\"Cháu đang leo Everest đấy à?\" ông hỏi.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is Everest?\" asks Nam.",
+     "vi": "\"Everest là gì hả ông?\" Nam hỏi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit here, and I will tell you,\" says Grandpa.",
+     "vi": "\"Ngồi đây, ông kể cho nghe,\" ông bảo.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam loves stories, so he moves up one step.",
+     "vi": "Nam mê nghe chuyện, nên nhích lên một bậc.",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "⛰️ ❄️ 🌏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"It is a mountain,\" says Grandpa.",
+     "vi": "\"Là một ngọn núi,\" ông nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is between Nepal and China.\"",
+     "vi": "\"Núi nằm giữa Nepal và Trung Quốc.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is 8,849 metres high.\"",
+     "vi": "\"Núi cao 8.849 mét.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is nearly nine kilometres high!\"",
+     "vi": "\"Tức là cao gần chín kilômét đấy!\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looks up the stairs and thinks.",
+     "vi": "Nam ngước nhìn cầu thang, nghĩ ngợi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it higher than our house?\" he asks.",
+     "vi": "\"Nó cao hơn nhà mình không ông?\" cậu hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa laughs so much that his glasses jump.",
+     "vi": "Ông cười rung cả kính.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Much, much higher!\" he says. \"Now stand up.\"",
+     "vi": "\"Cao hơn nhiều, nhiều lắm!\" ông nói. \"Đứng dậy nào.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The top has snow all year,\" says Grandpa.",
+     "vi": "\"Trên đỉnh quanh năm có tuyết,\" ông kể.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam stands up and takes one more step.",
+     "vi": "Nam đứng dậy, bước thêm một bậc.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "💨 👣 🥶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"High up, the air is very thin,\" says Grandpa.",
+     "vi": "\"Lên cao, không khí loãng lắm,\" ông nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is very cold too.\"",
+     "vi": "\"Lại còn rét buốt nữa.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Climbers get tired fast. So they go slowly.\"",
+     "vi": "\"Người leo núi mau mệt. Nên họ đi chậm.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Step, breathe. Step, breathe,\" says Grandpa.",
+     "vi": "\"Bước, thở. Bước, thở,\" ông nói.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam tries it on the stairs.",
+     "vi": "Nam thử làm trên cầu thang.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Step, breathe. Step, breathe.\"",
+     "vi": "\"Bước, thở. Bước, thở.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sherpa people live near Everest,\" says Grandpa.",
+     "vi": "\"Người Sherpa sống gần Everest,\" ông kể.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many of them are great climbers.\"",
+     "vi": "\"Nhiều người trong số họ leo núi rất giỏi.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They help other climbers carry heavy bags,\" he says.",
+     "vi": "\"Họ giúp người leo núi mang túi nặng,\" ông nói.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam takes Grandpa's big bag. \"Step, breathe!\"",
+     "vi": "Nam đỡ lấy túi to của ông. \"Bước, thở!\"",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🏔️ 🤝 📅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"In 1953, two men climbed to the top.\"",
+     "vi": "\"Năm 1953, có hai người đã leo tới đỉnh.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They were Tenzing Norgay and Edmund Hillary.\"",
+     "vi": "\"Đó là Tenzing Norgay và Edmund Hillary.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tenzing was a Sherpa. Hillary came from New Zealand.\"",
+     "vi": "\"Tenzing là người Sherpa. Hillary đến từ New Zealand.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They helped each other all the way.\"",
+     "vi": "\"Suốt đường đi, họ giúp đỡ nhau.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They stayed on top for about fifteen minutes.\"",
+     "vi": "\"Họ ở trên đỉnh khoảng mười lăm phút.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only fifteen minutes?\" asks Nam.",
+     "vi": "\"Có mười lăm phút thôi ạ?\" Nam hỏi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It was very cold up there,\" says Grandpa.",
+     "vi": "\"Trên đó rét lắm cháu ạ,\" ông đáp.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They took photos and then went down.\"",
+     "vi": "\"Họ chụp vài tấm ảnh rồi đi xuống.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Going down is hard too,\" says Grandpa.",
+     "vi": "\"Đi xuống cũng vất vả lắm,\" ông nói.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🗑️ 🧤 ♻️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Today, many people climb Everest,\" says Grandpa.",
+     "vi": "\"Ngày nay, nhiều người leo Everest,\" ông nói.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some leave rubbish on the mountain.\"",
+     "vi": "\"Có người bỏ rác lại trên núi.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now other people carry the rubbish down.\"",
+     "vi": "\"Giờ người khác phải vác rác xuống.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looks at the step under him.",
+     "vi": "Nam nhìn bậc thang dưới chân.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is his sweet paper.",
+     "vi": "Vỏ kẹo của cậu nằm ngay đó.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He picks it up fast.",
+     "vi": "Cậu vội nhặt lên.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am cleaning my mountain,\" he says.",
+     "vi": "\"Cháu đang dọn núi của cháu,\" cậu nói.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good climber!\" says Grandpa.",
+     "vi": "\"Nhà leo núi giỏi lắm!\" ông khen.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A good climber keeps the mountain clean.\"",
+     "vi": "\"Người leo núi giỏi thì giữ núi sạch.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam puts the paper in his pocket.",
+     "vi": "Nam đút vỏ kẹo vào túi.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🚩 🔝 🔑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Third floor. Step, breathe. Step, breathe.",
+     "vi": "Tầng ba. Bước, thở. Bước, thở.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fourth floor. Step, breathe.",
+     "vi": "Tầng bốn. Bước, thở.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, the fifth floor!",
+     "vi": "Cuối cùng cũng tới tầng năm!",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam ties his blue handkerchief to a chopstick.",
+     "vi": "Nam buộc khăn tay xanh vào chiếc đũa.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My flag is on top!\" he shouts.",
+     "vi": "\"Cờ của cháu cắm trên đỉnh rồi!\" cậu reo.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well done!\" says Grandpa. \"Now open the door.\"",
+     "vi": "\"Giỏi quá!\" ông nói. \"Giờ mở cửa đi.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I do not have the key,\" says Nam.",
+     "vi": "\"Cháu không cầm chìa khóa,\" Nam nói.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is downstairs!\" says Grandpa. \"Step, breathe!\"",
+     "vi": "\"Nó ở dưới nhà đấy!\" ông nói. \"Bước, thở nào!\"",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-everest-q1",
+   "type": "choice",
+   "prompt": "Where is Mount Everest?",
+   "promptVi": "Núi Everest ở đâu?",
+   "img": "⛰️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Next to Nam's house"
+    },
+    {
+     "text": "Between Nepal and China"
+    },
+    {
+     "text": "In the middle of the sea"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-everest-q2",
+   "type": "choice",
+   "prompt": "Why do climbers go slowly high up?",
+   "promptVi": "Vì sao lên cao phải đi chậm?",
+   "img": "💨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The lift does not work."
+    },
+    {
+     "text": "The air is thin and they get tired."
+    },
+    {
+     "text": "The snow is very hot."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-everest-q3",
+   "type": "choice",
+   "prompt": "When did Tenzing and Hillary reach the top?",
+   "promptVi": "Tenzing và Hillary lên đỉnh năm nào?",
+   "img": "📅",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "In 1835"
+    },
+    {
+     "text": "In 1953"
+    },
+    {
+     "text": "This morning"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-everest-q4",
+   "type": "choice",
+   "prompt": "What does Nam pick up on the stairs?",
+   "promptVi": "Nam nhặt gì trên cầu thang?",
+   "img": "♻️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A glove"
+    },
+    {
+     "text": "A sweet paper"
+    },
+    {
+     "text": "A key"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-everest-q5",
+   "type": "choice",
+   "prompt": "What is Nam's problem at the top?",
+   "promptVi": "Lên tới nơi, Nam gặp chuyện gì?",
+   "img": "🔑",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "His flag is too big."
+    },
+    {
+     "text": "He does not have the key."
+    },
+    {
+     "text": "He has no legs."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "lib-wh-leaves",
+  "strand": "A",
+  "level": "k",
+  "title": "Why Do Leaves Fall?",
+  "titleVi": "Vì sao lá rụng?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-leaves",
+  "bytes": 401564,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 502,
+      "sha": "dbc0821806803708"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 19437,
+      "sha": "f1458f1a0bc154f6"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27693,
+      "sha": "736b0fe99447edcb"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 27981,
+      "sha": "48ffc030ecb76a95"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 21933,
+      "sha": "3d26d5c41056e4cc"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 14541,
+      "sha": "cd0a3a40805c5b38"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24429,
+      "sha": "2327b3b1ab3adb56"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30189,
+      "sha": "72ffeb521e947407"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13389,
+      "sha": "971731dec4746925"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13965,
+      "sha": "0b5199d1ce78b1f5"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13197,
+      "sha": "ffb5ba3462e4805c"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12429,
+      "sha": "27698c4645033bca"
+    },
+    {
+      "path": "audio/w-fall.mp3",
+      "bytes": 9884,
+      "sha": "2c4484a532c9c12d"
+    },
+    {
+      "path": "audio/w-leaf.mp3",
+      "bytes": 9884,
+      "sha": "601a67e43f1f02c7"
+    },
+    {
+      "path": "audio/w-red.mp3",
+      "bytes": 10460,
+      "sha": "752d026293da6cba"
+    },
+    {
+      "path": "audio/w-spring.mp3",
+      "bytes": 11324,
+      "sha": "27343a12ef6264e4"
+    },
+    {
+      "path": "audio/w-winter.mp3",
+      "bytes": 11324,
+      "sha": "58358abcb9885a9c"
+    },
+    {
+      "path": "audio/w-yellow.mp3",
+      "bytes": 10460,
+      "sha": "7029223f06f58040"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 16630,
+      "sha": "73669d7cb40cb390"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18778,
+      "sha": "3255367226fa168c"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 14776,
+      "sha": "abb2ac18f6930461"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28116,
+      "sha": "a6ddf825e95e83e2"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11544,
+      "sha": "d63e360c9205475d"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 24658,
+      "sha": "35aa6b0bb77f9f01"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4041,
+      "sha": "aa663d977fbd892a"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

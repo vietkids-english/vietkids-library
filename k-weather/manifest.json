@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-weather",
+  "strand": "A",
+  "level": "k",
+  "title": "What's the Weather?",
+  "titleVi": "Thời tiết thế nào?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-weather",
+  "bytes": 345317,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 502,
+      "sha": "0bc7b02aa62c30ec"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 17805,
+      "sha": "002859d99c8b7fb3"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 23949,
+      "sha": "d2241a3555bd328e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23277,
+      "sha": "5c1672ecf80e5115"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 17901,
+      "sha": "49c504c32eb9238d"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27021,
+      "sha": "903b5136069525a7"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 12237,
+      "sha": "265fd0540a249204"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 19437,
+      "sha": "ee30d0eadbfb92d7"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13485,
+      "sha": "e4fcccf85de99e79"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13677,
+      "sha": "f5730b67459590e6"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14541,
+      "sha": "c55a524e6c058737"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13628,
+      "sha": "0c1b5e9d3f1c1f4e"
+    },
+    {
+      "path": "audio/w-cloudy.mp3",
+      "bytes": 10892,
+      "sha": "463f0ed67638bfef"
+    },
+    {
+      "path": "audio/w-hat.mp3",
+      "bytes": 9740,
+      "sha": "5aab79c5f8deac27"
+    },
+    {
+      "path": "audio/w-rainy.mp3",
+      "bytes": 10460,
+      "sha": "43c473cbbdf218ca"
+    },
+    {
+      "path": "audio/w-snowy.mp3",
+      "bytes": 11180,
+      "sha": "6fc024afa5a7b2e2"
+    },
+    {
+      "path": "audio/w-sunny.mp3",
+      "bytes": 9308,
+      "sha": "b53c588c3f13d988"
+    },
+    {
+      "path": "audio/w-windy.mp3",
+      "bytes": 10604,
+      "sha": "18c77cb81ad95f28"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17422,
+      "sha": "265b3fdc2ba663e7"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10826,
+      "sha": "c5720f69e2d6c09b"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 7964,
+      "sha": "a70e4688624f0cf4"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 8462,
+      "sha": "8e8e1abb411517df"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 26006,
+      "sha": "ad0af886e58b45bf"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 11152,
+      "sha": "35a1091e0534c355"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3841,
+      "sha": "159b136309ddd8a6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

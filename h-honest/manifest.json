@@ -1,0 +1,158 @@
+{
+  "id": "lib-h-honest",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Broken Vase",
+  "titleVi": "Chiếc bình vỡ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/h-honest",
+  "bytes": 484568,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 526,
+      "sha": "3ba7620f14fbc93a"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 14349,
+      "sha": "2483bbbecd8cf0ba"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 33453,
+      "sha": "0ae2a4265f91c555"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 38253,
+      "sha": "f14785006efebfc5"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25197,
+      "sha": "50cd38c33d764e4f"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22605,
+      "sha": "c942a811cc072bbb"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 31533,
+      "sha": "b3a09a6305d21d76"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 34125,
+      "sha": "32b4f88af8b2b335"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 14733,
+      "sha": "f0ddd4e02785f94d"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 19437,
+      "sha": "7adafd1513e43ea3"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12332,
+      "sha": "233b594595aa480f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12764,
+      "sha": "e9112cd37857b4ad"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12621,
+      "sha": "de926529cc2d05b9"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14492,
+      "sha": "097020bf3ad27263"
+    },
+    {
+      "path": "audio/w-angry.mp3",
+      "bytes": 9884,
+      "sha": "8e7849d66f64b854"
+    },
+    {
+      "path": "audio/w-brave.mp3",
+      "bytes": 10172,
+      "sha": "02a8037331603f19"
+    },
+    {
+      "path": "audio/w-break.mp3",
+      "bytes": 9740,
+      "sha": "f335e7c3478d96c4"
+    },
+    {
+      "path": "audio/w-truth.mp3",
+      "bytes": 10028,
+      "sha": "0f66106d577be335"
+    },
+    {
+      "path": "audio/w-vase.mp3",
+      "bytes": 9740,
+      "sha": "150a23475ca09903"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 18694,
+      "sha": "930e829553e8a38f"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 14106,
+      "sha": "ccd5dbe900c41b1d"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 23110,
+      "sha": "691b72f2e0126020"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 20512,
+      "sha": "f13b1527f6b085a2"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 9878,
+      "sha": "e4fe1ff8c5b1fd87"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 23864,
+      "sha": "259449f74348402a"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 10542,
+      "sha": "20a7ff53b14d8feb"
+    },
+    {
+      "path": "img/v07.webp",
+      "bytes": 23482,
+      "sha": "d7804dd6acb48b60"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4396,
+      "sha": "18e7ba7796ba1ee7"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

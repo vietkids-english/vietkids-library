@@ -1,0 +1,582 @@
+{
+ "id": "son-tinh",
+ "pack": "lib-son-tinh",
+ "title": "The Mountain God and the Water God",
+ "titleVi": "Sơn Tinh, Thủy Tinh",
+ "emoji": "⛰️",
+ "level": "g4",
+ "origin": "Vietnamese legend \"Son Tinh, Thuy Tinh\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When the water rises, we rise too. Working together, people can face big storms.",
+  "vi": "Nước lên thì ta lên. Cùng chung sức, con người có thể đương đầu với bão lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "king",
+   "vi": "nhà vua",
+   "img": "👑",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "princess",
+   "vi": "công chúa",
+   "img": "👸",
+   "audio": "audio/w-princess.mp3"
+  },
+  {
+   "word": "mountain",
+   "vi": "ngọn núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountain.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "con sóng",
+   "img": "🌊",
+   "audio": "audio/w-wave.mp3"
+  },
+  {
+   "word": "gift",
+   "vi": "lễ vật",
+   "img": "🎁",
+   "audio": "audio/w-gift.mp3"
+  },
+  {
+   "word": "elephant",
+   "vi": "con voi",
+   "img": "🐘",
+   "audio": "audio/w-elephant.mp3"
+  },
+  {
+   "word": "flood",
+   "vi": "trận lụt",
+   "img": "🌧️",
+   "audio": "audio/w-flood.mp3"
+  },
+  {
+   "word": "dyke",
+   "vi": "con đê",
+   "img": "🧱",
+   "audio": "audio/w-dyke.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "👑 👸 🏯 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, King Hung the Eighteenth had a daughter called Princess Mi Nuong.",
+     "vi": "Ngày xưa, vua Hùng thứ mười tám có một người con gái tên là Mị Nương.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She was kind, clever and as lovely as a lotus flower.",
+     "vi": "Nàng hiền hậu, thông minh và xinh đẹp như một đóa sen.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, two young men came to the palace at the same time.",
+     "vi": "Một buổi sáng, có hai chàng trai cùng đến cung điện một lúc.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am Son Tinh. I live on Tan Vien Mountain,\" said the first.",
+     "vi": "\"Thần là Sơn Tinh, sống trên núi Tản Viên,\" chàng thứ nhất nói.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am Thuy Tinh, lord of the deep waters,\" said the second.",
+     "vi": "\"Còn thần là Thủy Tinh, chúa vùng nước sâu,\" chàng thứ hai nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We both want to marry the princess,\" they said together.",
+     "vi": "\"Cả hai chúng thần đều muốn cưới công chúa,\" hai chàng đồng thanh.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king scratched his beard. \"One daughter and two husbands?\"",
+     "vi": "Nhà vua gãi râu. \"Một con gái mà những hai chàng rể ư?\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "⛰️ 🌊 🌬️ ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Show me what you can do,\" said the king.",
+     "vi": "\"Hãy cho ta xem tài của các ngươi,\" nhà vua nói.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Son Tinh waved his hand. A green hill grew up in the yard.",
+     "vi": "Sơn Tinh vẫy tay. Giữa sân mọc lên một quả đồi xanh.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Trees covered it, and birds began to sing. A chicken looked very surprised.",
+     "vi": "Cây cối phủ kín đồi, chim hót líu lo. Một chú gà tròn mắt ngơ ngác.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Thuy Tinh called the wind and the rain. A big wave filled the pond.",
+     "vi": "Rồi Thủy Tinh gọi gió, gọi mưa. Một con sóng lớn dâng đầy ao.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king's hat flew off and landed on a duck.",
+     "vi": "Mũ của vua bay mất, đậu luôn lên đầu một con vịt.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Both are wonderful,\" said the king, wiping his wet face. \"How can I choose?\"",
+     "vi": "\"Cả hai đều tài giỏi,\" vua vừa lau mặt ướt vừa nói. \"Chọn sao đây?\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The princess whispered, \"Father, ask who will take care of our people.\"",
+     "vi": "Công chúa thì thầm: \"Cha ơi, hãy hỏi xem ai sẽ chăm lo cho dân mình.\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🎁 🐘 🐓 🐎 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The king thought all evening. At last he had an idea.",
+     "vi": "Vua nghĩ suốt buổi tối. Cuối cùng, ngài nảy ra một ý.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Whoever brings the gifts first tomorrow will marry my daughter,\" he said.",
+     "vi": "\"Ngày mai, ai mang lễ vật đến trước sẽ được cưới con gái ta,\" vua phán.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bring a hundred trays of sticky rice and two hundred banh chung.\"",
+     "vi": "\"Hãy đem một trăm ván cơm nếp và hai trăm chiếc bánh chưng.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Also bring an elephant with nine tusks,\" the king went on.",
+     "vi": "\"Lại thêm một con voi chín ngà,\" nhà vua nói tiếp.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And a rooster with nine spurs, and a horse with nine red manes.\"",
+     "vi": "\"Cùng một con gà chín cựa và một con ngựa chín hồng mao.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nine tusks?\" cried the two young men at the same time.",
+     "vi": "\"Chín ngà ạ?\" hai chàng trai cùng kêu lên.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nine,\" said the king calmly. \"Not eight, and not ten.\"",
+     "vi": "\"Chín,\" vua điềm nhiên đáp. \"Không phải tám, cũng chẳng phải mười.\"",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌙 🌳 🐓 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Son Tinh hurried home to his mountain. He did not have much time.",
+     "vi": "Sơn Tinh vội trở về núi. Chàng không còn nhiều thời gian.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Friends, I need your help tonight,\" he told the mountain people.",
+     "vi": "\"Bà con ơi, đêm nay tôi cần mọi người giúp,\" chàng nói với dân núi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They did not ask why. He had often helped them in bad times.",
+     "vi": "Họ chẳng hỏi vì sao. Chàng đã nhiều lần giúp họ lúc khó khăn.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Women cooked rice, and children wrapped cakes in green leaves.",
+     "vi": "Phụ nữ đồ xôi, trẻ con gói bánh bằng lá xanh.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hunters searched the forest for the elephant, the rooster and the horse.",
+     "vi": "Thợ săn vào rừng tìm voi, gà và ngựa.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I found the rooster!\" shouted a boy. \"I counted his spurs twice!\"",
+     "vi": "\"Cháu tìm thấy gà rồi!\" một cậu bé reo. \"Cháu đếm cựa nó hai lần đấy!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the first rooster crowed, everything was ready.",
+     "vi": "Khi tiếng gà gáy đầu tiên vang lên, mọi thứ đã sẵn sàng.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌅 🐘 👸 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At sunrise, Son Tinh arrived at the palace with all the gifts.",
+     "vi": "Mặt trời vừa mọc, Sơn Tinh đã đến cung điện với đủ lễ vật.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king counted the tusks carefully. \"Nine! Take my daughter home.\"",
+     "vi": "Vua đếm ngà thật kỹ. \"Đủ chín! Con hãy đón con gái ta về.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mi Nuong cried a little and hugged her father.",
+     "vi": "Mị Nương khóc thút thít và ôm lấy cha.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take care of your health, Father,\" she said softly.",
+     "vi": "\"Cha nhớ giữ gìn sức khỏe nhé,\" nàng khẽ nói.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One hour later, Thuy Tinh ran in with his arms full of gifts.",
+     "vi": "Một giờ sau, Thủy Tinh mới chạy đến, hai tay ôm đầy lễ vật.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She has gone,\" said the king. \"You are too late.\"",
+     "vi": "\"Công chúa đi rồi,\" vua nói. \"Ngươi đến muộn quá.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thuy Tinh's face turned dark like a storm cloud.",
+     "vi": "Mặt Thủy Tinh tối sầm như đám mây giông.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I will bring her back with water!\" he roared.",
+     "vi": "\"Vậy ta sẽ dùng nước để đoạt nàng về!\" chàng gầm lên.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌧️ 🌊 🏚️ ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Thuy Tinh raised his arms. Black clouds covered the whole sky.",
+     "vi": "Thủy Tinh giơ hai tay. Mây đen kéo kín cả bầu trời.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The rain fell day and night. The rivers jumped over their banks.",
+     "vi": "Mưa tuôn ngày đêm. Sông tràn qua bờ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The flood covered the rice fields, the roads and the low houses.",
+     "vi": "Nước lụt ngập ruộng lúa, đường đi và những mái nhà thấp.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Run to the hills!\" shouted an old farmer. \"Take the children first!\"",
+     "vi": "\"Chạy lên đồi mau!\" một bác nông dân già hô. \"Đưa trẻ con đi trước!\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A little girl carried her puppy. A grandfather carried a pot of rice.",
+     "vi": "Một bé gái bế chú cún. Một cụ ông ôm khư khư nồi cơm.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mi Nuong looked down from the mountain and felt very sad.",
+     "vi": "Từ trên núi nhìn xuống, Mị Nương buồn vô cùng.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are suffering because of me,\" she said.",
+     "vi": "\"Dân khổ là vì thiếp,\" nàng nói.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Son Tinh. \"His anger did this. Come, let's help them.\"",
+     "vi": "\"Không,\" Sơn Tinh đáp. \"Là do cơn giận của hắn. Nàng đi với ta giúp dân nào.\"",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "⛰️ 🧱 👸 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Son Tinh struck the ground with his staff. The mountain grew higher.",
+     "vi": "Sơn Tinh gõ gậy xuống đất. Ngọn núi liền cao thêm.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water rose, and the mountain rose too.",
+     "vi": "Nước dâng lên, núi cũng cao lên.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Higher!\" shouted Thuy Tinh from the top of a wave.",
+     "vi": "\"Dâng cao nữa!\" Thủy Tinh hét từ trên đầu ngọn sóng.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"As high as you like,\" said Son Tinh with a smile.",
+     "vi": "\"Ngươi muốn cao mấy cũng được,\" Sơn Tinh mỉm cười đáp.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The villagers did not just watch. Together they built a long dyke.",
+     "vi": "Dân làng không chỉ đứng nhìn. Họ cùng nhau đắp một con đê dài.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The princess carried earth, and her dress turned brown.",
+     "vi": "Công chúa cũng khuân đất, váy áo lấm lem.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You don't have to do this,\" said an old woman.",
+     "vi": "\"Công chúa không cần làm việc này đâu,\" một bà cụ nói.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These are my people too,\" said Mi Nuong, and she lifted another basket.",
+     "vi": "\"Bà con cũng là dân của cháu mà,\" Mị Nương nói rồi nhấc tiếp một sọt nữa.",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌈 🧱 👴 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, Thuy Tinh grew tired. He took his water and went home.",
+     "vi": "Cuối cùng, Thủy Tinh mệt lử. Chàng rút nước về.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But he never forgot. Every year, he comes back to try again.",
+     "vi": "Nhưng chàng chẳng quên. Năm nào chàng cũng quay lại thử lần nữa.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, when the storm season comes, an old man tells this story.",
+     "vi": "Ngày nay, cứ đến mùa mưa bão, một cụ già lại kể chuyện này.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did Thuy Tinh ever win?\" asks his little granddaughter.",
+     "vi": "\"Thủy Tinh có thắng lần nào không ạ?\" cô cháu gái hỏi.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not while people help each other,\" he says, putting on his raincoat.",
+     "vi": "\"Chừng nào người ta còn giúp nhau thì không,\" cụ vừa mặc áo mưa vừa đáp.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the whole village goes out to check the dyke.",
+     "vi": "Rồi cả làng cùng ra kiểm tra đê.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The girl follows with a tiny basket. \"When the water rises, we rise!\"",
+     "vi": "Cô bé xách cái rổ tí hon chạy theo. \"Nước lên thì ta lên!\"",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "son-tinh-q1",
+   "type": "choice",
+   "prompt": "Who came to marry the princess?",
+   "promptVi": "Ai đến xin cưới công chúa?",
+   "img": "👸",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A farmer and a hunter."
+    },
+    {
+     "text": "Two kings."
+    },
+    {
+     "text": "A Mountain God and a Water God."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "son-tinh-q2",
+   "type": "choice",
+   "prompt": "How many tusks must the elephant have?",
+   "promptVi": "Con voi phải có mấy ngà?",
+   "img": "🐘",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Nine."
+    },
+    {
+     "text": "Eight."
+    },
+    {
+     "text": "Two."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "son-tinh-q3",
+   "type": "choice",
+   "prompt": "Who married Mi Nuong?",
+   "promptVi": "Ai đã cưới được Mị Nương?",
+   "img": "⛰️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Son Tinh, because he came first."
+    },
+    {
+     "text": "A boy from the village."
+    },
+    {
+     "text": "Thuy Tinh, because he was taller."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "son-tinh-q4",
+   "type": "choice",
+   "prompt": "What happened when the water rose?",
+   "promptVi": "Khi nước dâng thì chuyện gì xảy ra?",
+   "img": "🌊",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The mountain rose too."
+    },
+    {
+     "text": "The mountain broke."
+    },
+    {
+     "text": "The king swam away."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "son-tinh-q5",
+   "type": "choice",
+   "prompt": "Why do villagers check the dyke today?",
+   "promptVi": "Vì sao ngày nay dân làng kiểm tra đê?",
+   "img": "🧱",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Floods can come again in the storm season."
+    },
+    {
+     "text": "They are looking for gold."
+    },
+    {
+     "text": "The dyke is a playground."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

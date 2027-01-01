@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-animal-sounds",
+  "strand": "A",
+  "level": "k",
+  "title": "What Do Animals Say?",
+  "titleVi": "Con vật kêu thế nào?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-animal-sounds",
+  "bytes": 300081,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 496,
+      "sha": "a0ce3a3da76a8266"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 9549,
+      "sha": "5b118079c3879697"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 10317,
+      "sha": "ff53872fc36b5066"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 10125,
+      "sha": "a48ea7f49c46a4c8"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 10317,
+      "sha": "af64ae1f39a0f841"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16173,
+      "sha": "476d6214262ab193"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 11949,
+      "sha": "d6556ea9d9643403"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 21837,
+      "sha": "ee98ba5ce14180cd"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11949,
+      "sha": "6e610f90da068b49"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12764,
+      "sha": "44c3425560482b38"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13628,
+      "sha": "26f806003121d7a1"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12909,
+      "sha": "b27333351e10e946"
+    },
+    {
+      "path": "audio/w-cat.mp3",
+      "bytes": 10028,
+      "sha": "e08426f340c54ff0"
+    },
+    {
+      "path": "audio/w-cow.mp3",
+      "bytes": 9164,
+      "sha": "00ed529530000d5b"
+    },
+    {
+      "path": "audio/w-dog.mp3",
+      "bytes": 10460,
+      "sha": "65884091eb25a7e5"
+    },
+    {
+      "path": "audio/w-duck.mp3",
+      "bytes": 8444,
+      "sha": "676450159b86b250"
+    },
+    {
+      "path": "audio/w-rooster.mp3",
+      "bytes": 11612,
+      "sha": "8052901b64e8966f"
+    },
+    {
+      "path": "audio/w-say.mp3",
+      "bytes": 9740,
+      "sha": "e9fd575d8541394a"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 18912,
+      "sha": "97924da2235db91f"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13058,
+      "sha": "1e453e0a7073601a"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 16310,
+      "sha": "aa4bf8d51cabc048"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 16662,
+      "sha": "e17e4823bd0d4ee1"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 14584,
+      "sha": "29c4f4c7b2749e81"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 15564,
+      "sha": "be225533c7fe4d60"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3530,
+      "sha": "7f3641189a0b4fa6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

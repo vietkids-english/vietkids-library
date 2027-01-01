@@ -1,0 +1,496 @@
+{
+ "id": "n-rainforest",
+ "pack": "lib-n-rainforest",
+ "title": "The Rainforest",
+ "titleVi": "Rừng mưa nhiệt đới",
+ "emoji": "🦜",
+ "level": "g3",
+ "origin": "VietKids English Nature (original)",
+ "originVi": "Truyện thiên nhiên VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A forest is a home for many living things.",
+  "vi": "Rừng là nhà của rất nhiều loài sinh vật.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "forest",
+   "vi": "khu rừng",
+   "img": "🌳",
+   "audio": "audio/w-forest.mp3"
+  },
+  {
+   "word": "wet",
+   "vi": "ẩm ướt",
+   "img": "💧",
+   "audio": "audio/w-wet.mp3"
+  },
+  {
+   "word": "mushroom",
+   "vi": "cây nấm",
+   "img": "🍄",
+   "audio": "audio/w-mushroom.mp3"
+  },
+  {
+   "word": "vine",
+   "vi": "dây leo",
+   "img": "🌿",
+   "audio": "audio/w-vine.mp3"
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "🐸",
+   "audio": "audio/w-frog.mp3"
+  },
+  {
+   "word": "monkey",
+   "vi": "con khỉ",
+   "img": "🐒",
+   "audio": "audio/w-monkey.mp3"
+  },
+  {
+   "word": "medicine",
+   "vi": "thuốc",
+   "img": "💊",
+   "audio": "audio/w-medicine.mp3"
+  },
+  {
+   "word": "air",
+   "vi": "không khí",
+   "img": "🌬️",
+   "audio": "audio/w-air.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🌳 👓 🐒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan and Dr. Kim are in Cuc Phuong forest.",
+     "vi": "Lan và dì Kim đang ở rừng Cúc Phương.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim is Lan's aunt. She is a scientist.",
+     "vi": "Dì Kim là dì của Lan. Dì là nhà khoa học.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The forest is very hot, very wet and very green.",
+     "vi": "Trong rừng nóng ơi là nóng, ẩm ướt và xanh um.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's new glasses turn white.",
+     "vi": "Cặp kính mới của Lan mờ trắng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot see!\" says Lan. \"Is that a monkey?\"",
+     "vi": "\"Cháu chả thấy gì cả!\" Lan kêu. \"Khỉ đấy ạ?\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, that is my hat,\" says Dr. Kim.",
+     "vi": "\"Không, mũ của dì đấy,\" dì Kim đáp.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan really wants to see a monkey.",
+     "vi": "Lan rất muốn được thấy một chú khỉ.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She has a banana in her bag for lunch.",
+     "vi": "Trong ba lô, bạn có một quả chuối để ăn trưa.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐜 🍄 🍂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A forest is like a very tall house,\" says Dr. Kim.",
+     "vi": "\"Rừng giống như một ngôi nhà rất cao,\" dì Kim nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are on the ground floor.\"",
+     "vi": "\"Mình đang ở tầng trệt.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is dark down here.",
+     "vi": "Dưới này tối om.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big leaves hide the sun.",
+     "vi": "Lá to che hết cả nắng.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Long lines of ants carry little bits of leaves.",
+     "vi": "Đàn kiến nối đuôi nhau tha những mẩu lá.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mushrooms grow on an old log.",
+     "vi": "Nấm mọc trên khúc gỗ mục.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, ground floor! Are the monkeys home?\" says Lan.",
+     "vi": "\"Chào tầng trệt! Khỉ có nhà không ạ?\" Lan hỏi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No answer. No monkey yet.",
+     "vi": "Không ai trả lời. Vẫn chưa thấy khỉ đâu.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐸 🌿 👀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now look at the middle floor,\" says Dr. Kim.",
+     "vi": "\"Giờ nhìn lên tầng giữa đi,\" dì Kim bảo.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Long vines go round the trees, up and up.",
+     "vi": "Dây leo dài ngoằng quấn quanh thân cây, vươn lên mãi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A small green tree frog sits on a leaf.",
+     "vi": "Một chú ếch cây xanh bé xíu ngồi trên lá.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I see a tiny green monkey!\" says Lan.",
+     "vi": "\"Cháu thấy một con khỉ xanh tí hon!\" Lan reo.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That tiny monkey is a frog,\" says Dr. Kim.",
+     "vi": "\"Khỉ tí hon ấy là con ếch,\" dì Kim đáp.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The frog jumps onto Lan's glasses.",
+     "vi": "Chú ếch nhảy phóc lên kính của Lan.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then it says nothing and jumps away.",
+     "vi": "Rồi chú chẳng nói chẳng rằng, nhảy đi mất.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No monkey yet.",
+     "vi": "Vẫn chưa thấy khỉ đâu.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐦 ☀️ 🔭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The top floor is high up there,\" says Dr. Kim.",
+     "vi": "\"Tầng trên cùng ở tít trên kia,\" dì Kim nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It gets the most sun.\"",
+     "vi": "\"Tầng ấy được nhiều nắng nhất.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many birds and monkeys live there.\"",
+     "vi": "\"Nhiều loài chim và khỉ sống trên đó.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looks up, up, up.",
+     "vi": "Lan ngửa cổ nhìn lên, lên, lên mãi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sees birds. She sees bright leaves.",
+     "vi": "Bạn thấy chim. Bạn thấy lá xanh óng.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She hears a noise in the branches.",
+     "vi": "Bạn nghe tiếng sột soạt trên cành.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Monkey?\" she asks.",
+     "vi": "\"Khỉ ạ?\" bạn hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just the wind,\" says Dr. Kim.",
+     "vi": "\"Gió thôi,\" dì Kim đáp.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now Lan's neck hurts, and there is no monkey yet.",
+     "vi": "Lan mỏi cả cổ mà vẫn chưa thấy khỉ.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌲 🤗 🌬️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They come to a very big, old tree.",
+     "vi": "Hai dì cháu đến bên một cây cổ thụ to lớn.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan tries to hug it, but her arms are too short.",
+     "vi": "Lan thử ôm cây, nhưng tay ngắn quá.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We need many, many people,\" says Dr. Kim.",
+     "vi": "\"Phải thật nhiều người mới ôm xuể,\" dì Kim nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The forest gives us clean air and medicine.\"",
+     "vi": "\"Rừng cho ta không khí trong lành và thuốc men.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But some forests are getting smaller.\"",
+     "vi": "\"Nhưng có những cánh rừng đang nhỏ dần.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People cut down too many trees.\"",
+     "vi": "\"Người ta chặt quá nhiều cây.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan pats the old tree. \"Stay here, please,\" she says.",
+     "vi": "Lan vỗ nhẹ thân cây. \"Cây ở lại đây mãi nhé,\" bạn nói.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🎒 🍌 🐒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is lunch time, and there is still no monkey.",
+     "vi": "Đến giờ ăn trưa mà vẫn chẳng thấy khỉ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan opens her bag. The banana is not there!",
+     "vi": "Lan mở ba lô. Quả chuối không còn đó!",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! Something soft lands on her head.",
+     "vi": "Bộp! Cái gì mềm mềm rơi trúng đầu bạn.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a banana peel.",
+     "vi": "Đó là vỏ chuối.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's glasses are white again.",
+     "vi": "Kính của Lan lại mờ trắng.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is that your hat?\" she asks.",
+     "vi": "\"Mũ của dì đấy ạ?\" bạn hỏi.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" says Dr. Kim, and she laughs. \"That is your monkey!\"",
+     "vi": "\"Không,\" dì Kim cười. \"Khỉ của cháu đấy!\"",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "n-rainforest-q1",
+   "type": "choice",
+   "prompt": "What does Lan want to see?",
+   "promptVi": "Lan muốn thấy con gì?",
+   "img": "🐒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A fish"
+    },
+    {
+     "text": "A monkey"
+    },
+    {
+     "text": "A tiger"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "n-rainforest-q2",
+   "type": "choice",
+   "prompt": "Why is it dark on the forest floor?",
+   "promptVi": "Vì sao dưới tầng trệt của rừng lại tối?",
+   "img": "🍂",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Big leaves hide the sun."
+    },
+    {
+     "text": "It is night."
+    },
+    {
+     "text": "Lan closes her eyes."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "n-rainforest-q3",
+   "type": "choice",
+   "prompt": "What jumps onto Lan's glasses?",
+   "promptVi": "Con gì nhảy lên kính của Lan?",
+   "img": "🐸",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A bird"
+    },
+    {
+     "text": "An ant"
+    },
+    {
+     "text": "A tree frog"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-rainforest-q4",
+   "type": "choice",
+   "prompt": "What does the forest give us?",
+   "promptVi": "Rừng cho chúng ta những gì?",
+   "img": "🌳",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Snow and ice"
+    },
+    {
+     "text": "Cars and phones"
+    },
+    {
+     "text": "Clean air and medicine"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "n-rainforest-q5",
+   "type": "choice",
+   "prompt": "Who takes Lan's banana?",
+   "promptVi": "Ai lấy quả chuối của Lan?",
+   "img": "🍌",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "A monkey"
+    },
+    {
+     "text": "The old tree"
+    },
+    {
+     "text": "Dr. Kim"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "nature"
+}

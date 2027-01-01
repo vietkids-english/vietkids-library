@@ -1,0 +1,708 @@
+{
+ "id": "s-rainbow",
+ "pack": "lib-s-rainbow",
+ "title": "How a Rainbow Is Made",
+ "titleVi": "Cầu vồng hình thành thế nào?",
+ "emoji": "🌈",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Beautiful things are even more fun when you understand them. Ask, try and look carefully.",
+  "vi": "Hiểu được cái đẹp thì càng thấy thú vị. Hãy hỏi, hãy thử và quan sát kỹ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rainbow",
+   "vi": "cầu vồng",
+   "img": "🌈",
+   "audio": "audio/w-rainbow.mp3"
+  },
+  {
+   "word": "gold",
+   "vi": "vàng",
+   "img": "🪙",
+   "audio": "audio/w-gold.mp3"
+  },
+  {
+   "word": "bridge",
+   "vi": "cây cầu",
+   "img": "🌉",
+   "audio": "audio/w-bridge.mp3"
+  },
+  {
+   "word": "mud",
+   "vi": "bùn",
+   "img": "🟤",
+   "audio": "audio/w-mud.mp3"
+  },
+  {
+   "word": "sunlight",
+   "vi": "ánh nắng",
+   "img": "☀️",
+   "audio": "audio/w-sunlight.mp3"
+  },
+  {
+   "word": "raindrop",
+   "vi": "giọt mưa",
+   "img": "💧",
+   "audio": "audio/w-raindrop.mp3"
+  },
+  {
+   "word": "hose",
+   "vi": "vòi nước",
+   "img": "🚿",
+   "audio": "audio/w-hose.mp3"
+  },
+  {
+   "word": "circle",
+   "vi": "hình tròn",
+   "img": "⭕",
+   "audio": "audio/w-circle.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sky",
+   "art": "🌧️ 🌈 🪙 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The rain stopped in the village near Hoi An.",
+     "vi": "Mưa tạnh ở ngôi làng gần Hội An.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Leo shouted so loudly that a hen ran away.",
+     "vi": "Bỗng Leo hét to đến nỗi con gà mái chạy mất dép.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lan! Look! A rainbow!\"",
+     "vi": "\"Chị Lan! Nhìn kìa! Cầu vồng!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was huge. It went up over the rice fields and down again.",
+     "vi": "Nó to ơi là to. Nó vắt cao qua đồng lúa rồi cắm xuống đằng xa.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo grabbed a big basket.",
+     "vi": "Leo vớ ngay cái rổ to.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is that for?\" asked Lan.",
+     "vi": "\"Em cầm rổ làm gì?\" Lan hỏi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"For the gold! My storybook says there is gold at the end.\"",
+     "vi": "\"Đựng vàng chứ sao! Truyện của em bảo chân cầu vồng có vàng.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is just a story,\" said Lan.",
+     "vi": "\"Truyện kể thế thôi,\" Lan nói.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I will fill my basket with story gold!\" said Leo, and he ran.",
+     "vi": "\"Thế thì em sẽ hốt đầy một rổ vàng trong truyện!\" Leo nói rồi phóng đi.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🌉 🏃 💦 ~😵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo ran across the little wooden bridge.",
+     "vi": "Leo chạy qua cây cầu gỗ nhỏ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nearly there!\" he called. \"It's just behind those banana trees!\"",
+     "vi": "\"Sắp tới rồi!\" cậu gọi. \"Ngay sau bụi chuối kia thôi!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But behind the banana trees, there were only more fields.",
+     "vi": "Nhưng sau bụi chuối chỉ toàn là ruộng.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It moved!\" said Leo. \"It is running away from me!\"",
+     "vi": "\"Nó dịch đi rồi!\" Leo kêu. \"Nó chạy trốn em!\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at the sky, not the path.",
+     "vi": "Mắt cậu nhìn trời, chẳng nhìn đường.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash!",
+     "vi": "Ùm!",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo landed in a big puddle of mud.",
+     "vi": "Leo ngã ngồi vào một vũng bùn to.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His basket landed on his head.",
+     "vi": "Cái rổ úp luôn lên đầu.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did you find the gold?\" asked Lan.",
+     "vi": "\"Thế tìm được vàng chưa?\" Lan hỏi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I found brown,\" said Leo sadly. \"And I lost my sandals.\"",
+     "vi": "\"Em tìm được màu nâu,\" Leo buồn thiu. \"Còn dép thì mất rồi.\"",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "👒 😂 👀 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Aunt Thu looked up from her vegetables and laughed.",
+     "vi": "Cô Thu đang tưới rau, ngẩng lên cười.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you chasing the rainbow, little mud man?\"",
+     "vi": "\"Cậu người bùn đang đuổi cầu vồng đấy à?\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said Leo. \"How far is its foot?\"",
+     "vi": "\"Vâng,\" Leo đáp. \"Chân nó còn xa không cô?\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can never get there,\" said Aunt Thu.",
+     "vi": "\"Cháu chẳng bao giờ tới được đâu,\" cô Thu nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A rainbow is not a thing standing in one place.",
+     "vi": "\"Cầu vồng không phải một vật đứng yên một chỗ.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You see it in a special direction from your eyes.",
+     "vi": "Cháu thấy nó theo một hướng đặc biệt so với mắt mình.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When you move, you see light from other raindrops.\"",
+     "vi": "Cháu đi thì cháu lại thấy ánh sáng từ những giọt mưa khác.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo pointed. \"But Lan sees the same one!\"",
+     "vi": "Leo chỉ tay. \"Nhưng chị Lan cũng thấy cái đó mà!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Her light comes from different drops.",
+     "vi": "\"Ánh sáng đến mắt chị là từ những giọt khác.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each person sees their own rainbow.\"",
+     "vi": "Mỗi người thấy cầu vồng của riêng mình.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mine is better,\" said Leo.",
+     "vi": "\"Cái của em đẹp hơn,\" Leo nói.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "☀️ 🔺 🎨 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"But where do the colours come from?\" asked Lan.",
+     "vi": "\"Thế màu từ đâu ra hả cô?\" Lan hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sun looks white.\"",
+     "vi": "\"Nắng trông trắng mà.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"White light is a box of secrets,\" said Aunt Thu.",
+     "vi": "\"Ánh sáng trắng là một cái hộp bí mật,\" cô Thu nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, a man called Isaac Newton opened it.",
+     "vi": "\"Ngày xưa, một người tên Isaac Newton đã mở cái hộp ấy.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He made his room dark.",
+     "vi": "Ông che phòng cho tối om.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He let a thin line of sunlight come in through a hole.",
+     "vi": "Ông để một tia nắng mảnh lọt vào qua cái lỗ.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he put a piece of glass with three sides in its way.\"",
+     "vi": "Rồi ông đặt một khối thủy tinh ba cạnh chắn đường tia nắng.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And then?\" asked Leo.",
+     "vi": "\"Rồi sao ạ?\" Leo hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Red, orange, yellow, green, blue and violet appeared on the wall.",
+     "vi": "\"Trên tường hiện ra đỏ, cam, vàng, lục, lam và tím.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The colours were hiding inside the sunlight all the time.\"",
+     "vi": "Các màu vẫn trốn sẵn trong ánh nắng từ trước.\"",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "💧 ↩️ 🌈 ~✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Aunt Thu held up a leaf with one drop on it.",
+     "vi": "Cô Thu giơ một chiếc lá có đọng một giọt nước.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In the sky, each raindrop can do that trick.",
+     "vi": "\"Trên trời, mỗi giọt mưa đều làm được trò ảo thuật ấy.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sunlight goes into the drop and bends.",
+     "vi": "Nắng đi vào giọt nước và bị bẻ cong.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each colour bends a little differently, so they spread out.",
+     "vi": "Mỗi màu cong một kiểu hơi khác, nên chúng tách nhau ra.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the light bounces off the back of the drop.",
+     "vi": "Rồi ánh sáng dội lại ở mặt sau giọt nước.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It comes out of the front and bends again.\"",
+     "vi": "Nó đi ra phía trước và lại bẻ cong lần nữa.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In, bend, bounce, out!\" said Lan.",
+     "vi": "\"Vào, cong, dội, ra!\" Lan nhẩm.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just one drop makes the whole rainbow?\" asked Leo.",
+     "vi": "\"Một giọt làm ra cả cầu vồng ạ?\" Leo hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. You see one colour from one drop.",
+     "vi": "\"Không. Mỗi giọt cháu chỉ thấy một màu.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It takes millions of drops working together.\"",
+     "vi": "Phải hàng triệu giọt cùng làm mới được.\"",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🚿 🔙 🌈 ~🥳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I want to make one,\" said Leo.",
+     "vi": "\"Cháu muốn làm một cái,\" Leo nói.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Thu gave him the garden hose.",
+     "vi": "Cô Thu đưa cho cậu cái vòi nước tưới vườn.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Turn your back to the sun,\" she said. \"Now make a fine spray.\"",
+     "vi": "\"Cháu quay lưng về phía mặt trời,\" cô dặn. \"Rồi phun thành hạt thật mịn.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo turned. He sprayed the water in front of him.",
+     "vi": "Leo quay lại. Cậu phun nước ra phía trước.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nothing happened. Then he moved his hand a little.",
+     "vi": "Chẳng thấy gì. Rồi cậu nhích tay một chút.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There it was! A small, bright rainbow stood in the spray.",
+     "vi": "Nó kia rồi! Một chiếc cầu vồng bé xíu, rực rỡ hiện ra trong làn nước.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I made a rainbow!\" he shouted.",
+     "vi": "\"Cháu làm ra cầu vồng rồi!\" cậu hét.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He turned to show Lan, and the hose turned too.",
+     "vi": "Cậu quay sang khoe chị, và cái vòi cũng quay theo.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Leo!\" cried Lan, dripping from head to toe.",
+     "vi": "\"Leo!\" Lan kêu lên, ướt sũng từ đầu đến chân.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry! But look, you are washed for free.\"",
+     "vi": "\"Em xin lỗi! Nhưng chị được tắm miễn phí đấy.\"",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🔴 🟣 ✈️ ⭕ ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They looked up. Now there were two rainbows!",
+     "vi": "Ba cô cháu ngẩng lên. Giờ có đến hai cầu vồng!",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at the bright one,\" said Aunt Thu. \"Which colour is outside?\"",
+     "vi": "\"Nhìn cái rõ kia,\" cô Thu nói. \"Màu nào nằm ngoài cùng?\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Red,\" said Lan. \"And violet is inside.\"",
+     "vi": "\"Màu đỏ ạ,\" Lan đáp. \"Còn tím ở trong cùng.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now look at the pale one above it.\"",
+     "vi": "\"Giờ nhìn cái mờ ở phía trên xem.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan stared. \"Its red is inside! It's backwards!\"",
+     "vi": "Lan nhìn chằm chằm. \"Đỏ của nó ở trong! Nó bị ngược!\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That light bounces twice in each drop,\" said Aunt Thu.",
+     "vi": "\"Ánh sáng ấy dội hai lần trong mỗi giọt,\" cô Thu nói.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the colours turn around, and it looks weaker.\"",
+     "vi": "\"Nên thứ tự màu đảo lại, và nó mờ hơn.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where are the two ends?\" asked Leo.",
+     "vi": "\"Thế hai đầu của nó đâu ạ?\" Leo hỏi.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sometimes, from a plane, people see a whole circle.",
+     "vi": "\"Đôi khi ngồi trên máy bay, người ta thấy trọn một hình tròn.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A circle has no end at all.\"",
+     "vi": "Mà hình tròn thì chẳng có đầu nào cả.\"",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "sky",
+   "art": "🩴 🟡 😄 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"No end,\" said Leo slowly. \"So there is no gold.\"",
+     "vi": "\"Không có đầu,\" Leo nói chậm rãi. \"Vậy là không có vàng.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No gold,\" said Lan. \"But you can find a rainbow again.\"",
+     "vi": "\"Không có vàng,\" Lan nói. \"Nhưng em lại tìm được cầu vồng.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just remember the rule,\" said Aunt Thu.",
+     "vi": "\"Chỉ cần nhớ quy tắc,\" cô Thu nói.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rain in front of you, and sun behind you.\"",
+     "vi": "\"Mưa trước mặt, nắng sau lưng.\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Going home, Leo stopped at the puddle.",
+     "vi": "Trên đường về, Leo dừng lại bên vũng bùn.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put his hand deep into the mud and felt around.",
+     "vi": "Cậu thọc tay thật sâu vào bùn mà mò.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lan! Lan! I found it! Something yellow!\"",
+     "vi": "\"Chị ơi! Chị! Em tìm thấy rồi! Có cái gì vàng vàng!\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan ran back. Could it really be gold?",
+     "vi": "Lan chạy quay lại. Chẳng lẽ là vàng thật?",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo pulled hard. Plop! Out came two yellow sandals.",
+     "vi": "Leo kéo mạnh. Bõm! Hai chiếc dép vàng chóe trồi lên.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I told you!\" he said, very proud. \"Gold at the end!\"",
+     "vi": "\"Em bảo mà!\" cậu hãnh diện. \"Cuối đường có vàng!\"",
+     "audio": "audio/l80.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-rainbow-q1",
+   "type": "choice",
+   "prompt": "Why did Leo take a basket?",
+   "promptVi": "Leo mang rổ để làm gì?",
+   "img": "🧺",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "To catch fish."
+    },
+    {
+     "text": "To pick vegetables."
+    },
+    {
+     "text": "To carry gold."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-rainbow-q2",
+   "type": "choice",
+   "prompt": "Why could Leo not reach the rainbow?",
+   "promptVi": "Vì sao Leo không tới được cầu vồng?",
+   "img": "🌈",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It was too high for a ladder."
+    },
+    {
+     "text": "It depends on where his eyes are."
+    },
+    {
+     "text": "The wind pushed it away."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-rainbow-q3",
+   "type": "choice",
+   "prompt": "What did Newton show with the glass?",
+   "promptVi": "Newton dùng khối thủy tinh cho thấy điều gì?",
+   "img": "🔺",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Glass can make rain."
+    },
+    {
+     "text": "Sunlight has only one colour."
+    },
+    {
+     "text": "Sunlight has many colours in it."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-rainbow-q4",
+   "type": "choice",
+   "prompt": "Where should the sun be when you make a rainbow?",
+   "promptVi": "Muốn làm cầu vồng thì mặt trời phải ở đâu?",
+   "img": "☀️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Right above your head."
+    },
+    {
+     "text": "In front of you."
+    },
+    {
+     "text": "Behind you."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-rainbow-q5",
+   "type": "choice",
+   "prompt": "What was Leo's \"gold\" at the end?",
+   "promptVi": "\"Vàng\" cuối truyện của Leo là gì?",
+   "img": "🩴",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "His yellow sandals."
+    },
+    {
+     "text": "A coin in the mud."
+    },
+    {
+     "text": "A yellow flower."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

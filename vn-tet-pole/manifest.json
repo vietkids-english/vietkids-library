@@ -1,0 +1,168 @@
+{
+  "id": "lib-vn-tet-pole",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Tet Pole",
+  "titleVi": "Sự tích cây nêu ngày Tết",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-tet-pole",
+  "bytes": 602076,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 610,
+      "sha": "8324baab8d5361c2"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 34509,
+      "sha": "b874bc29946b5cbd"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16557,
+      "sha": "7de8aafd24f700d8"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 20205,
+      "sha": "e785084df162a099"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 34893,
+      "sha": "80c9310d3b59bacf"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 34605,
+      "sha": "69d25cc8aafc9ff3"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 12333,
+      "sha": "ecc13c51a01e545b"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 31053,
+      "sha": "5c15c0c3df760c26"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 28557,
+      "sha": "53bb18938139c60e"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 14445,
+      "sha": "4d39df66748a8be3"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 28173,
+      "sha": "80112beb2789953d"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 32973,
+      "sha": "3e15964673d9fdad"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13773,
+      "sha": "b61ae7438b9e6c58"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 19821,
+      "sha": "b2a39757ad5430b5"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12813,
+      "sha": "82f9ded3de7c64d2"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11900,
+      "sha": "bee6d4dfa87c8f20"
+    },
+    {
+      "path": "audio/w-demon.mp3",
+      "bytes": 10028,
+      "sha": "3231521f8e57f7dd"
+    },
+    {
+      "path": "audio/w-field.mp3",
+      "bytes": 10604,
+      "sha": "f4980934a42e6575"
+    },
+    {
+      "path": "audio/w-pole.mp3",
+      "bytes": 9452,
+      "sha": "c3bb2fab70d91516"
+    },
+    {
+      "path": "audio/w-robe.mp3",
+      "bytes": 10172,
+      "sha": "eab494481d54048b"
+    },
+    {
+      "path": "audio/w-root.mp3",
+      "bytes": 10028,
+      "sha": "0d0b7dad777831ea"
+    },
+    {
+      "path": "audio/w-top.mp3",
+      "bytes": 9020,
+      "sha": "9253b4ccfdb7d8dd"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 33660,
+      "sha": "061654f92ad5cabd"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 24864,
+      "sha": "e48b5f197f860134"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 39040,
+      "sha": "55fb571c29465841"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 22564,
+      "sha": "6318cf2deee68dfe"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 30816,
+      "sha": "b469a60adeacf494"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 16046,
+      "sha": "2b6945186d0add18"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 23344,
+      "sha": "0a5448b1b74e0d2c"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5218,
+      "sha": "4024064d1688e531"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

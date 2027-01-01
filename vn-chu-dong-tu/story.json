@@ -1,0 +1,508 @@
+{
+ "id": "vn-chu-dong-tu",
+ "pack": "lib-vn-chu-dong-tu",
+ "title": "Chu Dong Tu and the Princess",
+ "titleVi": "Chử Đồng Tử",
+ "emoji": "🏝️",
+ "level": "g3",
+ "origin": "Vietnamese legend \"Chu Dong Tu\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A kind heart is worth more than fine clothes.",
+  "vi": "Tấm lòng tốt quý hơn quần áo đẹp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cloth",
+   "vi": "tấm vải",
+   "img": "🧣",
+   "audio": "audio/w-cloth.mp3"
+  },
+  {
+   "word": "fish",
+   "vi": "cá",
+   "img": "🐟",
+   "audio": "audio/w-fish.mp3"
+  },
+  {
+   "word": "princess",
+   "vi": "công chúa",
+   "img": "👸",
+   "audio": "audio/w-princess.mp3"
+  },
+  {
+   "word": "sand",
+   "vi": "cát",
+   "img": "🏖️",
+   "audio": "audio/w-sand.mp3"
+  },
+  {
+   "word": "king",
+   "vi": "nhà vua",
+   "img": "🤴",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "market",
+   "vi": "cái chợ",
+   "img": "🏪",
+   "audio": "audio/w-market.mp3"
+  },
+  {
+   "word": "hat",
+   "vi": "cái nón",
+   "img": "👒",
+   "audio": "audio/w-hat.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "🎣 🧣 🏚️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story about Chu Dong Tu.",
+     "vi": "Người ta kể một chuyện xưa về Chử Đồng Tử.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He and his father are very poor fishermen.",
+     "vi": "Hai cha con anh làm nghề đánh cá, nghèo lắm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They have only one cloth to wear.",
+     "vi": "Hai người chỉ có chung một tấm vải.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When Father goes out, Father wears it.",
+     "vi": "Cha ra ngoài thì cha mặc.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the son goes out, the son wears it.",
+     "vi": "Con ra ngoài thì con mặc.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You take it,\" says Father.",
+     "vi": "\"Con mặc đi,\" cha bảo.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, you take it,\" says his son.",
+     "vi": "\"Không, cha mặc đi ạ,\" con đáp.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Father is old and very ill, and he dies.",
+     "vi": "Rồi người cha già yếu, đau ốm và qua đời.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The son lets his father keep the cloth for ever.",
+     "vi": "Người con để tấm vải theo cha mãi mãi.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🍃 🐟 ⛵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Dong Tu has only some leaves to wear.",
+     "vi": "Giờ Đồng Tử chỉ còn mấy tàu lá che thân.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All day, he stands in the river and catches fish.",
+     "vi": "Suốt ngày anh đứng dưới sông bắt cá.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water is cold, but it hides him well.",
+     "vi": "Nước lạnh, nhưng che cho anh khá kín.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, he hears drums. Boom, boom!",
+     "vi": "Một hôm, anh nghe tiếng trống. Boom, boom!",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A big boat with many flags is coming.",
+     "vi": "Một chiếc thuyền lớn rợp cờ đang tới.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is the boat of Princess Tien Dung!",
+     "vi": "Thuyền của công chúa Tiên Dung!",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no! I cannot meet a princess in leaves!\"",
+     "vi": "\"Chết rồi! Mặc lá thế này sao gặp công chúa được!\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He runs to the bank and hides under the sand.",
+     "vi": "Anh chạy vội lên bờ, vùi mình dưới cát.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "👸 💧 🏖️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The princess likes this quiet place.",
+     "vi": "Công chúa thích khúc sông yên tĩnh này.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her helpers put up a big curtain.",
+     "vi": "Người hầu quây một bức màn lớn.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside it, she washes her long black hair.",
+     "vi": "Sau màn, nàng gội mái tóc đen dài.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pours water again and again.",
+     "vi": "Nàng dội nước hết gáo này đến gáo khác.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water runs over the sand.",
+     "vi": "Nước chảy tràn trên cát.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, the sand moves away. She sees a nose!",
+     "vi": "Cát trôi dần. Nàng thấy một cái mũi!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she sees two eyes and a mouth.",
+     "vi": "Rồi thấy hai con mắt và một cái miệng.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good morning, Princess,\" says the mouth.",
+     "vi": "\"Chào công chúa ạ,\" cái miệng lên tiếng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why is there a man in my sand?\" she cries.",
+     "vi": "\"Sao trong cát của ta lại có người?\" nàng kêu lên.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "😊 💒 🤴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Her helpers bring him some clothes.",
+     "vi": "Người hầu đem quần áo đến cho anh.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dong Tu tells her about his father and the cloth.",
+     "vi": "Đồng Tử kể cho nàng chuyện cha và tấm vải.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The princess listens, and then she smiles.",
+     "vi": "Công chúa lắng nghe, rồi mỉm cười.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are poor, but you are very kind,\" she says.",
+     "vi": "\"Chàng nghèo, nhưng chàng rất có lòng,\" nàng nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon they become husband and wife.",
+     "vi": "Chẳng bao lâu, hai người nên vợ nên chồng.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king is very angry.",
+     "vi": "Vua cha giận lắm.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My daughter marries a man from the sand!\" he shouts.",
+     "vi": "\"Con gái ta lại lấy một gã chui từ cát lên!\" vua quát.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the two do not go back to the palace.",
+     "vi": "Thế là hai người không về cung nữa.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🏪 🧣 🤝",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They stay by the river and open a market.",
+     "vi": "Họ ở lại bên sông, mở một cái chợ.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They sell fish, rice and cloth.",
+     "vi": "Họ bán cá, gạo và vải.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are honest, so many boats stop there.",
+     "vi": "Họ buôn bán thật thà nên thuyền ghé rất đông.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They teach people how to trade well.",
+     "vi": "Họ dạy dân cách làm ăn buôn bán.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little market grows and grows.",
+     "vi": "Cái chợ nhỏ cứ thế lớn dần.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And what if a poor man has no shirt?",
+     "vi": "Còn người nghèo nào không có áo thì sao?",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dong Tu gives him two pieces of cloth.",
+     "vi": "Đồng Tử biếu ngay hai tấm vải.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One for you, and one for your son,\" he says.",
+     "vi": "\"Một tấm cho bác, một tấm cho con bác,\" anh nói.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "👒 🏰 ☁️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, a kind old man gives them a stick and a hat.",
+     "vi": "Một hôm, một cụ già tốt bụng cho họ cây gậy và cái nón.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One rainy night, they put the hat on the stick.",
+     "vi": "Một đêm mưa, họ cắm gậy, úp nón lên trên.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puff! The hat and stick become a great palace.",
+     "vi": "Puff! Nón và gậy hóa thành lâu đài nguy nga.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king is afraid and sends soldiers.",
+     "vi": "Vua lo sợ, bèn sai quân đến.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But at night, the palace flies up into the sky.",
+     "vi": "Nhưng ngay trong đêm, cả lâu đài bay lên trời.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Only a big pond is left there.",
+     "vi": "Chỉ còn lại một đầm nước lớn.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the king misses his daughter very much.",
+     "vi": "Lúc này vua nhớ con gái da diết.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People still have a festival for them.",
+     "vi": "Ngày nay, người ta vẫn mở hội tưởng nhớ hai vợ chồng.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-chu-dong-tu-q1",
+   "type": "choice",
+   "prompt": "What do Dong Tu and his father share?",
+   "promptVi": "Hai cha con Đồng Tử dùng chung cái gì?",
+   "img": "🧣",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "One hat"
+    },
+    {
+     "text": "One cloth"
+    },
+    {
+     "text": "One boat"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-chu-dong-tu-q2",
+   "type": "choice",
+   "prompt": "Where does Dong Tu hide?",
+   "promptVi": "Đồng Tử trốn ở đâu?",
+   "img": "🏖️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Under the sand"
+    },
+    {
+     "text": "Inside the boat"
+    },
+    {
+     "text": "Up a tree"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-chu-dong-tu-q3",
+   "type": "choice",
+   "prompt": "How does the princess find him?",
+   "promptVi": "Công chúa phát hiện ra anh thế nào?",
+   "img": "💧",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He sings a loud song."
+    },
+    {
+     "text": "A dog barks at him."
+    },
+    {
+     "text": "Her water washes the sand away."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-chu-dong-tu-q4",
+   "type": "choice",
+   "prompt": "What do the two open by the river?",
+   "promptVi": "Hai vợ chồng mở gì bên sông?",
+   "img": "🏪",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A market"
+    },
+    {
+     "text": "A school"
+    },
+    {
+     "text": "A zoo"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-chu-dong-tu-q5",
+   "type": "choice",
+   "prompt": "What happens to the palace at night?",
+   "promptVi": "Ban đêm lâu đài ra sao?",
+   "img": "🏰",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "It turns into a boat."
+    },
+    {
+     "text": "It falls into the sea."
+    },
+    {
+     "text": "It flies up into the sky."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

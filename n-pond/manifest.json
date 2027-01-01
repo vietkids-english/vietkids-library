@@ -1,0 +1,143 @@
+{
+  "id": "lib-n-pond",
+  "strand": "B",
+  "level": "g1",
+  "title": "Life in a Pond",
+  "titleVi": "Cuộc sống trong ao",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-pond",
+  "bytes": 335572,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 503,
+      "sha": "1081795d9b1f3e88"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 17901,
+      "sha": "2f570a22c68252d8"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 17613,
+      "sha": "7793a85402fdae74"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 27885,
+      "sha": "f36ba8c49a673116"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 17037,
+      "sha": "ae66250104223b2a"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 17421,
+      "sha": "d44526e6a36d2a3a"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18765,
+      "sha": "868562909a1d314a"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 21933,
+      "sha": "606d9193c2a93712"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14349,
+      "sha": "4ad313d2c4a6d481"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13773,
+      "sha": "4ce0addcbfe01ef0"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11181,
+      "sha": "b18476fb3160316a"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9453,
+      "sha": "1ded0feec93e70d5"
+    },
+    {
+      "path": "audio/w-dragonfly.mp3",
+      "bytes": 13628,
+      "sha": "dbd29c1b83e14010"
+    },
+    {
+      "path": "audio/w-duck.mp3",
+      "bytes": 8444,
+      "sha": "0fbdd5696f5c675b"
+    },
+    {
+      "path": "audio/w-fish.mp3",
+      "bytes": 9884,
+      "sha": "58f09c0b5fad17d0"
+    },
+    {
+      "path": "audio/w-frog.mp3",
+      "bytes": 10892,
+      "sha": "d227741afe97668b"
+    },
+    {
+      "path": "audio/w-lotus.mp3",
+      "bytes": 9884,
+      "sha": "e759ac347bd50155"
+    },
+    {
+      "path": "audio/w-pond.mp3",
+      "bytes": 10748,
+      "sha": "5c2aa65145e96668"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17798,
+      "sha": "b42a6aeec81c2ea0"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 17624,
+      "sha": "bf480e2e11071a51"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 6840,
+      "sha": "ce0c2d106aa5d332"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12330,
+      "sha": "6faec05706c0b578"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11264,
+      "sha": "b6888bad3389ee45"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 14578,
+      "sha": "6a03c6216a5dd369"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3844,
+      "sha": "2631e4e8e65d7b66"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

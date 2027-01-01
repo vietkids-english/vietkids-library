@@ -1,0 +1,148 @@
+{
+  "id": "lib-s-sun-star",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Sun Is a Star",
+  "titleVi": "Mặt Trời là một ngôi sao",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-sun-star",
+  "bytes": 398498,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 580,
+      "sha": "2b6dbe88ba6b6c15"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 19437,
+      "sha": "c4c9e1d316ac9135"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 18669,
+      "sha": "667052061c6d997e"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17517,
+      "sha": "52dc7eb2909bccfd"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 17229,
+      "sha": "6b53d3f02b3f8eb8"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 20973,
+      "sha": "30024273d02c3ad0"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 15597,
+      "sha": "5fde04c8fbad01d7"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 38157,
+      "sha": "31e971e791fb8373"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 28941,
+      "sha": "21911ed149b8b5b8"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 20589,
+      "sha": "2c0d9aa32fed2f70"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 24045,
+      "sha": "413d90dfd4de1aa4"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 8589,
+      "sha": "7cf56e66be31842f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13677,
+      "sha": "15764ae939fc5dfe"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12813,
+      "sha": "c644bf08d65187bd"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11661,
+      "sha": "ba2fbbd8e5618db3"
+    },
+    {
+      "path": "audio/w-far.mp3",
+      "bytes": 9164,
+      "sha": "e07dc6290c81d89c"
+    },
+    {
+      "path": "audio/w-heat.mp3",
+      "bytes": 9452,
+      "sha": "2282530be47f84f8"
+    },
+    {
+      "path": "audio/w-huge.mp3",
+      "bytes": 9308,
+      "sha": "3b34f4a5015e4c1c"
+    },
+    {
+      "path": "audio/w-light.mp3",
+      "bytes": 9452,
+      "sha": "6eaa72d3ecda0c5e"
+    },
+    {
+      "path": "audio/w-star.mp3",
+      "bytes": 10604,
+      "sha": "941481f38e6641cb"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9884,
+      "sha": "2cae30112dc7f012"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 29166,
+      "sha": "c39e5e7e00f77645"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 6080,
+      "sha": "847873eeea03da0d"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 14302,
+      "sha": "34a6c6cde4a8eb24"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18044,
+      "sha": "bd755dd0c7a48f15"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4568,
+      "sha": "ae0df64649ecfdab"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

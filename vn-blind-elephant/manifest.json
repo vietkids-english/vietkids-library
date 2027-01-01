@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-blind-elephant",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Blind Men and the Elephant",
+  "titleVi": "Thầy bói xem voi",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện ngụ ngôn Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-blind-elephant",
+  "bytes": 498034,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 529,
+      "sha": "3ecf9f09494257c9"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 44877,
+      "sha": "5230fd7c3d97a9cb"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 29709,
+      "sha": "57985bac1fef1c62"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 37293,
+      "sha": "ac0a2a41be70c37e"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 25485,
+      "sha": "cd141b714faf5cfb"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25581,
+      "sha": "0ae31f2bd06e06c2"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 19725,
+      "sha": "3b020ca0eb012450"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 32781,
+      "sha": "a5381b67e7a6ce9d"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29229,
+      "sha": "868fe1fd62c3e18b"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13197,
+      "sha": "c425d3be6c6648e4"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12141,
+      "sha": "f083334871185524"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 8781,
+      "sha": "470cb37c787996e1"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15117,
+      "sha": "2cdc734b9a0361ce"
+    },
+    {
+      "path": "audio/w-argue.mp3",
+      "bytes": 10604,
+      "sha": "be16dcd0f12ca53b"
+    },
+    {
+      "path": "audio/w-ear.mp3",
+      "bytes": 8732,
+      "sha": "ba2ac8daad1664f4"
+    },
+    {
+      "path": "audio/w-elephant.mp3",
+      "bytes": 11756,
+      "sha": "975351223200c08e"
+    },
+    {
+      "path": "audio/w-leg.mp3",
+      "bytes": 9596,
+      "sha": "c20c93e483669490"
+    },
+    {
+      "path": "audio/w-tail.mp3",
+      "bytes": 9740,
+      "sha": "3f93771875d276f5"
+    },
+    {
+      "path": "audio/w-trunk.mp3",
+      "bytes": 9884,
+      "sha": "2d8299fdbc5ed834"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 19256,
+      "sha": "58d91771e9c3c496"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 14764,
+      "sha": "bfa1913823d42242"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15442,
+      "sha": "d7369c8753a5709a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14066,
+      "sha": "1586d5bfbcd3a868"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 17408,
+      "sha": "eaff65e2228ff02e"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 35932,
+      "sha": "b1345c708e05b5ec"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 21804,
+      "sha": "2126b9c9620d95d4"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4605,
+      "sha": "de760e76b1b2340a"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-bath-time",
+  "strand": "A",
+  "level": "k",
+  "title": "Bath Time",
+  "titleVi": "Giờ tắm",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-bath-time",
+  "bytes": 270350,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 502,
+      "sha": "00f861e5b38addc8"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 9837,
+      "sha": "2a70e5c4c8fbae5a"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 12813,
+      "sha": "2f3bc18b55b1124c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 12813,
+      "sha": "984a7e4b54e121da"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 12429,
+      "sha": "b0f8290a0e454699"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15501,
+      "sha": "d320fab9835096f0"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 9933,
+      "sha": "e2727f5716f196fb"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 14061,
+      "sha": "61c55f4bc6fb0824"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11757,
+      "sha": "e3374d94abb9066a"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12429,
+      "sha": "1bcb0146043905be"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11277,
+      "sha": "89573e542446f73f"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12908,
+      "sha": "ab81a47c0c28e4b1"
+    },
+    {
+      "path": "audio/w-bath.mp3",
+      "bytes": 9740,
+      "sha": "26ac4dae683ded83"
+    },
+    {
+      "path": "audio/w-bubbles.mp3",
+      "bytes": 9884,
+      "sha": "af7129d072d403fc"
+    },
+    {
+      "path": "audio/w-clean.mp3",
+      "bytes": 11324,
+      "sha": "7f579869ea10ef04"
+    },
+    {
+      "path": "audio/w-soap.mp3",
+      "bytes": 9740,
+      "sha": "cb076fb90662a921"
+    },
+    {
+      "path": "audio/w-towel.mp3",
+      "bytes": 9452,
+      "sha": "2b05a5536592ab8f"
+    },
+    {
+      "path": "audio/w-wash.mp3",
+      "bytes": 10604,
+      "sha": "12edb709acd35180"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 9084,
+      "sha": "5e97cd349f46af62"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15376,
+      "sha": "1921d1491aa9ff26"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 13998,
+      "sha": "0984ca35653c2c2c"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15670,
+      "sha": "9c038242f4642966"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 8674,
+      "sha": "bc038068e1b6ee0d"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 6986,
+      "sha": "8e95e4e40e51c838"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3558,
+      "sha": "a1d2febb5bc836c2"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

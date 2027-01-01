@@ -1,0 +1,606 @@
+{
+ "id": "an-turtle-journey",
+ "pack": "lib-an-turtle-journey",
+ "title": "Nana's Long Swim",
+ "titleVi": "Chuyến bơi dài của Nana",
+ "emoji": "🌊",
+ "level": "g4",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The sea is home for many lives; a small kind act can help a turtle come back.",
+  "vi": "Biển là nhà của muôn loài; một việc tốt nhỏ có thể giúp rùa quay về.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "turtle",
+   "vi": "con rùa",
+   "img": "🐢",
+   "audio": "audio/w-turtle.mp3"
+  },
+  {
+   "word": "beach",
+   "vi": "bãi biển",
+   "img": "🏖️",
+   "audio": "audio/w-beach.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "con sóng",
+   "img": "🌊",
+   "audio": "audio/w-wave.mp3"
+  },
+  {
+   "word": "seaweed",
+   "vi": "rong biển",
+   "img": "🌿",
+   "audio": "audio/w-seaweed.mp3"
+  },
+  {
+   "word": "seagrass",
+   "vi": "cỏ biển",
+   "img": "🌱",
+   "audio": "audio/w-seagrass.mp3"
+  },
+  {
+   "word": "net",
+   "vi": "tấm lưới",
+   "img": "🕸️",
+   "audio": "audio/w-net.mp3"
+  },
+  {
+   "word": "map",
+   "vi": "tấm bản đồ",
+   "img": "🗺️",
+   "audio": "audio/w-map.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "ocean",
+   "art": "🥚 🐢 🔦 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was night on a beach in Con Dao. The moon was round and bright.",
+     "vi": "Đêm trên một bãi biển ở Côn Đảo. Trăng tròn vành vạnh, sáng rực.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Under the sand, something moved. An egg cracked. Then another!",
+     "vi": "Dưới cát có gì đó cựa quậy. Một quả trứng nứt. Rồi thêm quả nữa!",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A tiny turtle pushed her head out. Her name was Nana.",
+     "vi": "Một cô rùa tí xíu nhô đầu lên. Tên cô là Nana.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A young ranger called Hoa was watching nearby.",
+     "vi": "Cô kiểm lâm trẻ tên Hoa đang trông chừng gần đó.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She had moved these eggs to a safe place two months before.",
+     "vi": "Hai tháng trước, chính cô đã chuyển ổ trứng này đến chỗ an toàn.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa put her hand over her torch. \"Bright lights confuse them,\" she whispered.",
+     "vi": "Cô Hoa lấy tay che đèn pin. \"Đèn sáng làm chúng lạc đường,\" cô thì thầm.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go to the light on the water, little one,\" she said softly.",
+     "vi": "\"Đi về phía ánh sáng trên mặt nước nhé, bé con,\" cô dịu dàng nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nana wiggled her flippers and set off.",
+     "vi": "Nana vẫy vẫy đôi chân chèo rồi lên đường.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🦀 🌊 🐢 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sea looked very far away. The sand was full of holes.",
+     "vi": "Biển sao mà xa thế. Bãi cát lại đầy hố.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nana fell into a footprint and waved her flippers in the air.",
+     "vi": "Nana ngã vào một dấu chân, bốn chân chèo khua khua trên không.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Up you go,\" she told herself, and climbed out.",
+     "vi": "\"Dậy nào,\" cô tự bảo, rồi lại bò lên.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A red crab ran at her with its big claws.",
+     "vi": "Một chú cua đỏ giương đôi càng to lao tới.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nana hurried, hurried, and the crab missed by a little.",
+     "vi": "Nana cuống quýt bò, và con cua chộp hụt trong gang tấc.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a wave came. It picked her up and carried her away.",
+     "vi": "Rồi một con sóng ập đến, nhấc bổng cô lên và cuốn đi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She swam and swam for days. She did not stop to sleep much.",
+     "vi": "Cô bơi, bơi mãi mấy ngày liền, chẳng mấy khi dừng lại ngủ.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Under her shell, a little food from the egg gave her energy.",
+     "vi": "Trong bụng cô còn chút thức ăn từ quả trứng, tiếp thêm sức.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🌿 🦐 🐟 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, she found a big clump of floating seaweed.",
+     "vi": "Cuối cùng, cô gặp một đám rong biển to đang trôi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was like a little island, with a hundred small neighbours.",
+     "vi": "Nó như một hòn đảo tí hon, có hàng trăm hàng xóm bé nhỏ.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were tiny crabs, shrimp and fish eggs.",
+     "vi": "Nào cua con, nào tôm tép, nào trứng cá.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Young green turtles eat many things, so Nana ate and ate.",
+     "vi": "Rùa xanh còn nhỏ ăn đủ thứ, nên Nana ăn lấy ăn để.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, a huge shadow came from below.",
+     "vi": "Một hôm, một cái bóng khổng lồ trồi lên từ bên dưới.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a big fish with a mouth like a cave.",
+     "vi": "Đó là một con cá lớn, miệng há như cái hang.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't move,\" Nana thought. She stayed as still as a brown leaf.",
+     "vi": "\"Đừng động đậy,\" Nana nghĩ. Cô nằm im như một chiếc lá nâu.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fish looked and looked, and then it swam away.",
+     "vi": "Cá nhìn mãi, nhìn mãi rồi bỏ đi.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🛍️ 🪼 🐢 ~😣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Years went by. Nana grew bigger, and her shell grew strong.",
+     "vi": "Năm tháng trôi qua. Nana lớn dần, cái mai cứng cáp hơn.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One afternoon, she saw something white and soft in the water.",
+     "vi": "Một chiều, cô thấy trong nước có vật gì trắng trắng, mềm mềm.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A jellyfish!\" she thought. \"What a lovely snack!\"",
+     "vi": "\"Sứa kìa!\" cô nghĩ. \"Bữa ăn vặt ngon quá!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She bit it, but it did not taste like jellyfish at all.",
+     "vi": "Cô đớp một cái, nhưng chẳng có vị sứa chút nào.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a plastic bag, and it stuck in her mouth.",
+     "vi": "Đó là cái túi ni lông, và nó mắc trong miệng cô.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nana coughed and shook her head. She could not swallow it.",
+     "vi": "Nana ho sặc sụa, lắc đầu quầy quậy. Cô nuốt không được.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pushed with her flipper, again and again.",
+     "vi": "Cô lấy chân chèo đẩy ra, đẩy mãi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, out it came. \"I will never eat that again!\" she thought.",
+     "vi": "Cuối cùng cái túi bật ra. \"Từ nay chừa nhé!\" cô nghĩ.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🌱 🐢 🐢 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, she came to a green meadow under the sea. It was seagrass.",
+     "vi": "Sau đó, cô tới một cánh đồng xanh dưới đáy biển. Đó là cỏ biển.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old turtle was eating there, very slowly.",
+     "vi": "Một cụ rùa đang thong thả gặm cỏ ở đó.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why are you eating leaves?\" asked Nana. \"Don't you like shrimp?\"",
+     "vi": "\"Sao cụ lại ăn lá?\" Nana hỏi. \"Cụ không thích tôm à?\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grown-up green turtles love grass,\" said the old one.",
+     "vi": "\"Rùa xanh lớn thì mê cỏ,\" cụ rùa đáp.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cut the leaves short, and new ones grow back fresh.\"",
+     "vi": "\"Gặm lá cho ngắn thì lá non lại mọc lên xanh tốt.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So we feed ourselves and look after the meadow?\" said Nana.",
+     "vi": "\"Vậy là mình vừa ăn no, vừa chăm đồng cỏ ạ?\" Nana hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Exactly,\" said the old turtle. \"And many fish live here too.\"",
+     "vi": "\"Đúng thế,\" cụ rùa nói. \"Bao nhiêu cá cũng sống ở đây.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nana took her first bite. It was crunchy and very good.",
+     "vi": "Nana gặm miếng đầu tiên. Giòn giòn, ngon tuyệt.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🕸️ 🚤 👨 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One evening, Nana swam into something she could not see.",
+     "vi": "Một buổi tối, Nana bơi đụng vào một thứ mà cô không nhìn thấy.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a fishing net. The more she kicked, the tighter it held.",
+     "vi": "Đó là tấm lưới. Cô càng đạp, lưới càng siết.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Turtles breathe air, so she had to reach the top soon.",
+     "vi": "Rùa thở bằng không khí, nên cô phải ngoi lên thật nhanh.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A small boat came. \"Dad, look! A turtle!\" shouted a boy.",
+     "vi": "Một chiếc thuyền nhỏ đến gần. \"Bố ơi, nhìn kìa! Rùa!\" một cậu bé hét.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This net cost a lot of money,\" said the fisherman slowly.",
+     "vi": "\"Lưới này tốn nhiều tiền lắm,\" ông bố chậm rãi nói.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at Nana, and then he took out his knife.",
+     "vi": "Ông nhìn Nana, rồi rút con dao ra.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nets can be mended,\" he said, and he cut her free.",
+     "vi": "\"Lưới rách còn vá được,\" ông nói, rồi cắt lưới thả cô.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy waved until she was gone.",
+     "vi": "Cậu bé vẫy tay mãi đến khi cô lặn mất.",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🗺️ 🧭 🏖️ 👩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After about thirty years, Nana felt something inside her.",
+     "vi": "Chừng ba mươi năm sau, trong người Nana có gì đó thôi thúc.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was like a map. The Earth's magnetic field helped her find the way.",
+     "vi": "Nó như một tấm bản đồ. Từ trường Trái Đất giúp cô tìm đường.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Home,\" thought Nana. \"I must go home.\"",
+     "vi": "\"Về nhà,\" Nana nghĩ. \"Mình phải về nhà thôi.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She said goodbye to the green meadow and the slow old turtle.",
+     "vi": "Cô chào đồng cỏ xanh và cụ rùa chậm chạp.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She swam hundreds of kilometres, back to the sea where she was born.",
+     "vi": "Cô bơi hàng trăm cây số, trở về vùng biển nơi mình nở ra.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She passed boats, rocks and schools of silver fish.",
+     "vi": "Cô bơi qua thuyền bè, ghềnh đá và những đàn cá bạc.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, one dark night, she saw the thin moon over Con Dao.",
+     "vi": "Cuối cùng, một đêm tối trời, cô thấy trăng mỏng trên Côn Đảo.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "ocean",
+   "art": "🏖️ 🥚 🐢 👩 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Only female turtles come back to land. Slowly, Nana crawled up the beach.",
+     "vi": "Chỉ rùa cái mới lên bờ. Nana chậm chạp bò lên bãi cát.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her body felt very heavy, because she was not in the water now.",
+     "vi": "Người cô nặng trịch, vì không còn được nước đỡ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With her back flippers, she dug a deep hole for her eggs.",
+     "vi": "Cô dùng hai chân sau đào một cái hố sâu để đẻ trứng.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One by one, the round white eggs dropped in, like little balls.",
+     "vi": "Từng quả trứng trắng tròn rơi xuống, như những quả bóng nhỏ.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A grey-haired ranger waited quietly. It was Hoa!",
+     "vi": "Một cô kiểm lâm tóc đã bạc lặng lẽ đợi. Đó là cô Hoa!",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa counted the eggs and moved them to a safe place.",
+     "vi": "Cô Hoa đếm trứng rồi chuyển đến nơi an toàn.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Two months later, the sand moved again. Hoa covered her torch.",
+     "vi": "Hai tháng sau, cát lại cựa quậy. Cô Hoa che đèn pin.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go to the light on the water,\" she whispered.",
+     "vi": "\"Đi về phía ánh sáng trên mặt nước nhé,\" cô thì thầm.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-turtle-journey-q1",
+   "type": "choice",
+   "prompt": "Why did Hoa cover her torch?",
+   "promptVi": "Vì sao cô Hoa che đèn pin?",
+   "img": "🔦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Bright lights confuse baby turtles."
+    },
+    {
+     "text": "The torch was broken."
+    },
+    {
+     "text": "She wanted to sleep."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "an-turtle-journey-q2",
+   "type": "choice",
+   "prompt": "Where did little Nana hide and eat?",
+   "promptVi": "Nana bé xíu trốn và kiếm ăn ở đâu?",
+   "img": "🌿",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In floating seaweed."
+    },
+    {
+     "text": "Under the sand."
+    },
+    {
+     "text": "In a fishing boat."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "an-turtle-journey-q3",
+   "type": "choice",
+   "prompt": "Why did Nana bite the plastic bag?",
+   "promptVi": "Vì sao Nana đớp cái túi ni lông?",
+   "img": "🛍️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The old turtle told her to."
+    },
+    {
+     "text": "It smelled like grass."
+    },
+    {
+     "text": "It looked like a jellyfish."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-turtle-journey-q4",
+   "type": "choice",
+   "prompt": "How does eating seagrass help the meadow?",
+   "promptVi": "Ăn cỏ biển giúp đồng cỏ thế nào?",
+   "img": "🌱",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The fish go away."
+    },
+    {
+     "text": "The water gets warmer."
+    },
+    {
+     "text": "New fresh leaves grow back."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-turtle-journey-q5",
+   "type": "choice",
+   "prompt": "How did Nana find her way home?",
+   "promptVi": "Nana tìm đường về bằng gì?",
+   "img": "🗺️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "With the Earth's magnetic field."
+    },
+    {
+     "text": "With a paper map."
+    },
+    {
+     "text": "By following a boat."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "animal"
+}

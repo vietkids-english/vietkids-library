@@ -1,0 +1,153 @@
+{
+  "id": "lib-wh-sneeze",
+  "strand": "B",
+  "level": "g1",
+  "title": "Why Do We Sneeze?",
+  "titleVi": "Vì sao chúng ta hắt hơi?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-sneeze",
+  "bytes": 477076,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 564,
+      "sha": "d467f95c0929c734"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 31917,
+      "sha": "4cff919e40a13414"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 33069,
+      "sha": "afd522ddfd449754"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 30765,
+      "sha": "51cac173591669ae"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 32493,
+      "sha": "d92104d5862805b0"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 30573,
+      "sha": "73de4e76c93637ba"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 17133,
+      "sha": "a2908cdd57b00aec"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 22029,
+      "sha": "18a0808a0853d7e3"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 16749,
+      "sha": "68aa1f5a8842dcfa"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 37005,
+      "sha": "37548cb6333f5787"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12813,
+      "sha": "608c5d7d593860b8"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11757,
+      "sha": "772087311c1000ee"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12429,
+      "sha": "4eb93c902ea13e01"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11757,
+      "sha": "fd98d4fb726e0841"
+    },
+    {
+      "path": "audio/w-dust.mp3",
+      "bytes": 9884,
+      "sha": "82bbab200203d8fe"
+    },
+    {
+      "path": "audio/w-elbow.mp3",
+      "bytes": 10460,
+      "sha": "6b0922c2efd5b12e"
+    },
+    {
+      "path": "audio/w-goosebumps.mp3",
+      "bytes": 11900,
+      "sha": "c9462d7f376c6373"
+    },
+    {
+      "path": "audio/w-hiccup.mp3",
+      "bytes": 8732,
+      "sha": "340bf031dd0870a9"
+    },
+    {
+      "path": "audio/w-nose.mp3",
+      "bytes": 10316,
+      "sha": "19fcfb1140ca2d6e"
+    },
+    {
+      "path": "audio/w-sneeze.mp3",
+      "bytes": 11324,
+      "sha": "d3fd455551dcb771"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 14682,
+      "sha": "b2839eb316121344"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13604,
+      "sha": "6fd7934900cb576a"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 26306,
+      "sha": "e8f70f11030ca41a"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15924,
+      "sha": "6ad5e4ba94b44780"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 10952,
+      "sha": "65d326e75376c461"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 27162,
+      "sha": "14240c861493fcc7"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4777,
+      "sha": "e2cf672237e77080"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

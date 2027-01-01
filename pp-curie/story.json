@@ -1,0 +1,484 @@
+{
+ "id": "pp-curie",
+ "pack": "lib-pp-curie",
+ "title": "Marie Curie, the Glowing Scientist",
+ "titleVi": "Marie Curie, nhà khoa học tỏa sáng",
+ "emoji": "⚗️",
+ "level": "g3",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Keep learning, even when it is hard. What you learn can help many people.",
+  "vi": "Hãy cứ học, dù có khó khăn. Điều con học được có thể giúp rất nhiều người.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "chair",
+   "vi": "cái ghế",
+   "img": "💺",
+   "audio": "audio/w-chair.mp3"
+  },
+  {
+   "word": "sister",
+   "vi": "chị gái",
+   "img": "👭",
+   "audio": "audio/w-sister.mp3"
+  },
+  {
+   "word": "cold",
+   "vi": "lạnh",
+   "img": "🥶",
+   "audio": "audio/w-cold.mp3"
+  },
+  {
+   "word": "stir",
+   "vi": "khuấy",
+   "img": "🥄",
+   "audio": "audio/w-stir.mp3"
+  },
+  {
+   "word": "glow",
+   "vi": "phát sáng",
+   "img": "✨",
+   "audio": "audio/w-glow.mp3"
+  },
+  {
+   "word": "prize",
+   "vi": "giải thưởng",
+   "img": "🏅",
+   "audio": "audio/w-prize.mp3"
+  },
+  {
+   "word": "bone",
+   "vi": "xương",
+   "img": "🦴",
+   "audio": "audio/w-bone.mp3"
+  },
+  {
+   "word": "notebook",
+   "vi": "quyển vở",
+   "img": "📓",
+   "audio": "audio/w-notebook.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "📖 💺 💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Little Maria lived in Poland. She loved books very much.",
+     "vi": "Cô bé Maria sống ở Ba Lan. Cô mê sách lắm.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People tell a funny story about her.",
+     "vi": "Người ta kể một chuyện vui về cô.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Maria sat at the table with a book.",
+     "vi": "Một hôm, Maria ngồi đọc sách bên bàn.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her sisters and her cousin put chairs all around her.",
+     "vi": "Các chị và người em họ xếp ghế quanh cô.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One chair, two chairs, then a tall pile of chairs!",
+     "vi": "Một ghế, hai ghế, rồi cả một chồng ghế cao!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maria did not see them. She read and read.",
+     "vi": "Maria chẳng hay biết. Cô cứ đọc, đọc mãi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, she finished her page and stood up.",
+     "vi": "Cuối cùng, đọc xong trang, cô đứng dậy.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom! All the chairs fell down!",
+     "vi": "Boom! Cả chồng ghế đổ nhào!",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👭 🤝 💰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Maria grew up, and she wanted to study more.",
+     "vi": "Maria lớn lên và muốn học nữa.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But girls could not go to university there.",
+     "vi": "Nhưng ở đó, con gái không được vào đại học.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her big sister Bronya wanted to be a doctor.",
+     "vi": "Chị Bronya của cô thì muốn làm bác sĩ.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sisters did not have much money.",
+     "vi": "Hai chị em không có nhiều tiền.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So they made a promise.",
+     "vi": "Thế là họ hứa với nhau.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You study first,\" said Maria. \"I will work and help you.\"",
+     "vi": "\"Chị học trước đi,\" Maria nói. \"Em đi làm giúp chị.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I will help you,\" said Bronya.",
+     "vi": "\"Sau đó chị sẽ giúp em,\" Bronya đáp.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Maria worked for years, and both sisters kept the promise.",
+     "vi": "Maria đi làm nhiều năm, và hai chị em đều giữ lời.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🗼 🥶 🧥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, Maria went to Paris. In France, people called her Marie.",
+     "vi": "Cuối cùng Maria cũng tới Paris. Ở Pháp, mọi người gọi cô là Marie.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her room was very small and very cold.",
+     "vi": "Phòng của cô bé tí và lạnh buốt.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, she put on all her clothes to sleep.",
+     "vi": "Đêm ngủ, cô khoác hết quần áo lên người.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She wore her dresses, her coat and her socks.",
+     "vi": "Nào váy, nào áo khoác, nào tất.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looked like a big round bun.",
+     "vi": "Trông cô như một cái bánh bao tròn vo.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sometimes she forgot to eat.",
+     "vi": "Có lúc cô quên cả ăn.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But she was happy, because she could study.",
+     "vi": "Nhưng cô vui, vì được đi học.",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🥄 ✨ ⛰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In Paris, Marie met a scientist, Pierre Curie. They got married.",
+     "vi": "Ở Paris, Marie gặp nhà khoa học Pierre Curie. Hai người cưới nhau.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They worked in an old shed. Rain came through the roof.",
+     "vi": "Họ làm việc trong một nhà kho cũ. Mái dột tong tỏng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All day, they stirred big pots of black rock.",
+     "vi": "Cả ngày họ khuấy những nồi to đầy đá đen nghiền.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Stir, stir, stir! Marie's arms were very tired.",
+     "vi": "Khuấy, khuấy, khuấy! Tay Marie mỏi nhừ.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They found two new things, polonium and radium.",
+     "vi": "Họ tìm ra hai chất mới là poloni và rađi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Marie named polonium after Poland, her home.",
+     "vi": "Marie đặt tên poloni theo Ba Lan, quê hương mình.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Radium could glow softly in the dark.",
+     "vi": "Rađi phát sáng mờ mờ trong bóng tối.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏅 🚐 🦴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Marie won a Nobel Prize, a very famous prize.",
+     "vi": "Marie được giải Nobel, một giải thưởng rất danh giá.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, she won one more!",
+     "vi": "Về sau, bà lại được thêm một giải nữa!",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a war came. Many soldiers were hurt.",
+     "vi": "Rồi chiến tranh nổ ra. Nhiều người lính bị thương.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Doctors needed to see inside their bodies.",
+     "vi": "Bác sĩ cần nhìn được bên trong cơ thể họ.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So Marie put X-ray machines into cars.",
+     "vi": "Thế là Marie đặt máy chụp X-quang lên ô tô.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cars went to the soldiers.",
+     "vi": "Những chiếc xe chạy đến chỗ thương binh.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With X-rays, doctors could find broken bones.",
+     "vi": "Nhờ tia X, bác sĩ tìm ra những chỗ xương gãy.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Marie learned to drive, too, and went to help.",
+     "vi": "Marie còn học lái xe và đến tận nơi giúp.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📓 📦 💺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At that time, nobody knew that radium was dangerous.",
+     "vi": "Thời ấy, chưa ai biết rađi nguy hiểm.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, scientists know, and they are very careful.",
+     "vi": "Ngày nay các nhà khoa học đã biết nên rất cẩn thận.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Marie's notebooks are still in special boxes.",
+     "vi": "Vở ghi chép của bà vẫn nằm trong những chiếc hộp đặc biệt.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People must be very careful when they open them.",
+     "vi": "Muốn mở ra, người ta phải hết sức cẩn thận.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Think of little Maria and her chairs again.",
+     "vi": "Hãy nhớ lại cô bé Maria và chồng ghế.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Chairs could fall. Rain could drip. Nights could be icy.",
+     "vi": "Ghế có thể đổ. Mưa có thể dột. Đêm có thể lạnh buốt.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But nothing could stop her reading!",
+     "vi": "Nhưng chẳng gì ngăn được cô đọc sách!",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-curie-q1",
+   "type": "choice",
+   "prompt": "What falls down when Maria stands up?",
+   "promptVi": "Maria đứng dậy thì cái gì đổ?",
+   "img": "💺",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A big tree"
+    },
+    {
+     "text": "A pile of hats"
+    },
+    {
+     "text": "A pile of chairs"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-curie-q2",
+   "type": "choice",
+   "prompt": "What do the two sisters promise?",
+   "promptVi": "Hai chị em hứa điều gì?",
+   "img": "👭",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To stop reading"
+    },
+    {
+     "text": "To help each other study"
+    },
+    {
+     "text": "To buy a farm"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-curie-q3",
+   "type": "choice",
+   "prompt": "How does Marie stay warm at night?",
+   "promptVi": "Ban đêm Marie giữ ấm thế nào?",
+   "img": "🥶",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "She puts on all her clothes."
+    },
+    {
+     "text": "She runs around all night."
+    },
+    {
+     "text": "She sleeps by a hot stove."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-curie-q4",
+   "type": "choice",
+   "prompt": "What can radium do in the dark?",
+   "promptVi": "Trong bóng tối, rađi làm được gì?",
+   "img": "✨",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It can sing."
+    },
+    {
+     "text": "It can fly."
+    },
+    {
+     "text": "It can glow."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-curie-q5",
+   "type": "choice",
+   "prompt": "What do doctors find with X-rays?",
+   "promptVi": "Bác sĩ dùng tia X để tìm gì?",
+   "img": "🦴",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Lost shoes"
+    },
+    {
+     "text": "New chairs"
+    },
+    {
+     "text": "Broken bones"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

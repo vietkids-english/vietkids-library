@@ -1,0 +1,681 @@
+{
+ "id": "eighty-days-7",
+ "pack": "lib-eighty-days-7",
+ "title": "Eighty Days 7: The Train and the Sledge",
+ "titleVi": "80 ngày vòng quanh thế giới 7: Đoàn tàu và chiếc xe trượt",
+ "emoji": "🛷",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1872)",
+ "originVi": "Tiểu thuyết của Jules Verne (1872) · Chương 7",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A good person does not leave a friend behind.",
+  "vi": "Người tốt không bỏ bạn lại phía sau.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "robber",
+   "vi": "tên cướp",
+   "img": "🦹‍♂️",
+   "audio": "audio/w-robber.mp3"
+  },
+  {
+   "word": "fort",
+   "vi": "đồn lính",
+   "img": "🏰",
+   "audio": "audio/w-fort.mp3"
+  },
+  {
+   "word": "soldier",
+   "vi": "người lính",
+   "img": "🪖",
+   "audio": "audio/w-soldier.mp3"
+  },
+  {
+   "word": "wagon",
+   "vi": "toa tàu",
+   "img": "🚃",
+   "audio": "audio/w-wagon.mp3"
+  },
+  {
+   "word": "blanket",
+   "vi": "cái chăn",
+   "img": "🛏️",
+   "audio": "audio/w-blanket.mp3"
+  },
+  {
+   "word": "sledge",
+   "vi": "xe trượt tuyết",
+   "img": "🛷",
+   "audio": "audio/w-sledge.mp3"
+  },
+  {
+   "word": "sail",
+   "vi": "cánh buồm",
+   "img": "⛵",
+   "audio": "audio/w-sail.mp3"
+  },
+  {
+   "word": "wolf",
+   "vi": "chó sói",
+   "img": "🐺",
+   "audio": "audio/w-wolf.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "snow",
+   "art": "🚂 🦹 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The train crossed the broken bridge just in time. But the American plains had another surprise.",
+     "vi": "Đoàn tàu vượt qua cây cầu hỏng vừa kịp lúc. Nhưng đồng bằng nước Mỹ còn một bất ngờ nữa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the seventh of December, Mr. Fogg was playing cards. Suddenly, there were wild shouts outside.",
+     "vi": "Ngày mùng bảy tháng Mười Hai, ông Fogg đang chơi bài. Bỗng bên ngoài vang lên tiếng hò hét ầm ĩ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Train robbers!\" cried a passenger.",
+     "vi": "\"Cướp tàu!\" một hành khách kêu lên.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A gang of masked men on horses raced beside the train. Some jumped onto the wagons.",
+     "vi": "Một băng cướp bịt mặt cưỡi ngựa phi song song với tàu. Vài tên nhảy lên các toa.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The passengers fought back bravely. Mr. Fogg stood by the door, as calm as ever.",
+     "vi": "Hành khách dũng cảm chống trả. Ông Fogg đứng chắn cửa, điềm tĩnh như mọi khi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stay under the seat, Madam,\" he said.",
+     "vi": "\"Cô ở yên dưới gầm ghế nhé,\" ông nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Aouda, and she picked up a heavy teapot. \"I can help.\"",
+     "vi": "\"Không,\" Aouda nói và vớ lấy cái ấm trà nặng trịch. \"Tôi giúp được.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🚂 ⚙️ 🏰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then something terrible happened. The robbers hit the engineer on the head, and he fell down.",
+     "vi": "Rồi một chuyện khủng khiếp xảy ra. Bọn cướp đánh vào đầu người lái tàu, khiến anh ngất xỉu.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now nobody was driving the train! It went faster and faster.",
+     "vi": "Giờ chẳng còn ai lái tàu! Nó chạy mỗi lúc một nhanh.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There is a fort at the next station,\" shouted a train worker. \"Soldiers live there.",
+     "vi": "\"Ga tới có một đồn lính,\" một nhân viên trên tàu hét. \"Lính đóng ở đó.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If we stop at the fort, we are saved. If we fly past it, the robbers will take everything.\"",
+     "vi": "Dừng được ở đồn là thoát. Lướt qua luôn thì bọn cướp sẽ vơ sạch.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then the engine must go without us,\" said Passepartout.",
+     "vi": "\"Vậy phải cho đầu máy chạy một mình, không kéo theo chúng ta,\" Passepartout nói.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Before anyone could stop him, he opened the door and slipped out into the icy wind.",
+     "vi": "Chưa ai kịp cản, anh đã mở cửa, luồn ra ngoài trong gió buốt.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🤸 🚃 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Under the wagons, the noise was like a hundred drums. The snowy ground rushed past, very close to his nose.",
+     "vi": "Dưới gầm toa, tiếng ồn như trăm cái trống. Mặt đất phủ tuyết vùn vụt trôi qua, sát ngay mũi anh.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, circus,\" said Passepartout, and he held on to the chains like a monkey.",
+     "vi": "\"Cảm ơn gánh xiếc nhé,\" Passepartout nói, rồi bám vào xích thoăn thoắt như khỉ.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One wagon. Two wagons. Three. His fingers were so cold that he could not feel them.",
+     "vi": "Một toa. Hai toa. Ba toa. Ngón tay anh cóng đến mất cảm giác.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, he reached the engine. He pulled the big iron pin with all his strength.",
+     "vi": "Cuối cùng anh đến được đầu máy. Anh dồn hết sức kéo cái chốt sắt to.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Clank! The engine ran away alone. The wagons went slower, slower, and stopped just outside the fort.",
+     "vi": "Cạch! Đầu máy chạy vụt đi một mình. Các toa chậm dần, chậm dần, rồi dừng ngay ngoài đồn lính.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🪖 ❓ 😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The soldiers ran out with loud shouts, and the robbers rode away at once.",
+     "vi": "Lính trong đồn hò reo chạy ra, bọn cướp vội phóng ngựa chuồn mất.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone climbed down. Aouda looked left and right. \"Where is Passepartout?\"",
+     "vi": "Mọi người xuống tàu. Aouda nhìn trái nhìn phải. \"Anh Passepartout đâu?\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A man with a hurt arm answered her. \"The robbers took him, and two other passengers.\"",
+     "vi": "Một người bị thương ở tay đáp: \"Bọn cướp bắt anh ấy đi rồi, cùng hai hành khách nữa.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Another train arrived from the west. It was going east, and it would leave in a few minutes.",
+     "vi": "Một đoàn tàu khác từ phía tây đến. Tàu đi về hướng đông, vài phút nữa sẽ chạy.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You must take it, or you will lose your bet,\" said Fix.",
+     "vi": "\"Ông phải đi chuyến này, không thì thua cược,\" Fix nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg was silent for a moment. Then he buttoned his coat.",
+     "vi": "Ông Fogg im lặng giây lát. Rồi ông cài khuy áo khoác.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "❤️ 🪖 🌨️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I will go and find him,\" said Mr. Fogg.",
+     "vi": "\"Tôi sẽ đi tìm anh ấy,\" ông Fogg nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir!\" cried Fix. \"You will lose the train. You will lose your money. You may lose everything!\"",
+     "vi": "\"Ông ơi!\" Fix kêu. \"Ông sẽ lỡ tàu. Ông sẽ mất tiền. Ông có thể mất sạch!\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He did not think about that when he crawled under the train,\" said Mr. Fogg.",
+     "vi": "\"Lúc bò dưới gầm tàu, anh ấy đâu có nghĩ đến chuyện đó,\" ông Fogg đáp.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He went to the captain of the fort. \"Three men are in danger. Will your soldiers come with me?\"",
+     "vi": "Ông đến gặp viên đại úy trong đồn. \"Ba người đang gặp nguy. Lính của ông đi cùng tôi chứ?\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thirty soldiers stepped forward.",
+     "vi": "Ba mươi người lính bước lên.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aouda held his hand for a second. \"Come back,\" she said.",
+     "vi": "Aouda nắm tay ông một thoáng. \"Ông nhớ trở về,\" cô nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am never late,\" said Mr. Fogg, and he walked into the snow.",
+     "vi": "\"Tôi không bao giờ trễ hẹn,\" ông Fogg nói, rồi bước vào màn tuyết.",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🌙 ❄️ 🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The other train left without them. Fix watched its red light disappear.",
+     "vi": "Đoàn tàu kia chạy đi, bỏ họ ở lại. Fix nhìn theo đốm đèn đỏ khuất dần.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was free to go. He could wait for Mr. Fogg in England, in a warm bed. But he stayed.",
+     "vi": "Ông ta hoàn toàn có thể đi. Ông ta có thể về Anh đợi ông Fogg, nằm trong chăn ấm. Nhưng ông ta ở lại.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why did I let him go alone?\" he muttered. \"He is a thief! Perhaps he will run away.\"",
+     "vi": "\"Sao mình lại để ông ta đi một mình?\" ông ta lẩm bẩm. \"Ông ta là trộm cơ mà! Biết đâu trốn mất.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he was quiet for a long time. \"But would a thief go to save his servant?\"",
+     "vi": "Rồi ông ta lặng thinh hồi lâu. \"Nhưng có tên trộm nào lại đi cứu người hầu không?\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aouda sat by the window all night, wrapped in a blanket. The snow fell and fell.",
+     "vi": "Aouda ngồi bên cửa sổ suốt đêm, người quấn chăn. Tuyết rơi mãi, rơi mãi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every small noise made her stand up.",
+     "vi": "Chỉ một tiếng động nhỏ cũng làm cô bật dậy.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🌅 🪖 🤗",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At dawn, there were shapes in the white mist. Aouda ran outside without her blanket.",
+     "vi": "Trời hửng sáng, trong màn sương trắng hiện ra những bóng người. Aouda chạy ra ngoài, quên cả chăn.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First came the soldiers. Then came two tired passengers.",
+     "vi": "Đi đầu là những người lính. Tiếp đến là hai hành khách mệt lử.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Last of all came Mr. Fogg. Beside him walked Passepartout, with a torn shirt and a very big smile.",
+     "vi": "Sau cùng là ông Fogg. Đi bên cạnh là Passepartout, áo rách bươm, miệng cười toe toét.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I knocked down three robbers,\" said Passepartout. \"Well, two. The third one slipped on the ice.\"",
+     "vi": "\"Tôi hạ được ba tên cướp,\" Passepartout khoe. \"À, hai thôi. Tên thứ ba tự trượt băng ngã.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are twenty hours late,\" said Fix.",
+     "vi": "\"Ta trễ hai mươi tiếng rồi,\" Fix nói.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout stopped smiling. \"Because of me,\" he said.",
+     "vi": "Passepartout tắt nụ cười. \"Tại tôi cả,\" anh nói.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Because of robbers,\" said Mr. Fogg.",
+     "vi": "\"Tại bọn cướp,\" ông Fogg nói.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "☕ 🤕 😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Inside the warm station, Aouda gave Passepartout some hot coffee, and he told his story.",
+     "vi": "Trong nhà ga ấm áp, Aouda đưa Passepartout cốc cà phê nóng, và anh kể chuyện.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The robbers tied us to a tree. I was busy biting the rope when I heard a voice.",
+     "vi": "\"Bọn cướp trói chúng tôi vào gốc cây. Đang mải cắn dây trói thì tôi nghe tiếng người.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It said, 'Good evening, Passepartout. You are late.' It was my master!\"",
+     "vi": "Tiếng ấy bảo: 'Chào buổi tối, Passepartout. Anh về trễ đấy.' Là ông chủ tôi!\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I did not say that,\" said Mr. Fogg.",
+     "vi": "\"Tôi không nói thế,\" ông Fogg bảo.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, sir. But your face said it.\" Then Passepartout's voice grew soft. \"You lost a day for me.\"",
+     "vi": "\"Vâng, nhưng mặt ông nói thế ạ.\" Rồi giọng Passepartout chùng xuống. \"Vì tôi mà ông mất một ngày.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg drank his coffee. \"This is good coffee,\" he said, and he looked out of the window.",
+     "vi": "Ông Fogg nhấp cà phê. \"Cà phê ngon đấy,\" ông nói, rồi nhìn ra cửa sổ.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🛷 ⛵ 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There was no train until evening. But Fix found an American called Mr. Mudge.",
+     "vi": "Đến tối mới có tàu. Nhưng Fix tìm được một người Mỹ tên là Mudge.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Mudge had a very strange thing. It was a long wooden sledge with a tall mast and two sails.",
+     "vi": "Ông Mudge có một thứ rất lạ. Đó là chiếc xe trượt dài bằng gỗ, có cột buồm cao và hai cánh buồm.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A boat for the snow!\" said Passepartout.",
+     "vi": "\"Thuyền đi trên tuyết!\" Passepartout thốt lên.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The wind is good,\" said Mr. Mudge. \"I can take you to Omaha in five hours.",
+     "vi": "\"Gió đang thuận,\" ông Mudge nói. \"Năm tiếng là tôi đưa các vị đến Omaha.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There you can catch a fast train.\"",
+     "vi": "Ở đó các vị sẽ bắt được tàu nhanh.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Excellent,\" said Mr. Fogg.",
+     "vi": "\"Tuyệt,\" ông Fogg nói.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix looked at the thin sails and the deep snow. \"Is it safe?\"",
+     "vi": "Fix nhìn cánh buồm mỏng và lớp tuyết dày. \"Có an toàn không đấy?\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has not killed me yet!\" said Mr. Mudge cheerfully.",
+     "vi": "\"Tôi vẫn còn sống nhăn đây này!\" ông Mudge hớn hở đáp.",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🛷 🐺 ❄️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sledge flew. The snow hissed, the sails shook and the cold bit their faces.",
+     "vi": "Chiếc xe trượt lao như bay. Tuyết rít lên, buồm kêu phần phật, cái lạnh cắn vào mặt.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout's nose turned red, then blue. \"I have no nose!\" he shouted. \"Is it still there?\"",
+     "vi": "Mũi Passepartout đỏ lên rồi tím lại. \"Tôi mất mũi rồi!\" anh la. \"Nó còn đó không?\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is there,\" laughed Aouda, and she covered him with her blanket.",
+     "vi": "\"Còn nguyên,\" Aouda cười, rồi trùm chăn của mình cho anh.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then grey shapes ran out of the dark woods. Wolves!",
+     "vi": "Rồi những bóng xám từ rừng tối lao ra. Chó sói!",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They chased the sledge and howled. Passepartout howled back at them.",
+     "vi": "Chúng đuổi theo xe và tru lên. Passepartout tru đáp lại.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Faster,\" said Mr. Fogg. Mr. Mudge pulled a rope, and the sails filled.",
+     "vi": "\"Nhanh nữa,\" ông Fogg nói. Ông Mudge kéo một sợi dây, cánh buồm căng phồng.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wolves grew small, and then there was only snow.",
+     "vi": "Đàn sói nhỏ dần, rồi chỉ còn lại tuyết trắng.",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🚂 🌃 🚢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At Omaha, they jumped onto a fast train. They reached Chicago on the tenth of December.",
+     "vi": "Đến Omaha, họ nhảy lên một chuyến tàu nhanh. Ngày mùng mười tháng Mười Hai, họ tới Chicago.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then another train raced through the night to New York.",
+     "vi": "Rồi một đoàn tàu khác phóng xuyên đêm đến New York.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the eleventh of December, at a quarter past eleven at night, they ran to the dock.",
+     "vi": "Ngày mười một tháng Mười Hai, mười một giờ mười lăm đêm, họ chạy ra bến tàu.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water was black and empty. Far away, a few lights were moving toward the sea.",
+     "vi": "Mặt nước đen ngòm, trống trơn. Đằng xa, vài đốm đèn đang trôi ra biển.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were forty-five minutes too late for the China, the ship to England.",
+     "vi": "Họ đến trễ bốn mươi lăm phút. Tàu China đi Anh đã rời bến mất rồi.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout could not speak. Aouda looked at Mr. Fogg.",
+     "vi": "Passepartout nghẹn lời. Aouda nhìn ông Fogg.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg looked at the empty water. \"We will see about it tomorrow,\" he said.",
+     "vi": "Ông Fogg nhìn mặt nước trống. \"Để mai ta tính,\" ông nói.",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "eighty-days-7-q1",
+   "type": "choice",
+   "prompt": "What did Passepartout do to save the train?",
+   "promptVi": "Passepartout làm gì để cứu đoàn tàu?",
+   "img": "🚃",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He threw a teapot at the robbers."
+    },
+    {
+     "text": "He crawled under the wagons and freed the engine."
+    },
+    {
+     "text": "He drove the engine to the fort."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-7-q2",
+   "type": "choice",
+   "prompt": "Why did Mr. Fogg not take the next train?",
+   "promptVi": "Vì sao ông Fogg không đi chuyến tàu kế tiếp?",
+   "img": "❤️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He wanted to save Passepartout."
+    },
+    {
+     "text": "He was too tired."
+    },
+    {
+     "text": "The train was full."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-7-q3",
+   "type": "choice",
+   "prompt": "What did Fix do while Mr. Fogg was away?",
+   "promptVi": "Trong lúc ông Fogg đi vắng, Fix làm gì?",
+   "img": "🕵️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He took the train to New York."
+    },
+    {
+     "text": "He went to look for the robbers."
+    },
+    {
+     "text": "He stayed and waited."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-7-q4",
+   "type": "choice",
+   "prompt": "How did the travellers get to Omaha?",
+   "promptVi": "Đoàn người đến Omaha bằng cách nào?",
+   "img": "🛷",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "On horses."
+    },
+    {
+     "text": "On a sledge with sails."
+    },
+    {
+     "text": "On an elephant."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-7-q5",
+   "type": "choice",
+   "prompt": "What happened when they reached the dock in New York?",
+   "promptVi": "Khi họ đến bến tàu New York thì sao?",
+   "img": "🚢",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The ship was waiting for them."
+    },
+    {
+     "text": "A storm closed the dock."
+    },
+    {
+     "text": "The ship to England was already gone."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

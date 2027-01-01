@@ -1,0 +1,771 @@
+{
+ "id": "s-climate",
+ "pack": "lib-s-climate",
+ "title": "Our Warming Planet",
+ "titleVi": "Hành tinh đang nóng lên",
+ "emoji": "🌡️",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Climate change is a big problem, but people can do a lot about it, together.",
+  "vi": "Biến đổi khí hậu là chuyện lớn, nhưng khi cùng nhau, con người có thể làm được rất nhiều.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "climate",
+   "vi": "khí hậu",
+   "img": "🌡️",
+   "audio": "audio/w-climate.mp3"
+  },
+  {
+   "word": "weather",
+   "vi": "thời tiết",
+   "img": "🌦️",
+   "audio": "audio/w-weather.mp3"
+  },
+  {
+   "word": "greenhouse",
+   "vi": "nhà kính",
+   "img": "🌱",
+   "audio": "audio/w-greenhouse.mp3"
+  },
+  {
+   "word": "blanket",
+   "vi": "cái chăn",
+   "img": "🛏️",
+   "audio": "audio/w-blanket.mp3"
+  },
+  {
+   "word": "carbon dioxide",
+   "vi": "khí các-bon-níc",
+   "img": "💨",
+   "audio": "audio/w-carbon-dioxide.mp3"
+  },
+  {
+   "word": "degree",
+   "vi": "độ",
+   "img": "🌡️",
+   "audio": "audio/w-degree.mp3"
+  },
+  {
+   "word": "salty",
+   "vi": "mặn",
+   "img": "🧂",
+   "audio": "audio/w-salty.mp3"
+  },
+  {
+   "word": "energy",
+   "vi": "năng lượng",
+   "img": "⚡",
+   "audio": "audio/w-energy.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🐱 🛁 ☀️ ~😓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That summer was so hot that the cat moved into the washbasin.",
+     "vi": "Mùa hè năm ấy nóng đến nỗi con mèo dọn luôn vào chậu rửa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Muop was a fat orange cat who hated water. Now he lay in it all day.",
+     "vi": "Mướp là con mèo cam mập, vốn ghét nước. Giờ nó nằm lì trong đó cả ngày.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Get out,\" said Lan. \"I need that basin.\"",
+     "vi": "\"Ra ngay,\" Lan nói. \"Chị cần cái chậu.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Muop opened one eye and closed it again.",
+     "vi": "Mướp mở một mắt rồi nhắm lại.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's aunt, Dr. Kim, a scientist, was drinking her third glass of water.",
+     "vi": "Dì Kim của Lan, một nhà khoa học, đang uống cốc nước thứ ba.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The news says the Earth is getting hotter,\" said Lan. \"Is Muop a fish now?\"",
+     "vi": "\"Thời sự bảo Trái Đất đang nóng lên,\" Lan nói. \"Thế Mướp sắp thành cá ạ?\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim laughed, then thought for a moment.",
+     "vi": "Dì Kim cười, rồi ngẫm nghĩ một lát.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One hot day can't tell us that,\" she said. \"But many hot years can. Come with me tomorrow.\"",
+     "vi": "\"Một ngày nóng chưa nói lên điều đó,\" dì nói. \"Nhiều năm nóng thì có. Mai đi với dì.\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌦️ 👚 🚪 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, rain fell for an hour, and the air felt cool.",
+     "vi": "Sáng hôm sau, trời mưa một tiếng, không khí mát hẳn.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look!\" said Lan. \"The Earth is fine again. Problem solved.\"",
+     "vi": "\"Dì xem!\" Lan nói. \"Trái Đất khỏe lại rồi. Xong chuyện.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim opened Lan's wardrobe. \"What are you wearing today?\"",
+     "vi": "Dì Kim mở tủ quần áo của Lan. \"Hôm nay cháu mặc gì?\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A T-shirt.\"",
+     "vi": "\"Áo phông ạ.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And what is in here?\"",
+     "vi": "\"Thế trong này có gì?\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everything. Shirts, shorts, my warm jacket for Da Lat, two raincoats.\"",
+     "vi": "\"Đủ thứ ạ. Áo, quần đùi, áo ấm mặc đi Đà Lạt, hai cái áo mưa.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Weather is your clothes today,\" said Dr. Kim. \"Climate is your whole wardrobe.\"",
+     "vi": "\"Thời tiết là bộ đồ cháu mặc hôm nay,\" dì nói. \"Khí hậu là cả cái tủ quần áo.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Weather can change in an hour. Climate is what usually happens over many, many years.",
+     "vi": "Thời tiết có thể đổi sau một giờ. Khí hậu là những gì thường diễn ra qua rất nhiều năm.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looked into her wardrobe. \"So if I slowly buy more shorts, something is changing.\"",
+     "vi": "Lan nhìn vào tủ. \"Vậy nếu quần đùi trong tủ cứ nhiều dần lên là có gì đó đang đổi.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Exactly,\" said her aunt.",
+     "vi": "\"Chính xác,\" dì gật đầu.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌱 🥒 ☀️ ~🥵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dr. Kim took Lan to a vegetable farm outside town. They walked into a greenhouse.",
+     "vi": "Dì Kim đưa Lan đến một trại rau ngoài thị trấn. Hai dì cháu bước vào nhà kính.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh!\" said Lan. \"It's like an oven in here!\"",
+     "vi": "\"Ôi!\" Lan kêu. \"Trong này như cái lò ấy!\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cucumbers hung everywhere, looking very happy. Lan did not.",
+     "vi": "Dưa chuột lủng lẳng khắp nơi, trông khoái lắm. Lan thì không.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sunlight comes in through the glass,\" said Dr. Kim. \"It warms the soil and all the plants.\"",
+     "vi": "\"Ánh nắng lọt qua kính,\" dì Kim nói. \"Nó sưởi ấm đất và cây cối.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So the warm air can't get out easily,\" said Lan, wiping her face.",
+     "vi": "\"Thế là khí nóng khó thoát ra ngoài,\" Lan vừa lau mặt vừa nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said her aunt. \"And our planet has something that works a bit like that.\"",
+     "vi": "\"Đúng,\" dì nói. \"Hành tinh của mình cũng có một thứ hoạt động hơi giống vậy.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looked up at the blue sky. \"I can't see any glass up there.\"",
+     "vi": "Lan ngước nhìn trời xanh. \"Cháu có thấy tấm kính nào trên đó đâu ạ.\"",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌍 🛏️ 🌌 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"No glass,\" said Dr. Kim. \"Gases go around the Earth like a thin blanket.\"",
+     "vi": "\"Không có kính,\" dì Kim nói. \"Các chất khí bọc quanh Trái Đất như một tấm chăn mỏng.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan imagined the planet going to bed, with a blanket up to its chin.",
+     "vi": "Lan tưởng tượng hành tinh đi ngủ, chăn đắp đến tận cằm.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sun warms the ground,\" said her aunt. \"The ground sends heat back up.\"",
+     "vi": "\"Mặt trời hâm nóng mặt đất,\" dì nói. \"Mặt đất tỏa nhiệt ngược lên.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some gases catch part of that heat and keep it near us.",
+     "vi": "Một số khí giữ lại một phần nhiệt ấy ở gần chúng ta.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then the blanket is bad!\" said Lan. \"Let's throw it away!\"",
+     "vi": "\"Thế thì cái chăn này xấu quá!\" Lan nói. \"Vứt nó đi dì ơi!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please don't,\" said her aunt. \"Without it, the Earth would be freezing.\"",
+     "vi": "\"Xin đừng,\" dì nói. \"Không có nó, Trái Đất sẽ lạnh cóng.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That means no cucumbers, no cats and no Lan,\" she added.",
+     "vi": "\"Nghĩa là không dưa chuột, không mèo, không có Lan luôn,\" dì nói thêm.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So a blanket is good,\" said Lan. \"What's the problem?\"",
+     "vi": "\"Vậy chăn là tốt,\" Lan nói. \"Thế vấn đề ở đâu ạ?\"",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏭 🚗 💨 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way home, they stopped behind a big truck. Black smoke puffed out.",
+     "vi": "Trên đường về, hai dì cháu dừng sau một xe tải lớn. Khói đen phụt ra.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Try one blanket in summer,\" said Dr. Kim. \"Then add another, and another.\"",
+     "vi": "\"Cháu thử đắp một cái chăn giữa mùa hè xem,\" dì Kim nói. \"Rồi đắp thêm, thêm nữa.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I would cook!\"",
+     "vi": "\"Cháu chín mất!\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is what people are doing. We are making the blanket thicker.\"",
+     "vi": "\"Con người đang làm đúng như thế. Mình đang làm tấm chăn dày thêm.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Cars, factories and many power stations burn coal, oil or gas.",
+     "vi": "Xe cộ, nhà máy và nhiều nhà máy điện đốt than, dầu hoặc khí đốt.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This puts a gas called carbon dioxide into the air.",
+     "vi": "Việc đó thải vào không khí một chất gọi là khí các-bon-níc.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Trees take some in,\" said her aunt. \"Fewer forests mean less help.\"",
+     "vi": "\"Cây hút bớt một phần,\" dì nói. \"Ít rừng thì ít được giúp.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looked at the motorbike under her. \"Us too?\"",
+     "vi": "Lan nhìn chiếc xe máy mình đang ngồi. \"Cả mình nữa ạ?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Us too,\" said Dr. Kim honestly.",
+     "vi": "\"Cả mình nữa,\" dì Kim thành thật đáp.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🧊 💧 🔬 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Dr. Kim held up an ice cube.",
+     "vi": "Về nhà, dì Kim giơ lên một viên đá.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What can you see inside?\"",
+     "vi": "\"Cháu thấy gì bên trong?\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tiny bubbles.\"",
+     "vi": "\"Bọt li ti ạ.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In Antarctica, snow has piled up for a very long time. It has pressed down into deep ice.\"",
+     "vi": "\"Ở Nam Cực, tuyết chồng chất từ rất lâu. Nó bị ép thành lớp băng dày.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Old air is trapped in bubbles. Scientists drill and pull up long sticks of ice.",
+     "vi": "Không khí xưa bị nhốt trong các bọt. Các nhà khoa học khoan và kéo lên những thỏi băng dài.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Deeper ice holds older air, hundreds of thousands of years old.",
+     "vi": "Băng càng sâu giữ không khí càng cổ, đến hàng trăm nghìn năm tuổi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan held the ice cube to her ear. \"Is it telling you anything?\"",
+     "vi": "Lan áp viên đá vào tai. \"Nó có kể gì cho dì không ạ?\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It says there's more carbon dioxide now than in all that time,\" said Dr. Kim.",
+     "vi": "\"Nó bảo khí các-bon-níc bây giờ nhiều hơn suốt cả quãng thời gian ấy,\" dì Kim nói.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the ice slid down Lan's neck, and she screamed.",
+     "vi": "Rồi viên đá tuột xuống cổ, Lan hét toáng.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌡️ 🤒 🌊 ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, Lan had a small fever. Her mum said, \"Thirty-eight degrees. Stay in bed.\"",
+     "vi": "Đêm đó, Lan hơi sốt. Mẹ bảo: \"Ba mươi tám độ. Nằm yên trên giường.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just one degree too hot,\" said Lan, \"and I feel really terrible.\"",
+     "vi": "\"Mới nóng quá có một độ,\" Lan nói, \"mà cháu khó chịu ghê.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Earth is over one degree warmer than about 150 years ago,\" said Dr. Kim.",
+     "vi": "\"Trái Đất đã ấm hơn khoảng 150 năm trước hơn một độ,\" dì Kim nói.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Earth isn't a person,\" said Lan.",
+     "vi": "\"Trái Đất có phải người đâu ạ,\" Lan nói.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. But it shows that a small number can matter a lot.\"",
+     "vi": "\"Đúng. Nhưng nó cho thấy một con số nhỏ cũng có thể rất hệ trọng.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Warmer weather melts ice on land, and the sea slowly rises.",
+     "vi": "Trời ấm lên làm băng trên đất liền tan, và biển dâng dần.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some places get heavier rain, and others get longer dry times.",
+     "vi": "Nơi thì mưa to hơn, nơi thì hạn kéo dài hơn.",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌾 🦐 🧂 ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A week later, they took the bus to the Mekong Delta to visit Uncle Tu, a farmer.",
+     "vi": "Một tuần sau, hai dì cháu đi xe khách xuống đồng bằng sông Cửu Long thăm bác Tư làm ruộng.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In the dry season, sea water comes up the rivers,\" said Uncle Tu. \"Lately it comes farther.\"",
+     "vi": "\"Mùa khô, nước biển ngược theo sông lên,\" bác Tư nói. \"Dạo này nó lên xa hơn.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My rice hated the salt,\" he said. \"It turned yellow and died.\"",
+     "vi": "\"Lúa nhà bác chịu không nổi mặn,\" bác kể. \"Nó vàng úa rồi chết.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Uncle Tu did not give up. Now he grows rice in the rainy season, when the water is fresh.",
+     "vi": "Bác Tư không chịu thua. Giờ bác trồng lúa mùa mưa, khi nước ngọt.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the dry season, he raises shrimp in the salty water.",
+     "vi": "Đến mùa khô, bác nuôi tôm bằng nước mặn.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I couldn't fight the salt,\" he said, \"so I gave it a job!\"",
+     "vi": "\"Bác không đánh lại được cái mặn,\" bác nói, \"nên bác giao việc cho nó!\"",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌬️ ☀️ 🚌 🌳 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way back, they saw tall white windmills near the sea.",
+     "vi": "Trên đường về, hai dì cháu thấy những cây quạt gió trắng cao vút gần biển.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan had been quiet for a long time. \"Auntie, is it too late?\"",
+     "vi": "Lan im lặng nãy giờ. \"Dì ơi, có muộn quá không?\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim did not answer quickly. She wanted to tell the truth.",
+     "vi": "Dì Kim không trả lời vội. Dì muốn nói đúng sự thật.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's serious,\" she said. \"But it is not too late to make things much better.\"",
+     "vi": "\"Chuyện nghiêm trọng đấy,\" dì nói. \"Nhưng chưa muộn để làm mọi thứ tốt hơn nhiều.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those windmills make electricity without burning coal. Panels on roofs use the sun.\"",
+     "vi": "\"Mấy cây quạt kia làm ra điện mà không đốt than. Tấm pin trên mái nhà thì dùng nắng.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some buses and motorbikes are electric now. People are planting forests by the sea, too.\"",
+     "vi": "\"Giờ đã có xe buýt điện, xe máy điện. Người ta còn trồng rừng ven biển nữa.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People all over the world are working on it,\" she added.",
+     "vi": "\"Khắp thế giới người ta đang góp sức,\" dì nói thêm.",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🚶 💡 🥬 ~😅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What can I do?\" asked Lan. \"I can't build a windmill.\"",
+     "vi": "\"Cháu làm được gì ạ?\" Lan hỏi. \"Cháu đâu dựng được quạt gió.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do small things,\" said Dr. Kim, \"and tell grown-ups. They choose how to travel.\"",
+     "vi": "\"Làm việc nhỏ,\" dì Kim nói, \"và nói với người lớn. Người lớn quyết đi lại bằng gì.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan started walking to school, saving energy and growing greens in old boxes.",
+     "vi": "Lan bắt đầu đi bộ đi học, tiết kiệm năng lượng và trồng rau trong thùng cũ.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When school started again, she took the job of turning off lights very seriously.",
+     "vi": "Khai giảng, bạn nhận việc tắt đèn và làm cực kỳ nghiêm túc.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Monday, she saw a light in the storeroom. Click!",
+     "vi": "Thứ Hai, bạn thấy đèn kho còn sáng. Tách!",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello?\" said a voice in the dark. \"I'm still in here!\" It was Miss Hoa.",
+     "vi": "\"Ơ kìa?\" có tiếng vọng ra từ bóng tối. \"Cô còn ở trong này!\" Là cô Hoa.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan turned the light on again. Her cheeks were as red as chillies.",
+     "vi": "Lan vội bật đèn lại. Má bạn đỏ như quả ớt.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Miss Hoa laughed. \"Look first, then click,\" she said.",
+     "vi": "Cô Hoa cười. \"Nhìn đã rồi hẵng bấm,\" cô bảo.",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌙 🐱 🌳 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At dinner, Lan told her parents about the salt, the ice and the wind.",
+     "vi": "Trong bữa tối, Lan kể cho bố mẹ nghe chuyện nước mặn, chuyện băng, chuyện gió.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad listened, then he said, \"The market isn't far. I could walk there.\"",
+     "vi": "Bố nghe xong bảo: \"Chợ cũng gần. Bố đi bộ được.\"",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mum said, \"And you can stop opening the fridge to think.\"",
+     "vi": "Mẹ nói: \"Còn con thì đừng mở tủ lạnh ra đứng nghĩ nữa.\"",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, a cool wind came from the river.",
+     "vi": "Lát sau, một làn gió mát từ sông thổi vào.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan went to her little lemon tree. It had four new leaves.",
+     "vi": "Lan ra chỗ cây chanh con. Nó mới ra bốn chiếc lá.",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One tree could not cool the planet, but she watered it well.",
+     "vi": "Một cái cây không làm mát được cả hành tinh, nhưng bạn vẫn tưới thật đẫm.",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Behind her, something splashed and shook. Muop had climbed out of the basin.",
+     "vi": "Sau lưng bạn có tiếng nước bắn lạch bạch. Mướp đã trèo ra khỏi chậu.",
+     "audio": "audio/l86.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walked over, sniffed the lemon tree and fell asleep beside it.",
+     "vi": "Nó đi tới, ngửi cây chanh rồi lăn ra ngủ ngay bên cạnh.",
+     "audio": "audio/l87.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-climate-q1",
+   "type": "choice",
+   "prompt": "What did Dr. Kim say climate is like?",
+   "promptVi": "Dì Kim ví khí hậu với cái gì?",
+   "img": "👚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Your whole wardrobe."
+    },
+    {
+     "text": "The clothes you wear today."
+    },
+    {
+     "text": "An old raincoat."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-climate-q2",
+   "type": "choice",
+   "prompt": "What would happen without the blanket of gases?",
+   "promptVi": "Không có tấm chăn khí thì sao?",
+   "img": "🛏️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Nothing would change."
+    },
+    {
+     "text": "The Earth would be much hotter."
+    },
+    {
+     "text": "The Earth would be freezing."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-climate-q3",
+   "type": "choice",
+   "prompt": "Where do scientists find very old air?",
+   "promptVi": "Các nhà khoa học tìm không khí cổ ở đâu?",
+   "img": "🧊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "In old wardrobes."
+    },
+    {
+     "text": "In bubbles inside deep ice."
+    },
+    {
+     "text": "In the smoke from trucks."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-climate-q4",
+   "type": "choice",
+   "prompt": "What did Uncle Tu do about the salty water?",
+   "promptVi": "Bác Tư làm gì với nước mặn?",
+   "img": "🦐",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He raised shrimp in it in the dry season."
+    },
+    {
+     "text": "He stopped farming and left."
+    },
+    {
+     "text": "He drank it."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-climate-q5",
+   "type": "choice",
+   "prompt": "Why did Miss Hoa tell Lan to look first?",
+   "promptVi": "Vì sao cô Hoa dặn Lan nhìn trước?",
+   "img": "💡",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Lan forgot to walk to school."
+    },
+    {
+     "text": "Lan broke the light."
+    },
+    {
+     "text": "Lan turned off the light while Miss Hoa was inside."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

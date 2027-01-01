@@ -1,0 +1,203 @@
+{
+  "id": "lib-three-pigs",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Three Little Pigs",
+  "titleVi": "Ba chú heo con",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện dân gian Anh (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/three-pigs",
+  "bytes": 650992,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 809,
+      "sha": "0449b254ba542cbb"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25485,
+      "sha": "41fbb33d58ed24f4"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16173,
+      "sha": "13ed15abc9a0264f"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17037,
+      "sha": "ae0c7f89df9c9408"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 26253,
+      "sha": "4c65b1b04d09da3f"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 17229,
+      "sha": "15ee4cbbb7109392"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 28173,
+      "sha": "b41da6d24a959a0f"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 15597,
+      "sha": "11fcbd57a9598cb8"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 18477,
+      "sha": "3e37dd3ef0b432c0"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 28749,
+      "sha": "d49b53a2865474e1"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 16845,
+      "sha": "2bae9d7a7835a15a"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 15309,
+      "sha": "7748b7f1f16987a1"
+    },
+    {
+      "path": "audio/l12.mp3",
+      "bytes": 24717,
+      "sha": "54579d66d1eb18e3"
+    },
+    {
+      "path": "audio/l13.mp3",
+      "bytes": 15213,
+      "sha": "07f2f5916512266f"
+    },
+    {
+      "path": "audio/l14.mp3",
+      "bytes": 20877,
+      "sha": "dcf3ab41332d41b7"
+    },
+    {
+      "path": "audio/l15.mp3",
+      "bytes": 20109,
+      "sha": "7e0e5c3cf7127632"
+    },
+    {
+      "path": "audio/l16.mp3",
+      "bytes": 16749,
+      "sha": "f8005b53952d8161"
+    },
+    {
+      "path": "audio/l17.mp3",
+      "bytes": 16557,
+      "sha": "2cabf38892ed72aa"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 14157,
+      "sha": "765f85a0e26c056e"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13965,
+      "sha": "436ed2838db62048"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13965,
+      "sha": "042e2dba98590678"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11853,
+      "sha": "08e202fa72066e14"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11757,
+      "sha": "238d579c0955f3b9"
+    },
+    {
+      "path": "audio/w-blow.mp3",
+      "bytes": 9884,
+      "sha": "ec5562a7135daf06"
+    },
+    {
+      "path": "audio/w-bricks.mp3",
+      "bytes": 10604,
+      "sha": "60b20dfeb6896ac8"
+    },
+    {
+      "path": "audio/w-pig.mp3",
+      "bytes": 9596,
+      "sha": "6552b26c11fc2beb"
+    },
+    {
+      "path": "audio/w-sticks.mp3",
+      "bytes": 10028,
+      "sha": "db69cab6087fe7e4"
+    },
+    {
+      "path": "audio/w-straw.mp3",
+      "bytes": 9164,
+      "sha": "ca956c29e7feb2e9"
+    },
+    {
+      "path": "audio/w-wolf.mp3",
+      "bytes": 9740,
+      "sha": "e2e94f3bbbb4b0c6"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 27862,
+      "sha": "f4adceb60558fff9"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 21508,
+      "sha": "de73b2b89e4ff752"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 28038,
+      "sha": "322327fdf6ffb9d8"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 22792,
+      "sha": "e966a6aef57c4542"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 22562,
+      "sha": "e73e14ecaecc970d"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 25946,
+      "sha": "c0e5a5e0d911a088"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 31046,
+      "sha": "5a0c6e6635720ca0"
+    },
+    {
+      "path": "story.json",
+      "bytes": 6167,
+      "sha": "5a451cd462756943"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

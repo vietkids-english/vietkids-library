@@ -1,0 +1,705 @@
+{
+ "id": "jungle-book",
+ "pack": "lib-jungle-book",
+ "title": "Mowgli of the Jungle",
+ "titleVi": "Cậu bé rừng xanh Mowgli",
+ "emoji": "🐺",
+ "level": "g5",
+ "origin": "Rudyard Kipling's The Jungle Book (1894)",
+ "originVi": "Sách Rừng xanh của Rudyard Kipling",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Family is not only who gives birth to you, but who loves and protects you.",
+  "vi": "Gia đình không chỉ là người sinh ra ta, mà còn là người yêu thương và che chở ta.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "jungle",
+   "vi": "rừng rậm",
+   "img": "🌴",
+   "audio": "audio/w-jungle.mp3"
+  },
+  {
+   "word": "wolf",
+   "vi": "chó sói",
+   "img": "🐺",
+   "audio": "audio/w-wolf.mp3"
+  },
+  {
+   "word": "cub",
+   "vi": "sói con",
+   "img": "🐶",
+   "audio": "audio/w-cub.mp3"
+  },
+  {
+   "word": "tiger",
+   "vi": "con hổ",
+   "img": "🐅",
+   "audio": "audio/w-tiger.mp3"
+  },
+  {
+   "word": "panther",
+   "vi": "báo đen",
+   "img": "🐆",
+   "audio": "audio/w-panther.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "cái hang",
+   "img": "🕳️",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "law",
+   "vi": "luật lệ",
+   "img": "📜",
+   "audio": "audio/w-law.mp3"
+  },
+  {
+   "word": "fire",
+   "vi": "lửa",
+   "img": "🔥",
+   "audio": "audio/w-fire.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🌙 🐺 🐺 👶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a warm evening in the hills of India. Father Wolf woke up and yawned.",
+     "vi": "Đó là một buổi tối ấm áp trên vùng đồi Ấn Độ. Sói bố thức dậy và ngáp dài.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mother Wolf lay beside him, with her four little cubs tumbling over her paws.",
+     "vi": "Sói mẹ nằm bên cạnh, bốn đứa con bé xíu lăn lộn trên chân bà.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a terrible roar shook the whole jungle. The cubs hid their noses in their mother's fur.",
+     "vi": "Bỗng một tiếng gầm khủng khiếp làm rung chuyển cả khu rừng. Lũ sói con rúc mũi vào lông mẹ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shere Khan,\" said Father Wolf crossly. \"That lame tiger is hunting near the woodcutters' camp.\"",
+     "vi": "\"Shere Khan,\" sói bố bực bội nói. \"Con hổ què ấy đang săn gần lán của mấy người đốn củi.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Listen!\" whispered Mother Wolf. \"Something is coming up the hill. Get ready.\"",
+     "vi": "\"Nghe kìa!\" sói mẹ thì thầm. \"Có cái gì đang lên đồi. Chuẩn bị đi.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bushes moved. Father Wolf jumped, and then he stopped in the air.",
+     "vi": "Bụi cây lay động. Sói bố chồm lên, rồi khựng lại ngay giữa chừng.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A man's cub!\" he cried. \"Look!\"",
+     "vi": "\"Một đứa con của loài người!\" ông kêu lên. \"Nhìn này!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "👶 🐺 🐶 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In front of Father Wolf stood a brown baby who could only just walk.",
+     "vi": "Trước mặt sói bố là một em bé da nâu mới chập chững biết đi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked up into the wolf's face and laughed.",
+     "vi": "Em ngước nhìn mặt sói và cười khanh khách.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have never seen one,\" said Mother Wolf softly. \"How little! And how brave! Bring him here.\"",
+     "vi": "\"Tôi chưa thấy đứa nào bao giờ,\" sói mẹ dịu dàng nói. \"Bé tí! Mà gan thật! Đem nó lại đây.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Father Wolf picked the child up in his mouth, as gently as an egg.",
+     "vi": "Sói bố ngậm lấy đứa bé, nhẹ nhàng như ngậm một quả trứng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The baby did not cry at all. He pushed between the cubs to get warm.",
+     "vi": "Em bé chẳng khóc chút nào. Em chen vào giữa đám sói con cho ấm.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One cub growled at him. The baby pulled its ear.",
+     "vi": "Một chú sói con gầm gừ với em. Em liền kéo tai nó.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ha!\" said Mother Wolf. \"He is taking his supper with the others already!\"",
+     "vi": "\"Ha!\" sói mẹ nói. \"Nó đã giành bữa tối với mấy đứa kia rồi đấy!\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐅 🕳️ 🐺 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then the moonlight disappeared. A huge striped head filled the door of the cave.",
+     "vi": "Bỗng ánh trăng vụt tắt. Một cái đầu vằn vện khổng lồ lấp kín cửa hang.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give me the man-cub,\" roared Shere Khan. \"I hunted him. He is mine!\"",
+     "vi": "\"Đưa thằng nhóc người đây,\" Shere Khan gầm. \"Ta săn được nó. Nó là của ta!\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the cave was too narrow for his big shoulders. He could not get in.",
+     "vi": "Nhưng cửa hang quá hẹp so với đôi vai to của hắn. Hắn không chui vào được.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mother Wolf sprang forward. Her eyes shone like two green moons in the dark.",
+     "vi": "Sói mẹ lao lên. Mắt bà sáng rực trong bóng tối như hai mặt trăng xanh.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is mine!\" she said. \"He will live. He will run with the Pack. Now go!\"",
+     "vi": "\"Nó là con ta!\" bà nói. \"Nó sẽ sống. Nó sẽ chạy cùng Bầy. Giờ thì cút đi!\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Shere Khan backed out slowly. \"We will see what the Pack says,\" he growled.",
+     "vi": "Shere Khan từ từ lùi ra. \"Để xem Bầy nói gì,\" hắn gầm gừ.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mother Wolf called the baby Mowgli, the Frog, because he had no fur.",
+     "vi": "Sói mẹ đặt tên em bé là Mowgli, nghĩa là Nhái Con, vì em không có lông.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🪨 🐺 🐻 🌕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When the cubs could run, the whole family went to the Council Rock.",
+     "vi": "Khi đàn con đã biết chạy, cả nhà đến Tảng Đá Hội Đồng.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There, under the full moon, every wolf must see the new young ones.",
+     "vi": "Ở đó, dưới trăng rằm, mọi con sói phải xem mặt các thành viên mới.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Akela, the old leader, lay on top of the rock. \"Look well, O Wolves!\" he called.",
+     "vi": "Akela, con sói đầu đàn già, nằm trên đỉnh đá. \"Nhìn cho kỹ, hỡi bầy sói!\" ông gọi.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mowgli sat in the middle, playing happily with some shiny stones.",
+     "vi": "Mowgli ngồi ở giữa, vui vẻ nghịch mấy hòn đá bóng loáng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a voice roared from behind the rocks. \"The cub is mine! What do wolves want with a man?\"",
+     "vi": "Bỗng một giọng gầm vang từ sau vách đá. \"Thằng nhóc là của ta! Sói cần con người làm gì?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who speaks for this cub?\" asked Akela. By the Law, two friends must speak.",
+     "vi": "\"Ai nói đỡ cho đứa trẻ này?\" Akela hỏi. Theo luật, phải có hai người bạn lên tiếng.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody moved. Mother Wolf got ready to fight.",
+     "vi": "Không ai nhúc nhích. Sói mẹ chuẩn bị chiến đấu.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐻 🐆 👶 🪨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then someone gave a big yawn. It was Baloo, the sleepy brown bear who taught the wolf cubs.",
+     "vi": "Rồi có tiếng ai ngáp một cái rõ to. Đó là Baloo, con gấu nâu ngái ngủ chuyên dạy sói con.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I speak for the man's cub,\" said Baloo. \"Let him run with the Pack. I will teach him.\"",
+     "vi": "\"Tôi nói đỡ cho đứa con loài người,\" Baloo nói. \"Cho nó chạy cùng Bầy. Tôi sẽ dạy nó.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A black shadow dropped from a tree without a sound. It was Bagheera, the panther.",
+     "vi": "Một cái bóng đen từ trên cây đáp xuống không một tiếng động. Đó là báo đen Bagheera.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone knew him. His voice was as soft as honey, and his paws were very strong.",
+     "vi": "Ai cũng biết anh. Giọng anh ngọt như mật, còn móng vuốt thì cực khỏe.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot vote,\" said Bagheera. \"But I have just caught a fat bull. Take it, and accept the boy.\"",
+     "vi": "\"Tôi không được bỏ phiếu,\" Bagheera nói. \"Nhưng tôi vừa bắt được một con bò mộng béo. Nhận lấy, và nhận thằng bé.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hungry wolves agreed at once. Mowgli was part of the Pack!",
+     "vi": "Bầy sói đang đói đồng ý ngay. Mowgli đã là một thành viên của Bầy!",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐻 👦 📜 🐍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ten happy years passed. Mowgli learned from morning until night.",
+     "vi": "Mười năm vui vẻ trôi qua. Mowgli học từ sáng đến tối.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Baloo taught him the Law of the Jungle. There were many, many rules.",
+     "vi": "Baloo dạy cậu Luật Rừng. Có rất nhiều, rất nhiều điều luật.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He also taught him the Master Words: \"We are of one blood, you and I.\"",
+     "vi": "Bác còn dạy cậu Lời Thần: \"Ta với bạn cùng chung một dòng máu.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mowgli had to say them to the birds and to the snakes.",
+     "vi": "Mowgli phải nói câu ấy bằng tiếng của chim và của rắn.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am tired!\" he complained one day. Baloo gave him a soft tap with his paw.",
+     "vi": "\"Cháu mệt rồi!\" một hôm cậu than. Baloo lấy chân vỗ nhẹ cậu một cái.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is very small,\" said Bagheera. \"How can his little head carry all your long talk?\"",
+     "vi": "\"Nó còn bé lắm,\" Bagheera nói. \"Cái đầu nhỏ xíu làm sao chứa hết bài giảng dài dòng của anh?\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A small head can get into big trouble,\" said Baloo. \"So it must learn.\"",
+     "vi": "\"Đầu nhỏ vẫn gây được họa to,\" Baloo nói. \"Cho nên phải học.\"",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐆 👦 🌙 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One evening, Bagheera lifted his chin. \"Little Brother, feel under here.\"",
+     "vi": "Một chiều nọ, Bagheera ngẩng cằm lên. \"Em Trai Nhỏ, sờ dưới này xem.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mowgli's fingers found a small patch with no fur.",
+     "vi": "Ngón tay Mowgli chạm phải một mảng nhỏ trụi lông.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is the mark of a collar,\" said the panther quietly.",
+     "vi": "\"Đó là vết vòng cổ,\" con báo khẽ nói.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was born among men, in a king's cage. I broke the lock and ran away.",
+     "vi": "\"Anh sinh ra giữa loài người, trong chuồng của một ông vua. Anh phá khóa trốn đi.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So I know men. One day, you must go back to them.\"",
+     "vi": "Nên anh hiểu loài người. Một ngày kia, em phải trở về với họ.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why? I am a wolf!\" said Mowgli.",
+     "vi": "\"Sao lại thế? Em là sói mà!\" Mowgli nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shere Khan has not forgotten you. The young wolves listen to him now. Akela is growing old.",
+     "vi": "\"Shere Khan chưa quên em đâu. Đám sói trẻ giờ nghe lời hắn. Akela thì đã già.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When Akela misses his kill, they will turn against him, and against you.\"",
+     "vi": "Khi Akela vồ trượt mồi, chúng sẽ quay sang chống ông, và chống cả em.\"",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🔥 👦 🏘️ 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What can I do?\" asked Mowgli.",
+     "vi": "\"Em làm gì được đây?\" Mowgli hỏi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go down to the village,\" said Bagheera, \"and bring back the Red Flower.\"",
+     "vi": "\"Xuống làng đi,\" Bagheera nói, \"và mang Bông Hoa Đỏ về.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Red Flower was fire. Every animal in the jungle was afraid to say its name.",
+     "vi": "Bông Hoa Đỏ chính là lửa. Muôn thú trong rừng đều sợ, chẳng dám gọi tên nó.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mowgli ran down the valley. Through a window, he watched a woman feed the fire with black lumps.",
+     "vi": "Mowgli chạy xuống thung lũng. Qua cửa sổ, cậu thấy một người phụ nữ cho lửa ăn những cục đen đen.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, a child came out with a pot of red coals. Mowgli took it and ran.",
+     "vi": "Lát sau, một đứa trẻ bưng nồi than đỏ đi ra. Mowgli giật lấy và chạy.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It will die if I do not give it things to eat,\" he thought.",
+     "vi": "\"Nếu mình không cho nó ăn, nó sẽ chết mất,\" cậu nghĩ.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he fed it dry sticks all the way home.",
+     "vi": "Thế là suốt đường về, cậu cứ đút cành khô cho nó.",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🔥 👦 🐅 🪨 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, Akela missed his deer. The young wolves met at the Council Rock.",
+     "vi": "Đêm ấy, Akela vồ hụt con hươu. Đám sói trẻ họp ở Tảng Đá Hội Đồng.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Shere Khan walked among them as if he were king. \"Give me the man!\" he cried.",
+     "vi": "Shere Khan đi giữa chúng như thể mình là vua. \"Giao con người đó cho ta!\" hắn hét.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is a man, a man, a man!\" howled the wolves.",
+     "vi": "\"Nó là người, là người, là người!\" bầy sói hú lên.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mowgli stood up. He was angry and very sad. \"You say I am a man. Very well!\"",
+     "vi": "Mowgli đứng phắt dậy, vừa giận vừa buồn. \"Các người bảo ta là người. Được lắm!\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He threw the pot on the ground, and a dry branch burst into flames.",
+     "vi": "Cậu quăng nồi than xuống đất, một cành khô bùng cháy.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wolves fell back. Mowgli hit Shere Khan on the head with the burning branch.",
+     "vi": "Bầy sói dạt ra. Mowgli quật cành cây đang cháy lên đầu Shere Khan.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go, burnt cat!\" The tiger ran away, howling, with smoke in his whiskers.",
+     "vi": "\"Cút đi, mèo cháy xém!\" Con hổ vừa chạy vừa rống, râu còn bốc khói.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "😢 👦 🐆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then something strange happened. Mowgli felt a pain inside, and water ran down his face.",
+     "vi": "Rồi một chuyện lạ xảy ra. Mowgli thấy đau nhói trong lòng, và nước chảy ròng ròng trên mặt.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is it?\" he cried. \"Am I dying, Bagheera?\"",
+     "vi": "\"Cái gì thế này?\" cậu kêu lên. \"Em sắp chết à, Bagheera?\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, Little Brother,\" said the panther. \"Those are only tears. All men have them.",
+     "vi": "\"Không đâu, Em Trai Nhỏ,\" con báo nói. \"Đó chỉ là nước mắt, loài người ai cũng có.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Let them fall, Mowgli. Now I know that you are a man.\"",
+     "vi": "Cứ để nó rơi, Mowgli. Giờ anh biết em là con người rồi.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So Mowgli sat and cried as if his heart would break.",
+     "vi": "Thế là Mowgli ngồi khóc như đứt từng khúc ruột.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had never cried before in all his life.",
+     "vi": "Cả đời cậu chưa từng khóc bao giờ.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Baloo pretended to have dust in his eye. He rubbed it for a very long time.",
+     "vi": "Baloo giả vờ bị bụi bay vào mắt. Bác dụi mãi, dụi mãi.",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐺 👦 🌅 ~👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before sunrise, Mowgli went to the cave. He put his arms round Mother Wolf's neck.",
+     "vi": "Trước lúc mặt trời mọc, Mowgli đến cửa hang. Cậu vòng tay ôm cổ sói mẹ.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You will not forget me?\" he asked his brother cubs.",
+     "vi": "\"Các anh sẽ không quên em chứ?\" cậu hỏi mấy anh em sói.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never, while we can follow a trail!\" they said. \"Come to the foot of the hill at night, and we will talk.\"",
+     "vi": "\"Không bao giờ, chừng nào còn đánh hơi được!\" họ nói. \"Đêm đến cứ xuống chân đồi, chúng ta sẽ trò chuyện.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come back soon,\" said Mother Wolf. \"I loved you as much as my own cubs. Maybe more.\"",
+     "vi": "\"Sớm về nhé,\" sói mẹ nói. \"Mẹ thương con như con đẻ. Có khi còn hơn.\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will come,\" said Mowgli.",
+     "vi": "\"Con sẽ về,\" Mowgli nói.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the sun rose, and he walked down the hill alone, to meet the strange creatures called men.",
+     "vi": "Rồi mặt trời lên, cậu một mình đi xuống đồi để gặp những sinh vật lạ lùng gọi là con người.",
+     "audio": "audio/l76.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "jungle-book-q1",
+   "type": "choice",
+   "prompt": "Who stopped Shere Khan from taking the baby?",
+   "promptVi": "Ai ngăn Shere Khan bắt em bé?",
+   "img": "🐺",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Akela's cubs."
+    },
+    {
+     "text": "Mother Wolf."
+    },
+    {
+     "text": "A woodcutter."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "jungle-book-q2",
+   "type": "choice",
+   "prompt": "What did Bagheera give the Pack?",
+   "promptVi": "Bagheera tặng Bầy sói thứ gì?",
+   "img": "🐆",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A pot of fire."
+    },
+    {
+     "text": "A fat bull."
+    },
+    {
+     "text": "A shiny stone."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "jungle-book-q3",
+   "type": "choice",
+   "prompt": "What is the Red Flower?",
+   "promptVi": "Bông Hoa Đỏ là gì?",
+   "img": "🔥",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The moon."
+    },
+    {
+     "text": "A rose."
+    },
+    {
+     "text": "Fire."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "jungle-book-q4",
+   "type": "choice",
+   "prompt": "How did Bagheera know about men?",
+   "promptVi": "Vì sao Bagheera hiểu loài người?",
+   "img": "📜",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He lived in the wolf cave."
+    },
+    {
+     "text": "He was born in a king's cage."
+    },
+    {
+     "text": "Baloo told him stories."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "jungle-book-q5",
+   "type": "choice",
+   "prompt": "Why did Baloo rub his eye for so long?",
+   "promptVi": "Vì sao Baloo dụi mắt mãi?",
+   "img": "🐻",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He was sad and did not want to show it."
+    },
+    {
+     "text": "The fire hurt him."
+    },
+    {
+     "text": "He wanted to sleep."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "folk"
+}

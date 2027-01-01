@@ -1,0 +1,143 @@
+{
+  "id": "lib-mitten",
+  "strand": "A",
+  "level": "k",
+  "title": "The Mitten",
+  "titleVi": "Chiếc găng tay",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện dân gian Ukraina (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/mitten",
+  "bytes": 369685,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 500,
+      "sha": "e4d530f924d0e8f0"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16077,
+      "sha": "c6a6dbca9a78ad73"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 25677,
+      "sha": "c5fd8da6f4a11464"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 25389,
+      "sha": "559b704613e4193f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23276,
+      "sha": "65e28b4044b34591"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25485,
+      "sha": "8e936a79ae4fead2"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 29421,
+      "sha": "62b9d49b306eaac3"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 28653,
+      "sha": "2f686ed94ce5aebf"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 10029,
+      "sha": "dc01ed50dd7815db"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9837,
+      "sha": "28588c2ef58da13e"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 10605,
+      "sha": "42da3ddbdb06a338"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 10892,
+      "sha": "95119b38b7ac5951"
+    },
+    {
+      "path": "audio/w-bear.mp3",
+      "bytes": 9596,
+      "sha": "068334389eb17e1f"
+    },
+    {
+      "path": "audio/w-cold.mp3",
+      "bytes": 10892,
+      "sha": "c0b657749d3b79c3"
+    },
+    {
+      "path": "audio/w-mitten.mp3",
+      "bytes": 9164,
+      "sha": "f2751bcd143ce372"
+    },
+    {
+      "path": "audio/w-mouse.mp3",
+      "bytes": 10892,
+      "sha": "d28cb3534ccbaded"
+    },
+    {
+      "path": "audio/w-snow.mp3",
+      "bytes": 10316,
+      "sha": "81eb9df93f4c28b8"
+    },
+    {
+      "path": "audio/w-warm.mp3",
+      "bytes": 10748,
+      "sha": "49772763bb908460"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 5986,
+      "sha": "74a75660c72d59ce"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20844,
+      "sha": "9b4e644377a0cd66"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 16860,
+      "sha": "3eb43714bd6b977e"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14190,
+      "sha": "fa3a60b9905511b6"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 10764,
+      "sha": "1ecb0bb9d725bc01"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 19798,
+      "sha": "e47ff691306a092c"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3794,
+      "sha": "0f531374f330555b"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

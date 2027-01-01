@@ -1,0 +1,544 @@
+{
+ "id": "s-germs",
+ "pack": "lib-s-germs",
+ "title": "Tiny Germs",
+ "titleVi": "Vi khuẩn tí hon",
+ "emoji": "🦠",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Wash your hands with soap and cough into your elbow.",
+  "vi": "Rửa tay bằng xà phòng và ho vào khuỷu tay.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "germ",
+   "vi": "vi trùng",
+   "img": "🦠",
+   "audio": "audio/w-germ.mp3"
+  },
+  {
+   "word": "microscope",
+   "vi": "kính hiển vi",
+   "img": "🔬",
+   "audio": "audio/w-microscope.mp3"
+  },
+  {
+   "word": "glitter",
+   "vi": "kim tuyến",
+   "img": "✨",
+   "audio": "audio/w-glitter.mp3"
+  },
+  {
+   "word": "soap",
+   "vi": "xà phòng",
+   "img": "🧼",
+   "audio": "audio/w-soap.mp3"
+  },
+  {
+   "word": "wash",
+   "vi": "rửa",
+   "img": "🚿",
+   "audio": "audio/w-wash.mp3"
+  },
+  {
+   "word": "cough",
+   "vi": "ho",
+   "img": "😷",
+   "audio": "audio/w-cough.mp3"
+  },
+  {
+   "word": "elbow",
+   "vi": "khuỷu tay",
+   "img": "💪",
+   "audio": "audio/w-elbow.mp3"
+  },
+  {
+   "word": "sing",
+   "vi": "hát",
+   "img": "🎵",
+   "audio": "audio/w-sing.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🔬 🦠 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Teacher Lan brings a microscope to class.",
+     "vi": "Cô Lan mang kính hiển vi đến lớp.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It makes tiny things look big,\" she says.",
+     "vi": "\"Nó làm vật tí hon trông to ra,\" cô nói.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looks first.",
+     "vi": "Nam được xem đầu tiên.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I see little sticks! I see little balls!\"",
+     "vi": "\"Con thấy mấy cái que! Mấy viên bi nữa!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are they sweets?\"",
+     "vi": "\"Kẹo phải không cô?\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" says the teacher. \"They are germs.\"",
+     "vi": "\"Không,\" cô đáp. \"Là vi trùng đấy.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Germs are very, very small.\"",
+     "vi": "\"Vi trùng bé, bé vô cùng.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We cannot see them with our eyes.\"",
+     "vi": "\"Mắt thường không nhìn thấy được.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looks at his hands.",
+     "vi": "Nam nhìn hai bàn tay mình.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "😊 🤢 🤧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Are germs on my hands?\" asks Nam.",
+     "vi": "\"Tay con có vi trùng không cô?\" Nam hỏi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" she says. \"On my hands too.\"",
+     "vi": "\"Có,\" cô đáp. \"Tay cô cũng có.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam puts his hands far away from his face.",
+     "vi": "Nam giơ tay ra thật xa mặt.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not be scared,\" says the teacher.",
+     "vi": "\"Đừng sợ,\" cô nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many germs do no harm.\"",
+     "vi": "\"Nhiều loại chẳng làm hại ai.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some good germs live in your tummy.\"",
+     "vi": "\"Có loại tốt sống trong bụng con.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They help with your food.\"",
+     "vi": "\"Chúng giúp tiêu hóa thức ăn.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some bad germs make us sick or make us cough.\"",
+     "vi": "\"Có loại xấu làm ta ốm, làm ta ho.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good germs, stay! Bad germs, go!\" says Nam.",
+     "vi": "\"Vi trùng tốt ở lại! Vi trùng xấu đi đi!\" Nam nói.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "✨ 🤝 🚪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now it is time to play a glitter game.",
+     "vi": "Đến giờ chơi trò kim tuyến.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The teacher puts glitter on Leo's hands.",
+     "vi": "Cô xoa kim tuyến lên tay Leo.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These are pretend germs,\" she says.",
+     "vi": "\"Coi đây là vi trùng nhé,\" cô nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo shakes hands with Nam.",
+     "vi": "Leo bắt tay Nam.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Leo opens the classroom door.",
+     "vi": "Rồi Leo mở cửa lớp.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon there is glitter on the door.",
+     "vi": "Chẳng mấy chốc cửa dính kim tuyến.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is glitter on the desks, books and pencils.",
+     "vi": "Bàn, sách và bút chì cũng dính.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is glitter on Nam's nose!",
+     "vi": "Mũi Nam cũng lấp lánh!",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Germs go from hand to hand,\" says the teacher.",
+     "vi": "\"Vi trùng truyền từ tay này sang tay kia,\" cô nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My nose is a star!\" says Nam.",
+     "vi": "\"Mũi con thành ngôi sao rồi!\" Nam kêu.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚿 🧼 🎵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "First, Nam washes with cold water only.",
+     "vi": "Đầu tiên, Nam chỉ rửa bằng nước lạnh.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash, splash! The glitter is still there.",
+     "vi": "Té, té! Kim tuyến vẫn còn nguyên.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now use some soap too,\" says the teacher.",
+     "vi": "\"Giờ con dùng thêm xà phòng,\" cô nói.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wash for twenty seconds.\"",
+     "vi": "\"Rửa trong hai mươi giây.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sing the Happy Birthday song two times.\"",
+     "vi": "\"Hát bài chúc mừng sinh nhật hai lần.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam washes all his fingers and his thumbs.",
+     "vi": "Nam rửa hết các ngón, cả ngón cái.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo washes between his fingers.",
+     "vi": "Leo kỳ cả kẽ tay.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They sing very loudly.",
+     "vi": "Hai bạn hát thật to.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bye-bye, glitter! Bye-bye, germs!",
+     "vi": "Tạm biệt kim tuyến! Tạm biệt vi trùng!",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "💪 😷 🤧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What do we do when we cough?\" asks the teacher.",
+     "vi": "\"Khi ho thì mình làm gì?\" cô hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo covers his mouth with his hand.",
+     "vi": "Leo lấy tay che miệng.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good try,\" she says. \"But then germs stay on your hand.\"",
+     "vi": "\"Được đấy,\" cô nói. \"Nhưng vi trùng sẽ dính lên tay.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cough into your elbow,\" she says.",
+     "vi": "\"Con ho vào khuỷu tay,\" cô bảo.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone tries it with a big pretend cough.",
+     "vi": "Cả lớp cùng thử, giả vờ ho thật to.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Elbow up! Cough, cough!\"",
+     "vi": "\"Giơ khuỷu tay! Khụ, khụ!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Nam wants to say hello with his elbow.",
+     "vi": "Rồi Nam còn muốn chào bằng khuỷu tay.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! He hits Leo's ear.",
+     "vi": "Cốp! Trúng ngay tai Leo.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry, ear!\" says Nam.",
+     "vi": "\"Xin lỗi tai nhé!\" Nam nói.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🤒 🏠 🎂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next week, Nam has a cold.",
+     "vi": "Tuần sau, Nam bị cảm.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stays at home and rests.",
+     "vi": "Bạn ở nhà nghỉ ngơi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon he feels well and comes back.",
+     "vi": "Khỏe lại, bạn đi học.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the washroom, everyone is washing and singing.",
+     "vi": "Trong phòng rửa tay, cả lớp vừa rửa vừa hát.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They sing the Happy Birthday song two times.",
+     "vi": "Các bạn hát bài chúc mừng sinh nhật hai lần.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The head teacher looks in.",
+     "vi": "Thầy hiệu trưởng ngó vào.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Whose birthday is it?\" he asks.",
+     "vi": "\"Sinh nhật ai thế?\" thầy hỏi.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody's!\" says Nam. \"Come and wash with us!\"",
+     "vi": "\"Chẳng ai cả ạ!\" Nam đáp. \"Thầy rửa tay cùng chúng con đi!\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the head teacher sings too.",
+     "vi": "Thế là thầy cũng hát.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-germs-q1",
+   "type": "choice",
+   "prompt": "What does a microscope do?",
+   "promptVi": "Kính hiển vi làm gì?",
+   "img": "🔬",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It makes tiny things look big."
+    },
+    {
+     "text": "It makes glitter."
+    },
+    {
+     "text": "It washes hands."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-germs-q2",
+   "type": "choice",
+   "prompt": "What is the glitter in the game?",
+   "promptVi": "Kim tuyến trong trò chơi là gì?",
+   "img": "✨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Pretend germs"
+    },
+    {
+     "text": "Real sweets"
+    },
+    {
+     "text": "A kind of soap"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-germs-q3",
+   "type": "choice",
+   "prompt": "How long should you wash your hands?",
+   "promptVi": "Nên rửa tay bao lâu?",
+   "img": "🧼",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Two seconds"
+    },
+    {
+     "text": "One hour"
+    },
+    {
+     "text": "Twenty seconds"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-germs-q4",
+   "type": "choice",
+   "prompt": "Where should you cough?",
+   "promptVi": "Nên ho vào đâu?",
+   "img": "💪",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Into your hand"
+    },
+    {
+     "text": "Into your elbow"
+    },
+    {
+     "text": "On a friend"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-germs-q5",
+   "type": "choice",
+   "prompt": "Why does the head teacher ask about a birthday?",
+   "promptVi": "Vì sao thầy hiệu trưởng hỏi về sinh nhật?",
+   "img": "🎂",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He sees a big cake."
+    },
+    {
+     "text": "Nam has a new toy."
+    },
+    {
+     "text": "The children sing the Happy Birthday song."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

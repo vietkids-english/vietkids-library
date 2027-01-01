@@ -1,0 +1,662 @@
+{
+ "id": "s-brain",
+ "pack": "lib-s-brain",
+ "title": "Your Busy Brain",
+ "titleVi": "Bộ não bận rộn",
+ "emoji": "🧠",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Your brain grows stronger every time you practise and learn. Mistakes help it learn too.",
+  "vi": "Bộ não giỏi lên mỗi lần con luyện tập và học hỏi. Sai lầm cũng giúp não học.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "brain",
+   "vi": "bộ não",
+   "img": "🧠",
+   "audio": "audio/w-brain.mp3"
+  },
+  {
+   "word": "nerve",
+   "vi": "dây thần kinh",
+   "img": "⚡",
+   "audio": "audio/w-nerve.mp3"
+  },
+  {
+   "word": "memory",
+   "vi": "trí nhớ",
+   "img": "💭",
+   "audio": "audio/w-memory.mp3"
+  },
+  {
+   "word": "practise",
+   "vi": "luyện tập",
+   "img": "🔁",
+   "audio": "audio/w-practise.mp3"
+  },
+  {
+   "word": "mistake",
+   "vi": "lỗi sai",
+   "img": "❌",
+   "audio": "audio/w-mistake.mp3"
+  },
+  {
+   "word": "balance",
+   "vi": "thăng bằng",
+   "img": "⚖️",
+   "audio": "audio/w-balance.mp3"
+  },
+  {
+   "word": "reflex",
+   "vi": "phản xạ",
+   "img": "🦵",
+   "audio": "audio/w-reflex.mp3"
+  },
+  {
+   "word": "helmet",
+   "vi": "mũ bảo hiểm",
+   "img": "⛑️",
+   "audio": "audio/w-helmet.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "👦 🚲 💥 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Crash! Khoa fell off the bicycle for the seventh time.",
+     "vi": "Rầm! Khoa ngã xe lần thứ bảy.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His knee was dirty, his elbow hurt and his face was as red as a tomato.",
+     "vi": "Đầu gối lấm đất, khuỷu tay đau, mặt đỏ như quả cà chua.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I give up!\" he shouted. \"Everyone in my class can ride. Even little Ti can ride!",
+     "vi": "\"Con bỏ cuộc!\" cậu hét lên. \"Cả lớp con ai cũng biết đi xe. Đến bé Tí còn biết đi!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "My legs are stupid. My arms are stupid. I will walk for the rest of my life.\"",
+     "vi": "Chân con ngốc. Tay con cũng ngốc. Cả đời này con sẽ đi bộ.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Lan was sitting on the step, eating a mango. She was a doctor, and she did not look worried.",
+     "vi": "Cô Lan đang ngồi trên bậc thềm ăn xoài. Cô là bác sĩ, và cô chẳng có vẻ gì lo lắng.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your legs are fine,\" she said. \"Your arms are fine too. The one who is learning is up here.\"",
+     "vi": "\"Chân con ổn cả,\" cô nói. \"Tay con cũng thế. Cái đang phải học nằm ở trên này này.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She tapped the top of his helmet. Tock, tock.",
+     "vi": "Cô gõ lên đỉnh mũ bảo hiểm của cậu. Cốc, cốc.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🧠 ⚡ 👩‍⚕️ ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Khoa sat down. \"My brain? What does my brain know about bicycles?\"",
+     "vi": "Khoa ngồi xuống. \"Não con á? Não thì biết gì về xe đạp ạ?\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nothing yet,\" said Aunt Lan. \"Put your two fists together. Your brain is a little bigger than that.",
+     "vi": "\"Bây giờ thì chưa biết,\" cô Lan nói. \"Con chụm hai nắm tay lại xem. Não con to hơn thế một chút.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is soft, like tofu. And it has about eighty-six billion tiny workers called neurons.\"",
+     "vi": "Nó mềm như đậu phụ. Trong đó có khoảng tám mươi sáu tỉ công nhân tí hon gọi là nơ-ron.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Billion?\" Khoa tried to imagine it.",
+     "vi": "\"Tỉ cơ ạ?\" Khoa cố hình dung.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is more than ten times all the people on Earth. And they send messages to each other.",
+     "vi": "\"Nhiều hơn mười lần tổng số người trên Trái Đất. Và chúng gửi tín hiệu cho nhau.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Long threads called nerves carry messages too. They go from your brain to your toes and back again.",
+     "vi": "Những sợi dài gọi là dây thần kinh cũng chở tín hiệu. Chúng đi từ não xuống tận ngón chân rồi quay về.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some messages travel faster than a racing car.\"",
+     "vi": "Có tín hiệu chạy nhanh hơn cả xe đua.\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌳 🛤️ 👣 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Aunt Lan pointed at the garden. \"Do you see that little path through the grass?\"",
+     "vi": "Cô Lan chỉ ra vườn. \"Con thấy lối mòn nhỏ xuyên qua đám cỏ kia không?\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma made it,\" said Khoa. \"She walks to her chickens every day.\"",
+     "vi": "\"Bà tạo ra đấy ạ,\" Khoa nói. \"Ngày nào bà cũng đi ra chuồng gà.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What was it like the first day?\" asked Aunt Lan.",
+     "vi": "\"Thế ngày đầu tiên chỗ đó thế nào?\" cô Lan hỏi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa thought. \"There was only tall grass. It was hard to walk through.\"",
+     "vi": "Khoa nghĩ một lát. \"Toàn cỏ cao thôi ạ. Đi qua khó lắm.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your brain is the same,\" said Aunt Lan. \"When you try something new, a message must push through the tall grass.",
+     "vi": "\"Não con cũng vậy,\" cô Lan nói. \"Khi con thử việc mới, tín hiệu phải rẽ đám cỏ cao mà đi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is slow, and it gets lost. But every time you practise, the path gets wider and faster.\"",
+     "vi": "Nó đi chậm, lại hay lạc. Nhưng mỗi lần con luyện tập, con đường lại rộng ra và nhanh hơn.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So my seven falls were not for nothing?\" asked Khoa.",
+     "vi": "\"Vậy bảy lần ngã của con không uổng ạ?\" Khoa hỏi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not at all. Each mistake told your brain, 'Not that way. Try this way.'\"",
+     "vi": "\"Không hề. Mỗi lỗi sai lại báo cho não: 'Đường kia không được. Thử đường này.'\"",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🧠 🚲 ⚖️ 🫁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Is all of my brain learning to ride?\" asked Khoa.",
+     "vi": "\"Cả bộ não con đều học đi xe ạ?\" Khoa hỏi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Different parts have different jobs,\" said Aunt Lan. She touched his forehead.",
+     "vi": "\"Mỗi phần làm một việc,\" cô Lan nói. Cô chạm vào trán cậu.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The big part on top thinks, talks, sees and plans. It tells you to watch the road.\"",
+     "vi": "\"Phần lớn ở trên lo nghĩ, nói, nhìn và tính toán. Nó bảo con phải nhìn đường.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she touched the back of his head, down low. \"Here is a smaller part. It helps you keep your balance.",
+     "vi": "Rồi cô chạm vào phía sau đầu, gần gáy. \"Ở đây có một phần nhỏ hơn. Nó giúp con giữ thăng bằng.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And deep inside, the brain stem keeps your heart beating and keeps you breathing.",
+     "vi": "Còn sâu bên trong, thân não giữ cho tim con đập và con thở đều.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "You never have to remember to breathe.\"",
+     "vi": "Con chẳng bao giờ phải nhớ là mình cần thở.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa stood on one leg to test his balance. He wobbled and nearly sat on the cat.",
+     "vi": "Khoa đứng một chân để thử tài thăng bằng. Cậu lảo đảo, suýt ngồi đè lên con mèo.",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🦵 🔨 😲 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now I will make your leg move without asking you,\" said Aunt Lan.",
+     "vi": "\"Bây giờ cô sẽ làm chân con động đậy mà không cần xin phép con,\" cô Lan nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Impossible!\" Khoa sat on a high chair and let his legs hang loose.",
+     "vi": "\"Không thể nào!\" Khoa ngồi lên ghế cao, thả lỏng hai chân.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Lan gently tapped just under his knee. Up jumped his foot!",
+     "vi": "Cô Lan gõ nhẹ ngay dưới đầu gối cậu. Bàn chân bật phắt lên!",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I didn't do that!\" cried Khoa.",
+     "vi": "\"Con có làm đâu!\" Khoa kêu lên.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is a reflex. The message only goes to the nerves in your back and straight out again.",
+     "vi": "\"Đó là phản xạ. Tín hiệu chỉ chạy đến tủy sống ở lưng rồi quay ra ngay.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It doesn't wait for your brain to think. That saves time.",
+     "vi": "Nó không đợi não suy nghĩ. Nhờ thế đỡ mất thời gian.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "If you touch a very hot pot, your hand jumps back before you even feel the pain.\"",
+     "vi": "Nếu con chạm vào nồi thật nóng, tay con rụt lại trước khi con kịp thấy đau.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa looked at his foot with new respect.",
+     "vi": "Khoa nhìn bàn chân mình đầy nể phục.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "✋ 🦶 6️⃣ ~🤪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Here is a funny one,\" said Aunt Lan. \"Lift your right foot and draw circles, like the hands of a clock.\"",
+     "vi": "\"Trò này vui lắm,\" cô Lan nói. \"Con nhấc chân phải lên, vẽ vòng tròn theo chiều kim đồng hồ.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Easy!\" Khoa's foot went round and round.",
+     "vi": "\"Dễ ợt!\" Bàn chân Khoa quay đều tít.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now keep going, and draw the number six in the air with your right hand.\"",
+     "vi": "\"Giờ vẫn quay, đồng thời dùng tay phải viết số sáu vào không trung.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa began to write. Suddenly his foot turned around and went the other way!",
+     "vi": "Khoa bắt đầu viết. Bỗng bàn chân cậu quay ngược lại!",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He tried again. He tried very slowly. He stared hard at his foot. It turned around again.",
+     "vi": "Cậu thử lại. Cậu làm thật chậm. Cậu nhìn chằm chằm vào chân. Nó vẫn quay ngược.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My foot is broken!\" he laughed.",
+     "vi": "\"Chân con hỏng rồi!\" cậu cười ngặt nghẽo.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. The two movements go different ways, and your brain mixes them up. Many people can't do it.\"",
+     "vi": "\"Không đâu. Hai động tác quay ngược chiều nhau nên não con bị rối. Nhiều người cũng không làm được đâu.\"",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌙 😴 💭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was getting dark. Khoa picked up the bicycle. \"One more hour! I must learn tonight.\"",
+     "vi": "Trời sẩm tối. Khoa dựng xe lên. \"Một tiếng nữa thôi! Tối nay con phải biết đi.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Aunt Lan. \"Your brain has one more job, and it can only do it well when you sleep.",
+     "vi": "\"Không được,\" cô Lan nói. \"Não con còn một việc nữa, và chỉ khi con ngủ nó mới làm tốt.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "While you sleep, it goes over the day again. It helps to save new things in your memory.\"",
+     "vi": "Khi con ngủ, não ôn lại những chuyện trong ngày. Nó giúp cất điều mới học vào trí nhớ.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is like pressing the save button,\" said Khoa.",
+     "vi": "\"Giống như bấm nút lưu ạ,\" Khoa nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A little like that. A tired brain learns slowly. A rested brain learns well.\"",
+     "vi": "\"Cũng gần giống. Não mệt thì học chậm. Não được nghỉ thì học tốt.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa went to bed early. In his dream, he rode a bicycle all the way to the Moon.",
+     "vi": "Khoa đi ngủ sớm. Trong mơ, cậu đạp xe một mạch lên tận Mặt Trăng.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "⛑️ 🥚 🧠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next morning, Khoa ran to the yard without his helmet.",
+     "vi": "Sáng hôm sau, Khoa chạy ra sân mà không đội mũ.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop right there,\" said Aunt Lan. \"What is softer, your knee or your brain?\"",
+     "vi": "\"Đứng lại,\" cô Lan nói. \"Đầu gối với não, cái nào mềm hơn?\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My brain,\" said Khoa. \"You said it's like tofu.\"",
+     "vi": "\"Não ạ,\" Khoa đáp. \"Cô bảo nó như đậu phụ mà.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your skull is a hard box around it,\" said Aunt Lan. \"In a bad fall, the brain can hit the inside.",
+     "vi": "\"Hộp sọ là cái hộp cứng bọc quanh não,\" cô Lan nói. \"Nhưng ngã mạnh thì bộ não mềm vẫn có thể va vào thành hộp.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A skin cut gets better in a few days. A hurt brain is much harder to fix.\"",
+     "vi": "Trầy da vài hôm là khỏi. Não bị thương thì khó chữa hơn nhiều.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She put the helmet on him and closed the strap under his chin.",
+     "vi": "Cô đội mũ cho cậu và cài quai dưới cằm.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good,\" she said. \"Now your eighty-six billion workers are safe. Let them work!\"",
+     "vi": "\"Được rồi,\" cô nói. \"Giờ tám mươi sáu tỉ công nhân của con an toàn rồi. Cho họ làm việc đi!\"",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚲 👦 🌬️ ~😬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Aunt Lan held the back of the seat. Khoa pushed the pedals.",
+     "vi": "Cô Lan giữ sau yên xe. Khoa đạp bàn đạp.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Left, right, left, right. The bicycle shook like a wet dog.",
+     "vi": "Trái, phải, trái, phải. Chiếc xe lắc như chó rũ nước.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't look at your feet!\" called Aunt Lan. \"Look where you want to go!\"",
+     "vi": "\"Đừng nhìn chân!\" cô Lan gọi. \"Nhìn về chỗ con muốn đến!\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Khoa looked at the big banyan tree at the end of the road.",
+     "vi": "Khoa nhìn về phía cây đa to cuối đường.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The shaking became smaller. His hands relaxed. The wind touched his face.",
+     "vi": "Xe bớt chao. Hai tay cậu thả lỏng. Gió mơn man trên mặt.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't let go!\" he shouted. \"Aunt Lan, don't you dare let go!\"",
+     "vi": "\"Cô đừng buông nhé!\" cậu hét. \"Cô Lan, cô không được buông đâu đấy!\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was no answer. He could not hear her footsteps any more.",
+     "vi": "Không có tiếng trả lời. Cậu không còn nghe thấy tiếng chân cô nữa.",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎉 🚲 🌳 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Khoa was riding alone. He knew it, and his heart jumped.",
+     "vi": "Khoa đang tự đi xe. Cậu nhận ra, và tim đập thình thịch.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wobbled left, then right, but he did not fall. He went all the way to the banyan tree.",
+     "vi": "Cậu chao sang trái, rồi sang phải, nhưng không ngã. Cậu đi thẳng một mạch đến cây đa.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There he stopped, got off and nearly exploded with joy. \"I did it! My brain did it!\"",
+     "vi": "Đến nơi, cậu dừng xe, bước xuống và sướng muốn nổ tung. \"Con làm được rồi! Não con làm được rồi!\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Aunt Lan was clapping far behind him. \"You did it,\" she said. \"Seven falls, one good sleep and you.\"",
+     "vi": "Cô Lan đứng tít đằng sau vỗ tay. \"Con làm được rồi đấy,\" cô nói. \"Bảy lần ngã, một giấc ngủ ngon, và con.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That afternoon, Khoa looked at his maths homework. It looked like tall grass too.",
+     "vi": "Chiều hôm đó, Khoa nhìn bài tập Toán. Trông nó cũng như đám cỏ cao.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He smiled and picked up his pencil. \"All right,\" he said. \"Let's make a path.\"",
+     "vi": "Cậu mỉm cười cầm bút lên. \"Được thôi,\" cậu nói. \"Mình mở đường nào.\"",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-brain-q1",
+   "type": "choice",
+   "prompt": "What does Aunt Lan say happens when Khoa practises?",
+   "promptVi": "Theo cô Lan, khi Khoa luyện tập thì điều gì xảy ra?",
+   "img": "🛤️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "His legs grow longer."
+    },
+    {
+     "text": "The path in his brain gets wider and faster."
+    },
+    {
+     "text": "His brain gets much heavier."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-brain-q2",
+   "type": "choice",
+   "prompt": "Which part helps Khoa keep his balance?",
+   "promptVi": "Phần nào giúp Khoa giữ thăng bằng?",
+   "img": "⚖️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A smaller part low at the back of his head."
+    },
+    {
+     "text": "His heart."
+    },
+    {
+     "text": "The part behind his forehead."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-brain-q3",
+   "type": "choice",
+   "prompt": "Why did his foot kick up when Aunt Lan tapped his knee?",
+   "promptVi": "Vì sao chân Khoa bật lên khi cô Lan gõ đầu gối?",
+   "img": "🦵",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It was a reflex."
+    },
+    {
+     "text": "Khoa wanted to kick."
+    },
+    {
+     "text": "His foot was cold."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-brain-q4",
+   "type": "choice",
+   "prompt": "Why did Aunt Lan stop him from practising at night?",
+   "promptVi": "Vì sao cô Lan không cho cậu tập tiếp buổi tối?",
+   "img": "🌙",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Sleep helps the brain save new things."
+    },
+    {
+     "text": "Grandma was angry."
+    },
+    {
+     "text": "The bicycle had no light."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-brain-q5",
+   "type": "choice",
+   "prompt": "Why did Khoa smile at his maths homework?",
+   "promptVi": "Vì sao Khoa mỉm cười khi nhìn bài Toán?",
+   "img": "✏️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He did not have to do it."
+    },
+    {
+     "text": "He knew that practice could help him learn it."
+    },
+    {
+     "text": "The homework was already finished."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "lib-s-plants-need",
+  "strand": "B",
+  "level": "g1",
+  "title": "What Do Plants Need?",
+  "titleVi": "Cây cần gì?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-plants-need",
+  "bytes": 423499,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 530,
+      "sha": "5e47e16a7f32cd9f"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 37005,
+      "sha": "fd800a0614aaccd2"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14157,
+      "sha": "5f0e473499dc3f04"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23373,
+      "sha": "de1d68a1cbfa9b1f"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 12909,
+      "sha": "1083ce8bf293fa45"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22029,
+      "sha": "7d84985dda9dacc7"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 14829,
+      "sha": "6b70073a663d31c6"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 25485,
+      "sha": "a283a034660c58e2"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27885,
+      "sha": "e17bf4b3acf37fba"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14829,
+      "sha": "301beaacdee7f243"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13485,
+      "sha": "0cfa9329bd985ef4"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12813,
+      "sha": "63d9adbcdca9ab58"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12045,
+      "sha": "1806b46f4306ab26"
+    },
+    {
+      "path": "audio/w-air.mp3",
+      "bytes": 9308,
+      "sha": "9ba3c364d417b16d"
+    },
+    {
+      "path": "audio/w-grow.mp3",
+      "bytes": 9884,
+      "sha": "215ea5de727b5cda"
+    },
+    {
+      "path": "audio/w-plant.mp3",
+      "bytes": 10748,
+      "sha": "8d45a0876405faff"
+    },
+    {
+      "path": "audio/w-soil.mp3",
+      "bytes": 10316,
+      "sha": "68fdf2b3662703ec"
+    },
+    {
+      "path": "audio/w-sunlight.mp3",
+      "bytes": 11468,
+      "sha": "1df01682bd32f80e"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10460,
+      "sha": "3e3920faa4d5f871"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 19582,
+      "sha": "b5cd9b08695e5c52"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22520,
+      "sha": "45adad514dd2ae85"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20518,
+      "sha": "6cd06220472f2ae8"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14598,
+      "sha": "970eb9cf9c8890df"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 18324,
+      "sha": "0708d6e89fd0453b"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 14438,
+      "sha": "53f002ebf5e96fe0"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 15810,
+      "sha": "cf04379f5bb0ceea"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4151,
+      "sha": "6e316893622eb1db"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-dill",
+  "strand": "A",
+  "level": "k",
+  "title": "How Dill Got Its Name",
+  "titleVi": "Sự tích cây thì là",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-dill",
+  "bytes": 456522,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 528,
+      "sha": "4ce821e72d8a2cc9"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 29997,
+      "sha": "938b0b6810bc27c9"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 34701,
+      "sha": "4ba3365ced85400f"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 35277,
+      "sha": "9399192d0fe4d46b"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15501,
+      "sha": "61d0bf59cfe2431c"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 45645,
+      "sha": "5b16eb69c1a65f09"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26925,
+      "sha": "85a4114a50d3c090"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 39213,
+      "sha": "1a2ba3480b263af6"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 38445,
+      "sha": "fb512281504a8ee1"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14445,
+      "sha": "55c16ca3dce55509"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14733,
+      "sha": "4bbd06c457e5cccc"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15117,
+      "sha": "00f981133ec2f5c0"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13101,
+      "sha": "97304a6cd65e4f94"
+    },
+    {
+      "path": "audio/w-forget.mp3",
+      "bytes": 11324,
+      "sha": "da0ca156ddec17a0"
+    },
+    {
+      "path": "audio/w-name.mp3",
+      "bytes": 10748,
+      "sha": "cfc796c271ef5037"
+    },
+    {
+      "path": "audio/w-plant.mp3",
+      "bytes": 9884,
+      "sha": "470fd4dd0a11fcac"
+    },
+    {
+      "path": "audio/w-sky.mp3",
+      "bytes": 10604,
+      "sha": "c700977748535878"
+    },
+    {
+      "path": "audio/w-small.mp3",
+      "bytes": 10604,
+      "sha": "3cb2a28541de0368"
+    },
+    {
+      "path": "audio/w-tall.mp3",
+      "bytes": 9020,
+      "sha": "f6726550c65802f7"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 11816,
+      "sha": "70a9a697206868ae"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22446,
+      "sha": "8020c815d704f15a"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 4776,
+      "sha": "63b92cad7e8e9ed7"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 8574,
+      "sha": "3a7792071a6a057b"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 4558,
+      "sha": "cabd9c91512b8e53"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 5528,
+      "sha": "23228b92def59501"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 8656,
+      "sha": "1433f547300f0702"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4356,
+      "sha": "6c4083fcca0955dc"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

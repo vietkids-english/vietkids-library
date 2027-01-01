@@ -1,0 +1,582 @@
+{
+ "id": "rapunzel",
+ "pack": "lib-rapunzel",
+ "title": "Rapunzel",
+ "titleVi": "Nàng Rapunzel tóc dài",
+ "emoji": "👱‍♀️",
+ "level": "g4",
+ "origin": "Brothers Grimm (1812)",
+ "originVi": "Truyện cổ Grimm (1812)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Love and hope can find a way, even from a tall tower.",
+  "vi": "Tình yêu và hy vọng luôn tìm được lối thoát, kể cả từ tòa tháp cao.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "garden",
+   "vi": "khu vườn",
+   "img": "🌷",
+   "audio": "audio/w-garden.mp3"
+  },
+  {
+   "word": "witch",
+   "vi": "phù thủy",
+   "img": "🧙‍♀️",
+   "audio": "audio/w-witch.mp3"
+  },
+  {
+   "word": "tower",
+   "vi": "tòa tháp",
+   "img": "🗼",
+   "audio": "audio/w-tower.mp3"
+  },
+  {
+   "word": "hair",
+   "vi": "mái tóc",
+   "img": "💇‍♀️",
+   "audio": "audio/w-hair.mp3"
+  },
+  {
+   "word": "window",
+   "vi": "cửa sổ",
+   "img": "🏠",
+   "audio": "audio/w-window.mp3"
+  },
+  {
+   "word": "silk",
+   "vi": "lụa",
+   "img": "🧵",
+   "audio": "audio/w-silk.mp3"
+  },
+  {
+   "word": "ladder",
+   "vi": "cái thang",
+   "img": "🧗",
+   "audio": "audio/w-ladder.mp3"
+  },
+  {
+   "word": "tears",
+   "vi": "nước mắt",
+   "img": "💧",
+   "audio": "audio/w-tears.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🏠 🌷 🥬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A man and his wife lived next to a high wall.",
+     "vi": "Có hai vợ chồng sống cạnh một bức tường cao.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Behind it was a beautiful garden. It belonged to a witch.",
+     "vi": "Sau tường là một khu vườn tuyệt đẹp. Vườn của một mụ phù thủy.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wife was going to have a baby. She was very ill.",
+     "vi": "Người vợ sắp sinh con. Chị ốm nặng.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every day she looked at the green rapunzel leaves over the wall.",
+     "vi": "Ngày nào chị cũng nhìn sang luống rau rapunzel xanh mướt bên kia tường.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want that salad,\" she said. \"I can't eat soup. I can't eat bread. I can't eat cake!\"",
+     "vi": "\"Em thèm rau ấy lắm,\" chị nói. \"Canh em không nuốt được. Bánh mì không. Bánh ngọt cũng không!\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not even cake?\" said her husband. This was serious!",
+     "vi": "\"Cả bánh ngọt cũng không ư?\" anh chồng hỏi. Thế thì nguy rồi!",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, he climbed over the wall and picked the leaves.",
+     "vi": "Tối ấy, anh trèo qua tường hái rau.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🧙‍♀️ 👶 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "His wife ate the salad and felt much better.",
+     "vi": "Chị vợ ăn xong, khỏe hẳn ra.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next evening, she wanted more. He climbed the wall again.",
+     "vi": "Tối hôm sau, chị lại thèm. Anh lại trèo tường.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thief!\" shouted Mother Gothel. The witch was right behind him.",
+     "vi": "\"Đồ ăn trộm!\" bà Gothel quát. Mụ phù thủy đứng ngay sau lưng anh.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Please!\" said the man. \"My wife is ill.\"",
+     "vi": "\"Xin bà tha cho!\" anh nói. \"Vợ tôi đang ốm.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take all the leaves you want,\" said the witch. \"But you must give me your baby.\"",
+     "vi": "\"Cứ hái bao nhiêu tùy thích,\" mụ nói. \"Nhưng phải giao đứa bé cho ta.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The man was so afraid that he said yes.",
+     "vi": "Anh sợ quá nên đành gật đầu.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A little girl was born. The witch named her Rapunzel and took her away.",
+     "vi": "Một bé gái chào đời. Mụ đặt tên là Rapunzel rồi bế đi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her parents cried and cried.",
+     "vi": "Cha mẹ bé khóc mãi không thôi.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🗼 💇‍♀️ 🧙‍♀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Rapunzel grew up. When she was twelve, the witch put her in a tower.",
+     "vi": "Rapunzel lớn lên. Năm cô mười hai tuổi, mụ nhốt cô vào một tòa tháp.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It stood in a deep forest. It had no door and no stairs.",
+     "vi": "Tháp đứng giữa rừng sâu, không có cửa, không có cầu thang.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was only one small window, very high up.",
+     "vi": "Chỉ có một ô cửa sổ nhỏ ở tít trên cao.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rapunzel's golden hair was longer than the longest rope.",
+     "vi": "Mái tóc vàng của cô dài hơn sợi dây thừng dài nhất.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Washing it took three days.",
+     "vi": "Gội một lần mất ba ngày.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each noon, the witch called, \"Rapunzel, Rapunzel, let down your hair!\"",
+     "vi": "Trưa nào mụ cũng gọi: \"Rapunzel ơi, Rapunzel, thả tóc xuống nào!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Down came the hair, and up climbed the witch.",
+     "vi": "Tóc buông xuống, mụ bám tóc leo lên.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ouch,\" said Rapunzel every time. \"You could bring a ladder!\"",
+     "vi": "\"Ui da,\" lần nào Rapunzel cũng kêu. \"Bà mang thang đến có hơn không!\"",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐦 🎵 🐎 🤴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Rapunzel was lonely. She sang to the birds at her window.",
+     "vi": "Rapunzel buồn lắm. Cô hát cho lũ chim bên cửa sổ nghe.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She told them her dreams. The birds mostly wanted crumbs.",
+     "vi": "Cô kể chúng nghe mơ ước của mình. Lũ chim thì chỉ mong có vụn bánh.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, a prince rode through the forest. He heard her song and stopped.",
+     "vi": "Một hôm, hoàng tử cưỡi ngựa qua rừng. Chàng nghe tiếng hát và dừng lại.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His horse wanted to go home for dinner. The prince did not move.",
+     "vi": "Con ngựa muốn về ăn tối. Hoàng tử vẫn đứng yên.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked for a door. He walked round the tower five times. No door!",
+     "vi": "Chàng tìm cửa. Đi quanh tháp năm vòng. Chẳng có cửa nào!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he saw the witch. He hid behind a tree and listened.",
+     "vi": "Rồi chàng thấy mụ phù thủy. Chàng nấp sau cây lắng nghe.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So that is the way up!\" he said to his horse.",
+     "vi": "\"Thì ra lên bằng cách ấy!\" chàng bảo ngựa.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🧵 🤴 👱‍♀️ 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When the witch left, the prince called the same words and climbed up.",
+     "vi": "Mụ đi rồi, hoàng tử gọi đúng câu ấy và leo lên.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are not Mother Gothel!\" cried Rapunzel. She held up a big spoon.",
+     "vi": "\"Anh không phải bà Gothel!\" Rapunzel kêu lên, tay giơ cái muỗng to.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said the prince. \"I liked your song. I can go.\"",
+     "vi": "\"Không phải,\" chàng đáp. \"Tôi mê tiếng hát của cô. Tôi đi cũng được.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She thought about it. Then she put down the spoon.",
+     "vi": "Cô nghĩ một lát, rồi đặt muỗng xuống.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They talked all afternoon. \"What does the sea look like?\" she asked.",
+     "vi": "Họ trò chuyện cả buổi chiều. \"Biển trông thế nào hả anh?\" cô hỏi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is blue, and it never stops moving. Would you like to see it?\"",
+     "vi": "\"Biển xanh, và chẳng bao giờ đứng yên. Em có muốn ra xem không?\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes!\" said Rapunzel. \"Bring me some silk every time. I will make a ladder.\"",
+     "vi": "\"Muốn chứ! Mỗi lần đến, anh mang cho em ít lụa. Em sẽ bện thang.\"",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "✂️ 🌵 🧙‍♀️ ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The ladder grew longer. Then one day, Rapunzel spoke without thinking.",
+     "vi": "Chiếc thang dài dần. Rồi một hôm, Rapunzel lỡ miệng.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mother Gothel, why are you so much heavier than the prince?\"",
+     "vi": "\"Bà Gothel ơi, sao bà nặng hơn hoàng tử nhiều thế?\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The witch's eyes grew big. Snip! She cut off the long hair.",
+     "vi": "Mụ trợn tròn mắt. Xoẹt! Mụ cắt phăng mái tóc dài.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She took Rapunzel far away to a wild, empty land and left her there.",
+     "vi": "Mụ đưa Rapunzel đến một vùng đất hoang vắng thật xa rồi bỏ cô lại.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, the witch let down the cut hair. The prince climbed up, and there was the witch!",
+     "vi": "Chiều đó, mụ thả bím tóc đã cắt xuống. Hoàng tử leo lên, ai ngờ gặp ngay mụ!",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your bird has flown!\" she shouted.",
+     "vi": "\"Chim của ngươi bay mất rồi!\" mụ quát.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The prince fell into a thorn bush. After that, he could not see.",
+     "vi": "Hoàng tử ngã xuống bụi gai. Từ đó, mắt chàng không nhìn thấy nữa.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "⛺ 🥕 🎵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At first, Rapunzel cried. Then she got hungry, so she got up.",
+     "vi": "Lúc đầu Rapunzel chỉ khóc. Rồi đói bụng, cô đứng dậy.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She had never cooked on a fire. Her first soup was black!",
+     "vi": "Cô chưa từng nấu bếp củi. Nồi canh đầu tiên đen thui!",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But she learned. She built a little hut from branches.",
+     "vi": "Nhưng cô học dần. Cô dựng một túp lều nhỏ bằng cành cây.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She planted beans and carrots. She found clean water.",
+     "vi": "Cô trồng đậu và cà rốt. Cô tìm được nguồn nước sạch.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the evenings, she sang while she worked.",
+     "vi": "Chiều chiều, cô vừa làm vừa hát.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All this time, the prince walked from place to place with a stick.",
+     "vi": "Suốt thời gian ấy, hoàng tử chống gậy đi hết nơi này đến nơi khác.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He asked everyone about a girl with golden hair. Nobody knew her.",
+     "vi": "Gặp ai chàng cũng hỏi thăm cô gái tóc vàng. Chẳng ai biết.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One spring evening, he stopped. He knew that song!",
+     "vi": "Một chiều xuân, chàng khựng lại. Chàng biết bài hát này!",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "💧 👀 🌊 👨‍👩‍👧 ~😭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Rapunzel!\" he called. She ran to him and held him tight.",
+     "vi": "\"Rapunzel!\" chàng gọi. Cô chạy lại ôm chầm lấy chàng.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her tears fell on his eyes. He blinked, and blinked again.",
+     "vi": "Nước mắt cô rơi vào mắt chàng. Chàng chớp mắt, rồi chớp nữa.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can see!\" he said. \"Your hair is short!\"",
+     "vi": "\"Anh nhìn thấy rồi!\" chàng nói. \"Tóc em ngắn quá!\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know,\" said Rapunzel. \"It's so light! I can turn my head!\"",
+     "vi": "\"Em biết,\" Rapunzel đáp. \"Nhẹ ơi là nhẹ! Em quay đầu thoải mái luôn!\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First, they went to see the sea. It was bigger than any dream.",
+     "vi": "Trước tiên, họ đi xem biển. Biển rộng hơn mọi giấc mơ.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then they found her mother and father, who hugged her and could not let go.",
+     "vi": "Rồi họ tìm về cha mẹ cô. Hai người ôm con mãi không buông.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rapunzel never grew her hair long again.",
+     "vi": "Từ đó Rapunzel không bao giờ để tóc dài nữa.",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "rapunzel-q1",
+   "type": "choice",
+   "prompt": "Why did the man climb over the wall?",
+   "promptVi": "Vì sao người chồng trèo tường?",
+   "img": "🥬",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He wanted some flowers."
+    },
+    {
+     "text": "He lost his hat."
+    },
+    {
+     "text": "His wife wanted the salad leaves."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "rapunzel-q2",
+   "type": "choice",
+   "prompt": "How did the witch get into the tower?",
+   "promptVi": "Mụ phù thủy lên tháp bằng cách nào?",
+   "img": "🗼",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "She opened the door."
+    },
+    {
+     "text": "She climbed Rapunzel's hair."
+    },
+    {
+     "text": "She used the stairs."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "rapunzel-q3",
+   "type": "choice",
+   "prompt": "What did Rapunzel make with the silk?",
+   "promptVi": "Rapunzel dùng lụa làm gì?",
+   "img": "🧵",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A tent."
+    },
+    {
+     "text": "A dress."
+    },
+    {
+     "text": "A ladder."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "rapunzel-q4",
+   "type": "choice",
+   "prompt": "How did the witch find out about the prince?",
+   "promptVi": "Vì sao mụ biết chuyện hoàng tử?",
+   "img": "🧙‍♀️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Rapunzel said something by mistake."
+    },
+    {
+     "text": "The horse made a noise."
+    },
+    {
+     "text": "A bird told her."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "rapunzel-q5",
+   "type": "choice",
+   "prompt": "How did the prince find Rapunzel again?",
+   "promptVi": "Hoàng tử tìm lại Rapunzel nhờ đâu?",
+   "img": "🎵",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He heard her song."
+    },
+    {
+     "text": "He saw her long hair."
+    },
+    {
+     "text": "He followed the witch."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

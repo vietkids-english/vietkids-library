@@ -1,0 +1,143 @@
+{
+  "id": "lib-s-animal-coats",
+  "strand": "A",
+  "level": "k",
+  "title": "Fur, Feathers and Scales",
+  "titleVi": "Lông mao, lông vũ và vảy",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-animal-coats",
+  "bytes": 405712,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 529,
+      "sha": "d11ec7b8a2e83ce2"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 16269,
+      "sha": "909ffe29cdb57e44"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19725,
+      "sha": "5e444da573504637"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 25485,
+      "sha": "a6b772bc3f473adf"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27213,
+      "sha": "2dad79c4d87b5791"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 26541,
+      "sha": "b5932aadbeac8ab4"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 12237,
+      "sha": "2a262db647c7424d"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 28365,
+      "sha": "8bc8f1b4798cd915"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 24141,
+      "sha": "948cd7c470e8deee"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14348,
+      "sha": "1d779ff3bb21e9a8"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14348,
+      "sha": "7e660bc86d14c144"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12429,
+      "sha": "2dbeff0dc5ea3390"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13005,
+      "sha": "3ca3cb1516976c23"
+    },
+    {
+      "path": "audio/w-feather.mp3",
+      "bytes": 10172,
+      "sha": "a0150f494feb0507"
+    },
+    {
+      "path": "audio/w-fur.mp3",
+      "bytes": 9884,
+      "sha": "21d723e221792bb0"
+    },
+    {
+      "path": "audio/w-scale.mp3",
+      "bytes": 10604,
+      "sha": "829ecd691b68b03b"
+    },
+    {
+      "path": "audio/w-shell.mp3",
+      "bytes": 9884,
+      "sha": "a66f5990c38aae01"
+    },
+    {
+      "path": "audio/w-soft.mp3",
+      "bytes": 8588,
+      "sha": "5a87144239f7c4b9"
+    },
+    {
+      "path": "audio/w-warm.mp3",
+      "bytes": 10748,
+      "sha": "e5fddf76ffe67d70"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 26060,
+      "sha": "f22d5ac4bf2a9413"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22510,
+      "sha": "1b40c78e4a523e26"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 17768,
+      "sha": "7744cf00120dd2cb"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 17304,
+      "sha": "5ba6c8872f7d15ad"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 23614,
+      "sha": "57c161e66b9d8525"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3941,
+      "sha": "8fd4593484cda36f"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

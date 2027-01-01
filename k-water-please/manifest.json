@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-water-please",
+  "strand": "A",
+  "level": "k",
+  "title": "Water, Please!",
+  "titleVi": "Uống nước nhé!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-water-please",
+  "bytes": 364479,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 506,
+      "sha": "8eb814f550711a0d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 22221,
+      "sha": "f9b5258e9bfa5d75"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 11565,
+      "sha": "a942203c2053dcfd"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 17517,
+      "sha": "562a084e85e259e5"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27021,
+      "sha": "c69d09da0adcc692"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15021,
+      "sha": "0b607eb509d6abe3"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24813,
+      "sha": "5baf712e1d017fc4"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 22413,
+      "sha": "ec83a4b996adbd15"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15789,
+      "sha": "e771b0a3ed3b2fde"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12429,
+      "sha": "d88b1d2b74c1b3ff"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13485,
+      "sha": "4f211d503ee911bf"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14636,
+      "sha": "54bbf3860b2a85e0"
+    },
+    {
+      "path": "audio/w-bottle.mp3",
+      "bytes": 10316,
+      "sha": "a6b55a585aaeb169"
+    },
+    {
+      "path": "audio/w-healthy.mp3",
+      "bytes": 11756,
+      "sha": "75ed114346fc1acd"
+    },
+    {
+      "path": "audio/w-sip.mp3",
+      "bytes": 9452,
+      "sha": "cd3343ba1f3e5b9f"
+    },
+    {
+      "path": "audio/w-sugar.mp3",
+      "bytes": 9596,
+      "sha": "ffad31f2f8249f0b"
+    },
+    {
+      "path": "audio/w-thirsty.mp3",
+      "bytes": 11900,
+      "sha": "b0bba9fda4fcc65c"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10748,
+      "sha": "497d35596f242e7d"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17402,
+      "sha": "140f6c47aa8e4911"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 15726,
+      "sha": "ec739f0104300a67"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 12000,
+      "sha": "0a79c6a66490350e"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14380,
+      "sha": "ea6ce91baab33814"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 20572,
+      "sha": "5eba33d8810b0c36"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 19202,
+      "sha": "353c2e8fe2ee3fee"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4013,
+      "sha": "335f59b670e4145c"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,807 @@
+{
+ "id": "vn-thang-long",
+ "pack": "lib-vn-thang-long",
+ "title": "The Rising Dragon City",
+ "titleVi": "Sự tích Thăng Long",
+ "emoji": "🐉",
+ "level": "g5",
+ "origin": "Vietnamese history and legend \"Ly Cong Uan doi do\"",
+ "originVi": "Lịch sử và truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A wise leader thinks not only about today, but also about the children of tomorrow.",
+  "vi": "Người lãnh đạo sáng suốt không chỉ nghĩ cho hôm nay mà còn nghĩ cho con cháu mai sau.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "pagoda",
+   "vi": "ngôi chùa",
+   "img": "🛐",
+   "audio": "audio/w-pagoda.mp3"
+  },
+  {
+   "word": "king",
+   "vi": "nhà vua",
+   "img": "👑",
+   "audio": "audio/w-king.mp3"
+  },
+  {
+   "word": "capital",
+   "vi": "kinh đô",
+   "img": "🏯",
+   "audio": "audio/w-capital.mp3"
+  },
+  {
+   "word": "boat",
+   "vi": "con thuyền",
+   "img": "⛵",
+   "audio": "audio/w-boat.mp3"
+  },
+  {
+   "word": "dragon",
+   "vi": "con rồng",
+   "img": "🐉",
+   "audio": "audio/w-dragon.mp3"
+  },
+  {
+   "word": "wall",
+   "vi": "bức tường",
+   "img": "🏰",
+   "audio": "audio/w-wall.mp3"
+  },
+  {
+   "word": "horse",
+   "vi": "con ngựa",
+   "img": "🐎",
+   "audio": "audio/w-horse.mp3"
+  },
+  {
+   "word": "brick",
+   "vi": "viên gạch",
+   "img": "🧱",
+   "audio": "audio/w-brick.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "river",
+   "art": "🛐 🍡 👦 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "More than a thousand years ago, a little boy named Ly Cong Uan grew up in a pagoda.",
+     "vi": "Hơn một nghìn năm trước, có cậu bé tên Lý Công Uẩn lớn lên trong chùa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was clever and quick. He was also very, very naughty.",
+     "vi": "Cậu sáng dạ, nhanh nhẹn. Cậu cũng nghịch ơi là nghịch.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old story says that one day, he saw sweet rice cakes in front of the Buddha.",
+     "vi": "Chuyện xưa kể rằng một hôm, cậu thấy mấy phẩm oản ngọt bày trên bàn thờ Phật.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Buddha is busy,\" he thought. \"These cakes may go bad.\"",
+     "vi": "\"Phật bận lắm,\" cậu nghĩ. \"Oản để lâu thì hỏng mất.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he ate one. Then, to be fair, he ate another.",
+     "vi": "Thế là cậu chén một cái. Rồi cho công bằng, cậu chén thêm cái nữa.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who ate the cakes?\" called a monk.",
+     "vi": "\"Ai ăn oản thế này?\" một nhà sư gọi to.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mmm... not me,\" said Uan, with rice all over his mouth.",
+     "vi": "\"Ưm... không phải con,\" Uẩn đáp, mồm còn dính đầy oản.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🌙 🛏️ 🎶 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The story says that as a punishment, Uan had to sleep on the cold floor.",
+     "vi": "Chuyện kể rằng Uẩn bị phạt, phải nằm ngủ dưới nền đất lạnh.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not cry. He curled up and made a little poem.",
+     "vi": "Cậu không khóc. Cậu nằm co ro và ngâm một bài thơ.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sky is my blanket and the earth is my bed,\" he said.",
+     "vi": "\"Trời làm chăn gấm, đất làm giường,\" cậu ngâm.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sun and the moon sleep beside me,\" he went on.",
+     "vi": "\"Mặt trời, mặt trăng cùng ngủ bên ta,\" cậu ngâm tiếp.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I dare not stretch my legs,\" he finished, \"or I may kick the country over!\"",
+     "vi": "\"Đêm nay chẳng dám duỗi chân,\" cậu kết, \"kẻo đạp nghiêng cả non sông!\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Monk Van Hanh, a wise old teacher, heard him from the door.",
+     "vi": "Sư Vạn Hạnh, một bậc thầy già thông thái, đứng ngoài cửa nghe được.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He laughed until his white eyebrows shook.",
+     "vi": "Cụ cười đến rung cả đôi lông mày bạc.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A boy who worries about the country in his sleep,\" he said, \"will do great things.\"",
+     "vi": "\"Thằng bé nằm ngủ còn lo cho non sông,\" cụ nói, \"mai này ắt làm nên việc lớn.\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⚔️ 👑 🙏 ~🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Uan studied hard under good teachers.",
+     "vi": "Uẩn chăm chỉ học hành với các bậc thầy giỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He grew tall and strong, and became a general in Hoa Lu, the capital.",
+     "vi": "Chàng lớn lên cao khỏe, làm tướng ở kinh đô Hoa Lư.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soldiers liked him because he was calm and fair.",
+     "vi": "Quân sĩ quý chàng vì chàng điềm đạm và công bằng.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1009, the old king died, and his son was only a small child.",
+     "vi": "Năm 1009, vua cũ mất, con vua còn bé xíu.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The officials met and talked. \"We need a grown man with a kind heart,\" they said.",
+     "vi": "Các quan họp bàn. \"Ta cần một người trưởng thành, có lòng nhân,\" họ nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All eyes turned to Cong Uan.",
+     "vi": "Mọi ánh mắt đổ dồn về Công Uẩn.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me?\" we can imagine him asking, while old Van Hanh only nodded.",
+     "vi": "\"Tôi ư?\" có lẽ chàng đã hỏi thế, còn sư Vạn Hạnh chỉ gật đầu.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the naughty boy from the pagoda became king.",
+     "vi": "Thế là cậu bé nghịch ngợm ở chùa năm xưa lên làm vua.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not eat any cakes to celebrate. Well, perhaps one.",
+     "vi": "Ngài chẳng ăn oản mừng đâu. Ừ thì, có lẽ một cái.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⛰️ 🌧️ 🛒 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hoa Lu had high mountains all around it, so enemies could not easily get in.",
+     "vi": "Hoa Lư bốn bề núi cao, nên giặc khó lòng lọt vào.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But farmers and traders could not easily get in either!",
+     "vi": "Nhưng dân cày, dân buôn vào cũng khó chẳng kém!",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The roads were narrow, and there was little flat land for new houses and rice.",
+     "vi": "Đường hẹp, đất bằng để cất nhà, cấy lúa lại ít.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the rainy season, water ran down the hills and filled the streets.",
+     "vi": "Đến mùa mưa, nước từ trên núi đổ xuống ngập đường.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One morning, the king saw a cart stuck in the mud, and ten carts waiting behind it.",
+     "vi": "Một sáng, vua thấy một cỗ xe sa lầy, mười cỗ khác nối đuôi chờ.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A duck swam past all of them.",
+     "vi": "Một con vịt bơi ung dung vượt qua tất cả.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This was a good home for a time of war,\" said the king.",
+     "vi": "\"Nơi đây hợp cho thời chiến tranh,\" vua nói.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But where will our children's children live?\"",
+     "vi": "\"Nhưng rồi con cháu chúng ta sẽ sống ở đâu?\"",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "river",
+   "art": "📜 👑 🍰 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1010, the king wrote a famous letter about moving the capital.",
+     "vi": "Năm 1010, vua viết một tờ chiếu nổi tiếng về việc dời đô.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wrote of a wide, high land near a great river, called Dai La.",
+     "vi": "Ngài viết về một vùng đất rộng, cao ráo, bên dòng sông lớn, gọi là Đại La.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There the land looked like a dragon lying down and a tiger sitting.",
+     "vi": "Thế đất nơi ấy như rồng cuộn, hổ ngồi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the end, he did not just give an order. He asked, \"What do you think?\"",
+     "vi": "Cuối tờ chiếu, ngài không chỉ ra lệnh. Ngài hỏi: \"Các khanh nghĩ thế nào?\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some officials were glad, and some were worried.",
+     "vi": "Có vị quan mừng rỡ, có vị lo âu.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Imagine a cake seller with her own big question.",
+     "vi": "Thử tưởng tượng một bà bán bánh cũng có một câu hỏi to đùng.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your Majesty, it is a lovely letter. But how will I carry my oven?\"",
+     "vi": "\"Muôn tâu, chiếu hay lắm ạ. Nhưng cái lò của già thì chở kiểu gì?\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"On a big boat,\" said the king. \"We need cakes.\"",
+     "vi": "\"Chở bằng thuyền to,\" vua đáp. \"Ta cần bánh mà.\"",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "river",
+   "art": "⛵ 🥁 🐓 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The officials agreed, and in the autumn of that year, the great move began.",
+     "vi": "Các quan đều thuận, và mùa thu năm ấy, cuộc dời đô lớn bắt đầu.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boats filled the river from one bank to the other.",
+     "vi": "Thuyền bè chật kín mặt sông, từ bờ này sang bờ kia.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Drums beat, ducks quacked and children ran up and down.",
+     "vi": "Trống đánh thùng thùng, vịt kêu quàng quạc, trẻ con chạy lăng xăng.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were boats for soldiers, boats for rice, and boats for pots and pans.",
+     "vi": "Có thuyền chở lính, thuyền chở gạo, thuyền chở nồi niêu xoong chảo.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cake seller sat with both arms around her oven.",
+     "vi": "Bà bán bánh ngồi ôm chặt cái lò bằng cả hai tay.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not rock the boat!\" she cried. A rooster jumped on the oven and crowed.",
+     "vi": "\"Đừng có chòng chành!\" bà kêu. Một chú gà trống nhảy tót lên lò gáy vang.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One child watched the mountains grow smaller and smaller.",
+     "vi": "Một đứa bé ngoái nhìn núi non cứ nhỏ dần, nhỏ dần.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will the new place be our home?\" she asked. \"It will, if we build it,\" said her mother.",
+     "vi": "\"Chỗ mới có thành nhà mình không mẹ?\" bé hỏi. \"Có, nếu mình chịu dựng xây,\" mẹ đáp.",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🐉 🌅 😮 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After many days, the boats came to the wide Red River.",
+     "vi": "Sau nhiều ngày, đoàn thuyền ra đến sông Hồng mênh mông.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The city of Dai La stood beside it, in the early morning light.",
+     "vi": "Thành Đại La nằm bên sông, lấp ló trong nắng sớm.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old story says that just then, something bright moved above the water.",
+     "vi": "Chuyện xưa kể rằng đúng lúc ấy, có vật gì sáng rực chuyển động trên mặt nước.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look!\" shouted the cake seller. \"Look up, everyone!\"",
+     "vi": "\"Kìa!\" bà bán bánh hét lên. \"Bà con nhìn lên mà xem!\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A golden dragon rose from near the king's boat and flew high into the sky.",
+     "vi": "Một con rồng vàng từ gần thuyền vua bay vút lên trời cao.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For a moment, nobody said a word. Even the ducks were quiet.",
+     "vi": "Trong giây lát, không ai thốt nên lời. Đến lũ vịt cũng im bặt.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king smiled. In those days, a dragon was a sign of very good luck.",
+     "vi": "Vua mỉm cười. Thời ấy, rồng là điềm cực lành.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The land is welcoming us,\" he said.",
+     "vi": "\"Đất này đang đón chúng ta đấy,\" ngài nói.",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🏯 🐉 🎉 ~🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, the king stood on the river bank with his people.",
+     "vi": "Chiều hôm đó, vua đứng trên bờ sông cùng dân chúng.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A new capital needs a new name,\" he said.",
+     "vi": "\"Kinh đô mới phải có tên mới,\" ngài nói.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Cake City?\" said the cake seller. Everyone laughed.",
+     "vi": "\"Hay gọi là Thành Bánh ạ?\" bà bán bánh hỏi. Ai nấy cười ồ.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is a delicious name,\" said the king, \"but I have another one.\"",
+     "vi": "\"Tên ấy nghe ngon đấy,\" vua đáp, \"nhưng ta có một tên khác.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pointed to the sky, where the dragon had gone.",
+     "vi": "Ngài chỉ lên trời, nơi rồng vừa bay đi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We will call it Thang Long.\"",
+     "vi": "\"Ta sẽ gọi nơi này là Thăng Long.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thang Long means \"rising dragon\".",
+     "vi": "Thăng Long nghĩa là \"rồng bay lên\".",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The people said the name again and again, to see how it felt.",
+     "vi": "Dân chúng nhắc đi nhắc lại cái tên, như nếm thử xem nghe thế nào.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It felt big and hopeful. It felt like the start of something.",
+     "vi": "Nghe thật lớn lao, đầy hy vọng. Nghe như một khởi đầu tốt đẹp.",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🧱 🐎 🐾 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now the city needed strong walls, but one part was hard to build.",
+     "vi": "Giờ thành cần tường vững, nhưng có một đoạn xây mãi không xong.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old story says that the workers built it by day, and it fell down again.",
+     "vi": "Chuyện xưa kể rằng ngày thợ đắp lên, tường lại đổ xuống.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king went to a temple nearby and asked for help.",
+     "vi": "Vua đến một ngôi đền gần đó cầu xin giúp đỡ.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a white horse walked out of the temple.",
+     "vi": "Bỗng một con ngựa trắng từ trong đền bước ra.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It went slowly in a big circle, and then it walked back inside.",
+     "vi": "Nó thong thả đi một vòng lớn, rồi lại trở vào đền.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Its hoof prints were clear on the soft ground.",
+     "vi": "Dấu chân ngựa in rõ trên nền đất mềm.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Build where the horse walked,\" said the king.",
+     "vi": "\"Cứ theo dấu chân ngựa mà xây,\" vua bảo.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, the wall stood firm.",
+     "vi": "Lần này, tường đứng vững.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, Bach Ma, the White Horse Temple, still stands in old Ha Noi.",
+     "vi": "Ngày nay, đền Bạch Mã vẫn còn trong khu phố cổ Hà Nội.",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🏮 🛍️ 📚 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The new city grew and grew.",
+     "vi": "Thành mới mỗi ngày một lớn.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Makers of silk, paper, silver and pots opened shops, and streets grew up around them.",
+     "vi": "Người làm lụa, làm giấy, thợ bạc, thợ gốm mở cửa hàng, rồi mọc lên những phố nghề.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1070, the Temple of Literature was built, a place to honour learning.",
+     "vi": "Năm 1070, Văn Miếu được dựng lên, nơi tôn vinh việc học.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Over hundreds of years, there were happy times and hard times.",
+     "vi": "Qua hàng trăm năm, có lúc yên vui, có lúc gian nan.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The city changed its name more than once.",
+     "vi": "Thành đã đổi tên không chỉ một lần.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1831, it got the name that we know today: Ha Noi.",
+     "vi": "Năm 1831, thành mang cái tên ta gọi ngày nay: Hà Nội.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It means \"inside the river\".",
+     "vi": "Tên ấy nghĩa là \"phía trong sông\".",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Perhaps the cake seller's grandchildren sold cakes there, shouting, \"Hot cakes! Dragon city cakes!\"",
+     "vi": "Biết đâu cháu chắt bà bán bánh cũng bán ở đó, rao: \"Bánh nóng đây! Bánh Thành Rồng đây!\"",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People never forgot the dragon.",
+     "vi": "Người ta chẳng bao giờ quên con rồng.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Even now, many shops, schools and streets use the name Thang Long.",
+     "vi": "Đến bây giờ, nhiều cửa hiệu, trường học và đường phố vẫn mang tên Thăng Long.",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "river",
+   "art": "🧱 🐲 👧 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the early 2000s, people digging in the middle of Ha Noi found something amazing.",
+     "vi": "Đầu những năm 2000, người ta đào đất giữa lòng Hà Nội và phát hiện điều kỳ diệu.",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Under the ground were old bricks, wells, and dragon heads made of baked clay.",
+     "vi": "Dưới đất là gạch cổ, giếng cổ, và những đầu rồng bằng đất nung.",
+     "audio": "audio/l86.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 2010, UNESCO named the Imperial Citadel of Thang Long a World Heritage Site.",
+     "vi": "Năm 2010, UNESCO công nhận Hoàng thành Thăng Long là Di sản Thế giới.",
+     "audio": "audio/l87.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That was exactly a thousand years after the king's boats arrived.",
+     "vi": "Vừa tròn một nghìn năm kể từ ngày thuyền vua cập bến.",
+     "audio": "audio/l88.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One Sunday, a girl named Linh went there with her grandfather.",
+     "vi": "Một ngày Chủ nhật, bé Linh cùng ông đến đó.",
+     "audio": "audio/l89.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She saw a small dragon head with round eyes.",
+     "vi": "Bé ngắm một đầu rồng nhỏ, mắt tròn xoe.",
+     "audio": "audio/l90.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa,\" she whispered, \"has it been waiting all this time?\"",
+     "vi": "\"Ông ơi,\" bé thì thầm, \"nó đợi từ bấy đến giờ ạ?\"",
+     "audio": "audio/l91.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A thousand years,\" said Grandpa. Linh waved at the dragon.",
+     "vi": "\"Một nghìn năm đấy,\" ông đáp. Linh vẫy tay chào con rồng.",
+     "audio": "audio/l92.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry we are late!\" she said.",
+     "vi": "\"Xin lỗi nhé, bọn cháu đến muộn!\" bé nói.",
+     "audio": "audio/l93.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-thang-long-q1",
+   "type": "choice",
+   "prompt": "Where did Ly Cong Uan grow up?",
+   "promptVi": "Lý Công Uẩn lớn lên ở đâu?",
+   "img": "🛐",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In a pagoda."
+    },
+    {
+     "text": "On a boat."
+    },
+    {
+     "text": "In a palace."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-thang-long-q2",
+   "type": "choice",
+   "prompt": "Why was the old capital, Hoa Lu, difficult to live in?",
+   "promptVi": "Vì sao sống ở kinh đô cũ Hoa Lư lại khó?",
+   "img": "⛰️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It was too far from any hill."
+    },
+    {
+     "text": "It had little flat land and often flooded."
+    },
+    {
+     "text": "It had no water at all."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-thang-long-q3",
+   "type": "choice",
+   "prompt": "What did the king see by the river, in the old story?",
+   "promptVi": "Theo chuyện xưa, vua thấy gì bên sông?",
+   "img": "🐉",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A white tiger."
+    },
+    {
+     "text": "A golden dragon."
+    },
+    {
+     "text": "A giant turtle."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-thang-long-q4",
+   "type": "choice",
+   "prompt": "What helped the workers build the wall?",
+   "promptVi": "Điều gì giúp thợ xây được tường?",
+   "img": "🐎",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The bricks from Hoa Lu."
+    },
+    {
+     "text": "A map from the monk."
+    },
+    {
+     "text": "The hoof prints of a white horse."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-thang-long-q5",
+   "type": "choice",
+   "prompt": "Why did the king want to move the capital?",
+   "promptVi": "Vì sao vua muốn dời đô?",
+   "img": "🏯",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "To sell more cakes."
+    },
+    {
+     "text": "To give people a better home for the future."
+    },
+    {
+     "text": "To find more mountains."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

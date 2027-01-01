@@ -1,0 +1,143 @@
+{
+  "id": "lib-n-grow-seed",
+  "strand": "A",
+  "level": "k",
+  "title": "Grow, Seed, Grow!",
+  "titleVi": "Lớn lên nào, hạt giống!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-grow-seed",
+  "bytes": 334788,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 501,
+      "sha": "a021865fbecf6665"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 14253,
+      "sha": "7c7e7c6bdf899665"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13005,
+      "sha": "51d5ad2f58c1a40f"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 12813,
+      "sha": "2fbc91dfbdb983b8"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 20685,
+      "sha": "9a4fec0f47c9abc5"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27693,
+      "sha": "1ba74ca9b1658277"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 15789,
+      "sha": "a6fc54783dc2247d"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 21357,
+      "sha": "45b90aa06d4070d7"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13773,
+      "sha": "310d39d7d034b347"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12237,
+      "sha": "d8d6f6b9b04c64cd"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12141,
+      "sha": "e14a27bc35cd8513"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15932,
+      "sha": "219a38d41239e796"
+    },
+    {
+      "path": "audio/w-flower.mp3",
+      "bytes": 11180,
+      "sha": "81b0317b0408dad8"
+    },
+    {
+      "path": "audio/w-seed.mp3",
+      "bytes": 10172,
+      "sha": "35151a66c336fac3"
+    },
+    {
+      "path": "audio/w-soil.mp3",
+      "bytes": 10316,
+      "sha": "17bc500a0d353bb7"
+    },
+    {
+      "path": "audio/w-sprout.mp3",
+      "bytes": 11036,
+      "sha": "784b5ab4b3491b0b"
+    },
+    {
+      "path": "audio/w-sun.mp3",
+      "bytes": 9452,
+      "sha": "793c9fc75c5398ca"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10748,
+      "sha": "e49591e4d6918948"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 18312,
+      "sha": "afeb9a1ee21e2710"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13928,
+      "sha": "15c57a103d323b19"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 14162,
+      "sha": "ef5bcc821ef7ff26"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 10488,
+      "sha": "3b1858be773b8fcf"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 15652,
+      "sha": "5a37c7eece20e8be"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 15360,
+      "sha": "fb6a11323504e400"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3803,
+      "sha": "089a3ed38f625785"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

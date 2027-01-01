@@ -1,0 +1,143 @@
+{
+  "id": "lib-henny-penny",
+  "strand": "A",
+  "level": "k",
+  "title": "Henny Penny",
+  "titleVi": "Gà mái Henny Penny",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện dân gian Anh (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/henny-penny",
+  "bytes": 427693,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 498,
+      "sha": "50bed29ea86240f3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 22125,
+      "sha": "9e99bf9c1b64aeb0"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 27501,
+      "sha": "9d189a8161ba87eb"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24237,
+      "sha": "9cdf1ca84dd7a362"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 39501,
+      "sha": "c12df0dedb1f0ae1"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 38253,
+      "sha": "ec92da9d7961bc63"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 27117,
+      "sha": "c01ebb68f240117e"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27885,
+      "sha": "0e6a09aaa59d0331"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13485,
+      "sha": "6cf52b106265419a"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 10605,
+      "sha": "5ddaff6c12f31486"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12621,
+      "sha": "6176556f910f0461"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13052,
+      "sha": "ef2e98b951ee0cbf"
+    },
+    {
+      "path": "audio/w-acorn.mp3",
+      "bytes": 11612,
+      "sha": "ee87063740d61f4e"
+    },
+    {
+      "path": "audio/w-falling.mp3",
+      "bytes": 10892,
+      "sha": "022b33a0fe3ed19f"
+    },
+    {
+      "path": "audio/w-fox.mp3",
+      "bytes": 10892,
+      "sha": "9b44d4afc805b521"
+    },
+    {
+      "path": "audio/w-hen.mp3",
+      "bytes": 9596,
+      "sha": "258d35b4efff0f5b"
+    },
+    {
+      "path": "audio/w-king.mp3",
+      "bytes": 10748,
+      "sha": "0d1b94309aab3935"
+    },
+    {
+      "path": "audio/w-sky.mp3",
+      "bytes": 10604,
+      "sha": "a13e4bd9d5e3f64f"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 16750,
+      "sha": "c53732569a994961"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18672,
+      "sha": "850a632398f4f27c"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19300,
+      "sha": "ecf1962fbbf2d1e8"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 23440,
+      "sha": "6ade8324cb556845"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 10464,
+      "sha": "ebbd62bb3de293a8"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 13836,
+      "sha": "b58cc5aba1f1d5cc"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4007,
+      "sha": "7329b9fdd76bd204"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

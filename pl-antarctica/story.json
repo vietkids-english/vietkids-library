@@ -1,0 +1,708 @@
+{
+ "id": "pl-antarctica",
+ "pack": "lib-pl-antarctica",
+ "title": "Antarctica, the Frozen Continent",
+ "titleVi": "Châu Nam Cực, lục địa băng giá",
+ "emoji": "🐧",
+ "level": "g4",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When things are very hard, hope and care for each other can bring everyone home.",
+  "vi": "Khi mọi thứ rất khó khăn, hy vọng và sự chăm lo cho nhau có thể đưa tất cả về nhà.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ship",
+   "vi": "con tàu",
+   "img": "🚢",
+   "audio": "audio/w-ship.mp3"
+  },
+  {
+   "word": "ice",
+   "vi": "băng",
+   "img": "❄️",
+   "audio": "audio/w-ice.mp3"
+  },
+  {
+   "word": "continent",
+   "vi": "lục địa",
+   "img": "🗺️",
+   "audio": "audio/w-continent.mp3"
+  },
+  {
+   "word": "captain",
+   "vi": "thuyền trưởng",
+   "img": "⚓",
+   "audio": "audio/w-captain.mp3"
+  },
+  {
+   "word": "tent",
+   "vi": "cái lều",
+   "img": "⛺",
+   "audio": "audio/w-tent.mp3"
+  },
+  {
+   "word": "boat",
+   "vi": "chiếc xuồng",
+   "img": "🛶",
+   "audio": "audio/w-boat.mp3"
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "🏝️",
+   "audio": "audio/w-island.mp3"
+  },
+  {
+   "word": "sweater",
+   "vi": "áo len",
+   "img": "🧶",
+   "audio": "audio/w-sweater.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "snow",
+   "art": "🥶 🧥 👴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a cold night in the hills, and Minh had forgotten his coat.",
+     "vi": "Đêm vùng núi rét căm căm, mà Minh lại quên áo ấm.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am freezing!\" he said. \"I am the coldest person in the world!\"",
+     "vi": "\"Cháu cóng quá!\" bạn kêu. \"Cháu là người lạnh nhất thế giới!\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba looked over his glasses.",
+     "vi": "Ông Ba nhìn qua gọng kính.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The coldest?\" he asked. \"I know some men who may win.\"",
+     "vi": "\"Nhất á?\" ông hỏi. \"Ông biết mấy chú có khi thắng cháu đấy.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did they forget their coats too?\"",
+     "vi": "\"Các chú ấy cũng quên áo ạ?\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. They had coats. They lost their ship.\"",
+     "vi": "\"Không. Áo thì có. Nhưng mất tàu.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where?\"",
+     "vi": "\"Ở đâu ạ?\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"At the bottom of the world,\" said Grandpa.",
+     "vi": "\"Tận đáy thế giới,\" ông đáp.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh stopped shaking. He sat down next to the old man.",
+     "vi": "Minh thôi run. Bạn ngồi sát xuống cạnh ông.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🗺️ 🚢 🐧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"In 1914, a ship called Endurance sailed south,\" said Grandpa.",
+     "vi": "\"Năm 1914, con tàu Endurance giong buồm về phương nam,\" ông kể.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There were twenty-eight people on it.\"",
+     "vi": "\"Trên tàu có hai mươi tám người.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Their leader was Ernest Shackleton.\"",
+     "vi": "\"Người chỉ huy là Ernest Shackleton.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He wanted to walk across Antarctica.\"",
+     "vi": "\"Ông ấy muốn đi bộ xuyên châu Nam Cực.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody had ever done that before.\"",
+     "vi": "\"Trước đó chưa ai làm được.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is Antarctica?\" asked Minh.",
+     "vi": "\"Nam Cực là gì ạ?\" Minh hỏi.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A continent covered with ice, at the very south.\"",
+     "vi": "\"Một lục địa phủ kín băng, ở tận cùng phía nam.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is the coldest, driest and windiest one of all.\"",
+     "vi": "\"Lạnh nhất, khô nhất và nhiều gió nhất trong các lục địa.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Any shops?\"",
+     "vi": "\"Có hàng quán không ạ?\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No shops. Many penguins.\"",
+     "vi": "\"Quán thì không. Chim cánh cụt thì lắm.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do penguins sell coats?\" Grandpa did not even answer that.",
+     "vi": "\"Cánh cụt có bán áo không ạ?\" Câu ấy ông chẳng buồn đáp.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "❄️ 🚢 ⛓️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The sea there was full of broken ice,\" said Grandpa.",
+     "vi": "\"Biển ở đó đầy băng vỡ,\" ông kể tiếp.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ship pushed through it for weeks.\"",
+     "vi": "\"Tàu phải rẽ băng suốt nhiều tuần.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then, in January 1915, the ice closed all around.\"",
+     "vi": "\"Đến tháng Một năm 1915 thì băng khép kín xung quanh.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ship could not go forward. It could not go back.\"",
+     "vi": "\"Tàu tiến không được. Lùi cũng không xong.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh stirred his tea. The spoon still moved round easily.",
+     "vi": "Minh ngoáy cốc trà. Cái thìa vẫn xoay dễ dàng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Like this?\"",
+     "vi": "\"Thế này ạ?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now think of your tea turning to stone.\"",
+     "vi": "\"Giờ cháu tưởng tượng trà đông cứng như đá đi.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They could see the sky, and ice, and more ice.\"",
+     "vi": "\"Nhìn đâu cũng chỉ thấy trời, băng, rồi lại băng.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody knew where they were. They had no phone and no radio call home.\"",
+     "vi": "\"Không ai biết họ ở đâu. Họ chẳng có cách nào gọi về nhà.\"",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "⚽ 🎶 🌌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"They waited ten months,\" said Grandpa.",
+     "vi": "\"Họ chờ ròng rã mười tháng,\" ông nói.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ten months! I cannot wait ten minutes for dinner.\"",
+     "vi": "\"Mười tháng! Cháu chờ cơm mười phút còn không nổi.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then you would be a sad sailor.\"",
+     "vi": "\"Thế thì cháu làm thủy thủ sẽ khổ lắm.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shackleton kept everyone busy, so they did not lose hope.\"",
+     "vi": "\"Shackleton bắt ai cũng có việc, để không ai mất hy vọng.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They played football on the ice.\"",
+     "vi": "\"Họ đá bóng trên băng.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They sang songs, and one man played a banjo.\"",
+     "vi": "\"Họ hát, và có một chú gảy đàn banjo.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did the ball freeze?\"",
+     "vi": "\"Bóng có bị đóng băng không ạ?\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe their noses did. But they kept laughing.\"",
+     "vi": "\"Mũi các chú ấy thì có khi đông. Nhưng họ vẫn cười.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Laughing was important. It helped them stay friends.\"",
+     "vi": "\"Tiếng cười quan trọng lắm. Nhờ nó mà anh em còn thương nhau.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh tried to sing, very badly. Grandpa covered his ears.",
+     "vi": "Minh cất giọng hát, dở tệ. Ông bịt tai lại.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "💥 ⛺ 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"But the ice kept pressing,\" said Grandpa.",
+     "vi": "\"Nhưng băng cứ ép mãi,\" giọng ông trầm xuống.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ship groaned and cracked. Water came in.\"",
+     "vi": "\"Tàu rên rỉ rồi nứt toác. Nước tràn vào.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everyone had to get out.\"",
+     "vi": "\"Mọi người phải rời tàu.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Later, Endurance went down under the sea.\"",
+     "vi": "\"Sau đó tàu Endurance chìm xuống biển.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They saved food, three small boats and the banjo.\"",
+     "vi": "\"Họ cứu được thức ăn, ba chiếc xuồng và cây đàn banjo.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh was very quiet. \"Their house sank,\" he said.",
+     "vi": "Minh lặng đi. \"Nhà của họ chìm mất rồi,\" bạn nói.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. So they put up tents on the floating ice.\"",
+     "vi": "\"Ừ. Thế là họ dựng lều trên băng trôi.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Under them was only ice, and deep, black water.\"",
+     "vi": "\"Bên dưới chỉ có lớp băng, rồi đến nước sâu đen ngòm.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Weren't they scared?\"",
+     "vi": "\"Họ không sợ ạ?\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I think so. But they looked after each other.\"",
+     "vi": "\"Ông nghĩ là có. Nhưng họ đùm bọc nhau.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh pulled his knees up and held them tight.",
+     "vi": "Minh co gối lên, ôm thật chặt.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🛶 🏝️ ⛰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"In April 1916, they got into three small boats.\"",
+     "vi": "\"Tháng Tư năm 1916, họ xuống ba chiếc xuồng nhỏ.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They reached a rocky place called Elephant Island.\"",
+     "vi": "\"Họ tới được một hòn đảo đá tên là đảo Voi.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It was their first solid ground for more than a year.\"",
+     "vi": "\"Hơn một năm trời họ mới lại được đứng trên đất liền.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"With elephants?\"",
+     "vi": "\"Có voi ạ?\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. Big elephant seals. But no people.\"",
+     "vi": "\"Không. Có hải tượng, loài hải cẩu to đùng. Người thì không.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No one would look for them there.\"",
+     "vi": "\"Chẳng ai nghĩ đến chuyện tìm họ ở đó.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So Shackleton and five men took one boat to get help.\"",
+     "vi": "\"Vì thế Shackleton cùng năm người chèo một xuồng đi cầu cứu.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They crossed about 1,300 kilometres of wild sea to South Georgia.\"",
+     "vi": "\"Họ vượt khoảng 1.300 cây số biển dữ tới đảo South Georgia.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then he and two men climbed over icy mountains to find people.\"",
+     "vi": "\"Rồi ông cùng hai người trèo qua núi băng để tìm người.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They walked day and night with almost no rest.\"",
+     "vi": "\"Họ đi cả ngày lẫn đêm, gần như không nghỉ.\"",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🎉 🚢 🧥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Did he forget the others?\" asked Minh.",
+     "vi": "\"Ông ấy có quên những người ở lại không ạ?\" Minh hỏi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never. He tried again and again to get through the ice.\"",
+     "vi": "\"Không hề. Ông thử đi thử lại để vượt băng quay về.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In August 1916, a ship took him back.\"",
+     "vi": "\"Tháng Tám năm 1916, một con tàu đưa ông trở lại.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All twenty-two men on the island were alive!\"",
+     "vi": "\"Cả hai mươi hai người trên đảo đều còn sống!\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Imagine their faces when they saw that ship!\"",
+     "vi": "\"Cháu thử tưởng tượng mặt họ lúc thấy tàu đến!\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So all twenty-eight from Endurance came home safely.\"",
+     "vi": "\"Vậy là cả hai mươi tám người của tàu Endurance đều trở về.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh clapped so hard that his cold hands became warm.",
+     "vi": "Minh vỗ tay rõ to, đôi tay đang cóng nóng ran lên.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And the ship?\"",
+     "vi": "\"Còn con tàu ạ?\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 2022, people found it deep under the sea.\"",
+     "vi": "\"Năm 2022, người ta tìm thấy nó tận đáy biển sâu.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"After more than a hundred years!\"",
+     "vi": "\"Sau hơn một trăm năm!\"",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🧶 👧 😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Just then, Minh's little sister Lan came in.",
+     "vi": "Đúng lúc đó, bé Lan, em gái Minh, lon ton chạy vào.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She was wearing thin pyjamas.",
+     "vi": "Em mặc mỗi bộ đồ ngủ mỏng.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So cold,\" she said.",
+     "vi": "\"Rét quá,\" em run lập cập.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh had found one old blue sweater in Grandpa's room.",
+     "vi": "Minh vừa tìm được một cái áo len xanh cũ trong phòng ông.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had just put it on. It was so warm.",
+     "vi": "Bạn mới mặc vào. Ấm ơi là ấm.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at the sweater. He looked at Lan.",
+     "vi": "Bạn nhìn cái áo. Rồi nhìn em.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he pulled it off and put it on her.",
+     "vi": "Rồi bạn cởi ra, mặc cho em.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It reached down to her knees.",
+     "vi": "Áo dài đến tận đầu gối em.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Aren't you cold?\" asked Grandpa.",
+     "vi": "\"Cháu không lạnh à?\" ông hỏi.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very,\" said Minh. \"But I am a captain.\"",
+     "vi": "\"Lạnh lắm ạ,\" Minh đáp. \"Nhưng cháu là thuyền trưởng.\"",
+     "audio": "audio/l80.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-antarctica-q1",
+   "type": "choice",
+   "prompt": "Why was Minh cold at first?",
+   "promptVi": "Lúc đầu vì sao Minh lạnh?",
+   "img": "🥶",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He fell into water."
+    },
+    {
+     "text": "He had forgotten his coat."
+    },
+    {
+     "text": "He ate ice."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-antarctica-q2",
+   "type": "choice",
+   "prompt": "What happened to the ship in the ice?",
+   "promptVi": "Con tàu trong băng bị làm sao?",
+   "img": "🚢",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It flew away."
+    },
+    {
+     "text": "It was crushed and sank."
+    },
+    {
+     "text": "It sailed home at once."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-antarctica-q3",
+   "type": "choice",
+   "prompt": "How did the men keep their hope?",
+   "promptVi": "Họ giữ tinh thần bằng cách nào?",
+   "img": "⚽",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They slept all day."
+    },
+    {
+     "text": "They fought each other."
+    },
+    {
+     "text": "They played football and sang."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-antarctica-q4",
+   "type": "choice",
+   "prompt": "How many of the twenty-eight came home?",
+   "promptVi": "Trong hai mươi tám người, bao nhiêu người trở về?",
+   "img": "🎉",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Only six."
+    },
+    {
+     "text": "Twenty-two."
+    },
+    {
+     "text": "All of them."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-antarctica-q5",
+   "type": "choice",
+   "prompt": "Why did Minh give away the sweater?",
+   "promptVi": "Vì sao Minh nhường áo?",
+   "img": "🧶",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He wanted to care for his sister like a good captain."
+    },
+    {
+     "text": "He did not like blue."
+    },
+    {
+     "text": "He was too hot."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

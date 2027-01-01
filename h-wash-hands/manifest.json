@@ -1,0 +1,138 @@
+{
+  "id": "lib-h-wash-hands",
+  "strand": "A",
+  "level": "k",
+  "title": "Wash Your Hands",
+  "titleVi": "Rửa tay thôi!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/h-wash-hands",
+  "bytes": 365278,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 469,
+      "sha": "f34e97c4fb13b2b0"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 12909,
+      "sha": "fe1799399acdd17b"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13005,
+      "sha": "a9d0bcbe3000596b"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24237,
+      "sha": "c878e2cb806631a0"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 24045,
+      "sha": "e085172ce1bf8f9e"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 13293,
+      "sha": "45208291b7f8b8ca"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 12333,
+      "sha": "764a94339c7ba98a"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 20781,
+      "sha": "bce35d408b8c3ae2"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 24717,
+      "sha": "6600e2e848cce1b5"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13101,
+      "sha": "dd5850526b67750b"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14349,
+      "sha": "de76ffcbf204ca7d"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13772,
+      "sha": "a619da6c5fdd371d"
+    },
+    {
+      "path": "audio/w-dirty.mp3",
+      "bytes": 11180,
+      "sha": "eb747398f1d3ea99"
+    },
+    {
+      "path": "audio/w-hands.mp3",
+      "bytes": 10748,
+      "sha": "b713d1fa2ead6091"
+    },
+    {
+      "path": "audio/w-soap.mp3",
+      "bytes": 9740,
+      "sha": "cb076fb90662a921"
+    },
+    {
+      "path": "audio/w-wash.mp3",
+      "bytes": 10604,
+      "sha": "5fe4329f046b7dea"
+    },
+    {
+      "path": "audio/w-water.mp3",
+      "bytes": 10748,
+      "sha": "2f0710219b5bead7"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 24164,
+      "sha": "61ba158998e62772"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 28796,
+      "sha": "4a845e740efb4f5a"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19186,
+      "sha": "2c49cefb61ea7c04"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 12616,
+      "sha": "6b918ea774892055"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21204,
+      "sha": "35db264e5196239e"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 15680,
+      "sha": "cf661858322968aa"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3601,
+      "sha": "7ccd75bf4a7f40b2"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,514 @@
+{
+ "id": "ant-grasshopper",
+ "pack": "lib-ant-grasshopper",
+ "title": "The Ant and the Grasshopper",
+ "titleVi": "Kiến và Châu Chấu",
+ "emoji": "🐜",
+ "level": "g3",
+ "origin": "Aesop's fable",
+ "originVi": "Ngụ ngôn Aesop (Hy Lạp)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Work first, and share what you can. A kind friend helps in winter.",
+  "vi": "Làm việc trước, và hãy sẻ chia khi có thể. Bạn tốt giúp nhau lúc mùa đông.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "🐜",
+   "audio": "audio/w-ant.mp3"
+  },
+  {
+   "word": "grasshopper",
+   "vi": "châu chấu",
+   "img": "🦗",
+   "audio": "audio/w-grasshopper.mp3"
+  },
+  {
+   "word": "violin",
+   "vi": "đàn vĩ cầm",
+   "img": "🎻",
+   "audio": "audio/w-violin.mp3"
+  },
+  {
+   "word": "corn",
+   "vi": "ngô",
+   "img": "🌽",
+   "audio": "audio/w-corn.mp3"
+  },
+  {
+   "word": "winter",
+   "vi": "mùa đông",
+   "img": "⛄",
+   "audio": "audio/w-winter.mp3"
+  },
+  {
+   "word": "snow",
+   "vi": "tuyết",
+   "img": "❄️",
+   "audio": "audio/w-snow.mp3"
+  },
+  {
+   "word": "soup",
+   "vi": "súp",
+   "img": "🍲",
+   "audio": "audio/w-soup.mp3"
+  },
+  {
+   "word": "dance",
+   "vi": "nhảy múa",
+   "img": "💃",
+   "audio": "audio/w-dance.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "☀️ 🎻 🌽",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is a hot summer day in the green field.",
+     "vi": "Một ngày hè nóng nực trên cánh đồng xanh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grasshopper sits on a stone and plays his violin.",
+     "vi": "Chú châu chấu ngồi trên hòn đá, kéo đàn vĩ cầm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh, what a lovely day!\" he sings.",
+     "vi": "\"Ôi, ngày đẹp quá đi!\" chú hát.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little Ant walks by with a big yellow piece of corn.",
+     "vi": "Cô kiến nhỏ đi ngang, tha theo một hạt ngô vàng to tướng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The corn is bigger than she is!",
+     "vi": "Hạt ngô còn to hơn cả cô!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pushes it, she pulls it, she pushes it again.",
+     "vi": "Cô đẩy, cô kéo, rồi cô lại đẩy.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pull, pull, step by step,\" says Ant.",
+     "vi": "\"Kéo nào, kéo nào, từng bước một,\" kiến nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grasshopper laughs. \"You look so funny!\"",
+     "vi": "Châu chấu cười. \"Trông cậu buồn cười quá!\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🎶 🐜 ⛰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Come and play with me!\" says Grasshopper.",
+     "vi": "\"Ra đây chơi với tớ đi!\" châu chấu rủ.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ant shakes her head. \"Winter is coming.\"",
+     "vi": "Kiến lắc đầu. \"Mùa đông sắp đến rồi.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come and dance with me!\" he says.",
+     "vi": "\"Ra nhảy với tớ đi!\" chú lại rủ.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ant shakes her head again. \"Winter is coming.\"",
+     "vi": "Kiến lại lắc đầu. \"Mùa đông sắp đến rồi.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come and sleep in the sun!\" he says.",
+     "vi": "\"Ra đây ngủ nắng đi!\" chú rủ nữa.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ant shakes her head so hard that she drops the corn.",
+     "vi": "Kiến lắc đầu mạnh quá, làm rơi luôn hạt ngô.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The corn rolls down the hill, and Ant runs after it.",
+     "vi": "Hạt ngô lăn lông lốc xuống đồi, kiến chạy đuổi theo.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grasshopper laughs so much that he falls off his stone.",
+     "vi": "Châu chấu cười đến mức ngã lăn khỏi hòn đá.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🍂 🌬️ 🎻",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now it is autumn, and the leaves are falling.",
+     "vi": "Giờ đã sang thu, lá rụng khắp nơi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The wind is cool, and the days are short.",
+     "vi": "Gió se lạnh, ngày ngắn dần.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ant and her sisters still carry food home.",
+     "vi": "Kiến và các chị em vẫn khuân thức ăn về nhà.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grasshopper, where is your food?\" asks Ant.",
+     "vi": "\"Châu chấu ơi, thức ăn của cậu đâu?\" kiến hỏi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can find it tomorrow,\" he says.",
+     "vi": "\"Mai tớ tìm cũng được,\" chú đáp.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You need a warm house too,\" says Ant.",
+     "vi": "\"Cậu cũng cần một ngôi nhà ấm nữa,\" kiến nói.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tomorrow!\" says Grasshopper. \"Tomorrow, tomorrow!\"",
+     "vi": "\"Để mai!\" châu chấu nói. \"Để mai, để mai!\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts a red leaf over his face and takes a nap.",
+     "vi": "Chú úp một chiếc lá đỏ lên mặt rồi đánh một giấc.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "❄️ 🥶 🎻",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then winter comes, and snow covers the field.",
+     "vi": "Rồi mùa đông đến, tuyết phủ kín cánh đồng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There is no corn, and there are no green leaves.",
+     "vi": "Chẳng còn hạt ngô, cũng chẳng còn lá xanh.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grasshopper is very cold and very hungry.",
+     "vi": "Châu chấu rét run và đói meo.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wants to play a warm song.",
+     "vi": "Chú muốn kéo một bài cho ấm người.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the strings of the violin are hard with ice.",
+     "vi": "Nhưng dây đàn đã cứng lại vì băng.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His tummy makes a loud noise. Boom!",
+     "vi": "Bụng chú sôi một tiếng rõ to. Ọc ọc!",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is there?\" he says, and looks behind him.",
+     "vi": "\"Ai đấy?\" chú hỏi và ngoái lại sau lưng.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is only his own empty tummy.",
+     "vi": "Hóa ra chỉ là cái bụng rỗng của chính chú.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is tomorrow here now?\" he asks sadly.",
+     "vi": "\"Có phải ngày mai đến rồi không?\" chú buồn bã hỏi.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🚪 🍲 🐜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grasshopper walks to Ant's little house.",
+     "vi": "Châu chấu lần đến ngôi nhà nhỏ của kiến.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Knock, knock! \"Please, can I come in?\"",
+     "vi": "Cốc, cốc! \"Làm ơn cho tớ vào với?\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ant opens the door and looks at him.",
+     "vi": "Kiến mở hé cửa, nhìn chú.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You always laugh at me,\" she says.",
+     "vi": "\"Cậu cứ cười tớ mãi,\" cô nói.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know. I am sorry,\" says Grasshopper.",
+     "vi": "\"Tớ biết. Tớ xin lỗi,\" châu chấu đáp.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ant thinks for a moment, and then she smiles.",
+     "vi": "Kiến nghĩ một lát, rồi mỉm cười.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come in. Your music helps us work.\"",
+     "vi": "\"Vào đi. Tiếng đàn của cậu giúp bọn tớ làm việc.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Really?\" he asks. \"Yes! I love your songs,\" says Ant.",
+     "vi": "\"Thật à?\" chú hỏi. \"Thật! Tớ mê mấy bài của cậu,\" kiến đáp.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gives him a big bowl of hot soup.",
+     "vi": "Cô múc cho chú một bát súp nóng to đầy.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌸 💃 🌽",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "All winter, Grasshopper plays for the ants in the warm house.",
+     "vi": "Suốt mùa đông, châu chấu kéo đàn cho cả nhà kiến trong tổ ấm.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The ants clap, and he eats more soup.",
+     "vi": "Đàn kiến vỗ tay, còn chú thì được ăn thêm súp.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then spring comes, and the flowers open.",
+     "vi": "Rồi xuân sang, hoa nở.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, Grasshopper carries corn with Ant.",
+     "vi": "Buổi sáng, châu chấu khuân ngô cùng kiến.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pull, pull, step by step,\" he says.",
+     "vi": "\"Kéo nào, kéo nào, từng bước một,\" chú hô.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the afternoon, he sits on his stone and plays.",
+     "vi": "Buổi chiều, chú ngồi trên hòn đá kéo đàn.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All the ants come out, and they dance and dance.",
+     "vi": "Cả đàn kiến ùa ra, nhảy mãi, nhảy mãi.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a lovely day!\" says Ant.",
+     "vi": "\"Ngày đẹp quá đi!\" kiến reo lên.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ant-grasshopper-q1",
+   "type": "choice",
+   "prompt": "What does Ant carry in summer?",
+   "promptVi": "Mùa hè kiến tha gì?",
+   "img": "🌽",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A little violin."
+    },
+    {
+     "text": "A big piece of corn."
+    },
+    {
+     "text": "A bowl of soup."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ant-grasshopper-q2",
+   "type": "choice",
+   "prompt": "What does Grasshopper say in autumn?",
+   "promptVi": "Mùa thu châu chấu nói gì?",
+   "img": "🍂",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Tomorrow!"
+    },
+    {
+     "text": "Winter is coming."
+    },
+    {
+     "text": "Goodbye!"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ant-grasshopper-q3",
+   "type": "choice",
+   "prompt": "Why is Grasshopper hungry in winter?",
+   "promptVi": "Sao mùa đông châu chấu bị đói?",
+   "img": "❄️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He does not like soup."
+    },
+    {
+     "text": "He does not get food before winter."
+    },
+    {
+     "text": "Ant takes his corn."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ant-grasshopper-q4",
+   "type": "choice",
+   "prompt": "Why does Ant let him in?",
+   "promptVi": "Sao kiến cho chú vào?",
+   "img": "🚪",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "His music helps the ants work."
+    },
+    {
+     "text": "Her house is empty."
+    },
+    {
+     "text": "He brings a lot of corn."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ant-grasshopper-q5",
+   "type": "choice",
+   "prompt": "What does Grasshopper learn?",
+   "promptVi": "Châu chấu học được điều gì?",
+   "img": "💡",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He can work and play music too."
+    },
+    {
+     "text": "Sleeping is the best job."
+    },
+    {
+     "text": "He must never play music."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "fable"
+}

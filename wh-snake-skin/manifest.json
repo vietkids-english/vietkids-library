@@ -1,0 +1,148 @@
+{
+  "id": "lib-wh-snake-skin",
+  "strand": "B",
+  "level": "g2",
+  "title": "Why Do Snakes Shed Their Skin?",
+  "titleVi": "Vì sao rắn lột da?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-snake-skin",
+  "bytes": 440166,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 534,
+      "sha": "65a6775061a2dd81"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 36333,
+      "sha": "cd766dcdd3e97931"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 32973,
+      "sha": "89d70e2ef2500fa0"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 26637,
+      "sha": "a00cab6de96e85a4"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 24813,
+      "sha": "3d0bcb70e2919e72"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 18669,
+      "sha": "c0dc421554c870b6"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26349,
+      "sha": "4909cc44a8205294"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 32109,
+      "sha": "218eaf060b780f70"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29709,
+      "sha": "7d1895fe069e46ae"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13581,
+      "sha": "f52a77fe7161a2fd"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12717,
+      "sha": "d0518bf73de98abe"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14637,
+      "sha": "c4049807fa32bcfb"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14253,
+      "sha": "678c51a0bec6ec86"
+    },
+    {
+      "path": "audio/w-caterpillar.mp3",
+      "bytes": 12620,
+      "sha": "2618d83978b4cb2d"
+    },
+    {
+      "path": "audio/w-crab.mp3",
+      "bytes": 10460,
+      "sha": "c81af81c3f126d99"
+    },
+    {
+      "path": "audio/w-grow.mp3",
+      "bytes": 9740,
+      "sha": "3865a522f47d70b6"
+    },
+    {
+      "path": "audio/w-shell.mp3",
+      "bytes": 9740,
+      "sha": "2bf0fe7f17191e8a"
+    },
+    {
+      "path": "audio/w-skin.mp3",
+      "bytes": 9884,
+      "sha": "8b4c9d9920e90506"
+    },
+    {
+      "path": "audio/w-snake.mp3",
+      "bytes": 10460,
+      "sha": "19df204dc3389ae5"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 25404,
+      "sha": "d24372c21b4066ab"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 14606,
+      "sha": "4d82b7485670a702"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 10602,
+      "sha": "f18dc783642efbfb"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 11468,
+      "sha": "0cad520d042518c9"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11892,
+      "sha": "4c232fb9b536dfb5"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 15352,
+      "sha": "37574677897a1228"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4624,
+      "sha": "25528838d7359948"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

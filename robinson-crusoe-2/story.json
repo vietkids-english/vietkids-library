@@ -1,0 +1,546 @@
+{
+ "id": "robinson-crusoe-2",
+ "pack": "lib-robinson-crusoe-2",
+ "title": "Robinson Crusoe 2: A Home on the Island",
+ "titleVi": "Rô-bin-xơn Cru-xô 2: Ngôi nhà trên đảo",
+ "emoji": "🐐",
+ "level": "g4",
+ "origin": "Daniel Defoe's novel (1719)",
+ "originVi": "Tiểu thuyết của Daniel Defoe (1719) · Chương 2",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you feel lonely, think about the good things you have, and keep working.",
+  "vi": "Khi thấy cô đơn, hãy nghĩ đến những điều tốt đẹp mình đang có, và tiếp tục làm việc.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cave",
+   "vi": "hang đá",
+   "img": "🕳️",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "fence",
+   "vi": "hàng rào",
+   "img": "🪵",
+   "audio": "audio/w-fence.mp3"
+  },
+  {
+   "word": "ladder",
+   "vi": "cái thang",
+   "img": "🪜",
+   "audio": "audio/w-ladder.mp3"
+  },
+  {
+   "word": "goat",
+   "vi": "con dê",
+   "img": "🐐",
+   "audio": "audio/w-goat.mp3"
+  },
+  {
+   "word": "seed",
+   "vi": "hạt giống",
+   "img": "🌱",
+   "audio": "audio/w-seed.mp3"
+  },
+  {
+   "word": "clay",
+   "vi": "đất sét",
+   "img": "🏺",
+   "audio": "audio/w-clay.mp3"
+  },
+  {
+   "word": "parrot",
+   "vi": "con vẹt",
+   "img": "🦜",
+   "audio": "audio/w-parrot.mp3"
+  },
+  {
+   "word": "brave",
+   "vi": "dũng cảm",
+   "img": "💪",
+   "audio": "audio/w-brave.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "island",
+   "art": "🏝️ 🧔 ⛺ 🪜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After the shipwreck, Robinson was alone on the island with a dog and two cats.",
+     "vi": "Sau vụ đắm tàu, Rô-bin-xơn sống một mình trên đảo cùng một con chó và hai con mèo.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First, he needed a safe home. He found a small cave in a rocky hill.",
+     "vi": "Trước hết, anh cần một chỗ ở an toàn. Anh tìm thấy một hang đá nhỏ trong quả đồi đá.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In front of the cave, he made a tent from an old sail.",
+     "vi": "Trước cửa hang, anh dựng một cái lều bằng tấm buồm cũ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he built a strong fence of tall, sharp posts around it.",
+     "vi": "Rồi anh dựng một hàng rào chắc chắn bằng những cọc gỗ cao, nhọn bao quanh.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fence had no door. Robinson climbed over it with a ladder.",
+     "vi": "Hàng rào không có cửa. Rô-bin-xơn trèo qua bằng một cái thang.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, he pulled the ladder inside. \"Now nobody can come in,\" he said.",
+     "vi": "Tối đến, anh kéo cái thang vào trong. \"Giờ thì chẳng ai vào được,\" anh nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The dog barked. \"Don't worry,\" laughed Robinson. \"I will carry you!\"",
+     "vi": "Con chó sủa ăng ẳng. \"Đừng lo,\" Rô-bin-xơn cười. \"Tớ sẽ bế cậu qua!\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🐐 🧔 ❤️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There were wild goats on the hills. So that was the strange sound at night!",
+     "vi": "Trên đồi có những con dê rừng. Hóa ra tiếng động lạ ban đêm là của chúng!",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the goats were shy and very fast.",
+     "vi": "Nhưng lũ dê rất nhút nhát và chạy rất nhanh.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Robinson found a baby goat in the grass. Its leg was hurt.",
+     "vi": "Một hôm, Rô-bin-xơn thấy một chú dê con trong đám cỏ. Chân nó bị đau.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Poor little thing,\" he said softly. \"Let me help you.\"",
+     "vi": "\"Tội nghiệp chú nhỏ,\" anh khẽ nói. \"Để tớ giúp cậu nào.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put a small stick next to its leg and tied it with cloth.",
+     "vi": "Anh đặt một que gỗ nhỏ sát chân nó rồi buộc lại bằng vải.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every day, he gave the goat fresh grass and water. Soon, its leg was well again.",
+     "vi": "Ngày nào anh cũng cho dê con ăn cỏ tươi và uống nước. Chẳng bao lâu, chân nó đã lành.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the little goat did not run away. It followed Robinson everywhere, like a puppy!",
+     "vi": "Nhưng dê con không bỏ đi. Nó lẽo đẽo theo Rô-bin-xơn khắp nơi, như một chú cún!",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🪵 🔪 📅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Robinson had no calendar. \"Soon I will forget the days,\" he thought.",
+     "vi": "Rô-bin-xơn không có lịch. \"Chẳng mấy chốc mình sẽ quên mất ngày tháng,\" anh nghĩ.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he put a big wooden post on the beach, where he first came out of the sea.",
+     "vi": "Thế là anh cắm một cây cột gỗ lớn trên bãi biển, nơi lần đầu anh từ biển bò lên.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With his knife, he wrote on it: \"I came here on the thirtieth of September, 1659.\"",
+     "vi": "Anh dùng dao khắc lên đó: \"Tôi đến đây ngày ba mươi tháng Chín năm 1659.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every day, he cut one small mark on the post.",
+     "vi": "Mỗi ngày, anh khắc một vạch nhỏ lên cột.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every seventh day, he cut a longer mark.",
+     "vi": "Cứ đến ngày thứ bảy, anh lại khắc một vạch dài hơn.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One hundred days!\" he told the goat one morning. The goat said, \"Meh-eh-eh.\"",
+     "vi": "\"Một trăm ngày rồi đấy!\" một sáng anh bảo dê con. Dê con đáp: \"Be-e-e.\"",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌱 🌾 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, Robinson found an old bag from the ship. Inside, there was only dust and old chicken food.",
+     "vi": "Một hôm, Rô-bin-xơn tìm thấy một cái túi cũ từ con tàu. Bên trong chỉ toàn bụi và thức ăn cũ cho gà.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He shook the bag out next to a rock and forgot about it.",
+     "vi": "Anh giũ cái túi bên cạnh một tảng đá rồi quên bẵng đi.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A month later, green plants grew there. They were barley and rice!",
+     "vi": "Một tháng sau, ở đó mọc lên mấy cây xanh. Đó là lúa mạch và cả lúa nữa!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Seeds! There were seeds in the bag!\" cried Robinson.",
+     "vi": "\"Hạt giống! Trong túi có hạt giống!\" Rô-bin-xơn reo lên.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He kept every seed and planted them again. He waited and waited.",
+     "vi": "Anh giữ lại từng hạt và đem gieo lại. Anh chờ mãi, chờ mãi.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It took four years, but at last he had enough grain for bread.",
+     "vi": "Mất bốn năm, nhưng cuối cùng anh đã có đủ hạt để làm bánh mì.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🏺 🔥 🍲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Robinson wanted to cook soup. But he had no good pot.",
+     "vi": "Giờ Rô-bin-xơn muốn nấu canh. Nhưng anh chẳng có cái nồi nào ra hồn.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He found some soft, wet clay near the stream. He made pots with his hands.",
+     "vi": "Anh tìm thấy đất sét mềm, ướt gần con suối. Anh lấy tay nặn những cái nồi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They looked very funny and very ugly. In the hot sun, most of them broke.",
+     "vi": "Trông chúng rất buồn cười và xấu xí. Dưới nắng nóng, hầu hết đều nứt vỡ.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, a piece of broken pot fell into his fire.",
+     "vi": "Một hôm, một mảnh nồi vỡ rơi vào bếp lửa của anh.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, it was red and as hard as stone!",
+     "vi": "Lát sau, nó đỏ au và cứng như đá!",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fire makes clay strong!\" said Robinson. He put his next pots into the fire.",
+     "vi": "\"Lửa làm đất sét cứng lại!\" Rô-bin-xơn nói. Anh đặt mấy cái nồi tiếp theo vào lửa.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, he cooked hot soup in his own pot. It was the best soup in the world!",
+     "vi": "Tối hôm đó, anh nấu canh nóng trong chính chiếc nồi của mình. Đó là bát canh ngon nhất trên đời!",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🦜 🧔 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Robinson caught a young green parrot in the forest. He called it Poll.",
+     "vi": "Rô-bin-xơn bắt được một chú vẹt xanh non trong rừng. Anh đặt tên nó là Poll.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every evening, he talked to Poll. \"Poor Robin Crusoe,\" he said again and again.",
+     "vi": "Tối nào anh cũng trò chuyện với Poll. \"Rô-bin Cru-xô tội nghiệp,\" anh nói đi nói lại.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For a long time, the parrot just looked at him.",
+     "vi": "Suốt một thời gian dài, chú vẹt chỉ nhìn anh.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then one afternoon, Robinson was asleep under a tree. Suddenly, a voice called his name.",
+     "vi": "Rồi một buổi chiều, Rô-bin-xơn đang ngủ dưới gốc cây. Bỗng có giọng ai đó gọi tên anh.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Robin! Robin Crusoe! Poor Robin Crusoe! Where are you?\"",
+     "vi": "\"Rô-bin! Rô-bin Cru-xô! Rô-bin Cru-xô tội nghiệp! Anh ở đâu?\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Robinson jumped up. Was someone else on the island?",
+     "vi": "Rô-bin-xơn bật dậy. Có ai khác trên đảo sao?",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "No, it was Poll! The clever bird was sitting on his knee.",
+     "vi": "Không, đó là Poll! Chú chim thông minh đang đậu trên đầu gối anh.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🐐 🧥 ☂️ 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Years passed. Robinson's sailor's clothes were old and full of holes.",
+     "vi": "Năm tháng trôi qua. Quần áo thủy thủ của Rô-bin-xơn đã cũ và thủng lỗ chỗ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he made new clothes from goat skins. He made a coat, trousers and a tall hat.",
+     "vi": "Thế là anh may quần áo mới bằng da dê. Anh may áo khoác, quần dài và một cái mũ cao.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sun was very hot, so he made an umbrella from goat skin too.",
+     "vi": "Nắng rất gắt, nên anh làm thêm một cái ô bằng da dê.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walked on the beach with his umbrella, his dog, his goat and his parrot.",
+     "vi": "Anh dạo trên bãi biển với cái ô, con chó, con dê và chú vẹt của mình.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look at me!\" laughed Robinson. \"I look like a big, hairy goat!\"",
+     "vi": "\"Nhìn mình này!\" Rô-bin-xơn bật cười. \"Trông mình chẳng khác gì một con dê to lông lá!\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Poor Robin Crusoe!\" said Poll from his shoulder.",
+     "vi": "\"Rô-bin Cru-xô tội nghiệp!\" Poll nói trên vai anh.",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🌅 🧔 ~😢 💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But some evenings, Robinson felt very lonely. He sat on the beach and looked at the empty sea.",
+     "vi": "Nhưng có những buổi tối, Rô-bin-xơn thấy rất cô đơn. Anh ngồi trên bãi biển, nhìn ra mặt biển vắng tanh.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody will ever find me,\" he said sadly.",
+     "vi": "\"Sẽ chẳng bao giờ có ai tìm thấy mình,\" anh buồn bã nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he thought about the good things.",
+     "vi": "Rồi anh nghĩ đến những điều tốt đẹp.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am alone, but I am alive. I have food, a home and my animal friends.\"",
+     "vi": "\"Mình cô đơn, nhưng mình còn sống. Mình có thức ăn, có nhà, và có những người bạn thú cưng.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is not easy to be brave. But every day, Robinson got up and went to work.",
+     "vi": "Dũng cảm chẳng dễ chút nào. Nhưng ngày nào Rô-bin-xơn cũng thức dậy và bắt tay vào việc.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fifteen years went by like this. Then one morning, he saw something on the sand.",
+     "vi": "Mười lăm năm trôi qua như thế. Rồi một buổi sáng, anh nhìn thấy một thứ trên cát.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It made his heart stop.",
+     "vi": "Thứ ấy làm tim anh như ngừng đập.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "robinson-crusoe-2-q1",
+   "type": "choice",
+   "prompt": "Why did the little goat stay with Robinson?",
+   "promptVi": "Vì sao chú dê con ở lại với Rô-bin-xơn?",
+   "img": "🐐",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It was tied to the fence."
+    },
+    {
+     "text": "It was afraid of the parrot."
+    },
+    {
+     "text": "Robinson helped its hurt leg."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "robinson-crusoe-2-q2",
+   "type": "choice",
+   "prompt": "What did Robinson use to count the days?",
+   "promptVi": "Rô-bin-xơn dùng gì để đếm ngày?",
+   "img": "📅",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Stones on the beach"
+    },
+    {
+     "text": "A calendar from the ship"
+    },
+    {
+     "text": "A wooden post"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "robinson-crusoe-2-q3",
+   "type": "choice",
+   "prompt": "Where did the barley and rice come from?",
+   "promptVi": "Lúa mạch và lúa từ đâu mà có?",
+   "img": "🌾",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They grew on the ship"
+    },
+    {
+     "text": "Seeds in an old bag from the ship"
+    },
+    {
+     "text": "A bird brought them"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "robinson-crusoe-2-q4",
+   "type": "choice",
+   "prompt": "Why did Robinson put his pots into the fire?",
+   "promptVi": "Vì sao Rô-bin-xơn đặt nồi vào lửa?",
+   "img": "🔥",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He wanted to keep the pots warm."
+    },
+    {
+     "text": "Fire made the pots a pretty colour."
+    },
+    {
+     "text": "Fire made the clay hard."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "robinson-crusoe-2-q5",
+   "type": "choice",
+   "prompt": "Who called \"Poor Robin Crusoe!\" in the forest?",
+   "promptVi": "Ai gọi \"Rô-bin Cru-xô tội nghiệp!\" trong rừng?",
+   "img": "🦜",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Poll the parrot"
+    },
+    {
+     "text": "The little goat"
+    },
+    {
+     "text": "Another sailor"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

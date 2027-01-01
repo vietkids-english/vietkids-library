@@ -1,0 +1,148 @@
+{
+  "id": "lib-ph-ship-moon",
+  "strand": "B",
+  "level": "g2",
+  "title": "A Ship on the Moon",
+  "titleVi": "Con tàu trên mặt trăng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc phonics VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/ph-ship-moon",
+  "bytes": 274306,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 494,
+      "sha": "92e5d910f61f07aa"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 9357,
+      "sha": "4384215126f7a376"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 10701,
+      "sha": "10f98de8604ef4db"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 10605,
+      "sha": "b82692107f9eca7c"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 12237,
+      "sha": "75788aa9abe96f36"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 10797,
+      "sha": "29ecdf95fe547219"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 12141,
+      "sha": "efb1d08e20d244ab"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 14253,
+      "sha": "141026ba8034682e"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11469,
+      "sha": "dde7634b6a85f67d"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11085,
+      "sha": "184e9b793395c806"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14253,
+      "sha": "48958e3062bac3e2"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 9069,
+      "sha": "3d3de3f4e7ac6722"
+    },
+    {
+      "path": "audio/w-bee.mp3",
+      "bytes": 9308,
+      "sha": "8643e66f43674fec"
+    },
+    {
+      "path": "audio/w-king.mp3",
+      "bytes": 9164,
+      "sha": "32094de1c6d2abac"
+    },
+    {
+      "path": "audio/w-moon.mp3",
+      "bytes": 9596,
+      "sha": "8f536fc48b118864"
+    },
+    {
+      "path": "audio/w-ship.mp3",
+      "bytes": 9308,
+      "sha": "87c19498ec9ee479"
+    },
+    {
+      "path": "audio/w-song.mp3",
+      "bytes": 9740,
+      "sha": "1e498e16af08acdd"
+    },
+    {
+      "path": "audio/w-star.mp3",
+      "bytes": 10028,
+      "sha": "806f390f809368c2"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 11760,
+      "sha": "738f37c0d457efef"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10870,
+      "sha": "bd9b610bace4c319"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 16868,
+      "sha": "c805f5e7718e86f3"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18532,
+      "sha": "228c81e50e0a7296"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 6820,
+      "sha": "166e787373ba1b40"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 9348,
+      "sha": "44450868fe2c4ccb"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 12562,
+      "sha": "0a70b6bb2103096a"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3941,
+      "sha": "107ba36696add7ef"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

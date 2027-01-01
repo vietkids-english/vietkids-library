@@ -1,0 +1,732 @@
+{
+ "id": "s-microscope",
+ "pack": "lib-s-microscope",
+ "title": "The Tiny World",
+ "titleVi": "Thế giới tí hon",
+ "emoji": "🔬",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Very tiny living things are all around us. Some help us, and some can make us ill, so wash your hands.",
+  "vi": "Quanh ta đầy sinh vật li ti. Con có ích, con gây bệnh, nên nhớ rửa tay.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "microscope",
+   "vi": "kính hiển vi",
+   "img": "🔬",
+   "audio": "audio/w-microscope.mp3"
+  },
+  {
+   "word": "lens",
+   "vi": "thấu kính",
+   "img": "🔍",
+   "audio": "audio/w-lens.mp3"
+  },
+  {
+   "word": "tiny",
+   "vi": "tí hon",
+   "img": "🐜",
+   "audio": "audio/w-tiny.mp3"
+  },
+  {
+   "word": "cell",
+   "vi": "tế bào",
+   "img": "🧱",
+   "audio": "audio/w-cell.mp3"
+  },
+  {
+   "word": "germ",
+   "vi": "vi trùng",
+   "img": "🦠",
+   "audio": "audio/w-germ.mp3"
+  },
+  {
+   "word": "soap",
+   "vi": "xà phòng",
+   "img": "🧼",
+   "audio": "audio/w-soap.mp3"
+  },
+  {
+   "word": "drop",
+   "vi": "giọt",
+   "img": "💧",
+   "audio": "audio/w-drop.mp3"
+  },
+  {
+   "word": "yoghurt",
+   "vi": "sữa chua",
+   "img": "🥛",
+   "audio": "audio/w-yoghurt.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🙌 🧼 🙄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before lunch, everyone had to wash their hands.",
+     "vi": "Trước giờ ăn trưa, ai cũng phải rửa tay.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone but Leo.",
+     "vi": "Ai cũng rửa, trừ Leo.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My hands are clean,\" he said. \"Look!\"",
+     "vi": "\"Tay tớ sạch mà,\" bạn nói. \"Xem này!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He held them up in front of Lan's nose.",
+     "vi": "Bạn chìa hai bàn tay ra ngay trước mũi Lan.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No mud. No ink. No soup.\"",
+     "vi": "\"Không bùn. Không mực. Không dính canh.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You played with the class cat,\" said Lan.",
+     "vi": "\"Cậu vừa nghịch con mèo của lớp,\" Lan nhắc.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a clean cat.\"",
+     "vi": "\"Mèo sạch.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It licks its bottom.\"",
+     "vi": "\"Nó toàn liếm mông.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo thought for one second.",
+     "vi": "Leo ngẫm nghĩ đúng một giây.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Water and soap are for dirty people,\" he said, and sat down.",
+     "vi": "\"Nước với xà phòng là cho người bẩn,\" bạn nói rồi ngồi phịch xuống.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ms. Hoa heard him. She did not get angry.",
+     "vi": "Cô Hoa nghe thấy. Cô không mắng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She only smiled and wrote in her notebook.",
+     "vi": "Cô chỉ mỉm cười và ghi vào sổ.",
+     "audio": "audio/l12.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🔬 🔍 🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That afternoon, Ms. Hoa put something strange on her desk.",
+     "vi": "Chiều hôm ấy, cô Hoa đặt lên bàn một thứ lạ.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was white, with a long neck and a small round eye on top.",
+     "vi": "Nó màu trắng, cổ dài, trên đỉnh có con mắt tròn nhỏ.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is a microscope,\" she said.",
+     "vi": "\"Đây là kính hiển vi,\" cô nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has lenses inside. A lens is a special curved glass.\"",
+     "vi": "\"Bên trong có thấu kính. Thấu kính là miếng kính cong đặc biệt.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lenses make tiny things look much, much bigger.\"",
+     "vi": "\"Thấu kính làm vật tí hon trông to lên gấp nhiều, rất nhiều lần.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The whole class jumped up at once.",
+     "vi": "Cả lớp nhổm dậy cùng một lúc.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me first!\" said Leo.",
+     "vi": "\"Tớ trước!\" Leo kêu.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, me! I am older!\" said Lan.",
+     "vi": "\"Không, tớ! Tớ lớn hơn!\" Lan cãi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"By two days!\"",
+     "vi": "\"Lớn hơn có hai ngày!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They both pushed their heads down to the eye. Bonk!",
+     "vi": "Hai đứa cùng chúi đầu vào con mắt kính. Cốp!",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Line up,\" said Ms. Hoa, \"before you bump heads again.\"",
+     "vi": "\"Xếp hàng nào,\" cô Hoa bảo, \"kẻo lại u đầu lần nữa.\"",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🧔 🔍 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "While they waited, Ms. Hoa told them a true story.",
+     "vi": "Trong lúc cả lớp chờ, cô Hoa kể một chuyện có thật.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"More than three hundred years ago, a man in Holland sold cloth.\"",
+     "vi": "\"Hơn ba trăm năm trước, ở Hà Lan có một người bán vải.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"His name was Antonie van Leeuwenhoek.\"",
+     "vi": "\"Ông tên là Antonie van Leeuwenhoek.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He was not a trained scientist, just very curious.\"",
+     "vi": "\"Ông chẳng được học làm nhà khoa học, chỉ rất tò mò.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He made his own tiny lenses, with great patience.\"",
+     "vi": "\"Ông tự tay mài những thấu kính bé xíu, hết sức kiên nhẫn.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One day, he looked at a drop of water.\"",
+     "vi": "\"Một hôm, ông soi một giọt nước.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Things were swimming in it! He called them little animals.\"",
+     "vi": "\"Trong đó có thứ đang bơi! Ông gọi chúng là những con vật tí hon.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did people believe him?\" asked Lan.",
+     "vi": "\"Người ta có tin ông không ạ?\" Lan hỏi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many did not. But other scientists checked, and they saw them too.\"",
+     "vi": "\"Nhiều người không tin. Nhưng các nhà khoa học khác kiểm tra lại, và họ cũng nhìn thấy.\"",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "💇 🧂 🧱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, Leo pulled out one of his hairs.",
+     "vi": "Cuối cùng đến lượt, Leo nhổ một sợi tóc.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ouch!\" Then he looked. \"It is as thick as a rope!\"",
+     "vi": "\"Ái!\" Rồi bạn ghé mắt nhìn. \"Nó to như sợi dây thừng!\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan looked at some salt.",
+     "vi": "Lan soi mấy hạt muối.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Little boxes!\" she said. \"Like pieces of ice!\"",
+     "vi": "\"Toàn cái hộp con!\" bạn nói. \"Như những cục đá tí xíu!\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Next came a very thin skin from an onion.",
+     "vi": "Tiếp đến là một lớp vỏ lụa thật mỏng của củ hành.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo saw long shapes in rows, like bricks in a wall.",
+     "vi": "Leo thấy những ô dài xếp thành hàng, như gạch xây tường.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those are cells,\" said Ms. Hoa.",
+     "vi": "\"Đó là tế bào,\" cô Hoa nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Onions and cats are made of cells. You are too.\"",
+     "vi": "\"Củ hành, con mèo đều làm từ tế bào. Các con cũng vậy.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Am I an onion?\" asked Leo.",
+     "vi": "\"Thế con là củ hành ạ?\" Leo hỏi.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You sometimes make people cry,\" said Lan.",
+     "vi": "\"Cậu cũng hay làm người ta phát khóc,\" Lan đáp.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "💧 🦠 👡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then came a drop of water from the school pond.",
+     "vi": "Rồi đến một giọt nước lấy từ ao trường.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It looked clear and boring. Under the microscope, it was a zoo.",
+     "vi": "Nhìn thường thì trong veo, chán phèo. Đặt dưới kính, nó thành cả sở thú.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Something shaped like a slipper slid across.",
+     "vi": "Một con hình chiếc dép lướt ngang qua.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tiny hairs all around it waved like oars.",
+     "vi": "Lông li ti quanh mình nó khua như mái chèo.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is called a paramecium,\" said Ms. Hoa.",
+     "vi": "\"Con đó gọi là trùng đế giày,\" cô Hoa bảo.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will call him Mr. Slipper,\" said Leo.",
+     "vi": "\"Con gọi nó là ông Dép,\" Leo nói.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Another one spun round and round.",
+     "vi": "Một con khác cứ quay tít mù.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She is Dizzy,\" said Leo.",
+     "vi": "\"Nó là con Chóng Chóng,\" Leo đặt tên.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A green one just sat there.",
+     "vi": "Một con xanh lè chỉ nằm ì một chỗ.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That one is like my uncle on Sunday.\"",
+     "vi": "\"Con này y như chú con ngày Chủ nhật.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Mr. Slipper swam away, and Leo felt a little sad.",
+     "vi": "Rồi ông Dép bơi đi mất, Leo thấy hơi tiếc.",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "✋ 🧫 😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ms. Hoa opened her little notebook.",
+     "vi": "Cô Hoa giở cuốn sổ con.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Leo, do you remember last Monday?\"",
+     "vi": "\"Leo, con nhớ thứ Hai tuần này không?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That day, he had pressed his hand on soft jelly.",
+     "vi": "Hôm ấy, bạn đã in bàn tay lên đĩa thạch mềm.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan had washed with soap first, then used another dish.",
+     "vi": "Còn Lan rửa tay xà phòng rồi mới in lên đĩa khác.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ms. Hoa had closed both lids tightly and waited three days.",
+     "vi": "Cô Hoa đậy kín hai nắp và chờ ba ngày.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now she showed them. \"Don't open the lids.\"",
+     "vi": "Giờ cô đem ra. \"Các con không được mở nắp nhé.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan's dish had only two or three small spots.",
+     "vi": "Đĩa của Lan chỉ có hai ba đốm nhỏ.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo's dish had a big hand made of white and yellow spots!",
+     "vi": "Đĩa của Leo hiện nguyên bàn tay toàn đốm trắng, đốm vàng!",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each spot grew from germs too tiny to see,\" said Ms. Hoa.",
+     "vi": "\"Mỗi đốm mọc lên từ vi trùng bé đến mức mắt không thấy,\" cô Hoa nói.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at his beautiful hands.",
+     "vi": "Leo nhìn đôi tay đẹp tuyệt của mình.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🧼 🚰 ⏱️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo did not say a word. He ran to the sink.",
+     "vi": "Leo chẳng nói chẳng rằng, chạy thẳng ra bồn rửa.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He washed the front of his hands, and the back.",
+     "vi": "Bạn rửa lòng bàn tay, rồi mu bàn tay.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He washed between his fingers and under his nails.",
+     "vi": "Bạn kỳ kẽ ngón, cọ cả kẽ móng.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he did it all again.",
+     "vi": "Xong lại rửa thêm một lượt nữa.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is my turn,\" said Lan.",
+     "vi": "\"Đến lượt tớ,\" Lan nói.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait. I can still feel Mr. Germ.\"",
+     "vi": "\"Đợi đã. Tớ thấy bác Vi Trùng vẫn còn đây.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can't feel germs.\"",
+     "vi": "\"Vi trùng thì sờ sao thấy được.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is the problem!\"",
+     "vi": "\"Thế mới đáng sợ!\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One bubble landed on Ms. Hoa's glasses.",
+     "vi": "Một bong bóng xà phòng đậu lên kính cô Hoa.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Twenty seconds is enough,\" she said.",
+     "vi": "\"Rửa hai mươi giây là đủ rồi,\" cô bảo.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo washed for much longer than twenty seconds. It was a class record.",
+     "vi": "Leo rửa lâu hơn thế nhiều. Đúng là kỷ lục của lớp.",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🥛 🍞 🐱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, Leo still looked worried.",
+     "vi": "Lát sau, mặt Leo vẫn đầy lo lắng.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are all tiny things bad, Ms. Hoa?\"",
+     "vi": "\"Cô ơi, cứ bé tí là xấu ạ?\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. Only some make us ill. Many are very helpful.\"",
+     "vi": "\"Không. Chỉ một số làm ta ốm. Nhiều loài có ích lắm.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some turn milk into yoghurt. Yeast helps bread grow big and soft.\"",
+     "vi": "\"Có loài biến sữa thành sữa chua. Men giúp bánh mì nở to và mềm.\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At home, Leo washed his hands, without anyone telling him.",
+     "vi": "Về đến nhà, chẳng ai nhắc Leo cũng tự đi rửa tay.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he ate a yoghurt and thanked the tiny workers.",
+     "vi": "Rồi bạn ăn hũ sữa chua và cảm ơn các bác thợ tí hon.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took a magnifying glass to look at things.",
+     "vi": "Bạn lấy kính lúp soi khắp nơi.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sugar shone like diamonds. A leaf had roads.",
+     "vi": "Hạt đường lấp lánh như kim cương. Chiếc lá đầy đường đi.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at his cat's whiskers. The cat licked the glass.",
+     "vi": "Bạn soi đến ria con mèo. Con mèo liếm luôn mặt kính.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now I must wash that,\" said Leo.",
+     "vi": "\"Giờ phải rửa cả kính,\" Leo than.",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-microscope-q1",
+   "type": "choice",
+   "prompt": "Why did Leo not want to wash his hands?",
+   "promptVi": "Vì sao Leo không chịu rửa tay?",
+   "img": "🙌",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "His hands looked clean."
+    },
+    {
+     "text": "He had a cut finger."
+    },
+    {
+     "text": "There was no water."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-microscope-q2",
+   "type": "choice",
+   "prompt": "What did the man from Holland see in water?",
+   "promptVi": "Người Hà Lan thấy gì trong nước?",
+   "img": "💧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A baby frog."
+    },
+    {
+     "text": "Small gold coins."
+    },
+    {
+     "text": "Tiny living things."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-microscope-q3",
+   "type": "choice",
+   "prompt": "What did Leo see in the onion skin?",
+   "promptVi": "Leo thấy gì ở vỏ hành?",
+   "img": "🔍",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Tiny cubes of salt."
+    },
+    {
+     "text": "Cells like bricks in a wall."
+    },
+    {
+     "text": "A slipper with hairs."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-microscope-q4",
+   "type": "choice",
+   "prompt": "Why did Leo's dish have so many spots?",
+   "promptVi": "Vì sao đĩa của Leo nhiều đốm?",
+   "img": "🧫",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He used too much soap."
+    },
+    {
+     "text": "His unwashed hand left many germs on it."
+    },
+    {
+     "text": "Ms. Hoa painted it."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-microscope-q5",
+   "type": "choice",
+   "prompt": "Which sentence is true?",
+   "promptVi": "Câu nào đúng?",
+   "img": "🥛",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Some tiny living things help us."
+    },
+    {
+     "text": "Germs are easy to see."
+    },
+    {
+     "text": "All tiny living things are bad."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

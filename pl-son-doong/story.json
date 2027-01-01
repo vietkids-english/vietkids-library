@@ -1,0 +1,478 @@
+{
+ "id": "pl-son-doong",
+ "pack": "lib-pl-son-doong",
+ "title": "Son Doong, the Biggest Cave",
+ "titleVi": "Sơn Đoòng, hang động lớn nhất",
+ "emoji": "🕳️",
+ "level": "g3",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Our country has wonderful places. Visit them gently, and keep them clean.",
+  "vi": "Đất nước ta có những nơi thật kỳ diệu. Hãy đến thăm thật nhẹ nhàng và giữ cho sạch đẹp.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🕳️",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "storm",
+   "vi": "cơn bão",
+   "img": "⛈️",
+   "audio": "audio/w-storm.mp3"
+  },
+  {
+   "word": "wind",
+   "vi": "gió",
+   "img": "💨",
+   "audio": "audio/w-wind.mp3"
+  },
+  {
+   "word": "forest",
+   "vi": "khu rừng",
+   "img": "🌳",
+   "audio": "audio/w-forest.mp3"
+  },
+  {
+   "word": "cloud",
+   "vi": "đám mây",
+   "img": "☁️",
+   "audio": "audio/w-cloud.mp3"
+  },
+  {
+   "word": "guide",
+   "vi": "người dẫn đường",
+   "img": "🔦",
+   "audio": "audio/w-guide.mp3"
+  },
+  {
+   "word": "rubbish",
+   "vi": "rác",
+   "img": "🗑️",
+   "audio": "audio/w-rubbish.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "cave",
+   "art": "🛏️ 🔦 🕳️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo makes a tent with his blanket.",
+     "vi": "Leo lấy chăn dựng một cái lều.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is the biggest cave in the world!\" he says.",
+     "vi": "\"Đây là hang to nhất thế giới!\" cậu tuyên bố.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh peeks in. \"It only has room for your feet,\" she says.",
+     "vi": "Linh ngó vào. \"Chỉ vừa đủ chỗ cho chân cậu,\" bạn nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big, bigger, biggest!\" says Leo. \"My cave is the biggest!\"",
+     "vi": "\"To, to hơn, to nhất!\" Leo nói. \"Hang của tớ to nhất!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim laughs and sits on the floor.",
+     "vi": "Cô Kim cười rồi ngồi xuống sàn.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There is a real cave in the middle of Viet Nam,\" she says.",
+     "vi": "\"Ở miền Trung Việt Nam có một cái hang thật,\" cô nói.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Its name is Son Doong. It is one of the biggest caves on Earth.\"",
+     "vi": "\"Tên nó là Sơn Đoòng. Đó là một trong những hang lớn nhất Trái Đất.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "⛈️ 💨 🌳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Who found it?\" asks Linh.",
+     "vi": "\"Ai tìm ra hang ấy ạ?\" Linh hỏi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A man named Ho Khanh,\" says Dr. Kim.",
+     "vi": "\"Một người tên là Hồ Khanh,\" cô Kim đáp.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Around 1990, a big storm came, and he looked for shelter.",
+     "vi": "Khoảng năm 1990, một trận bão lớn ập đến, ông đi tìm chỗ trú.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He saw a hole in the rocks. Cold wind blew out of it.",
+     "vi": "Ông thấy một cái lỗ trong núi đá. Gió lạnh từ đó thổi ra.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he went home.",
+     "vi": "Rồi ông về nhà.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, he looked for the hole again, but he could not find it.",
+     "vi": "Sau đó ông đi tìm lại cái lỗ, nhưng không thấy đâu.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He found it again many years later.",
+     "vi": "Nhiều năm sau, ông mới tìm lại được.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 2009, he took a team of explorers there.",
+     "vi": "Năm 2009, ông dẫn một đoàn thám hiểm tới đó.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🏢 🕳️ 💺",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"How big is it?\" asks Leo.",
+     "vi": "\"Nó to cỡ nào ạ?\" Leo hỏi.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Think of a building with forty floors,\" says Dr. Kim.",
+     "vi": "\"Cháu nghĩ đến một tòa nhà bốn mươi tầng nhé,\" cô Kim nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It can stand inside the biggest part of the cave.\"",
+     "vi": "\"Tòa nhà ấy đứng lọt trong chỗ lớn nhất của hang.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo tries to see forty floors in the air.",
+     "vi": "Leo cố hình dung đủ bốn mươi tầng trên không.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks up, and up, and up.",
+     "vi": "Cậu ngửa cổ lên, lên nữa, lên mãi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! He falls off his chair.",
+     "vi": "Bump! Cậu ngã lăn khỏi ghế.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big, bigger, biggest!\" says Linh. \"That is the biggest fall!\"",
+     "vi": "\"To, to hơn, to nhất!\" Linh nói. \"Cú ngã này to nhất!\"",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "☀️ 🌳 🕳️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The roof has two giant holes,\" says Dr. Kim.",
+     "vi": "\"Trần hang thủng hai lỗ khổng lồ,\" cô Kim kể.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can see the blue sky from inside!\"",
+     "vi": "\"Đứng bên trong mà thấy được cả trời xanh!\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now the sun shines into the cave.\"",
+     "vi": "\"Giờ đây nắng chiếu thẳng vào hang.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rain comes in too, and seeds come in with the birds.\"",
+     "vi": "\"Mưa cũng vào, còn chim thì mang hạt cây đến.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So a forest grows inside!\"",
+     "vi": "\"Thế là cả một khu rừng mọc bên trong!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A forest in a cave?\" says Linh.",
+     "vi": "\"Rừng mà mọc trong hang ạ?\" Linh ngạc nhiên.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, with tall green trees,\" says Dr. Kim.",
+     "vi": "\"Đúng vậy, có cả cây cao xanh tốt,\" cô Kim nói.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looks at his own cave. It has only one old sock.",
+     "vi": "Leo nhìn hang của mình. Trong đó chỉ có một chiếc tất cũ.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "☁️ 🏞️ 🔦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"The cave has a river,\" says Dr. Kim. \"It has its own clouds too.\"",
+     "vi": "\"Trong hang có một dòng sông,\" cô Kim nói. \"Lại có cả mây riêng.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can we go tomorrow?\" asks Leo.",
+     "vi": "\"Mai mình đi được không ạ?\" Leo hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not so fast!\" says Dr. Kim. \"Only a few people go each year.\"",
+     "vi": "\"Từ từ nào!\" cô Kim nói. \"Mỗi năm chỉ có ít người được vào.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They walk with a guide for a few days.\"",
+     "vi": "\"Họ đi mấy ngày liền cùng người dẫn đường.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They take all their rubbish out again.\"",
+     "vi": "\"Rác của mình thì phải mang hết ra.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That way, the cave stays clean and safe.\"",
+     "vi": "\"Có vậy hang mới sạch và được giữ gìn.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want to be a guide!\" says Linh.",
+     "vi": "\"Cháu muốn làm người dẫn đường!\" Linh nói.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🍪 🗑️ 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo makes rules for his cave.",
+     "vi": "Leo đặt ra nội quy cho hang của mình.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only one visitor at a time,\" he says. \"And no rubbish!\"",
+     "vi": "\"Mỗi lần một khách thôi,\" cậu nói. \"Và cấm xả rác!\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh is the guide. She shines her torch inside.",
+     "vi": "Linh làm người dẫn đường. Bạn rọi đèn pin vào trong.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is this?\" she asks. There are biscuit crumbs everywhere.",
+     "vi": "\"Cái gì đây?\" bạn hỏi. Vụn bánh quy vương khắp nơi.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are Leo's crumbs.",
+     "vi": "Toàn là vụn bánh của Leo.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looks at the crumbs, and then at his rules.",
+     "vi": "Leo nhìn đống vụn, rồi nhìn lại nội quy.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Out you go!\" he says to himself.",
+     "vi": "\"Mời ra ngoài!\" cậu tự bảo mình.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big, bigger, biggest mess!\" laughs Linh.",
+     "vi": "\"Bừa, bừa hơn, bừa nhất!\" Linh cười.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-son-doong-q1",
+   "type": "choice",
+   "prompt": "Where is Son Doong?",
+   "promptVi": "Hang Sơn Đoòng ở đâu?",
+   "img": "🕳️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In the middle of Viet Nam"
+    },
+    {
+     "text": "Under Leo's bed"
+    },
+    {
+     "text": "In Ha Noi"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-son-doong-q2",
+   "type": "choice",
+   "prompt": "Why does Ho Khanh look for shelter?",
+   "promptVi": "Vì sao ông Hồ Khanh đi tìm chỗ trú?",
+   "img": "⛈️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A tiger runs at him."
+    },
+    {
+     "text": "A big storm comes."
+    },
+    {
+     "text": "He wants to sell the cave."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-son-doong-q3",
+   "type": "choice",
+   "prompt": "What grows inside the cave?",
+   "promptVi": "Cái gì mọc bên trong hang?",
+   "img": "🌳",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A pink castle"
+    },
+    {
+     "text": "A forest"
+    },
+    {
+     "text": "A rice field"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-son-doong-q4",
+   "type": "choice",
+   "prompt": "What do visitors do with their rubbish?",
+   "promptVi": "Khách làm gì với rác của mình?",
+   "img": "🗑️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They put it in the river."
+    },
+    {
+     "text": "They take it out."
+    },
+    {
+     "text": "They hide it under rocks."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-son-doong-q5",
+   "type": "choice",
+   "prompt": "Why does Leo send himself out?",
+   "promptVi": "Vì sao Leo tự mời mình ra ngoài?",
+   "img": "🍪",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "His biscuit crumbs break his rule."
+    },
+    {
+     "text": "His tent is too cold."
+    },
+    {
+     "text": "Linh eats his biscuits."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

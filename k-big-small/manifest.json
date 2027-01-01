@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-big-small",
+  "strand": "A",
+  "level": "k",
+  "title": "Big and Small",
+  "titleVi": "To và nhỏ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-big-small",
+  "bytes": 351399,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 498,
+      "sha": "f7164b223e9a1aad"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25389,
+      "sha": "f40e312444c794f2"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 25197,
+      "sha": "d7ebaef487a86118"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 19245,
+      "sha": "a69b9df80bfbd899"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 20397,
+      "sha": "9c4a52f65ba9edeb"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16653,
+      "sha": "806600074309577f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25581,
+      "sha": "fbbe6572a8338fec"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 25005,
+      "sha": "8823cb8f6213db84"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 9357,
+      "sha": "e6ef2f963772bb96"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9357,
+      "sha": "3c6e31528ea462e9"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13772,
+      "sha": "d73cb7114493c3d3"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13772,
+      "sha": "a071c49441c8d2a8"
+    },
+    {
+      "path": "audio/w-big.mp3",
+      "bytes": 9596,
+      "sha": "ebdc3474789a520d"
+    },
+    {
+      "path": "audio/w-fast.mp3",
+      "bytes": 10172,
+      "sha": "124394cf27e75fb7"
+    },
+    {
+      "path": "audio/w-long.mp3",
+      "bytes": 9884,
+      "sha": "922dbfa66fe6117b"
+    },
+    {
+      "path": "audio/w-short.mp3",
+      "bytes": 10316,
+      "sha": "0b3f963de67e58b9"
+    },
+    {
+      "path": "audio/w-small.mp3",
+      "bytes": 10604,
+      "sha": "3cb2a28541de0368"
+    },
+    {
+      "path": "audio/w-tall.mp3",
+      "bytes": 9020,
+      "sha": "f6726550c65802f7"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 10674,
+      "sha": "b4d5c175ce296d31"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 10270,
+      "sha": "fe5c6fb1300bf417"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 22232,
+      "sha": "0835af68b362badd"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 16888,
+      "sha": "152be3e87e4b5f00"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 12784,
+      "sha": "8d6f0d5e73d3ade0"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 11046,
+      "sha": "720f6178a9e48707"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3690,
+      "sha": "a94e4a6f7ed60c97"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

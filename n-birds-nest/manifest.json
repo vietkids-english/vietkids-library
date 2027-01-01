@@ -1,0 +1,153 @@
+{
+  "id": "lib-n-birds-nest",
+  "strand": "B",
+  "level": "g2",
+  "title": "The Bird's Nest",
+  "titleVi": "Tổ chim",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện thiên nhiên VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/n-birds-nest",
+  "bytes": 556766,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 552,
+      "sha": "60639a62c52f5bf8"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25772,
+      "sha": "2fb792c5f958ae70"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19341,
+      "sha": "b9df5b573db34cb7"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 33165,
+      "sha": "61c50645a34065a3"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 31053,
+      "sha": "eafe06391603521c"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 43341,
+      "sha": "49ae916a0aca4209"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 19821,
+      "sha": "eb0e60c1fdb82def"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 51981,
+      "sha": "0801f35996910bdd"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 33933,
+      "sha": "462201ecc97867ea"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 43053,
+      "sha": "f82304cc13f06689"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15405,
+      "sha": "d49dc019024501de"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14733,
+      "sha": "90f12c8b76f62f93"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13101,
+      "sha": "d887f00a1275a83f"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12476,
+      "sha": "41afe67ac9033c3e"
+    },
+    {
+      "path": "audio/w-chick.mp3",
+      "bytes": 9308,
+      "sha": "fa57a002b6808690"
+    },
+    {
+      "path": "audio/w-egg.mp3",
+      "bytes": 9020,
+      "sha": "488ec269b7527179"
+    },
+    {
+      "path": "audio/w-feed.mp3",
+      "bytes": 9740,
+      "sha": "0514554855a8e926"
+    },
+    {
+      "path": "audio/w-fly.mp3",
+      "bytes": 10604,
+      "sha": "57552bb1e403edfb"
+    },
+    {
+      "path": "audio/w-nest.mp3",
+      "bytes": 10028,
+      "sha": "7959a9a177fbfb21"
+    },
+    {
+      "path": "audio/w-twig.mp3",
+      "bytes": 10604,
+      "sha": "3d618fbef2a9e70f"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 25072,
+      "sha": "6e9e881a05b57de6"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 27066,
+      "sha": "9e347b44cacb1894"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 22516,
+      "sha": "edcb295205694d79"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 24116,
+      "sha": "c81e679192564a9d"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 13230,
+      "sha": "7520156d03205db6"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 22954,
+      "sha": "8de9237bb8fcce51"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4781,
+      "sha": "db01b1819656d975"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

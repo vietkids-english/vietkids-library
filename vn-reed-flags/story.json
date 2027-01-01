@@ -1,0 +1,717 @@
+{
+ "id": "vn-reed-flags",
+ "pack": "lib-vn-reed-flags",
+ "title": "The Boy with the Reed Flags",
+ "titleVi": "Cờ lau tập trận",
+ "emoji": "🚩",
+ "level": "g5",
+ "origin": "Vietnamese history and legend \"Dinh Bo Linh\"",
+ "originVi": "Lịch sử và truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A good leader is fair, brave and able to bring people together.",
+  "vi": "Người chỉ huy giỏi là người công bằng, can đảm và biết gắn kết mọi người.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "buffalo",
+   "vi": "con trâu",
+   "img": "🐃",
+   "audio": "audio/w-buffalo.mp3"
+  },
+  {
+   "word": "reed",
+   "vi": "cây lau",
+   "img": "🌾",
+   "audio": "audio/w-reed.mp3"
+  },
+  {
+   "word": "flag",
+   "vi": "lá cờ",
+   "img": "🚩",
+   "audio": "audio/w-flag.mp3"
+  },
+  {
+   "word": "battle",
+   "vi": "trận đánh",
+   "img": "⚔️",
+   "audio": "audio/w-battle.mp3"
+  },
+  {
+   "word": "uncle",
+   "vi": "người chú",
+   "img": "👨",
+   "audio": "audio/w-uncle.mp3"
+  },
+  {
+   "word": "tail",
+   "vi": "cái đuôi",
+   "img": "🐂",
+   "audio": "audio/w-tail.mp3"
+  },
+  {
+   "word": "dragon",
+   "vi": "con rồng",
+   "img": "🐉",
+   "audio": "audio/w-dragon.mp3"
+  },
+  {
+   "word": "emperor",
+   "vi": "hoàng đế",
+   "img": "👑",
+   "audio": "audio/w-emperor.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "⛰️ 👩 👦 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "More than a thousand years ago, in Hoa Lu, grey stone mountains stood like giants around green fields.",
+     "vi": "Hơn một nghìn năm trước, ở Hoa Lư, núi đá xám đứng sừng sững như những người khổng lồ quanh đồng xanh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A boy named Dinh Bo Linh lived there with his mother, beside a little temple in the mountain.",
+     "vi": "Ở đó có cậu bé Đinh Bộ Lĩnh, sống cùng mẹ bên một ngôi đền nhỏ trong núi.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His father had been an important officer far away, but he died when Linh was small.",
+     "vi": "Cha cậu từng làm quan to ở nơi xa, nhưng ông mất khi Lĩnh còn nhỏ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your father could lead many men,\" his mother often said.",
+     "vi": "\"Cha con từng chỉ huy được rất nhiều người đấy,\" mẹ thường bảo.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I lead many men too?\" asked Linh.",
+     "vi": "\"Thế con có chỉ huy được nhiều người không ạ?\" Lĩnh hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"First,\" said his mother, \"try to lead your feet to the washing bowl. They are black!\"",
+     "vi": "\"Trước hết,\" mẹ đáp, \"con chỉ huy hai cái chân đi rửa đã. Đen nhẻm kìa!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐃 🌾 🚩 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Linh looked after his uncle's buffaloes with the village boys, maybe even a tiny one called Teo.",
+     "vi": "Lĩnh chăn trâu cho chú cùng trẻ trong làng, biết đâu có cả một thằng Tèo bé tí.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In autumn, the reeds by the river grew taller than the children.",
+     "vi": "Vào mùa thu, lau bên sông mọc cao quá đầu lũ trẻ.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their tops were white and soft, like cotton.",
+     "vi": "Bông lau trắng và mềm như bông gòn.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One windy day, Linh picked a long one and waved it high.",
+     "vi": "Một hôm trời lộng gió, Lĩnh ngắt một cây thật dài, giơ cao phất phất.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is not grass,\" he said. \"This is a flag!\"",
+     "vi": "\"Đây không phải cỏ,\" cậu nói. \"Đây là cờ!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then where is our army?\" asked little Teo, and wiped his nose.",
+     "vi": "\"Thế quân mình đâu?\" thằng Tèo vừa quệt mũi vừa hỏi.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are our army,\" said Linh. \"Half of you stand by the rock, and half by the tree.\"",
+     "vi": "\"Các cậu là quân chứ đâu,\" Lĩnh nói. \"Một nửa đứng bên tảng đá, một nửa đứng bên gốc cây.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon white flags were dancing all over the field.",
+     "vi": "Chẳng mấy chốc, cờ lau trắng đã phấp phới khắp cánh đồng.",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "⚔️ 🐃 💦 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The boys crossed their arms to make a seat, and carried Linh like a great general.",
+     "vi": "Lũ trẻ bắt chéo tay làm kiệu, rước Lĩnh như một vị đại tướng.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, the children of the next village came for a battle. They were bigger.",
+     "vi": "Một hôm, trẻ làng bên kéo sang đánh trận. Bọn nó to con hơn.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We will lose!\" cried Teo. \"Their leader eats five bowls of rice!\"",
+     "vi": "\"Mình thua mất!\" Tèo mếu. \"Tướng bên đó ăn hẳn năm bát cơm!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh thought for a moment. \"Lie down behind the buffaloes, and do not laugh.\"",
+     "vi": "Lĩnh nghĩ một lát. \"Nấp hết sau đàn trâu, và cấm được cười.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The big children marched in proudly. They saw only buffaloes, chewing slowly.",
+     "vi": "Đám trẻ lớn hùng hổ tiến vào. Chúng chỉ thấy mấy con trâu đang thong thả nhai cỏ.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Linh shouted, and his army jumped out of the mud!",
+     "vi": "Bỗng Lĩnh hô một tiếng, cả đạo quân từ dưới bùn nhảy bổ ra!",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The enemy ran home. That evening, no mother could tell which child was hers.",
+     "vi": "\"Quân địch\" chạy thẳng về nhà. Tối ấy, không bà mẹ nào nhận ra đâu là con mình.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🍠 🤝 🚩 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After the battle, the boys lit a small fire and cooked sweet potatoes.",
+     "vi": "Sau trận đánh, lũ trẻ nhóm bếp lửa nhỏ nướng khoai.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The general gets the biggest one!\" said a boy, and gave it to Linh.",
+     "vi": "\"Củ to nhất phần đại tướng!\" một đứa nói rồi đưa cho Lĩnh.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh broke it into pieces. \"Everyone fought, so everyone eats.\"",
+     "vi": "Lĩnh bẻ củ khoai ra. \"Ai cũng đánh, thì ai cũng được ăn.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gave the last and sweetest piece to Teo.",
+     "vi": "Miếng cuối cùng, cũng là miếng ngọt nhất, cậu đưa cho Tèo.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But I did nothing,\" said Teo. \"I only fell in the water.\"",
+     "vi": "\"Nhưng tớ có làm được gì đâu,\" Tèo nói. \"Tớ chỉ ngã xuống nước thôi.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You fell so loudly that they all looked,\" said Linh. \"Tomorrow you carry the big flag.\"",
+     "vi": "\"Cậu ngã to đến nỗi cả bọn kia quay ra nhìn,\" Lĩnh bảo. \"Mai cậu được vác cờ đại.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Teo stood so straight that he almost fell again.",
+     "vi": "Tèo ưỡn người thẳng quá, suýt nữa lại ngã.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐂 ⛰️ 👨 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People say that one day, Linh wanted to give his whole army a real feast.",
+     "vi": "Người ta kể rằng một hôm, Lĩnh muốn khao toàn quân một bữa cỗ thật sự.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the boys cooked one of his uncle's buffaloes and ate until their bellies were round.",
+     "vi": "Thế là lũ trẻ đem một con trâu của chú ra làm cỗ, đánh chén đến căng tròn bụng.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Linh pushed the tail deep into a crack in the rock.",
+     "vi": "Xong, Lĩnh cắm cái đuôi trâu thật sâu vào một khe đá.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Uncle, Uncle!\" he called. \"Your buffalo has gone into the ground!\"",
+     "vi": "\"Chú ơi, chú ơi!\" cậu gọi. \"Trâu của chú chui xuống đất mất rồi!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His uncle ran up, seized the tail and pulled. \"Come out, you silly animal!\"",
+     "vi": "Ông chú chạy lên, nắm lấy đuôi mà kéo. \"Ra đây, cái con trâu ngốc này!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pulled and pulled. Suddenly the tail came out, and he fell flat on his back.",
+     "vi": "Ông kéo mãi, kéo mãi. Bỗng cái đuôi tuột ra, ông ngã ngửa chổng vó.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at the tail. Then he looked for Linh.",
+     "vi": "Ông nhìn cái đuôi. Rồi ông đảo mắt tìm Lĩnh.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🏃 🌊 🐉 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Dinh Bo Linh!\" roared his uncle, and Linh ran as fast as he could.",
+     "vi": "\"Đinh Bộ Lĩnh!\" ông chú gầm lên, còn Lĩnh ba chân bốn cẳng chạy.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He ran past the temple and over the fields, until he came to a wide river.",
+     "vi": "Cậu chạy qua ngôi đền, băng qua cánh đồng, đến tận một con sông rộng.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was no boat and no bridge, and his uncle was coming closer.",
+     "vi": "Không thuyền, không cầu, mà chú thì mỗi lúc một gần.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The old story says that the water began to shine.",
+     "vi": "Truyện xưa kể rằng mặt nước bỗng sáng rực lên.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A golden dragon rose up, took the boy on its back and carried him across.",
+     "vi": "Một con rồng vàng nổi lên, cõng cậu bé trên lưng đưa qua sông.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His uncle stopped. He rubbed his eyes, then bowed low.",
+     "vi": "Ông chú đứng khựng lại. Ông dụi mắt, rồi cúi lạy thật thấp.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This child is not an ordinary child,\" he said softly. \"I cannot be angry with him.\"",
+     "vi": "\"Thằng bé này không phải người thường,\" ông khẽ nói. \"Mình không giận nó được.\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🔥 🌾 😟 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Linh grew up, and the country fell into great trouble.",
+     "vi": "Lĩnh lớn lên đúng lúc đất nước lâm vào cảnh rối ren.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was no strong king. Twelve lords each took a piece of the land.",
+     "vi": "Không có vua mạnh. Mười hai vị lãnh chúa, mỗi người chiếm một vùng.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each one wanted more, so they fought again and again.",
+     "vi": "Ai cũng muốn thêm, nên họ đánh nhau liên miên.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Farmers could not plant rice. When they did plant it, soldiers took it away.",
+     "vi": "Nông dân không cấy cày được. Cấy được thì quân lính lại đến lấy mất.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children were afraid to take their buffaloes to the fields.",
+     "vi": "Trẻ con sợ không dám dắt trâu ra đồng.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "We can imagine an old farmer showing Linh an empty rice basket.",
+     "vi": "Ta hãy hình dung một bác nông dân già chìa cho Lĩnh xem cái thúng gạo trống không.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We do not care who is greatest,\" said the man. \"We only want to work and sleep.\"",
+     "vi": "\"Ai giỏi nhất chúng tôi chẳng cần,\" bác nói. \"Chúng tôi chỉ mong được làm ăn, được ngủ yên.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh did not sleep that night.",
+     "vi": "Đêm ấy, Lĩnh không sao chợp mắt.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🤝 🛡️ 🏆 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He called for brave people, and some old friends were the first to come.",
+     "vi": "Ông kêu gọi người dũng cảm, và mấy người bạn cũ là những người đến đầu tiên.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People say that Dinh Dien and Nguyen Bac had played with him as boys.",
+     "vi": "Người ta kể rằng Đinh Điền và Nguyễn Bặc từng chơi với ông từ thuở nhỏ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you still give the general the biggest potato?\" asked one friend.",
+     "vi": "\"Củ khoai to nhất vẫn phần đại tướng chứ?\" một người bạn hỏi đùa.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" laughed Linh. \"Everyone fights, so everyone eats, so come and sit with me.\"",
+     "vi": "\"Không,\" Lĩnh cười. \"Ai cũng đánh thì ai cũng được ăn, lại đây ngồi với tớ.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His army grew bigger. It was fast and clever, and it won battle after battle.",
+     "vi": "Đạo quân của ông ngày một đông. Quân ông nhanh nhẹn, mưu trí, đánh đâu thắng đó.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon people gave him a proud new name: the King of Ten Thousand Victories.",
+     "vi": "Chẳng bao lâu, người ta tặng ông một danh hiệu mới: Vạn Thắng Vương.",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🗣️ 🍵 🤝 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But Linh knew that not every problem needs a sword.",
+     "vi": "Nhưng Lĩnh hiểu rằng không phải chuyện gì cũng cần đến gươm đao.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old lord named Tran Lam had good soldiers and a kind heart.",
+     "vi": "Có vị lãnh chúa già tên là Trần Lãm, quân giỏi mà lòng nhân hậu.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Linh went to join him, and we can imagine them talking long over cups of tea.",
+     "vi": "Lĩnh tìm đến với ông, và ta có thể hình dung hai người trò chuyện rất lâu bên chén trà.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am old,\" said Tran Lam, \"and I have watched you. You share with your men.\"",
+     "vi": "\"Ta già rồi,\" Trần Lãm nói, \"mà ta để ý anh đã lâu. Anh biết sẻ chia với quân sĩ.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took Linh in like a son. Later, Linh led all of his army.",
+     "vi": "Ông nhận Lĩnh làm con nuôi. Về sau, Lĩnh nắm cả đạo quân của ông.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some other lords joined him too. Others fought and lost.",
+     "vi": "Vài lãnh chúa khác cũng theo về. Những người chống lại thì thua trận.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Little by little, the twelve pieces became one country again.",
+     "vi": "Dần dần, mười hai mảnh đất lại liền thành một nước.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "field",
+   "art": "👑 🏯 💰 ~🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the year 968, Dinh Bo Linh became emperor.",
+     "vi": "Năm 968, Đinh Bộ Lĩnh lên ngôi hoàng đế.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He named the country Dai Co Viet, which means the Great Viet Land.",
+     "vi": "Ông đặt tên nước là Đại Cồ Việt, nghĩa là nước Việt to lớn.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Where did he build his capital? In Hoa Lu, his childhood home.",
+     "vi": "Ông đóng đô ở đâu? Ngay tại Hoa Lư, nơi ông sống thuở bé.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mountains were its walls, and the rivers kept enemies away.",
+     "vi": "Núi làm tường thành, sông ngăn chân giặc.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He also made coins for the new country, round with a square hole.",
+     "vi": "Ông còn cho đúc tiền cho nước mới, đồng tiền tròn, lỗ vuông.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now imagine his old mother, looking at the new palace for a long time.",
+     "vi": "Giờ hãy hình dung người mẹ già của ông đứng ngắm cung điện mới hồi lâu.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can lead many men now,\" she might say. \"But did you wash your feet?\"",
+     "vi": "\"Giờ con chỉ huy được nhiều người rồi,\" có lẽ bà sẽ bảo. \"Nhưng con rửa chân chưa đấy?\"",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🎏 🌾 👧 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today, every spring, people hold a festival in Hoa Lu to remember him.",
+     "vi": "Ngày nay, mỗi độ xuân về, người dân Hoa Lư lại mở hội tưởng nhớ ông.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children carry white reeds and act out the famous battle of the buffalo boys.",
+     "vi": "Trẻ em cầm bông lau, diễn lại trận đánh nổi tiếng của đám trẻ chăn trâu.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This year, a girl named Hoa wanted to be the general.",
+     "vi": "Năm nay, bé Hoa muốn làm đại tướng.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So did her cousin, and so did three other children.",
+     "vi": "Anh họ bé cũng muốn, ba bạn khác cũng muốn.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me, me!\" they all shouted, and the reed flag was pulled left and right.",
+     "vi": "\"Tớ, tớ!\" cả bọn nhao nhao, cây cờ lau bị giằng qua giằng lại.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Hoa saw the smallest boy, standing alone and watching.",
+     "vi": "Chợt Hoa thấy cậu nhóc bé nhất đang đứng một mình nhìn theo.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She put the flag into his hands. \"You carry it,\" she said.",
+     "vi": "Bé đặt cây cờ vào tay em. \"Em cầm đi,\" bé nói.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now that,\" said her grandmother, \"is how a real general does it.\"",
+     "vi": "\"Đấy,\" bà bảo, \"đại tướng thật sự là phải làm thế.\"",
+     "audio": "audio/l78.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-reed-flags-q1",
+   "type": "choice",
+   "prompt": "What did the children use as flags?",
+   "promptVi": "Lũ trẻ dùng gì làm cờ?",
+   "img": "🚩",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "White reeds."
+    },
+    {
+     "text": "Banana leaves."
+    },
+    {
+     "text": "Old shirts."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-reed-flags-q2",
+   "type": "choice",
+   "prompt": "Where did Linh's army hide before the attack?",
+   "promptVi": "Trước khi xông ra, quân của Lĩnh nấp ở đâu?",
+   "img": "🐃",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Behind the temple."
+    },
+    {
+     "text": "Behind the buffaloes."
+    },
+    {
+     "text": "In the trees."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-reed-flags-q3",
+   "type": "choice",
+   "prompt": "What did Linh tell his uncle about the buffalo?",
+   "promptVi": "Lĩnh nói với chú con trâu làm sao?",
+   "img": "🐂",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It had gone into the ground."
+    },
+    {
+     "text": "It had swum across the river."
+    },
+    {
+     "text": "It had run to the next village."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-reed-flags-q4",
+   "type": "choice",
+   "prompt": "How did Tran Lam help Linh?",
+   "promptVi": "Trần Lãm giúp Lĩnh thế nào?",
+   "img": "🤝",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He gave him many buffaloes."
+    },
+    {
+     "text": "He took him in like a son."
+    },
+    {
+     "text": "He built him a boat."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-reed-flags-q5",
+   "type": "choice",
+   "prompt": "Why did many people want to follow Linh?",
+   "promptVi": "Vì sao nhiều người muốn theo Lĩnh?",
+   "img": "🍠",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He was clever and shared fairly."
+    },
+    {
+     "text": "He was the biggest man."
+    },
+    {
+     "text": "He had the most buffaloes."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

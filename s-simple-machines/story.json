@@ -1,0 +1,526 @@
+{
+ "id": "s-simple-machines",
+ "pack": "lib-s-simple-machines",
+ "title": "Simple Machines",
+ "titleVi": "Những cỗ máy đơn giản",
+ "emoji": "⚙️",
+ "level": "g3",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A ramp, wheels, a lever and a pulley are simple machines. They make hard work easier.",
+  "vi": "Mặt phẳng nghiêng, bánh xe, đòn bẩy và ròng rọc là máy đơn giản. Chúng giúp việc nặng nhẹ hơn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "heavy",
+   "vi": "nặng",
+   "img": "🏋️",
+   "audio": "audio/w-heavy.mp3"
+  },
+  {
+   "word": "push",
+   "vi": "đẩy",
+   "img": "👐",
+   "audio": "audio/w-push.mp3"
+  },
+  {
+   "word": "ramp",
+   "vi": "mặt phẳng nghiêng",
+   "img": "📐",
+   "audio": "audio/w-ramp.mp3"
+  },
+  {
+   "word": "wheel",
+   "vi": "bánh xe",
+   "img": "🚲",
+   "audio": "audio/w-wheel.mp3"
+  },
+  {
+   "word": "lever",
+   "vi": "đòn bẩy",
+   "img": "⚖️",
+   "audio": "audio/w-lever.mp3"
+  },
+  {
+   "word": "pulley",
+   "vi": "ròng rọc",
+   "img": "🔄",
+   "audio": "audio/w-pulley.mp3"
+  },
+  {
+   "word": "bucket",
+   "vi": "cái xô",
+   "img": "🍯",
+   "audio": "audio/w-bucket.mp3"
+  },
+  {
+   "word": "machine",
+   "vi": "máy",
+   "img": "⚙️",
+   "audio": "audio/w-machine.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "📦 🏠 😓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba has a very big box of books.",
+     "vi": "Ông Ba có một thùng sách to đùng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take it to the tree house,\" he says.",
+     "vi": "\"Đưa nó lên nhà trên cây nhé,\" ông bảo.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Easy!\" says Leo. \"I am very strong.\"",
+     "vi": "\"Dễ ợt!\" Leo nói. \"Cháu khỏe lắm.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo and Mia push the box. Push, push, push!",
+     "vi": "Leo và Mia đẩy thùng. Đẩy, đẩy, đẩy nào!",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo pushes with his hands, his back and his head.",
+     "vi": "Leo đẩy bằng tay, bằng lưng, bằng cả đầu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The box does not move.",
+     "vi": "Cái thùng không nhúc nhích.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is too heavy,\" says Mia.",
+     "vi": "\"Nặng quá,\" Mia nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You need help,\" says Grandpa Ba.",
+     "vi": "\"Các cháu cần người giúp,\" ông Ba nói.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not a person. A simple machine!\"",
+     "vi": "\"Không phải người đâu. Một cỗ máy đơn giản!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📐 📦 ⬆️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "There are three steps in the garden.",
+     "vi": "Trong vườn có ba bậc thềm.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The children cannot lift the box.",
+     "vi": "Hai bạn không nhấc nổi cái thùng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba puts a long board on the steps.",
+     "vi": "Ông Ba gác một tấm ván dài lên bậc thềm.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is a ramp,\" he says.",
+     "vi": "\"Đây là mặt phẳng nghiêng,\" ông nói.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The way is longer, but the work is easier.\"",
+     "vi": "\"Đường dài hơn, nhưng làm nhẹ hơn.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Push, push, push!",
+     "vi": "Đẩy, đẩy, đẩy nào!",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The box goes slowly up the ramp.",
+     "vi": "Cái thùng từ từ đi lên dốc.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo counts each step they pass.",
+     "vi": "Đi qua bậc nào, Leo đếm bậc ấy.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It moves!\" shouts Mia. \"It really moves!\"",
+     "vi": "\"Nó đi rồi!\" Mia reo. \"Đi thật rồi!\"",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🛒 📦 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now the path is long and rough.",
+     "vi": "Giờ đến đoạn đường dài và gồ ghề.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba brings out an old cart.",
+     "vi": "Ông Ba lôi ra chiếc xe đẩy cũ.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It has four round wheels.",
+     "vi": "Xe có bốn bánh tròn.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A wheel rolls,\" says Grandpa Ba. \"Rolling is easier than dragging.\"",
+     "vi": "\"Bánh xe thì lăn,\" ông Ba nói. \"Lăn dễ hơn kéo lê.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The box slides from the ramp onto the cart.",
+     "vi": "Cái thùng trượt từ dốc sang xe.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia pulls the cart with one hand.",
+     "vi": "Mia kéo xe bằng một tay.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look! I am very strong!\" she says.",
+     "vi": "\"Nhìn này! Tớ khỏe chưa!\" bạn nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop!\" says Leo. \"The box is running away!\"",
+     "vi": "\"Dừng lại!\" Leo kêu. \"Thùng chạy mất bây giờ!\"",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "⚖️ 🗿 🦸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bump! The cart stops. A big rock is in the way.",
+     "vi": "Bump! Xe khựng lại. Một tảng đá to chắn đường.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo pushes it, but it stays there.",
+     "vi": "Leo đẩy, đá vẫn trơ trơ.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Move, Mr. Rock!\" he says.",
+     "vi": "\"Tránh ra nào, bác Đá!\" bạn nói.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba gives him a long iron bar.",
+     "vi": "Ông Ba đưa cho bạn một thanh sắt dài.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts a brick under the bar.",
+     "vi": "Ông kê viên gạch dưới thanh sắt.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is a lever. Push down here.\"",
+     "vi": "\"Đây là đòn bẩy. Cháu ấn xuống đầu này.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo pushes down, and the rock rolls over!",
+     "vi": "Leo ấn xuống, tảng đá lật nhào!",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am Super Leo!\" he shouts.",
+     "vi": "\"Ta là Siêu nhân Leo!\" bạn hét.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Super Lever,\" says Mia.",
+     "vi": "\"Siêu nhân Đòn Bẩy thì có,\" Mia nói.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🔄 🐱 ⬆️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The tree house is very high.",
+     "vi": "Nhà trên cây cao lắm.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba ties a pulley to a branch.",
+     "vi": "Ông Ba buộc cái ròng rọc lên cành.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A rope goes over it, with a bucket.",
+     "vi": "Sợi dây vắt qua, đầu dây có cái xô.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pull down, and the books go up,\" he says.",
+     "vi": "\"Kéo dây xuống, sách sẽ đi lên,\" ông nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia puts some wrapped books in the bucket and pulls.",
+     "vi": "Mia bỏ mấy cuốn sách gói giấy vào xô rồi kéo.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Meow!\" says the bucket.",
+     "vi": "\"Meo!\" cái xô kêu.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat is sitting in it!",
+     "vi": "Chú mèo đang ngồi trong đó!",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Up goes the cat, like a king.",
+     "vi": "Mèo bay lên, oai như một ông vua.",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📚 😴 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, all the books are up.",
+     "vi": "Cuối cùng, sách đã lên hết.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba takes off the paper.",
+     "vi": "Ông Ba mở lớp giấy gói ra.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They are all comic books!",
+     "vi": "Toàn là truyện tranh!",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All this work for comics?\" says Leo.",
+     "vi": "\"Vất vả thế chỉ vì truyện tranh ạ?\" Leo kêu.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa reads one and soon falls asleep.",
+     "vi": "Ông đọc một cuốn rồi ngủ khì.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa, is there a machine for homework?\" asks Leo.",
+     "vi": "\"Ông ơi, có máy làm bài tập không ạ?\" Leo hỏi.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" says Grandpa Ba, with one eye open. \"You.\"",
+     "vi": "\"Có,\" ông Ba hé một mắt. \"Là cháu đấy.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it a simple machine?\" asks Mia.",
+     "vi": "\"Máy ấy có đơn giản không ạ?\" Mia hỏi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" says Grandpa. \"It needs a lot of push!\"",
+     "vi": "\"Không,\" ông đáp. \"Phải đẩy mãi nó mới chạy!\"",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-simple-machines-q1",
+   "type": "choice",
+   "prompt": "What is in the big box?",
+   "promptVi": "Trong thùng to có gì?",
+   "img": "📦",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Iron bars"
+    },
+    {
+     "text": "Comic books"
+    },
+    {
+     "text": "Grey cats"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-simple-machines-q2",
+   "type": "choice",
+   "prompt": "What helps the box go up the steps?",
+   "promptVi": "Cái gì giúp thùng lên bậc thềm?",
+   "img": "📐",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A ramp"
+    },
+    {
+     "text": "A pulley"
+    },
+    {
+     "text": "A pillow"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-simple-machines-q3",
+   "type": "choice",
+   "prompt": "What does Leo use to move the rock?",
+   "promptVi": "Leo dùng gì để bẩy tảng đá?",
+   "img": "⚖️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A bucket"
+    },
+    {
+     "text": "A comic book"
+    },
+    {
+     "text": "A lever"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-simple-machines-q4",
+   "type": "choice",
+   "prompt": "Who goes up in the bucket?",
+   "promptVi": "Ai ngồi xô đi lên?",
+   "img": "🐱",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Leo"
+    },
+    {
+     "text": "The cat"
+    },
+    {
+     "text": "Grandpa Ba"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-simple-machines-q5",
+   "type": "choice",
+   "prompt": "Why are simple machines useful?",
+   "promptVi": "Vì sao máy đơn giản có ích?",
+   "img": "⚙️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They make boxes bigger."
+    },
+    {
+     "text": "They make hard work easier."
+    },
+    {
+     "text": "They do all the homework."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

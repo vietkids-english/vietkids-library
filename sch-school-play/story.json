@@ -1,0 +1,684 @@
+{
+ "id": "sch-school-play",
+ "pack": "lib-sch-school-play",
+ "title": "Minh and the School Play",
+ "titleVi": "Minh và vở kịch của trường",
+ "emoji": "🎭",
+ "level": "g4",
+ "origin": "VietKids English School (original)",
+ "originVi": "Truyện học đường VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Being brave does not mean having no fear. It means trying even when you are scared.",
+  "vi": "Dũng cảm không phải là không sợ. Là sợ mà vẫn làm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "play",
+   "vi": "vở kịch",
+   "img": "🎭",
+   "audio": "audio/w-play.mp3"
+  },
+  {
+   "word": "hero",
+   "vi": "người anh hùng",
+   "img": "🦸",
+   "audio": "audio/w-hero.mp3"
+  },
+  {
+   "word": "shy",
+   "vi": "nhút nhát",
+   "img": "🙈",
+   "audio": "audio/w-shy.mp3"
+  },
+  {
+   "word": "practise",
+   "vi": "luyện tập",
+   "img": "🔁",
+   "audio": "audio/w-practise.mp3"
+  },
+  {
+   "word": "armour",
+   "vi": "áo giáp",
+   "img": "🛡️",
+   "audio": "audio/w-armour.mp3"
+  },
+  {
+   "word": "horse",
+   "vi": "con ngựa",
+   "img": "🐎",
+   "audio": "audio/w-horse.mp3"
+  },
+  {
+   "word": "stage",
+   "vi": "sân khấu",
+   "img": "🎪",
+   "audio": "audio/w-stage.mp3"
+  },
+  {
+   "word": "brave",
+   "vi": "dũng cảm",
+   "img": "💪",
+   "audio": "audio/w-brave.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🎭 📜 😰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh was very good at maths. He was not good at talking.",
+     "vi": "Minh học toán rất giỏi. Nhưng ăn nói thì không.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When people looked at him, his face turned red.",
+     "vi": "Cứ bị nhìn là mặt cậu đỏ bừng.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One Monday, Ms. Hoa had big news.",
+     "vi": "Một ngày thứ Hai, cô Hoa báo tin lớn.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Our class will put on a play about Thanh Giong!\"",
+     "vi": "\"Lớp mình sẽ diễn kịch Thánh Gióng!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thanh Giong is the boy hero from an old story.",
+     "vi": "Thánh Gióng là cậu bé anh hùng trong truyện xưa.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He rode an iron horse to save his country.",
+     "vi": "Cậu cưỡi ngựa sắt đi cứu nước.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everybody wanted to know who would be the hero.",
+     "vi": "Cả lớp ai cũng muốn biết ai được đóng vai anh hùng.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ms. Hoa looked around the room. \"Minh,\" she said.",
+     "vi": "Cô Hoa nhìn một lượt quanh lớp. \"Minh,\" cô gọi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me?\" said Minh. \"Yes, you,\" said Ms. Hoa.",
+     "vi": "\"Con ạ?\" Minh hỏi. \"Đúng, con đấy,\" cô đáp.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👴 💬 🏠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, Minh sat quietly on the porch with Grandpa Ba.",
+     "vi": "Tối đó, Minh ngồi lặng ngoài hiên với ông Ba.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why is your rice still in the bowl?\" asked Grandpa.",
+     "vi": "\"Sao cơm vẫn còn nguyên trong bát?\" ông hỏi.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have to be a hero,\" said Minh.",
+     "vi": "\"Cháu phải làm anh hùng,\" Minh đáp.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A hero who talks! In front of everyone!\"",
+     "vi": "\"Anh hùng biết nói! Nói trước mặt tất cả mọi người!\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What if I forget the words? What if they laugh?\"",
+     "vi": "\"Nhỡ cháu quên lời thì sao? Nhỡ mọi người cười?\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thanh Giong did not talk until he was three,\" said Grandpa.",
+     "vi": "\"Thánh Gióng ba tuổi mới chịu nói đấy,\" ông bảo.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And I was shy too.\"",
+     "vi": "\"Còn ông hồi trẻ cũng nhút nhát.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"At my wedding, I said my own name wrong.\"",
+     "vi": "\"Đám cưới của mình mà ông đọc sai cả tên mình.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh almost smiled. \"What did you do?\"",
+     "vi": "Minh suýt cười. \"Rồi ông làm gì ạ?\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I had to practise. Start with someone small.\"",
+     "vi": "\"Ông phải tập. Cháu cứ bắt đầu với người nghe bé thôi.\"",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐱 🗣️ 🚶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The smallest one in the house was the cat.",
+     "vi": "Bé nhất nhà là con mèo.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh put the cat on a chair and stood up straight.",
+     "vi": "Minh đặt mèo lên ghế rồi đứng thẳng người.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mother,\" he said, \"ask the king's man to come in!\"",
+     "vi": "\"Mẹ ơi,\" cậu nói, \"mẹ mời sứ giả của vua vào đây!\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat looked at him, licked its paw and walked away.",
+     "vi": "Con mèo nhìn cậu, liếm chân, rồi bỏ đi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will fight for our country!\" said Minh, a little louder.",
+     "vi": "\"Con sẽ đánh giặc giúp nước!\" Minh nói, to hơn một chút.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next night, he practised for Grandpa and Mom.",
+     "vi": "Tối hôm sau, cậu tập trước ông và mẹ.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His voice shook, but he said every line.",
+     "vi": "Giọng run run, nhưng cậu nói đủ từng câu.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa clapped. Mom clapped too.",
+     "vi": "Ông vỗ tay. Mẹ cũng vỗ tay.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time the cat stayed, because it was asleep.",
+     "vi": "Đến con mèo cũng ở lại tới cùng, vì nó ngủ mất rồi.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📦 🛡️ 🐎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At school, his friends helped him.",
+     "vi": "Ở lớp, các bạn giúp cậu.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia made armour from old boxes and painted it grey.",
+     "vi": "Mia làm áo giáp từ thùng cũ rồi sơn màu xám.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo made a horse from cardboard.",
+     "vi": "Leo làm con ngựa bằng bìa các-tông.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had big eyes and a tail of string.",
+     "vi": "Nó có mắt to và cái đuôi bằng dây.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is an iron horse,\" said Leo proudly.",
+     "vi": "\"Ngựa sắt đấy,\" Leo hãnh diện.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you sure?\" asked Minh.",
+     "vi": "\"Cậu chắc không?\" Minh hỏi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It looks like an iron dog,\" said Mia.",
+     "vi": "\"Trông như chó sắt,\" Mia bảo.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If you forget a line, look at me,\" said Mia.",
+     "vi": "\"Nếu quên lời, cậu cứ nhìn tớ,\" Mia nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will whisper the first word.\"",
+     "vi": "\"Tớ sẽ nhắc nhỏ chữ đầu tiên.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Promise?\" asked Minh. \"Promise,\" said Mia.",
+     "vi": "\"Hứa nhé?\" Minh hỏi. \"Hứa,\" Mia đáp.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏠 😳 🙈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Friday, they did one last practice in the school hall.",
+     "vi": "Thứ Sáu, cả lớp tổng duyệt trong hội trường.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything went wrong.",
+     "vi": "Mọi thứ đều hỏng.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The drum fell over. The king's man lost his hat.",
+     "vi": "Cái trống đổ. Sứ giả rơi mất mũ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Minh had to ask for an iron horse.",
+     "vi": "Rồi đến lượt Minh xin một con ngựa sắt.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tell the king,\" he said loudly, \"I need an iron house!\"",
+     "vi": "\"Hãy tâu với vua,\" cậu nói to, \"ta cần một ngôi nhà sắt!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A house?\" asked the king's man. \"How many rooms?\"",
+     "vi": "\"Nhà á?\" sứ giả hỏi. \"Mấy phòng?\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone laughed. Minh's ears burned like fire.",
+     "vi": "Ai nấy cười ồ. Tai Minh nóng như lửa đốt.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't do it,\" he told Grandpa that night.",
+     "vi": "\"Cháu không làm được đâu,\" tối đó cậu nói với ông.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe not yet,\" said Grandpa. \"Will you still try?\"",
+     "vi": "\"Có thể là chưa,\" ông nói. \"Nhưng cháu vẫn thử chứ?\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh thought for a long time. Then he nodded.",
+     "vi": "Minh nghĩ rất lâu. Rồi cậu gật đầu.",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🎪 🥁 😶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the big day, the hall was full.",
+     "vi": "Đến ngày diễn, hội trường chật kín.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were teachers, parents and one crying uncle.",
+     "vi": "Có thầy cô, bố mẹ, và một ông chú đang rơm rớm nước mắt.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba sat in the front row. He waved his hat.",
+     "vi": "Ông Ba ngồi hàng đầu. Ông vẫy mũ.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh walked onto the stage in his armour.",
+     "vi": "Minh mặc áo giáp bước ra sân khấu.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lights were hot. Every face was looking at him.",
+     "vi": "Đèn nóng hầm hập. Mọi khuôn mặt đều nhìn cậu.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He opened his mouth to speak. Nothing came out.",
+     "vi": "Cậu mở miệng định nói. Không phát ra tiếng nào.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh wanted to run home. His feet turned to the door.",
+     "vi": "Minh chỉ muốn chạy về nhà. Chân đã quay ra cửa.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he remembered Mia. He looked at her.",
+     "vi": "Rồi cậu nhớ tới Mia. Cậu nhìn bạn.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mother,\" she whispered from behind the curtain.",
+     "vi": "\"Mẹ ơi,\" Mia thì thầm từ sau cánh gà.",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐎 😂 🦸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One small word, and all the others came back.",
+     "vi": "Chỉ một tiếng nhỏ, cả câu ùa về.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mother,\" said Minh, \"ask the king's man to come in!\"",
+     "vi": "\"Mẹ ơi,\" Minh nói, \"mẹ mời sứ giả vào đây!\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His voice was clear. He asked for an iron horse, not a house.",
+     "vi": "Giọng cậu rõ ràng. Cậu xin ngựa sắt, không xin nhà.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he stood on his toes, grew very tall and got on his horse.",
+     "vi": "Rồi cậu kiễng chân, vươn vai thật cao và nhảy lên ngựa.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! The horse's tail fell off.",
+     "vi": "Bộp! Đuôi ngựa rơi xuống.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh looked at the tail. His heart was beating fast.",
+     "vi": "Minh nhìn cái đuôi. Tim đập thình thịch.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My horse is so fast,\" he shouted, \"that its tail cannot keep up!\"",
+     "vi": "\"Ngựa của ta phi nhanh quá,\" cậu hô, \"đến cái đuôi cũng không theo kịp!\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hall roared with laughter. This time, Minh laughed too.",
+     "vi": "Cả hội trường cười vang. Lần này, Minh cũng cười.",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👏 💪 😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At the end, everybody stood up and clapped.",
+     "vi": "Kết thúc, mọi người đứng cả dậy vỗ tay.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba clapped the loudest. His eyes were wet.",
+     "vi": "Ông Ba vỗ to nhất. Mắt ông ươn ướt.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo ran over with the tail in his hand.",
+     "vi": "Leo chạy tới, tay cầm cái đuôi.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You saved my horse!\" he said.",
+     "vi": "\"Cậu cứu con ngựa của tớ rồi!\" cậu bạn nói.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You saved the play,\" said Mia.",
+     "vi": "\"Cậu cứu cả vở kịch,\" Mia bảo.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Were you scared?\" asked Leo.",
+     "vi": "\"Cậu có sợ không?\" Leo hỏi.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very,\" said Minh.",
+     "vi": "\"Sợ lắm,\" Minh đáp.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But you did not look scared!\"",
+     "vi": "\"Nhưng trông cậu đâu có sợ!\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My knees did,\" said Minh. \"They are still shaking.\"",
+     "vi": "\"Đầu gối tớ sợ,\" Minh nói. \"Giờ nó còn run đây này.\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is brave,\" said Grandpa. \"Scared, but still doing it.\"",
+     "vi": "\"Dũng cảm là thế đấy,\" ông Ba nói. \"Sợ mà vẫn làm.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At home, Minh told the cat everything. This time, it listened.",
+     "vi": "Về nhà, Minh kể cho mèo nghe tất cả. Lần này, nó chịu nghe.",
+     "audio": "audio/l76.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "sch-school-play-q1",
+   "type": "choice",
+   "prompt": "Who was Minh in the play?",
+   "promptVi": "Minh đóng vai ai?",
+   "img": "🎭",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Thanh Giong."
+    },
+    {
+     "text": "The drum boy."
+    },
+    {
+     "text": "The king."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "sch-school-play-q2",
+   "type": "choice",
+   "prompt": "Who did Minh practise with first?",
+   "promptVi": "Đầu tiên Minh tập trước ai?",
+   "img": "🐱",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The cat."
+    },
+    {
+     "text": "Ms. Hoa."
+    },
+    {
+     "text": "The king."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "sch-school-play-q3",
+   "type": "choice",
+   "prompt": "What did Minh ask for by mistake?",
+   "promptVi": "Minh xin nhầm thứ gì?",
+   "img": "🏠",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A gold hat."
+    },
+    {
+     "text": "An iron drum."
+    },
+    {
+     "text": "An iron house."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "sch-school-play-q4",
+   "type": "choice",
+   "prompt": "How did Minh remember his line?",
+   "promptVi": "Nhờ đâu Minh nhớ ra lời?",
+   "img": "👂",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He read a paper."
+    },
+    {
+     "text": "Mia whispered the first word."
+    },
+    {
+     "text": "Grandpa shouted it."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "sch-school-play-q5",
+   "type": "choice",
+   "prompt": "What did Minh learn about being brave?",
+   "promptVi": "Minh hiểu gì về dũng cảm?",
+   "img": "💪",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Brave people never shake."
+    },
+    {
+     "text": "You can be scared and still try."
+    },
+    {
+     "text": "Only big people are brave."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "school"
+}

@@ -1,0 +1,158 @@
+{
+  "id": "lib-vn-rice-grain",
+  "strand": "B",
+  "level": "g2",
+  "title": "Why Rice Grains Are Small",
+  "titleVi": "Sự tích cây lúa",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-rice-grain",
+  "bytes": 560188,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 560,
+      "sha": "693b7858a9926fe0"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 22221,
+      "sha": "837630476726d6f4"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 32205,
+      "sha": "69c9d069743eb314"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 26829,
+      "sha": "9c8e03b0c20963a0"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 35853,
+      "sha": "b81f4c91cc734c72"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 12237,
+      "sha": "7e3f9eea17f9b2a9"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 23277,
+      "sha": "6eec9e9a07cc8e20"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 32973,
+      "sha": "30270c622869dc37"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 23757,
+      "sha": "bdd4382970ae25d7"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 31341,
+      "sha": "1148333227b9038d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15693,
+      "sha": "716253abde44ea77"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13677,
+      "sha": "4b80451be65a6ce6"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13197,
+      "sha": "b466137b87bfcdeb"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13293,
+      "sha": "e6aef6c272428546"
+    },
+    {
+      "path": "audio/w-farmer.mp3",
+      "bytes": 10748,
+      "sha": "6da9311ec3b6aa4e"
+    },
+    {
+      "path": "audio/w-field.mp3",
+      "bytes": 10604,
+      "sha": "6f7c9cc2c4c9a001"
+    },
+    {
+      "path": "audio/w-grain.mp3",
+      "bytes": 10172,
+      "sha": "4facb32378b956fa"
+    },
+    {
+      "path": "audio/w-harvest.mp3",
+      "bytes": 10460,
+      "sha": "0e0e1f21476d7448"
+    },
+    {
+      "path": "audio/w-lazy.mp3",
+      "bytes": 11036,
+      "sha": "6c64a9957b7cf043"
+    },
+    {
+      "path": "audio/w-rice.mp3",
+      "bytes": 10460,
+      "sha": "b3870d79028c43de"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 34352,
+      "sha": "45b4fcd08c1648d5"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 43756,
+      "sha": "d926f0dadd9d89ba"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 29808,
+      "sha": "d01af4ee835d3151"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 24686,
+      "sha": "caeddc5f851cceaa"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 23292,
+      "sha": "139f2eae0f960963"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 17738,
+      "sha": "6a62ee3a6ad6c3cb"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 21126,
+      "sha": "194ba51605a4f314"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4837,
+      "sha": "f6fc4dba9609a362"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

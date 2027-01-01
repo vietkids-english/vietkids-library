@@ -1,0 +1,148 @@
+{
+  "id": "lib-s-teeth",
+  "strand": "B",
+  "level": "g2",
+  "title": "Our Busy Teeth",
+  "titleVi": "Những chiếc răng chăm chỉ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-teeth",
+  "bytes": 394915,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 586,
+      "sha": "572b9f69b0bce971"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 14253,
+      "sha": "2d105eda80300e76"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 16845,
+      "sha": "cff2e270e5422091"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 19341,
+      "sha": "009596812b38a1d3"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23661,
+      "sha": "a0250f30a8f7ffdc"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16845,
+      "sha": "343fb49786103531"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 17037,
+      "sha": "8bb51c1c65e09307"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 16077,
+      "sha": "8a2175243fdf722f"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 31629,
+      "sha": "ce4d3306c2b3603e"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 19149,
+      "sha": "b41821629a61b9bf"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27981,
+      "sha": "4495b6be32442cd8"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 10605,
+      "sha": "c1e131f373a5d98c"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11853,
+      "sha": "351a8d5ada91359a"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13197,
+      "sha": "a0ca635eefe64668"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13916,
+      "sha": "4dcc9b3965b1b050"
+    },
+    {
+      "path": "audio/w-back.mp3",
+      "bytes": 9020,
+      "sha": "b793c32eeb62fe25"
+    },
+    {
+      "path": "audio/w-bite.mp3",
+      "bytes": 10028,
+      "sha": "8da67372bab1813f"
+    },
+    {
+      "path": "audio/w-chew.mp3",
+      "bytes": 8156,
+      "sha": "ff00938b5affede8"
+    },
+    {
+      "path": "audio/w-dentist.mp3",
+      "bytes": 11900,
+      "sha": "d301e93426f60118"
+    },
+    {
+      "path": "audio/w-front.mp3",
+      "bytes": 10460,
+      "sha": "2e047f8c71b9d2ad"
+    },
+    {
+      "path": "audio/w-tooth.mp3",
+      "bytes": 10028,
+      "sha": "57bcaba23586c9bf"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20690,
+      "sha": "09382ab33bd9f6c7"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18674,
+      "sha": "1b3b89f9da1e9966"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 23988,
+      "sha": "97ae7bf46a6c0dc0"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14616,
+      "sha": "4ce15986dc7a8954"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4380,
+      "sha": "9f869cead324fcdb"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

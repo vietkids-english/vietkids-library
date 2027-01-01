@@ -1,0 +1,514 @@
+{
+ "id": "wh-mars-red",
+ "pack": "lib-wh-mars-red",
+ "title": "Why Is Mars Red?",
+ "titleVi": "Vì sao sao Hỏa màu đỏ?",
+ "emoji": "🚀",
+ "level": "g3",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Learn about other planets, and take good care of our Earth.",
+  "vi": "Tìm hiểu các hành tinh khác, và giữ gìn Trái Đất của chúng ta.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "Mars",
+   "vi": "sao Hỏa",
+   "img": "🔴",
+   "audio": "audio/w-mars.mp3"
+  },
+  {
+   "word": "rust",
+   "vi": "gỉ sét",
+   "img": "🚲",
+   "audio": "audio/w-rust.mp3"
+  },
+  {
+   "word": "dust",
+   "vi": "bụi",
+   "img": "🌪️",
+   "audio": "audio/w-dust.mp3"
+  },
+  {
+   "word": "planet",
+   "vi": "hành tinh",
+   "img": "🌍",
+   "audio": "audio/w-planet.mp3"
+  },
+  {
+   "word": "rover",
+   "vi": "xe tự hành",
+   "img": "🚙",
+   "audio": "audio/w-rover.mp3"
+  },
+  {
+   "word": "robot",
+   "vi": "người máy",
+   "img": "🤖",
+   "audio": "audio/w-robot.mp3"
+  },
+  {
+   "word": "telescope",
+   "vi": "kính thiên văn",
+   "img": "🔭",
+   "audio": "audio/w-telescope.mp3"
+  },
+  {
+   "word": "ice",
+   "vi": "băng",
+   "img": "❄️",
+   "audio": "audio/w-ice.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "space",
+   "art": "🔭 🔴 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tonight, Leo looks at the sky through a telescope.",
+     "vi": "Tối nay, Leo ngắm trời qua kính thiên văn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sees a small round dot. It is orange-red.",
+     "vi": "Cậu thấy một chấm tròn nhỏ màu đỏ cam.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is Mars,\" says Dr. Kim.",
+     "vi": "\"Sao Hỏa đấy,\" cô Kim nói.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mars is a planet, like Earth.\"",
+     "vi": "\"Sao Hỏa là một hành tinh, như Trái Đất.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why is it red?\" asks Leo.",
+     "vi": "\"Sao nó đỏ thế ạ?\" Leo hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it hot? Is it angry?\"",
+     "vi": "\"Nó nóng quá à? Hay nó đang giận?\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not hot, and not angry,\" laughs Dr. Kim.",
+     "vi": "\"Chẳng nóng, cũng chẳng giận,\" cô Kim cười.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Think about your old bike.\"",
+     "vi": "\"Cháu nghĩ đến chiếc xe đạp cũ của cháu xem.\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🚲 🌧️ 🔴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo's old bike sleeps outside in the rain.",
+     "vi": "Xe đạp cũ của Leo toàn ngủ ngoài mưa.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now it is brown and red.",
+     "vi": "Giờ nó nâu nâu, đỏ đỏ.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is rust,\" says Dr. Kim.",
+     "vi": "\"Đó là gỉ sét,\" cô Kim nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rust comes from iron and air and water.\"",
+     "vi": "\"Sắt gặp không khí và nước thì sinh ra gỉ.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The ground on Mars has iron in it.\"",
+     "vi": "\"Đất trên sao Hỏa có chứa sắt.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long ago, that iron turned to rust.\"",
+     "vi": "\"Từ xa xưa, chỗ sắt ấy đã hóa gỉ.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So Mars is a rusty planet!\" says Leo.",
+     "vi": "\"Vậy sao Hỏa là hành tinh bị gỉ!\" Leo nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My bike is a little Mars!\"",
+     "vi": "\"Xe của cháu là một sao Hỏa tí hon!\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌪️ 🏜️ 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Mars has lots of red dust,\" says Dr. Kim.",
+     "vi": "\"Sao Hỏa có rất nhiều bụi đỏ,\" cô Kim nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is very fine, like flour.\"",
+     "vi": "\"Bụi mịn lắm, như bột mì vậy.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The wind picks it up and carries it.\"",
+     "vi": "\"Gió cuốn bụi lên rồi mang đi.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puff! Leo blows some flour off a plate.",
+     "vi": "Puff! Leo thổi đám bột mì trên đĩa.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh, my nose!\" Dr. Kim gives a big sneeze.",
+     "vi": "\"Ôi, mũi cô!\" Cô Kim hắt xì một cái rõ to.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry! It is a dust storm,\" says Leo.",
+     "vi": "\"Cháu xin lỗi! Bão bụi đấy ạ,\" Leo nói.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some storms on Mars cover the whole planet!\"",
+     "vi": "\"Có những cơn bão trên sao Hỏa phủ kín cả hành tinh!\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then nobody can find their socks,\" says Leo.",
+     "vi": "\"Thế thì chẳng ai tìm được tất của mình,\" Leo bảo.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "space",
+   "art": "❄️ 🥶 💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can I go there in shorts?\" asks Leo.",
+     "vi": "\"Cháu mặc quần đùi lên đó được không ạ?\" Leo hỏi.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no!\" says Dr. Kim. \"Mars is very, very cold.\"",
+     "vi": "\"Ôi không!\" cô Kim nói. \"Sao Hỏa lạnh cực kỳ, cực kỳ.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is colder than your fridge.\"",
+     "vi": "\"Lạnh hơn cả tủ lạnh nhà cháu.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The air there is very thin.\"",
+     "vi": "\"Không khí ở đó rất loãng.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People cannot breathe it.\"",
+     "vi": "\"Người không thở được.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is there any water?\" asks Leo.",
+     "vi": "\"Trên đó có nước không ạ?\" Leo hỏi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There is ice at the top and the bottom.\"",
+     "vi": "\"Ở hai cực, phía trên và phía dưới, có băng.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo puts on a scarf, just in case.",
+     "vi": "Leo quàng ngay khăn vào, cho chắc.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🚙 🤖 🦶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Who tells us all this?\" asks Leo.",
+     "vi": "\"Ai kể cho mình những chuyện này ạ?\" Leo hỏi.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Robot rovers,\" says Dr. Kim.",
+     "vi": "\"Những robot tự hành,\" cô Kim nói.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They have wheels, and they drive on Mars.\"",
+     "vi": "\"Chúng có bánh xe, chạy trên sao Hỏa.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They take photos and send them to us.\"",
+     "vi": "\"Chúng chụp ảnh rồi gửi về cho ta.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo's toy car is a rover now.",
+     "vi": "Ô tô đồ chơi của Leo giờ là xe tự hành.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It drives under the table. Bump!",
+     "vi": "Nó chạy chui xuống gầm bàn. Bump!",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rover to Earth,\" says Leo.",
+     "vi": "\"Xe tự hành gọi Trái Đất,\" Leo nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I see a giant pink foot!\"",
+     "vi": "\"Tôi thấy một bàn chân hồng khổng lồ!\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is my slipper,\" says Dr. Kim.",
+     "vi": "\"Dép của cô đấy,\" cô Kim bảo.",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌍 🏠 🚲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Has anybody been to Mars?\" asks Leo.",
+     "vi": "\"Đã có ai lên sao Hỏa chưa ạ?\" Leo hỏi.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet,\" says Dr. Kim.",
+     "vi": "\"Chưa đâu,\" cô Kim đáp.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only robots. No people.\"",
+     "vi": "\"Mới chỉ có robot. Chưa có người.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Earth has air, water, trees and friends.\"",
+     "vi": "\"Trái Đất có không khí, nước, cây cối và bạn bè.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is the best home we have.\"",
+     "vi": "\"Đó là ngôi nhà tốt nhất của chúng ta.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, Leo cleans his old bike.",
+     "vi": "Sáng ra, Leo lau chiếc xe đạp cũ.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He puts it under a roof.",
+     "vi": "Cậu dắt xe vào dưới mái hiên.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good morning, Mars,\" he says.",
+     "vi": "\"Chào buổi sáng, Sao Hỏa,\" cậu nói.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No more rain for you!\"",
+     "vi": "\"Từ nay không phải dầm mưa nữa nhé!\"",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-mars-red-q1",
+   "type": "choice",
+   "prompt": "What colour is Mars?",
+   "promptVi": "Sao Hỏa màu gì?",
+   "img": "🔴",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Green"
+    },
+    {
+     "text": "Blue"
+    },
+    {
+     "text": "Orange-red"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-mars-red-q2",
+   "type": "choice",
+   "prompt": "Why does Mars look red?",
+   "promptVi": "Vì sao sao Hỏa trông đỏ?",
+   "img": "🚲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Somebody paints it."
+    },
+    {
+     "text": "It is on fire."
+    },
+    {
+     "text": "There is rust on its ground."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-mars-red-q3",
+   "type": "choice",
+   "prompt": "What is the air on Mars like?",
+   "promptVi": "Không khí sao Hỏa thế nào?",
+   "img": "💨",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Very thin"
+    },
+    {
+     "text": "Very sweet"
+    },
+    {
+     "text": "Very hot"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-mars-red-q4",
+   "type": "choice",
+   "prompt": "What drives on Mars and takes photos?",
+   "promptVi": "Cái gì chạy trên sao Hỏa và chụp ảnh?",
+   "img": "🚙",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Buses"
+    },
+    {
+     "text": "Robot rovers"
+    },
+    {
+     "text": "Bikes"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-mars-red-q5",
+   "type": "choice",
+   "prompt": "What does Leo call his old bike?",
+   "promptVi": "Leo gọi chiếc xe cũ là gì?",
+   "img": "🚲",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Rover"
+    },
+    {
+     "text": "Moon"
+    },
+    {
+     "text": "Mars"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

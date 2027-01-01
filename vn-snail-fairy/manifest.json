@@ -1,0 +1,153 @@
+{
+  "id": "lib-vn-snail-fairy",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Snail Fairy",
+  "titleVi": "Nàng tiên Ốc",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-snail-fairy",
+  "bytes": 495528,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 528,
+      "sha": "7be88287bea71529"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 22989,
+      "sha": "66b3d78db828eea3"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19725,
+      "sha": "976c3882d023e7a8"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 38349,
+      "sha": "19f42c2a4b2e88a5"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 26445,
+      "sha": "0cc425a3270570df"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 18477,
+      "sha": "94d71142aa2d8123"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 29805,
+      "sha": "05597320b66e5ebf"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 29421,
+      "sha": "87061d470b033c11"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27885,
+      "sha": "c41fc47373277a65"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14541,
+      "sha": "2902ded61ba7190d"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12141,
+      "sha": "d1f2d9a949737b31"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 10797,
+      "sha": "186cb547a8128f9c"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14348,
+      "sha": "2a7d1f01e2dcf9e2"
+    },
+    {
+      "path": "audio/w-clean.mp3",
+      "bytes": 11180,
+      "sha": "7a263702201237ab"
+    },
+    {
+      "path": "audio/w-cook.mp3",
+      "bytes": 9452,
+      "sha": "012d5a057a56dab0"
+    },
+    {
+      "path": "audio/w-fairy.mp3",
+      "bytes": 10892,
+      "sha": "8ff01c15ba5a4911"
+    },
+    {
+      "path": "audio/w-jar.mp3",
+      "bytes": 9452,
+      "sha": "f9d232cc4856fa67"
+    },
+    {
+      "path": "audio/w-shell.mp3",
+      "bytes": 9884,
+      "sha": "a47876c9d8cca0d4"
+    },
+    {
+      "path": "audio/w-snail.mp3",
+      "bytes": 10892,
+      "sha": "dae6a87b9ef1fee5"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 25130,
+      "sha": "59d60cac96e59f3d"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 14870,
+      "sha": "10b2fb670772a062"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21618,
+      "sha": "d5d3524f729aabea"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18336,
+      "sha": "f977ec632aff3c56"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 22058,
+      "sha": "ed8da4af08c1f487"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 29124,
+      "sha": "c294da2cabd715ad"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 32730,
+      "sha": "5a9fa757521a392d"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4459,
+      "sha": "ca2200fbb93ad471"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

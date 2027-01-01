@@ -1,0 +1,484 @@
+{
+ "id": "dragon-fairy",
+ "pack": "lib-dragon-fairy",
+ "title": "Children of the Dragon and the Fairy",
+ "titleVi": "Con Rồng cháu Tiên",
+ "emoji": "🐉",
+ "level": "g3",
+ "origin": "Vietnamese legend \"Con Rong chau Tien\"",
+ "originVi": "Truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "We come from one family, so we help each other.",
+  "vi": "Chúng ta cùng một nhà, nên phải giúp đỡ nhau.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "dragon",
+   "vi": "con rồng",
+   "img": "🐉",
+   "audio": "audio/w-dragon.mp3"
+  },
+  {
+   "word": "fairy",
+   "vi": "nàng tiên",
+   "img": "🧚",
+   "audio": "audio/w-fairy.mp3"
+  },
+  {
+   "word": "sea",
+   "vi": "biển",
+   "img": "🌊",
+   "audio": "audio/w-sea.mp3"
+  },
+  {
+   "word": "mountain",
+   "vi": "núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountain.mp3"
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "🥚",
+   "audio": "audio/w-egg.mp3"
+  },
+  {
+   "word": "monster",
+   "vi": "quái vật",
+   "img": "👹",
+   "audio": "audio/w-monster.mp3"
+  },
+  {
+   "word": "king",
+   "vi": "vua",
+   "img": "👑",
+   "audio": "audio/w-king.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "sea",
+   "art": "🐉 🌊 👹",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell an old story about a dragon and a fairy.",
+     "vi": "Người ta kể một câu chuyện xưa về chàng rồng và nàng tiên.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lac Long Quan lives under the blue sea.",
+     "vi": "Lạc Long Quân sống dưới biển xanh.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is a dragon's son, and he is strong.",
+     "vi": "Chàng là con của rồng, sức khỏe phi thường.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He swims like a fish and walks like a man.",
+     "vi": "Chàng bơi như cá, lên bờ đi như người.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bad monsters are scaring the people there.",
+     "vi": "Lũ quái vật đang làm dân ven biển sợ hãi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Help us!\" they call. \"The monster takes our boats!\"",
+     "vi": "\"Cứu với!\" họ kêu. \"Quái vật cướp thuyền của chúng tôi!\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash! Lac Long Quan jumps up and fights it.",
+     "vi": "Ùm! Lạc Long Quân vọt lên đánh nhau với nó.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The monster runs away, and the people cheer.",
+     "vi": "Quái vật bỏ chạy, dân làng reo hò.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🧚 ⛰️ 🌿",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "High up in the mountains, there lives a fairy called Au Co.",
+     "vi": "Trên núi cao có nàng tiên tên là Âu Cơ.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She knows every plant and every leaf.",
+     "vi": "Nàng biết rõ từng ngọn cây, từng chiếc lá.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She walks from village to village and helps sick people.",
+     "vi": "Nàng đi hết làng này sang làng khác chữa bệnh cho dân.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Drink this,\" she says. \"You will feel better soon.\"",
+     "vi": "\"Uống cái này đi,\" nàng nói. \"Cụ sẽ mau khỏe thôi.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, Au Co meets Lac Long Quan by a river.",
+     "vi": "Một hôm, Âu Cơ gặp Lạc Long Quân bên bờ sông.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You smell like the sea,\" she says.",
+     "vi": "\"Chàng có mùi của biển,\" nàng nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You smell like flowers,\" he says.",
+     "vi": "\"Nàng có mùi của hoa,\" chàng đáp.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They laugh, and soon they get married.",
+     "vi": "Hai người cùng cười, rồi chẳng bao lâu nên vợ nên chồng.",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🥚 👶 🍚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then something amazing happens.",
+     "vi": "Rồi một chuyện lạ xảy ra.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Au Co gives birth to a bag with one hundred eggs!",
+     "vi": "Âu Cơ sinh ra một cái bọc có một trăm quả trứng!",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One hundred eggs open, and out come one hundred baby boys.",
+     "vi": "Trăm trứng nở ra trăm người con trai.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They grow very fast, and they are always hungry.",
+     "vi": "Các con lớn nhanh như thổi, lúc nào cũng đói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rice, rice, more rice!\" shout one hundred children.",
+     "vi": "\"Cơm, cơm, thêm cơm!\" một trăm đứa con đồng thanh.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who has my bowl?\" asks one. \"Who has my spoon?\"",
+     "vi": "\"Ai cầm bát của con?\" một đứa hỏi. \"Ai lấy thìa của con?\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their father cooks all day, and their mother counts heads all night.",
+     "vi": "Cha nấu cơm cả ngày, mẹ đếm đầu con cả đêm.",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🌊 ⛰️ 😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The years pass, and Lac Long Quan is sad.",
+     "vi": "Năm tháng trôi qua, Lạc Long Quân đâm buồn.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I miss the sea,\" he says. \"I miss the waves.\"",
+     "vi": "\"Ta nhớ biển,\" chàng nói. \"Ta nhớ những con sóng.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Au Co looks far away too.",
+     "vi": "Âu Cơ cũng trông về nơi xa.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I miss the mountains,\" she says. \"I miss the green trees.\"",
+     "vi": "\"Thiếp nhớ núi,\" nàng nói. \"Thiếp nhớ cây xanh.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am a dragon, and you are a fairy,\" he says.",
+     "vi": "\"Ta là giống rồng, nàng là giống tiên,\" chàng bảo.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My home is water, and your home is high land.\"",
+     "vi": "\"Nhà ta ở dưới nước, nhà nàng ở trên cao.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They love each other, but they love their homes too.",
+     "vi": "Họ thương nhau, nhưng cũng nhớ quê mình lắm.",
+     "audio": "audio/l30.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🤝 ⛵ 🏞️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "So they share their one hundred children.",
+     "vi": "Thế là họ chia đàn con một trăm người.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fifty children go with their father, down to the sea.",
+     "vi": "Năm mươi con theo cha xuống biển.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fifty children go with their mother, up to the mountains.",
+     "vi": "Năm mươi con theo mẹ lên núi.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait! Who gets the rice pot?\" asks the littlest one.",
+     "vi": "\"Khoan! Thế ai được cái nồi cơm?\" cậu út hỏi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone laughs, even with tears in their eyes.",
+     "vi": "Ai cũng bật cười, dù mắt còn ngấn lệ.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When you need help, call us,\" says Lac Long Quan.",
+     "vi": "\"Khi nào cần giúp, hãy gọi nhau,\" Lạc Long Quân dặn.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We may live far apart, but we are one family,\" says Au Co.",
+     "vi": "\"Dẫu sống xa nhau, ta vẫn là một nhà,\" Âu Cơ nói.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They all promise to help each other.",
+     "vi": "Tất cả hứa sẽ giúp đỡ lẫn nhau.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "👑 🇻🇳 🥚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The oldest son becomes the first Hung King.",
+     "vi": "Người con cả lên làm vua Hùng đầu tiên.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His country is called Van Lang.",
+     "vi": "Nước của vua tên là Văn Lang.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People plant rice, make boats and build houses there.",
+     "vi": "Ở đó dân trồng lúa, đóng thuyền, dựng nhà.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, Vietnamese people still tell this story.",
+     "vi": "Ngày nay, người Việt vẫn kể câu chuyện này.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They call each other \"dong bao\".",
+     "vi": "Họ gọi nhau là \"đồng bào\".",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It means \"people from the same bag\".",
+     "vi": "Nghĩa là \"người cùng một bọc\".",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the people by the sea and in the mountains are family.",
+     "vi": "Vậy nên người miền biển và người miền núi đều là anh em.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is a very big family, and it needs a very big rice pot!",
+     "vi": "Đó là một gia đình rất đông, và cần một nồi cơm thật to!",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "dragon-fairy-q1",
+   "type": "choice",
+   "prompt": "Where does Au Co live at first?",
+   "promptVi": "Lúc đầu Âu Cơ sống ở đâu?",
+   "img": "⛰️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "In the mountains."
+    },
+    {
+     "text": "Under the sea."
+    },
+    {
+     "text": "In a big city."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "dragon-fairy-q2",
+   "type": "choice",
+   "prompt": "How many eggs are in the bag?",
+   "promptVi": "Trong bọc có bao nhiêu trứng?",
+   "img": "🥚",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Twelve."
+    },
+    {
+     "text": "Fifty."
+    },
+    {
+     "text": "One hundred."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "dragon-fairy-q3",
+   "type": "choice",
+   "prompt": "Where do fifty children go with their father?",
+   "promptVi": "Năm mươi con theo cha đi đâu?",
+   "img": "🌊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Down to the sea."
+    },
+    {
+     "text": "Into a cave."
+    },
+    {
+     "text": "Up to the sky."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "dragon-fairy-q4",
+   "type": "choice",
+   "prompt": "Who is the first Hung King?",
+   "promptVi": "Vua Hùng đầu tiên là ai?",
+   "img": "👑",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Lac Long Quan."
+    },
+    {
+     "text": "The oldest son."
+    },
+    {
+     "text": "The littlest son."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "dragon-fairy-q5",
+   "type": "choice",
+   "prompt": "Why do Vietnamese people say \"dong bao\"?",
+   "promptVi": "Vì sao người Việt nói \"đồng bào\"?",
+   "img": "🤝",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They all like the same food."
+    },
+    {
+     "text": "In the story, they come from the same bag."
+    },
+    {
+     "text": "They all live by the sea."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

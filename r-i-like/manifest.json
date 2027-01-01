@@ -1,0 +1,148 @@
+{
+  "id": "lib-r-i-like",
+  "strand": "A",
+  "level": "k",
+  "title": "I Like Fruit",
+  "titleVi": "Tớ thích hoa quả",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/r-i-like",
+  "bytes": 383876,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 504,
+      "sha": "a6faa62d0250ae99"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 15356,
+      "sha": "53b7ef8b8c367595"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 14060,
+      "sha": "5e4c030c48f32045"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15212,
+      "sha": "27a4581a16cf89b7"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 16076,
+      "sha": "e06b43bcc9c90b97"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 11181,
+      "sha": "2bfcb3a00cf6d60b"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 22605,
+      "sha": "0db51f98a5046558"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 15405,
+      "sha": "f811e8a4b198cffe"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 15309,
+      "sha": "1b170eb79ea1a680"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12237,
+      "sha": "d4b40afc7f94ec6c"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12717,
+      "sha": "f3c80bca96e0b4c2"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 9837,
+      "sha": "989a89e21d4d77c4"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13484,
+      "sha": "8480988f2178abed"
+    },
+    {
+      "path": "audio/w-fruit.mp3",
+      "bytes": 11036,
+      "sha": "8aa22dc5a45fa8a2"
+    },
+    {
+      "path": "audio/w-grapes.mp3",
+      "bytes": 10316,
+      "sha": "8d48a822c2862eb3"
+    },
+    {
+      "path": "audio/w-like.mp3",
+      "bytes": 10460,
+      "sha": "ec6115af45355156"
+    },
+    {
+      "path": "audio/w-mango.mp3",
+      "bytes": 11180,
+      "sha": "0b9a6a00f64528e7"
+    },
+    {
+      "path": "audio/w-watermelon.mp3",
+      "bytes": 13052,
+      "sha": "8844df2e2b91fb30"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 17300,
+      "sha": "1eb207c7ccb489a8"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 26396,
+      "sha": "eb52062878635826"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19780,
+      "sha": "8962aa1f13b94d36"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 16792,
+      "sha": "645ab843e6ce761b"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 23532,
+      "sha": "4343d8b75b54782d"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 15992,
+      "sha": "667920c040db011a"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 30396,
+      "sha": "46004a91b6149a00"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3661,
+      "sha": "ef0ce2644290ded5"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

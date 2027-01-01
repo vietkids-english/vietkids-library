@@ -1,0 +1,148 @@
+{
+  "id": "lib-s-light",
+  "strand": "B",
+  "level": "g2",
+  "title": "Where Does Light Come From?",
+  "titleVi": "Ánh sáng từ đâu đến?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-light",
+  "bytes": 388742,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 532,
+      "sha": "08b77c20924ba6e6"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 19917,
+      "sha": "3330805b171d6332"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 23469,
+      "sha": "8591dce29df0186c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24717,
+      "sha": "7444999f99ce245c"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23949,
+      "sha": "73ccfce8f6b21e25"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25965,
+      "sha": "43cf18a3b1c9318c"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 13101,
+      "sha": "4bd8a8148271cacb"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 22989,
+      "sha": "90b7d92cf87e7572"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 33069,
+      "sha": "fd59075cfbc6bd3f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12429,
+      "sha": "1694faf3a9dd76dd"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12333,
+      "sha": "aa1d07ac655bfc31"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14349,
+      "sha": "d586d817f723cc2a"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12717,
+      "sha": "a8f6c01b105a7044"
+    },
+    {
+      "path": "audio/w-candle.mp3",
+      "bytes": 11036,
+      "sha": "2c34923027203321"
+    },
+    {
+      "path": "audio/w-dark.mp3",
+      "bytes": 10316,
+      "sha": "5490f550a32b616a"
+    },
+    {
+      "path": "audio/w-firefly.mp3",
+      "bytes": 11468,
+      "sha": "b17baa04982da710"
+    },
+    {
+      "path": "audio/w-lamp.mp3",
+      "bytes": 9452,
+      "sha": "63d0bff395a8c354"
+    },
+    {
+      "path": "audio/w-light.mp3",
+      "bytes": 9452,
+      "sha": "6eaa72d3ecda0c5e"
+    },
+    {
+      "path": "audio/w-torch.mp3",
+      "bytes": 10604,
+      "sha": "740e300cbc42ee80"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 18088,
+      "sha": "91d3d66fc72cfdc0"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13922,
+      "sha": "5f68b359dc506c55"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 5840,
+      "sha": "389d810a72e40266"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 17270,
+      "sha": "c2898a3eb4dfd7de"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 19672,
+      "sha": "f389a97e6bfe106c"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 7920,
+      "sha": "6ad2d975802f6dd8"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4166,
+      "sha": "068fda3e899ff268"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

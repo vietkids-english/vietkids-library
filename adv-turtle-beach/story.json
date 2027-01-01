@@ -1,0 +1,723 @@
+{
+ "id": "adv-turtle-beach",
+ "pack": "lib-adv-turtle-beach",
+ "title": "Lights on Turtle Beach",
+ "titleVi": "Ánh đèn trên bãi rùa",
+ "emoji": "🐢",
+ "level": "g5",
+ "origin": "VietKids English Adventure (original)",
+ "originVi": "Truyện phiêu lưu VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Before you guess, find out the truth. Protecting nature needs patient, careful people.",
+  "vi": "Trước khi đoán, hãy tìm hiểu sự thật. Bảo vệ thiên nhiên cần những người kiên nhẫn và cẩn thận.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "detective",
+   "vi": "thám tử",
+   "img": "🕵️",
+   "audio": "audio/w-detective.mp3"
+  },
+  {
+   "word": "clue",
+   "vi": "manh mối",
+   "img": "🔍",
+   "audio": "audio/w-clue.mp3"
+  },
+  {
+   "word": "pirate",
+   "vi": "cướp biển",
+   "img": "🏴‍☠️",
+   "audio": "audio/w-pirate.mp3"
+  },
+  {
+   "word": "ranger",
+   "vi": "kiểm lâm",
+   "img": "👮",
+   "audio": "audio/w-ranger.mp3"
+  },
+  {
+   "word": "nest",
+   "vi": "tổ",
+   "img": "🥚",
+   "audio": "audio/w-nest.mp3"
+  },
+  {
+   "word": "flipper",
+   "vi": "chân chèo",
+   "img": "🐢",
+   "audio": "audio/w-flipper.mp3"
+  },
+  {
+   "word": "volunteer",
+   "vi": "tình nguyện viên",
+   "img": "🙋",
+   "audio": "audio/w-volunteer.mp3"
+  },
+  {
+   "word": "hatch",
+   "vi": "nở",
+   "img": "🐣",
+   "audio": "audio/w-hatch.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "🌙 🔴 🏴‍☠️ ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh and Leo were spending a week on a small island in Con Dao with Leo's dad.",
+     "vi": "Minh và Leo cùng bố của Leo đến một hòn đảo nhỏ ở Côn Đảo nghỉ một tuần.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the first night, Leo could not sleep. He looked out of the window and froze.",
+     "vi": "Đêm đầu tiên, Leo không ngủ được. Cậu nhìn ra cửa sổ rồi đứng sững.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Minh! Wake up!\" he said. \"There's a red light on the beach, and it's moving!\"",
+     "vi": "\"Minh! Dậy mau!\" cậu gọi. \"Ngoài bãi biển có đốm đỏ, mà nó đang di chuyển kìa!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh put on his glasses. The beach was empty and black. The little light stopped, then moved again.",
+     "vi": "Minh đeo kính vào. Bãi biển vắng tanh, tối om. Đốm sáng nhỏ dừng lại, rồi lại di chuyển.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pirates!\" whispered Leo. \"They're looking for their gold.\"",
+     "vi": "\"Cướp biển!\" Leo thì thào. \"Chúng đang đi tìm vàng.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Detectives don't guess,\" said Minh. He opened his notebook. \"We look for clues.\"",
+     "vi": "\"Thám tử không đoán mò,\" Minh nói rồi mở sổ. \"Mình phải tìm manh mối.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👣 🏖️ 🔍 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, they ran to the beach. A wide, strange track came out of the sea.",
+     "vi": "Sáng ra, hai cậu chạy ngay ra bãi. Một vệt dấu rộng, kỳ lạ kéo từ dưới biển lên.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had deep marks on both sides. It went up the sand, and another track went back down.",
+     "vi": "Hai bên vệt có những vết lõm sâu. Một vệt đi lên bãi cát, một vệt khác quay xuống biển.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A tractor!\" said Leo. \"A pirate tractor!\"",
+     "vi": "\"Máy cày!\" Leo kêu lên. \"Máy cày của cướp biển!\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can a tractor swim?\" asked Minh.",
+     "vi": "\"Máy cày biết bơi à?\" Minh hỏi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo thought hard. \"A very good one can.\"",
+     "vi": "Leo nghĩ kỹ lắm. \"Loại xịn thì biết.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh measured the track with a stick. It was almost as wide as he was tall.",
+     "vi": "Minh lấy que đo vệt dấu. Nó rộng gần bằng chiều cao của cậu.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wrote, \"Clue one: something big came out of the sea at night. It went back again.\"",
+     "vi": "Cậu ghi: \"Manh mối một: đêm qua có vật to từ biển bò lên. Sau đó nó lại đi xuống.\"",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🌿 📓 👩 ~🤨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The first track led to some bushes. Behind them stood a small fence around a patch of sand.",
+     "vi": "Vệt dấu dẫn đến mấy bụi cây. Phía sau là một hàng rào thấp quây quanh một khoảnh cát.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was a sign, but thick leaves covered it, and dust covered the rest.",
+     "vi": "Có một tấm biển, nhưng lá rậm che mất một nửa, bụi phủ kín nửa kia.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Treasure,\" said Leo. \"They put a fence around it so they can find it again.\"",
+     "vi": "\"Kho báu đấy,\" Leo nói. \"Chúng rào lại để còn biết đường tìm.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, a woman in a green uniform walked past. She was carrying a notebook.",
+     "vi": "Đúng lúc ấy, một cô mặc đồ xanh đi qua, tay cầm cuốn sổ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boys dived behind a bush. She counted something, wrote it down and walked on.",
+     "vi": "Hai cậu nhào vào sau bụi cây. Cô đếm gì đó, ghi lại rồi đi tiếp.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did you see that?\" said Leo. \"She's counting the gold!\"",
+     "vi": "\"Thấy chưa?\" Leo nói. \"Cô ấy đang đếm vàng!\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Clue two,\" said Minh. \"She has a better notebook than mine.\"",
+     "vi": "\"Manh mối hai,\" Minh nói. \"Sổ của cô ấy xịn hơn sổ tớ.\"",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🥥 👽 📝 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At lunch, Leo had a list of suspects. He read it in a deep, serious voice.",
+     "vi": "Đến bữa trưa, Leo đã có danh sách nghi phạm. Cậu đọc bằng giọng trầm, rất nghiêm trọng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Number one, pirates. Number two, aliens.\"",
+     "vi": "\"Số một, cướp biển. Số hai, người ngoài hành tinh.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why aliens?\" asked Minh.",
+     "vi": "\"Sao lại người ngoài hành tinh?\" Minh hỏi.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Red lights and strange tracks. It's perfect.\" Leo held up three fingers. \"Number three, the coconut man.\"",
+     "vi": "\"Đèn đỏ với dấu lạ. Khớp quá còn gì.\" Leo giơ ba ngón tay. \"Số ba, bác bán dừa.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The coconut man is about eighty years old!\"",
+     "vi": "\"Bác bán dừa gần tám mươi tuổi rồi mà!\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's how he tricks us,\" said Leo.",
+     "vi": "\"Thế bác ấy mới lừa được mình,\" Leo đáp.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Leo's dad asked what they were doing. Minh told him about all the clues.",
+     "vi": "Vừa lúc bố Leo hỏi hai đứa đang làm gì. Minh kể hết các manh mối.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dad listened carefully. \"All right,\" he said. \"Tonight we'll look together. No detective goes out alone.\"",
+     "vi": "Bố chăm chú nghe. \"Được,\" bố nói. \"Tối nay mình cùng đi xem. Thám tử không được đi một mình.\"",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🌙 🤫 🐢 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, they crept along the beach with Dad. Leo crawled behind a sand dune like a soldier.",
+     "vi": "Tối đó, hai cậu cùng bố rón rén dọc bãi biển. Leo bò sau cồn cát như bộ đội.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The red light came nearer and nearer. Leo jumped up. \"Stop, pirate!\" he shouted.",
+     "vi": "Đốm đỏ mỗi lúc một gần. Leo bật dậy quát: \"Đứng lại, cướp biển!\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shh!\" It was the woman in green. She was holding a red torch.",
+     "vi": "\"Suỵt!\" Đó là cô mặc đồ xanh. Tay cô cầm một chiếc đèn pin đỏ.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm Hoa,\" she said quietly. \"I'm a ranger here.\" She was not angry, but she was very serious.",
+     "vi": "\"Cô là Hoa,\" cô nói khẽ. \"Cô là kiểm lâm ở đây.\" Cô không giận, nhưng rất nghiêm.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo's face turned as red as the torch. \"Sorry,\" he said.",
+     "vi": "Mặt Leo đỏ như cái đèn pin. \"Con xin lỗi ạ,\" cậu nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ranger Hoa pointed down the beach. \"Get down and look,\" she whispered.",
+     "vi": "Cô Hoa chỉ xuống phía bãi. \"Nằm xuống mà xem,\" cô thì thầm.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Something huge and dark was pulling itself out of the waves.",
+     "vi": "Một vật gì to lớn, sẫm màu đang lê mình lên khỏi sóng.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🐢 🥚 💧 ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a green sea turtle. She moved slowly, because her body was heavy on land.",
+     "vi": "Đó là một con rùa xanh. Rùa đi chậm chạp, vì trên cạn thân nó rất nặng nề.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First she swept sand away. Then she dug a deep hole with her back flippers, scoop by scoop.",
+     "vi": "Đầu tiên rùa gạt cát đi. Rồi nó dùng hai chân chèo sau đào một hố sâu, từng vốc một.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soft white eggs, like table tennis balls, dropped into the nest.",
+     "vi": "Những quả trứng trắng mềm, tròn như bóng bàn, rơi xuống tổ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She may lay about a hundred,\" whispered Ranger Hoa.",
+     "vi": "\"Nó có thể đẻ khoảng trăm quả đấy,\" cô Hoa thì thầm.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh saw water running from the turtle's eyes. \"She's crying,\" he said. \"Is she sad?\"",
+     "vi": "Minh thấy nước chảy ra từ mắt rùa. \"Rùa khóc kìa,\" cậu nói. \"Nó buồn ạ?\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. She's getting rid of extra salt from the sea. Those tears help her do it.\"",
+     "vi": "\"Không đâu. Nó đang thải bớt muối biển ra ngoài. Nước mắt ấy giúp nó làm việc đó.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo did not say a word. For him, that was very unusual.",
+     "vi": "Leo không nói một lời nào. Với cậu, đó là chuyện hiếm thấy.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🔴 ⚪ 🌊 ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When the turtle had gone, Leo asked, \"Why is your torch red?\"",
+     "vi": "Khi rùa đi rồi, Leo hỏi: \"Sao đèn của cô lại màu đỏ ạ?\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Turtles notice red light much less,\" said Ranger Hoa. \"A bright white light can frighten a mother away.\"",
+     "vi": "\"Rùa ít để ý ánh đỏ hơn nhiều,\" cô Hoa nói. \"Đèn trắng chói có thể làm rùa mẹ sợ bỏ đi.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Baby turtles are different,\" she added. \"They look for the bright sky over the sea. A lamp can trick them.\"",
+     "vi": "\"Rùa con thì khác,\" cô nói thêm. \"Chúng tìm khoảng trời sáng trên mặt biển. Một ngọn đèn có thể đánh lừa chúng.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Will this mother ever come back?\" asked Minh.",
+     "vi": "\"Rùa mẹ này có quay lại không ạ?\" Minh hỏi.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Probably,\" said the ranger. \"A mother often lays eggs several times in one summer.\"",
+     "vi": "\"Chắc là có,\" cô kiểm lâm đáp. \"Một mùa hè, rùa mẹ thường đẻ mấy lần.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And she was probably born near here. It took her twenty or thirty years, or more, to grow up.\"",
+     "vi": "\"Mà có lẽ nó cũng chào đời ở gần đây. Nó mất hai, ba mươi năm, có khi hơn, mới lớn.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh slowly wrote, \"Mystery one is solved.\"",
+     "vi": "Minh nắn nót ghi: \"Bí ẩn thứ nhất đã có lời giải.\"",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🙋 🥚 😪 ~😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"We need volunteers,\" said Ranger Hoa. \"If your dad helps too, can you work hard?\"",
+     "vi": "\"Các cô đang cần tình nguyện viên,\" cô Hoa nói. \"Có bố làm cùng, hai đứa chịu khó được không?\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We can work all night!\" said Leo.",
+     "vi": "\"Chúng con làm cả đêm cũng được ạ!\" Leo nói.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some nests were too near the high water. The ranger moved those eggs to a safe, fenced place.",
+     "vi": "Có những tổ nằm quá gần mép nước triều lên. Cô kiểm lâm chuyển trứng ở đó vào khu rào an toàn.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She lifted each egg gently and did not turn it over. The boys counted very quietly.",
+     "vi": "Cô nâng từng quả thật nhẹ, không xoay lật. Hai cậu khe khẽ đếm.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "By day, they picked up plastic, because turtles can get hurt by it.",
+     "vi": "Ban ngày, hai cậu nhặt rác nhựa, vì rùa có thể bị nhựa làm hại.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the third night, Minh was counting eggs. \"Ninety-eight, ninety-nine...\" Nobody answered him.",
+     "vi": "Đêm thứ ba, Minh ngồi đếm trứng. \"Chín mươi tám, chín mươi chín...\" Chẳng ai đáp lại.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo was fast asleep, with his head in an empty bucket.",
+     "vi": "Leo đã ngủ khò, đầu gục vào cái xô rỗng.",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "📸 💡 ✋ ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the fifth night, a white beam cut across the sand. A tourist had a torch and a camera.",
+     "vi": "Đêm thứ năm, một luồng sáng trắng quét ngang bãi cát. Một du khách đang cầm đèn pin và máy ảnh.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A turtle had just come out of the sea. She stopped and lifted her head.",
+     "vi": "Một con rùa vừa lên khỏi mặt nước. Nó khựng lại, ngẩng đầu.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ranger Hoa was far away. Minh's heart beat fast, but he walked over to the man.",
+     "vi": "Cô Hoa đang ở tít đằng kia. Tim Minh đập thình thịch, nhưng cậu vẫn bước lại chỗ chú ấy.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Excuse me,\" he said politely. \"Please turn off your light. It can frighten the mother turtle.\"",
+     "vi": "\"Chú ơi,\" cậu lễ phép nói. \"Chú tắt đèn giúp cháu. Đèn có thể làm rùa mẹ sợ ạ.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Just one photo,\" said the man.",
+     "vi": "\"Một tấm thôi mà,\" chú đáp.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If she's scared, she may go back without laying her eggs.\"",
+     "vi": "\"Nếu sợ, rùa có thể quay xuống biển mà không đẻ nữa ạ.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The man looked at the turtle. Click. The light went out. \"Sorry,\" he said. \"I didn't know.\"",
+     "vi": "Chú nhìn con rùa. Tách. Đèn tắt. \"Xin lỗi cháu,\" chú nói. \"Chú không biết.\"",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🐣 🌊 🌕 ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the last night, the sand in an old nest began to move. The eggs had hatched!",
+     "vi": "Đêm cuối cùng, cát trên một ổ trứng cũ bỗng động đậy. Trứng đã nở!",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A tiny head came up, then another, then dozens together.",
+     "vi": "Một cái đầu bé tí nhô lên, rồi thêm cái nữa, rồi cả mấy chục cái cùng lúc.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't pick them up,\" said Ranger Hoa. \"Let them walk to the sea by themselves.\"",
+     "vi": "\"Đừng cầm chúng lên,\" cô Hoa dặn. \"Cứ để chúng tự đi ra biển.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How many will grow up?\" asked Minh.",
+     "vi": "\"Bao nhiêu con sẽ lớn được ạ?\" Minh hỏi.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People often say only about one in a thousand,\" she answered softly.",
+     "vi": "\"Người ta hay nói cả nghìn con mới có chừng một con,\" cô khẽ đáp.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo knelt quietly beside the little turtles.",
+     "vi": "Leo lặng lẽ quỳ xuống bên mấy chú rùa con.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go, Number One!\" he whispered. \"Go, Number Two! You can do it, Slow One!\"",
+     "vi": "\"Cố lên, Số Một!\" cậu thì thào. \"Cố lên, Số Hai! Chậm Chạp ơi, em làm được mà!\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slow One was the last to reach the water. When a wave took it, Leo finally breathed out.",
+     "vi": "Chậm Chạp là con cuối cùng chạm tới nước. Khi sóng đón nó đi, Leo mới thở phào.",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "📓 ✅ 🎂 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before the boat came, they sat on the beach for the last time.",
+     "vi": "Trước khi thuyền đến đón, hai cậu ngồi ngắm bãi biển lần cuối.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh opened his notebook. \"No pirates, no aliens, and the coconut man didn't do it. Case closed.\"",
+     "vi": "Minh mở sổ. \"Không cướp biển, không người ngoài hành tinh, bác bán dừa vô tội. Kết thúc vụ án.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm coming back in twenty-five years,\" said Leo. \"I'll meet Slow One when she lays her eggs.\"",
+     "vi": "\"Hai mươi lăm năm nữa tớ quay lại,\" Leo nói. \"Tớ sẽ đón Chậm Chạp về đẻ trứng.\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You don't know that Slow One is a girl.\"",
+     "vi": "\"Cậu có biết Chậm Chạp là con gái đâu.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I'll wait for his sister.\"",
+     "vi": "\"Thì tớ đợi chị em của nó.\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh counted on his fingers. \"We're ten now. So we'll be thirty-five!\"",
+     "vi": "Minh bấm đốt ngón tay. \"Giờ mình mười tuổi. Vậy lúc đó mình ba mươi lăm!\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thirty-five?\" Leo looked worried. \"That's really old. Will I still stay awake?\"",
+     "vi": "\"Ba mươi lăm á?\" Leo lo lắng. \"Già khú rồi. Liệu tớ còn thức nổi không?\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bring a bucket,\" said Minh.",
+     "vi": "\"Nhớ mang theo cái xô,\" Minh đáp.",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "adv-turtle-beach-q1",
+   "type": "choice",
+   "prompt": "What made the wide track on the beach?",
+   "promptVi": "Cái gì tạo ra vệt dấu rộng trên bãi?",
+   "img": "👣",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The coconut man's cart."
+    },
+    {
+     "text": "A sea turtle."
+    },
+    {
+     "text": "A tractor."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "adv-turtle-beach-q2",
+   "type": "choice",
+   "prompt": "Why was water running from the turtle's eyes?",
+   "promptVi": "Vì sao mắt rùa chảy nước?",
+   "img": "💧",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Sand was hurting her eyes."
+    },
+    {
+     "text": "She was very sad."
+    },
+    {
+     "text": "She was getting rid of extra salt."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "adv-turtle-beach-q3",
+   "type": "choice",
+   "prompt": "Why did the ranger use a red torch?",
+   "promptVi": "Vì sao cô kiểm lâm dùng đèn đỏ?",
+   "img": "🔴",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Red light is much brighter."
+    },
+    {
+     "text": "It helped her count the gold."
+    },
+    {
+     "text": "Turtles notice red light much less."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "adv-turtle-beach-q4",
+   "type": "choice",
+   "prompt": "What did Minh do when a tourist used a white light?",
+   "promptVi": "Du khách bật đèn trắng, Minh làm gì?",
+   "img": "✋",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He took the man's camera."
+    },
+    {
+     "text": "He shouted \"Stop, pirate!\"."
+    },
+    {
+     "text": "He politely asked the man to turn it off."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "adv-turtle-beach-q5",
+   "type": "choice",
+   "prompt": "Why did Minh say \"Bring a bucket\" at the end?",
+   "promptVi": "Vì sao cuối truyện Minh bảo \"Nhớ mang theo cái xô\"?",
+   "img": "😴",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Leo wanted to carry gold home."
+    },
+    {
+     "text": "Turtles need to live in buckets."
+    },
+    {
+     "text": "Leo once fell asleep with his head in one."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

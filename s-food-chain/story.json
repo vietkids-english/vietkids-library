@@ -1,0 +1,684 @@
+{
+ "id": "s-food-chain",
+ "pack": "lib-s-food-chain",
+ "title": "Who Eats Whom?",
+ "titleVi": "Ai ăn ai?",
+ "emoji": "🦅",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Every living thing needs other living things. Even a small frog has a big job.",
+  "vi": "Sinh vật nào cũng cần sinh vật khác. Đến chú ếch nhỏ cũng có việc lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "chain",
+   "vi": "chuỗi, dây xích",
+   "img": "🔗",
+   "audio": "audio/w-chain.mp3"
+  },
+  {
+   "word": "energy",
+   "vi": "năng lượng",
+   "img": "⚡",
+   "audio": "audio/w-energy.mp3"
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "🍃",
+   "audio": "audio/w-leaf.mp3"
+  },
+  {
+   "word": "grasshopper",
+   "vi": "châu chấu",
+   "img": "🦗",
+   "audio": "audio/w-grasshopper.mp3"
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "🐸",
+   "audio": "audio/w-frog.mp3"
+  },
+  {
+   "word": "snake",
+   "vi": "con rắn",
+   "img": "🐍",
+   "audio": "audio/w-snake.mp3"
+  },
+  {
+   "word": "hawk",
+   "vi": "diều hâu",
+   "img": "🦅",
+   "audio": "audio/w-hawk.mp3"
+  },
+  {
+   "word": "soil",
+   "vi": "đất",
+   "img": "🌱",
+   "audio": "audio/w-soil.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🥚 🐔 🌾 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One morning, Hoa picked vegetables with Grandpa near the rice fields.",
+     "vi": "Một buổi sáng, Hoa hái rau cùng ông gần ruộng lúa.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa held up a warm egg. \"Where did your breakfast come from?\"",
+     "vi": "Ông giơ một quả trứng còn ấm. \"Bữa sáng của cháu từ đâu ra nào?\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"From the kitchen!\" said Hoa quickly.",
+     "vi": "\"Từ trong bếp ạ!\" Hoa đáp ngay.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa laughed. \"And before the kitchen?\"",
+     "vi": "Ông cười. \"Thế trước khi vào bếp?\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"From our hen,\" said Hoa.",
+     "vi": "\"Từ con gà mái nhà mình ạ.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And what does the hen eat?\"",
+     "vi": "\"Thế gà mái ăn gì?\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rice! She eats my rice when I am not looking.\"",
+     "vi": "\"Ăn thóc ạ! Nó còn ăn vụng cơm của cháu lúc cháu không để ý.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good. And what does the rice eat?\"",
+     "vi": "\"Giỏi. Thế cây lúa ăn gì?\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa opened her mouth, then closed it. Rice has no mouth!",
+     "vi": "Hoa há miệng rồi lại ngậm. Cây lúa làm gì có miệng!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa pointed up at the sky. \"It eats sunshine,\" he said.",
+     "vi": "Ông chỉ lên trời. \"Nó ăn ánh nắng đấy,\" ông nói.",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🍃 ☀️ 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They walked along the narrow path between the fields.",
+     "vi": "Hai ông cháu đi dọc bờ ruộng hẹp.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa gently held a long green leaf.",
+     "vi": "Ông nhẹ nhàng đỡ một chiếc lá xanh dài.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Every leaf is a tiny kitchen,\" he said.",
+     "vi": "\"Mỗi chiếc lá là một căn bếp tí hon,\" ông bảo.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It takes water from the ground and a gas from the air.\"",
+     "vi": "\"Nó lấy nước từ dưới đất và một chất khí trong không khí.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then it uses sunlight to make food for the plant.\"",
+     "vi": "\"Rồi nó dùng ánh nắng làm thức ăn cho cây.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sunlight gives the energy. That is why rice needs the Sun.\"",
+     "vi": "\"Ánh nắng cho năng lượng. Vì thế lúa cần Mặt Trời.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa stood in the sun and opened her arms wide.",
+     "vi": "Hoa đứng giữa nắng, dang rộng hai tay.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What are you doing?\" asked Grandpa.",
+     "vi": "\"Cháu làm gì thế?\" ông hỏi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am making my lunch,\" said Hoa.",
+     "vi": "\"Cháu đang nấu bữa trưa ạ,\" Hoa nói.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You will only make yourself very hot,\" said Grandpa.",
+     "vi": "\"Chỉ nấu cho mình nóng bừng lên thôi,\" ông đáp.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🦗 🌾 😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Suddenly, Hoa heard a small sound. Crunch, crunch, crunch.",
+     "vi": "Bỗng Hoa nghe một tiếng động nhỏ. Rộp, rộp, rộp.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fat grasshopper was sitting on a rice plant.",
+     "vi": "Một con châu chấu béo múp đang đậu trên khóm lúa.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was eating a leaf, and there was already a big hole.",
+     "vi": "Nó đang gặm lá, và lá đã thủng một lỗ to.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hey! That is our rice!\" shouted Hoa.",
+     "vi": "\"Này! Lúa nhà tao đấy!\" Hoa hét.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The grasshopper looked at her and took another bite.",
+     "vi": "Con châu chấu nhìn Hoa rồi cắn thêm một miếng.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is so rude!\" said Hoa. She took off her hat.",
+     "vi": "\"Đồ vô duyên!\" Hoa nói. Cô bé bỏ nón ra.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will chase it all the way to Ha Noi!\"",
+     "vi": "\"Cháu sẽ đuổi nó ra tận Ha Noi!\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait a little,\" said Grandpa. \"Sit down and watch quietly.\"",
+     "vi": "\"Đợi một chút,\" ông bảo. \"Ngồi xuống, im lặng mà xem.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The rice field has its own helpers.\"",
+     "vi": "\"Ruộng lúa có người giúp việc riêng của nó.\"",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐸 🦗 👏",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They waited. Hoa's legs began to hurt, but she did not move.",
+     "vi": "Hai ông cháu chờ. Chân Hoa bắt đầu mỏi, nhưng cô bé không nhúc nhích.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Something green was hiding under the grasshopper. It had two big eyes.",
+     "vi": "Dưới chỗ con châu chấu có vật gì xanh xanh đang nấp. Nó có hai mắt to.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a frog. It did not even blink.",
+     "vi": "Đó là một con ếch. Nó chẳng thèm chớp mắt.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The grasshopper went on eating happily.",
+     "vi": "Con châu chấu vẫn gặm ngon lành.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Snap! A long pink tongue flew out.",
+     "vi": "Phập! Một cái lưỡi hồng dài phóng ra.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The grasshopper was gone. The frog closed its mouth.",
+     "vi": "Con châu chấu biến mất. Con ếch ngậm miệng lại.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa jumped up and clapped her hands. \"Hooray! Thank you, Frog!\"",
+     "vi": "Hoa bật dậy vỗ tay. \"Hoan hô! Cảm ơn bạn Ếch!\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You see?\" said Grandpa. \"The energy from the Sun went into the rice.\"",
+     "vi": "\"Cháu thấy chưa?\" ông nói. \"Năng lượng của Mặt Trời đi vào cây lúa.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then it went into the grasshopper, and now into the frog.\"",
+     "vi": "\"Rồi sang con châu chấu, và giờ sang con ếch.\"",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🐍 🐸 😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then the water moved. A thin brown line came through the rice.",
+     "vi": "Rồi mặt nước lay động. Một vệt nâu mảnh luồn qua khóm lúa.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A snake!\" whispered Hoa.",
+     "vi": "\"Rắn!\" Hoa thì thào.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A water snake,\" said Grandpa. \"It will not hurt us. Stay still.\"",
+     "vi": "\"Rắn nước đấy,\" ông nói. \"Nó không làm hại mình đâu. Ngồi yên nào.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Still, never touch a snake,\" he added.",
+     "vi": "\"Dù vậy, chớ bao giờ sờ vào rắn,\" ông dặn thêm.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The snake swam slowly towards the frog.",
+     "vi": "Con rắn từ từ bơi về phía con ếch.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No! That frog is my friend!\" said Hoa.",
+     "vi": "\"Không! Con ếch đó là bạn cháu!\" Hoa kêu.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She picked up a stick to save it. Grandpa held her arm softly.",
+     "vi": "Cô bé nhặt cái que để cứu nó. Ông nhẹ nhàng giữ tay cháu.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The snake is hungry too,\" he said. \"It needs food, just like you.\"",
+     "vi": "\"Rắn cũng đói cháu ạ,\" ông nói. \"Nó cũng cần ăn, như cháu vậy.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa looked at the stick for a long time. Then she put it down.",
+     "vi": "Hoa nhìn cái que rất lâu. Rồi cô bé đặt xuống.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🦅 🐍 ☁️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A big shadow slid over the field.",
+     "vi": "Một cái bóng to lướt qua cánh đồng.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa looked up. A hawk was flying in circles, very high.",
+     "vi": "Hoa ngẩng lên. Một con diều hâu đang lượn vòng, cao tít.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It can see everything from there,\" said Grandpa.",
+     "vi": "\"Từ trên đó nó nhìn thấy cả cánh đồng,\" ông nói.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then suddenly it dropped like a stone. Whoosh!",
+     "vi": "Rồi nó lao xuống như hòn đá. Vút!",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa shut her eyes. When she opened them, the hawk was flying away.",
+     "vi": "Hoa nhắm tịt mắt. Khi mở ra, diều hâu đã bay đi.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Something long and thin hung from its feet.",
+     "vi": "Dưới chân nó lủng lẳng một thứ dài và mảnh.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rice, grasshopper, frog, snake, hawk,\" said Hoa slowly.",
+     "vi": "\"Lúa, châu chấu, ếch, rắn, diều hâu,\" Hoa đọc chậm rãi.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said Grandpa. \"We call it a food chain.\"",
+     "vi": "\"Đúng rồi,\" ông nói. \"Người ta gọi đó là chuỗi thức ăn.\"",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🔗 🤔 🐸",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They rested under a tree. \"Let's play a game,\" said Grandpa.",
+     "vi": "Hai ông cháu nghỉ dưới gốc cây. \"Mình chơi một trò nhé,\" ông nói.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Close your eyes. Now take all the frogs away.\"",
+     "vi": "\"Nhắm mắt lại. Giờ bỏ hết ếch đi.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa shut her eyes tightly. \"No frogs at all,\" she said.",
+     "vi": "Hoa nhắm chặt mắt. \"Không còn con ếch nào,\" cô bé nói.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What happens to the grasshoppers?\"",
+     "vi": "\"Thế châu chấu thì sao?\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody eats them. So many, many grasshoppers!\"",
+     "vi": "\"Không ai ăn chúng. Thế là châu chấu đầy ra!\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And the rice?\"",
+     "vi": "\"Còn lúa?\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They eat it all. And the snakes are hungry too!\"",
+     "vi": "\"Chúng ăn sạch. Mà rắn cũng đói nữa!\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa looked very worried.",
+     "vi": "Hoa lo lắm.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It really happens,\" said Grandpa. \"In some places, people caught too many frogs.\"",
+     "vi": "\"Chuyện đó có thật,\" ông nói. \"Ở vài nơi, người ta bắt quá nhiều ếch.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then insects ate much more of their rice.\"",
+     "vi": "\"Thế là sâu bọ ăn lúa của họ nhiều hơn hẳn.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Every part of the chain is important,\" said Grandpa.",
+     "vi": "\"Mắt xích nào trong chuỗi cũng quan trọng,\" ông nói.",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🍂 🍄 🍚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the evening, Hoa saw old leaves on the wet ground.",
+     "vi": "Chiều tối, Hoa thấy lá rụng trên nền đất ẩm.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who eats these?\" she asked.",
+     "vi": "\"Ai ăn mấy cái lá này ạ?\" cô bé hỏi.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Worms, mushrooms and tiny living things,\" said Grandpa.",
+     "vi": "\"Giun, nấm và những sinh vật li ti,\" ông đáp.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They turn dead plants and animals into good soil.\"",
+     "vi": "\"Chúng biến cây và con vật đã chết thành đất tốt.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then the soil helps the new rice to grow!\" said Hoa.",
+     "vi": "\"Rồi đất lại giúp lúa mới lớn lên!\" Hoa nói.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At dinner, she held her bowl with both hands.",
+     "vi": "Đến bữa tối, cô bé bưng bát bằng cả hai tay.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looked out at the red sun behind the fields.",
+     "vi": "Cô bé nhìn ra mặt trời đỏ sau cánh đồng.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, Sun,\" she said.",
+     "vi": "\"Cháu cảm ơn ông Mặt Trời,\" cô bé nói.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And what about your grandpa?\" asked Grandpa. \"I grew the rice!\"",
+     "vi": "\"Thế còn ông của cháu?\" ông hỏi. \"Ông trồng lúa đấy!\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa gave him the biggest egg. \"You need energy too.\"",
+     "vi": "Hoa gắp cho ông quả trứng to nhất. \"Ông cũng cần năng lượng mà.\"",
+     "audio": "audio/l76.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-food-chain-q1",
+   "type": "choice",
+   "prompt": "What gives rice the energy to make food?",
+   "promptVi": "Thứ gì cho lúa năng lượng để làm thức ăn?",
+   "img": "☀️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The wind."
+    },
+    {
+     "text": "Sunlight."
+    },
+    {
+     "text": "Moonlight."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-food-chain-q2",
+   "type": "choice",
+   "prompt": "What ate the grasshopper?",
+   "promptVi": "Con gì ăn con châu chấu?",
+   "img": "🐸",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A snake."
+    },
+    {
+     "text": "A frog."
+    },
+    {
+     "text": "A hen."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-food-chain-q3",
+   "type": "choice",
+   "prompt": "Why did Grandpa stop Hoa from saving the frog?",
+   "promptVi": "Vì sao ông không cho Hoa cứu con ếch?",
+   "img": "🐍",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The snake needs food too."
+    },
+    {
+     "text": "It was time to go home."
+    },
+    {
+     "text": "The frog was too small."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-food-chain-q4",
+   "type": "choice",
+   "prompt": "What happens if there are no frogs?",
+   "promptVi": "Nếu không còn ếch thì sao?",
+   "img": "🔗",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The snakes get fat."
+    },
+    {
+     "text": "Grasshoppers eat more rice."
+    },
+    {
+     "text": "The rice grows faster."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-food-chain-q5",
+   "type": "choice",
+   "prompt": "What turns old leaves into soil?",
+   "promptVi": "Thứ gì biến lá rụng thành đất?",
+   "img": "🍂",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Stones."
+    },
+    {
+     "text": "Hawks."
+    },
+    {
+     "text": "Worms and mushrooms."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

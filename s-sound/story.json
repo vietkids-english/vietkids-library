@@ -1,0 +1,735 @@
+{
+ "id": "s-sound",
+ "pack": "lib-s-sound",
+ "title": "How Do We Hear?",
+ "titleVi": "Vì sao ta nghe được?",
+ "emoji": "🔊",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Sound is made when things vibrate. Enjoy it, and take good care of your ears.",
+  "vi": "Âm thanh sinh ra khi vật rung động. Hãy tận hưởng nó và giữ gìn đôi tai.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "vibrate",
+   "vi": "rung",
+   "img": "〰️",
+   "audio": "audio/w-vibrate.mp3"
+  },
+  {
+   "word": "drum",
+   "vi": "cái trống",
+   "img": "🥁",
+   "audio": "audio/w-drum.mp3"
+  },
+  {
+   "word": "wave",
+   "vi": "sóng",
+   "img": "🌊",
+   "audio": "audio/w-wave.mp3"
+  },
+  {
+   "word": "eardrum",
+   "vi": "màng nhĩ",
+   "img": "👂",
+   "audio": "audio/w-eardrum.mp3"
+  },
+  {
+   "word": "brain",
+   "vi": "bộ não",
+   "img": "🧠",
+   "audio": "audio/w-brain.mp3"
+  },
+  {
+   "word": "string",
+   "vi": "sợi dây",
+   "img": "🧵",
+   "audio": "audio/w-string.mp3"
+  },
+  {
+   "word": "loud",
+   "vi": "ầm ĩ",
+   "img": "📢",
+   "audio": "audio/w-loud.mp3"
+  },
+  {
+   "word": "space",
+   "vi": "vũ trụ",
+   "img": "🚀",
+   "audio": "audio/w-space.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "🥁 🍜 🙉 ~😫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nina had a new drum and a big show on Saturday. Leo, her neighbour, had a hot bowl of noodle soup.",
+     "vi": "Nina có cái trống mới và một buổi diễn lớn vào thứ Bảy. Leo, hàng xóm của bạn, có một bát phở nóng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom, boom! The table shook, the soup jumped, and a noodle landed on Leo's nose.",
+     "vi": "Bùm, bùm! Cái bàn rung, nước phở bắn lên, một sợi phở đáp ngay xuống mũi Leo.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop!\" cried Leo. \"I want a quiet lunch!\"",
+     "vi": "\"Dừng lại!\" Leo kêu. \"Tớ muốn ăn trưa yên tĩnh!\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't stop,\" said Nina. \"I have five days to practise.\"",
+     "vi": "\"Tớ không dừng được,\" Nina nói. \"Tớ chỉ còn năm ngày để tập.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo wiped his nose. \"How can your drum move my soup without touching it?\"",
+     "vi": "Leo lau mũi. \"Sao trống của cậu không chạm mà làm rung được bát phở của tớ?\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nina opened her mouth, then closed it again. She didn't know.",
+     "vi": "Nina há miệng rồi ngậm lại. Bạn không biết.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's ask Mr. Tam,\" she said. \"He makes drums, so he knows everything that goes boom.\"",
+     "vi": "\"Mình đi hỏi bác Tâm đi,\" bạn nói. \"Bác làm trống, nên cái gì kêu bùm bùm bác cũng biết.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🥁 🍚 〰️ ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Tam's workshop smelled of wood. He dropped a little rice on a drum.",
+     "vi": "Xưởng của bác Tâm thơm mùi gỗ. Bác rắc ít gạo lên mặt một cái trống.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hit it,\" he told Nina. She hit it once, and the rice jumped like tiny frogs.",
+     "vi": "\"Đánh đi cháu,\" bác bảo Nina. Bạn đánh một cái, hạt gạo nảy lên như bầy ếch tí hon.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The skin of the drum is moving up and down very fast,\" said Mr. Tam. \"It vibrates.\"",
+     "vi": "\"Mặt trống đang lên xuống rất nhanh,\" bác Tâm nói. \"Nó đang rung.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't see it moving,\" said Leo.",
+     "vi": "\"Cháu có thấy nó động đậy đâu,\" Leo nói.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your eyes are too slow, but the rice can't hide it.\"",
+     "vi": "\"Mắt cháu theo không kịp, nhưng hạt gạo thì không giấu được.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Leo touched his own throat and hummed a birthday song.",
+     "vi": "Rồi Leo đặt tay lên cổ và ngân nga bài chúc mừng sinh nhật.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's buzzing under my fingers!\" he said.",
+     "vi": "\"Có gì rì rì dưới ngón tay cháu!\" cậu nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Every sound starts like that,\" said the old man. \"First, something vibrates.\"",
+     "vi": "\"Âm thanh nào cũng bắt đầu như thế,\" ông cụ nói. \"Trước hết phải có vật rung.\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌊 🧍 👉 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"But my soup didn't touch the drum,\" said Leo. \"Who carried the boom to my bowl?\"",
+     "vi": "\"Nhưng bát phở của cháu có chạm vào trống đâu,\" Leo nói. \"Ai khuân tiếng bùm đến bát phở ạ?\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The air did,\" said Mr. Tam. He put the children in a line, shoulder to shoulder.",
+     "vi": "\"Không khí đấy,\" bác Tâm nói. Bác xếp bọn trẻ thành hàng, vai kề vai.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He gave Nina a gentle push. Nina bumped Leo, and Leo bumped a fat sleeping cat.",
+     "vi": "Bác đẩy nhẹ Nina. Nina hích sang Leo, còn Leo hích trúng con mèo mập đang ngủ.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Meow!\" The cat walked away.",
+     "vi": "\"Meo!\" Con mèo bỏ đi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did Nina fly across the yard to hit the cat?\" asked Mr. Tam.",
+     "vi": "\"Thế Nina có bay qua sân để hích con mèo không?\" bác Tâm hỏi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Nina. \"I only moved a little, but the push went along.\"",
+     "vi": "\"Không ạ,\" Nina đáp. \"Cháu chỉ nhích một tí, nhưng cái đẩy truyền đi.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Air is like that. Tiny bits of air push their neighbours, one after another. This is a sound wave.\"",
+     "vi": "\"Không khí cũng vậy. Những hạt không khí bé xíu đẩy hạt bên cạnh, lần lượt từng hạt. Đó là sóng âm.\"",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👂 🥁 🧠 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"And then the wave knocks on your door,\" said Mr. Tam, and he pointed to his ear.",
+     "vi": "\"Rồi con sóng đến gõ cửa nhà cháu,\" bác Tâm nói và chỉ vào tai mình.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Inside, there is a thin skin called the eardrum. It really is like a tiny drum.\"",
+     "vi": "\"Bên trong có một lớp da mỏng gọi là màng nhĩ. Đúng là một cái trống tí hon.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have a drum in my head?\" Leo looked worried. \"No wonder it's noisy in there.\"",
+     "vi": "\"Trong đầu cháu có trống ạ?\" Leo lo lắng. \"Thảo nào trong đó ồn thế.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The eardrum shakes three very small bones. The bones pass the shaking deeper inside.",
+     "vi": "Màng nhĩ làm rung ba chiếc xương rất nhỏ. Xương truyền rung động vào sâu hơn.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There, you have something like a snail shell, full of liquid and little hair cells.\"",
+     "vi": "\"Trong đó có một thứ giống vỏ ốc, chứa đầy chất lỏng và những tế bào lông bé xíu.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hair cells move and send a message along a nerve to the brain.",
+     "vi": "Các tế bào lông chuyển động và gửi tín hiệu theo dây thần kinh lên não.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then your brain says, 'Nina again!'\"",
+     "vi": "\"Rồi bộ não bảo: 'Lại Nina!'\"",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🥫 🧵 🥫 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Tuesday, Nina and Leo made a telephone with two empty cans and a long string.",
+     "vi": "Thứ Ba, Nina và Leo làm một chiếc điện thoại bằng hai cái lon rỗng và sợi dây dài.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo went to the far end of the yard and put his can to his ear.",
+     "vi": "Leo đi ra tận cuối sân, áp lon vào tai.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nina whispered into hers. \"Hello, noodle nose!\"",
+     "vi": "Nina thì thầm vào lon của mình. \"A lô, chào cái mũi dính phở!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What? I can't hear anything!\" shouted Leo.",
+     "vi": "\"Gì cơ? Tớ chẳng nghe thấy gì!\" Leo hét.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The string was lying on the ground like a lazy snake. Nina stepped back until it was tight.",
+     "vi": "Sợi dây đang nằm ườn dưới đất như con rắn lười. Nina lùi lại đến khi dây căng ra.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, noodle nose,\" she whispered again.",
+     "vi": "\"A lô, mũi dính phở,\" bạn lại thì thầm.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hey!\" said Leo. \"I heard that!\"",
+     "vi": "\"Này!\" Leo nói. \"Tớ nghe thấy rồi đấy!\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A tight string carries vibrations from can to can. A loose one doesn't do it well.",
+     "vi": "Dây căng mang rung động từ lon này sang lon kia. Dây chùng thì làm không tốt.",
+     "audio": "audio/l37.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🥛 🥄 🎵 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Wednesday, Mr. Tam put four glasses on the table and poured different amounts of water into them.",
+     "vi": "Thứ Tư, bác Tâm đặt bốn cái ly lên bàn, rót vào mỗi ly một lượng nước khác nhau.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nina tapped each one with a spoon, and every glass sang a different note.",
+     "vi": "Nina lấy thìa gõ từng ly, mỗi ly ngân một nốt khác nhau.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The full glass sounds low,\" said Leo. \"This one with little water sounds high.\"",
+     "vi": "\"Ly đầy kêu trầm,\" Leo nói. \"Ly ít nước này kêu cao.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good ears!\" said Mr. Tam. \"More water makes the glass heavier, so it shakes more slowly.\"",
+     "vi": "\"Tai thính đấy!\" bác Tâm nói. \"Nhiều nước thì ly nặng hơn nên rung chậm hơn.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Slow sounds low,\" he went on. \"Fast sounds high, like a mosquito.\"",
+     "vi": "\"Rung chậm thì tiếng trầm,\" bác nói tiếp. \"Rung nhanh thì tiếng cao, như con muỗi ấy.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo moved the glasses around and played a tune.",
+     "vi": "Leo đổi chỗ mấy cái ly rồi gõ thành giai điệu.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You're a musician!\" said Nina.",
+     "vi": "\"Cậu là nhạc công rồi!\" Nina nói.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Leo, but he played it twice more.",
+     "vi": "\"Không đâu,\" Leo đáp, nhưng cậu vẫn gõ thêm hai lần nữa.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🚀 ⚡ 🌩️ ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, a storm came. Leo and Nina watched it from the balcony.",
+     "vi": "Tối đó, trời nổi giông. Leo và Nina đứng ngoài ban công nhìn.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A white flash lit the sky. Much later, they heard the thunder.",
+     "vi": "Một tia chớp trắng lóe lên. Mãi sau mới nghe tiếng sấm.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Light is very fast, but sound is slow,\" said Nina. \"Count with me!\"",
+     "vi": "\"Ánh sáng nhanh lắm, còn âm thanh thì chậm,\" Nina nói. \"Đếm cùng tớ nào!\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the next flash, they counted six seconds. Every three seconds means about one kilometre.",
+     "vi": "Đến tia chớp sau, hai bạn đếm được sáu giây. Cứ ba giây là khoảng một kilômét.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So it's about two kilometres away,\" said Leo.",
+     "vi": "\"Vậy là sét cách mình khoảng hai kilômét,\" Leo nói.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What about thunder on the Moon?\" asked Leo.",
+     "vi": "\"Thế sấm trên Mặt Trăng thì sao?\" Leo hỏi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No air, no sound,\" said Nina. \"Space is silent.\"",
+     "vi": "\"Không có không khí thì không có tiếng,\" Nina nói. \"Vũ trụ im phăng phắc.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo smiled. \"Please practise there!\"",
+     "vi": "Leo cười. \"Thế cậu lên đó mà tập nhé!\"",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🏊 🐋 🦇 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Thursday, they went to the pool. Leo put his head under the water.",
+     "vi": "Thứ Năm, hai bạn đi bơi. Leo ngụp đầu xuống nước.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nina knocked two stones together. Click! It was very clear, but from where?",
+     "vi": "Nina gõ hai viên đá vào nhau. Cạch! Nghe rất rõ, nhưng từ phía nào nhỉ?",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Sound travels in water too. It goes more than four times faster than in air.",
+     "vi": "Âm thanh cũng truyền trong nước. Nó đi nhanh hơn trong không khí hơn bốn lần.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Water carries sound well,\" said Nina. \"Whales can call friends far away.\"",
+     "vi": "\"Nước truyền âm tốt lắm,\" Nina nói. \"Cá voi gọi được bạn ở tít đằng xa.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bats use sound in another way. They make high calls and listen for the echo.",
+     "vi": "Dơi lại dùng âm thanh kiểu khác. Chúng kêu những tiếng rất cao rồi nghe tiếng vọng lại.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An echo tells a bat where a wall or an insect is.",
+     "vi": "Nhờ tiếng vọng, dơi biết đâu là tường, đâu là côn trùng.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo closed his eyes and clicked his tongue like a bat. Then he walked into a pool chair.",
+     "vi": "Leo nhắm mắt, tặc lưỡi như dơi. Rồi cậu đâm sầm vào cái ghế cạnh bể bơi.",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎧 📢 🤫 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Friday, Nina listened to very loud music with her headphones. Afterwards, her ears rang.",
+     "vi": "Thứ Sáu, Nina đeo tai nghe mở nhạc thật to. Nghe xong, tai bạn cứ ong ong.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo said something, and she answered, \"Yes, I like fish.\"",
+     "vi": "Leo nói gì đó, còn bạn trả lời: \"Ừ, tớ thích cá.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I asked if you're ready for the show,\" said Leo slowly.",
+     "vi": "\"Tớ hỏi cậu sẵn sàng diễn chưa cơ mà,\" Leo nói chậm rãi.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nina was scared. She remembered Mr. Tam's words about the little hair cells.",
+     "vi": "Nina sợ quá. Bạn nhớ lời bác Tâm dặn về những tế bào lông bé xíu.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Very loud sounds can break them. In people, they don't grow back.",
+     "vi": "Âm thanh quá to có thể làm chúng hỏng. Ở người, chúng không mọc lại.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She turned the music down and rested her ears all afternoon. The ringing slowly went away.",
+     "vi": "Bạn vặn nhỏ nhạc và cho tai nghỉ cả buổi chiều. Tiếng ong ong dần biến mất.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I was lucky,\" she said. \"I want to hear music when I'm a grandma.\"",
+     "vi": "\"Tớ gặp may đấy,\" bạn nói. \"Sau này làm bà, tớ vẫn muốn nghe được nhạc.\"",
+     "audio": "audio/l67.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🧣 🥁 🎁 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before her last practice, Nina covered the drum with a thick towel.",
+     "vi": "Trước buổi tập cuối, Nina phủ một chiếc khăn dày lên mặt trống.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boom became a soft pom. Leo's soup stayed in its bowl.",
+     "vi": "Tiếng bùm biến thành tiếng bộp êm ru. Nước phở của Leo nằm yên trong bát.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The towel stops the skin from shaking so much,\" she explained, very proud.",
+     "vi": "\"Cái khăn giữ cho mặt trống bớt rung,\" bạn giải thích, vẻ rất tự hào.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Leo gave her a small box. Inside were soft yellow earplugs.",
+     "vi": "Rồi Leo đưa cho bạn một chiếc hộp nhỏ. Bên trong là đôi nút bịt tai màu vàng mềm mại.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"For the show,\" he said. \"Your drum is near your ears all the time.\"",
+     "vi": "\"Để lúc biểu diễn,\" cậu nói. \"Trống lúc nào cũng ở ngay cạnh tai cậu.\"",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I thought you hated my drum.\"",
+     "vi": "\"Tớ tưởng cậu ghét cái trống của tớ.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at the floor. \"I hate it at lunch. I don't hate it on Saturday.\"",
+     "vi": "Leo nhìn xuống sàn. \"Giờ ăn trưa thì ghét. Thứ Bảy thì không.\"",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🎈 🥁 👏 ~😭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Saturday, Leo sat in the front row. Next to him sat Hoa, their friend who couldn't hear well.",
+     "vi": "Thứ Bảy, Leo ngồi hàng đầu. Bên cạnh là Hoa, cô bạn bị khiếm thính.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo blew up a balloon and put it in her hands. Hoa looked puzzled.",
+     "vi": "Leo thổi một quả bóng bay rồi đặt vào tay bạn. Hoa ngơ ngác.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nina began to play. Boom! The balloon shook under Hoa's fingers.",
+     "vi": "Nina bắt đầu đánh trống. Bùm! Quả bóng rung lên dưới những ngón tay Hoa.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her eyes grew big. Boom, boom, pa-boom! Soon her head was moving with the beat.",
+     "vi": "Mắt bạn mở to. Bùm, bùm, pa-bùm! Chẳng mấy chốc đầu bạn đã gật theo nhịp.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After the show, Hoa moved her hands quickly, and Leo asked Nina's mum to explain.",
+     "vi": "Diễn xong, Hoa múa tay liên hồi, còn Leo nhờ mẹ Nina dịch giúp.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She says your drum was in her hands,\" said Nina's mum.",
+     "vi": "\"Bạn ấy bảo tiếng trống của con nằm ngay trong tay bạn ấy,\" mẹ Nina nói.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nina couldn't say a word. It was the quietest she had been all week.",
+     "vi": "Nina không nói nên lời. Cả tuần mới có lúc bạn im lặng đến thế.",
+     "audio": "audio/l81.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-sound-q1",
+   "type": "choice",
+   "prompt": "Why did the rice jump on the drum?",
+   "promptVi": "Vì sao hạt gạo nảy trên mặt trống?",
+   "img": "🍚",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The skin of the drum was vibrating."
+    },
+    {
+     "text": "The rice was still hot."
+    },
+    {
+     "text": "Wind came through the window."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-sound-q2",
+   "type": "choice",
+   "prompt": "Why couldn't Leo hear Nina on the can telephone at first?",
+   "promptVi": "Vì sao lúc đầu Leo không nghe được Nina qua điện thoại lon?",
+   "img": "🥫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The cans were too small."
+    },
+    {
+     "text": "The string was not tight."
+    },
+    {
+     "text": "Nina shouted too loudly."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-sound-q3",
+   "type": "choice",
+   "prompt": "Why did they hear the thunder after the flash?",
+   "promptVi": "Vì sao thấy chớp rồi mới nghe sấm?",
+   "img": "🌩️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Sound is much slower than light."
+    },
+    {
+     "text": "The balcony stopped the sound."
+    },
+    {
+     "text": "The thunder started much later."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-sound-q4",
+   "type": "choice",
+   "prompt": "What can very loud sounds do?",
+   "promptVi": "Âm thanh quá to có thể làm gì?",
+   "img": "👂",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Damage the little hair cells in our ears."
+    },
+    {
+     "text": "Help us hear better."
+    },
+    {
+     "text": "Make our ears grow bigger."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-sound-q5",
+   "type": "choice",
+   "prompt": "Why did Leo give Hoa a balloon?",
+   "promptVi": "Vì sao Leo đưa Hoa quả bóng bay?",
+   "img": "🎈",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "So she could feel the drum with her hands."
+    },
+    {
+     "text": "So she could throw it to Nina."
+    },
+    {
+     "text": "Because it was her birthday."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "lib-k-toys",
+  "strand": "A",
+  "level": "k",
+  "title": "My Toys",
+  "titleVi": "Đồ chơi của em",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/k-toys",
+  "bytes": 346839,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 503,
+      "sha": "47f0981e908f6b91"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 11949,
+      "sha": "16bae0bcdda3862a"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 13677,
+      "sha": "6532aff33d66aa97"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 21933,
+      "sha": "8e69c2eebf8c47bb"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23469,
+      "sha": "02dc02ba9a9bb287"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22989,
+      "sha": "42b8f3835fb4b797"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 14445,
+      "sha": "83d0623da3928847"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 19533,
+      "sha": "4e24ea3858a67ad4"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13916,
+      "sha": "80f5e130365cf118"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11949,
+      "sha": "54734832bc405e88"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12141,
+      "sha": "90cd1b04a8b77092"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12908,
+      "sha": "1e98e67aa03174e5"
+    },
+    {
+      "path": "audio/w-ball.mp3",
+      "bytes": 9740,
+      "sha": "5460a8cc2ae58d62"
+    },
+    {
+      "path": "audio/w-car.mp3",
+      "bytes": 10316,
+      "sha": "0f32227270338484"
+    },
+    {
+      "path": "audio/w-doll.mp3",
+      "bytes": 10460,
+      "sha": "1c99612a18d16e49"
+    },
+    {
+      "path": "audio/w-kite.mp3",
+      "bytes": 10172,
+      "sha": "198aa6f7e4570090"
+    },
+    {
+      "path": "audio/w-robot.mp3",
+      "bytes": 11468,
+      "sha": "433a11e023563c15"
+    },
+    {
+      "path": "audio/w-teddy-bear.mp3",
+      "bytes": 12332,
+      "sha": "5acb512ad42bf3c6"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 15704,
+      "sha": "f4af6eda4746cdcb"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13110,
+      "sha": "ce0368023c945878"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 15720,
+      "sha": "9870fea253d485e9"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15038,
+      "sha": "e95aef36fc63ff91"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 12784,
+      "sha": "d3dde5c08a7b0ec3"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 26970,
+      "sha": "83d0135962737938"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3613,
+      "sha": "ad54e22466a28489"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

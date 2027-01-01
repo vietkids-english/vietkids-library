@@ -1,0 +1,163 @@
+{
+  "id": "lib-wh-thunder",
+  "strand": "B",
+  "level": "g2",
+  "title": "Why Is There Thunder?",
+  "titleVi": "Vì sao có sấm?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-thunder",
+  "bytes": 592737,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 593,
+      "sha": "63d6854a48ac0e37"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 34701,
+      "sha": "7a2c4af9be3c4d83"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 33741,
+      "sha": "6bb1bcbfe503ee21"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 31245,
+      "sha": "fd75c4eca695d90a"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15213,
+      "sha": "16a579df4ba962e6"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 22029,
+      "sha": "e62de37829cea623"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 22509,
+      "sha": "91d99aa204027a04"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 34893,
+      "sha": "1f95e5c475ebec75"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 29901,
+      "sha": "472dd2f7b4076b2d"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 97485,
+      "sha": "46ea9099fbaa24c2"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 33165,
+      "sha": "2fde9c6add5e6fe2"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13484,
+      "sha": "3147a980039887ac"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 22893,
+      "sha": "763cc6cf02c84f30"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13293,
+      "sha": "2ab7d02bc2bafa66"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12045,
+      "sha": "1847934dc6bb142b"
+    },
+    {
+      "path": "audio/w-count.mp3",
+      "bytes": 9452,
+      "sha": "951df2bf8df758c4"
+    },
+    {
+      "path": "audio/w-lightning.mp3",
+      "bytes": 10604,
+      "sha": "d0e3e44f4296d0d0"
+    },
+    {
+      "path": "audio/w-sound.mp3",
+      "bytes": 10460,
+      "sha": "22bb284f5b3332f9"
+    },
+    {
+      "path": "audio/w-spark.mp3",
+      "bytes": 10172,
+      "sha": "d99bd4dddf23aee9"
+    },
+    {
+      "path": "audio/w-storm.mp3",
+      "bytes": 10604,
+      "sha": "784bce337f127cc0"
+    },
+    {
+      "path": "audio/w-thunder.mp3",
+      "bytes": 10892,
+      "sha": "10a0aa46dc6fd0e4"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 12662,
+      "sha": "23c30d5bc962c63d"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 11420,
+      "sha": "40828fb0b9c805f7"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 10652,
+      "sha": "4dc33658fbc0b0d3"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 16172,
+      "sha": "8cac5ad600cc7d6b"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16580,
+      "sha": "fb20010b79fd9656"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 25408,
+      "sha": "b466d9e119b6f894"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 15148,
+      "sha": "03335152ed0f2dda"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5321,
+      "sha": "12bab119f1e916d4"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

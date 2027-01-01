@@ -1,0 +1,648 @@
+{
+ "id": "s-bats",
+ "pack": "lib-s-bats",
+ "title": "Seeing with Sound",
+ "titleVi": "Nhìn bằng âm thanh",
+ "emoji": "🦇",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Do not be afraid of what you do not know. Learn about it, but never touch wild bats.",
+  "vi": "Đừng sợ điều mình chưa hiểu. Hãy tìm hiểu, nhưng đừng bao giờ chạm vào dơi.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "bat",
+   "vi": "con dơi",
+   "img": "🦇",
+   "audio": "audio/w-bat.mp3"
+  },
+  {
+   "word": "wing",
+   "vi": "cánh",
+   "img": "🪽",
+   "audio": "audio/w-wing.mp3"
+  },
+  {
+   "word": "echo",
+   "vi": "tiếng vang",
+   "img": "📣",
+   "audio": "audio/w-echo.mp3"
+  },
+  {
+   "word": "insect",
+   "vi": "côn trùng",
+   "img": "🦟",
+   "audio": "audio/w-insect.mp3"
+  },
+  {
+   "word": "moth",
+   "vi": "bướm đêm",
+   "img": "🦋",
+   "audio": "audio/w-moth.mp3"
+  },
+  {
+   "word": "flower",
+   "vi": "bông hoa",
+   "img": "🌸",
+   "audio": "audio/w-flower.mp3"
+  },
+  {
+   "word": "durian",
+   "vi": "sầu riêng",
+   "img": "🍈",
+   "audio": "audio/w-durian.mp3"
+  },
+  {
+   "word": "blind",
+   "vi": "mù",
+   "img": "🙈",
+   "audio": "audio/w-blind.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "cave",
+   "art": "🦇 🛏️ 😱 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One warm night, Na was reading in bed at Grandpa's house.",
+     "vi": "Một đêm ấm, Na đang nằm đọc truyện ở nhà ông.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Something dark flew in through the window. It had wings!",
+     "vi": "Một vật đen sì bay vọt qua cửa sổ. Nó có cánh!",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A bat!\" she screamed, and she dived under her blanket.",
+     "vi": "\"Dơi!\" cô bé hét toáng rồi chui tọt vào chăn.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa! Help! It will bite me and live in my hair!\"",
+     "vi": "\"Ông ơi! Cứu cháu! Nó cắn cháu rồi làm tổ trên tóc cháu mất!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa came in slowly, holding a cup of tea.",
+     "vi": "Ông thong thả bước vào, tay cầm chén trà.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In your hair?\" he said. \"Your hair is not that nice.\"",
+     "vi": "\"Làm tổ trên tóc à?\" ông nói. \"Tóc cháu chưa đẹp đến thế đâu.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It isn't funny!\" said the blanket.",
+     "vi": "\"Ông đừng đùa nữa!\" cái chăn kêu lên.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All right,\" said Grandpa. \"Stay still, and watch what it does.\"",
+     "vi": "\"Được rồi,\" ông nói. \"Cháu nằm yên, xem nó làm gì nhé.\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "💡 🪟 🌀 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa switched off the lamp and opened the window wide.",
+     "vi": "Ông tắt đèn và mở toang cửa sổ.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he closed the bedroom door and sat quietly on a chair.",
+     "vi": "Rồi ông đóng cửa buồng, ngồi lặng lẽ trên ghế.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We don't chase it,\" he whispered. \"We just give it a way out.\"",
+     "vi": "\"Mình không đuổi,\" ông thì thầm. \"Chỉ chừa cho nó một lối ra.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Na peeked out. The bat flew round and round the dark room.",
+     "vi": "Na hé mắt. Con dơi lượn vòng vòng trong căn phòng tối.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It passed the fan, the lamp and Grandpa's long nose.",
+     "vi": "Nó lướt qua cái quạt, cây đèn và cái mũi cao của ông.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It did not hit anything. Then, whoosh, it was gone.",
+     "vi": "Nó chẳng va vào đâu cả. Rồi vèo một cái, nó đi mất.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Na sat up. \"It's so dark. Why didn't it hit the fan?\"",
+     "vi": "Na ngồi dậy. \"Tối thế này, sao nó không đụng vào quạt hả ông?\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good question,\" said Grandpa. \"Tomorrow, we will try something.\"",
+     "vi": "\"Hỏi hay đấy,\" ông bảo. \"Mai ông cháu mình thử một trò.\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "👏 🙈 🏚️ ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Grandpa tied a cloth over Na's eyes.",
+     "vi": "Sáng hôm sau, ông lấy khăn bịt mắt Na lại.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He led her into the empty store room. \"Now clap,\" he said.",
+     "vi": "Ông dắt cháu vào nhà kho trống. \"Giờ vỗ tay đi,\" ông bảo.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Clap! The sound came back at once, loud and sharp.",
+     "vi": "Bốp! Tiếng vỗ dội lại ngay, to và đanh.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he led her into the open yard. \"Clap again.\"",
+     "vi": "Rồi ông dắt cháu ra giữa sân rộng. \"Vỗ lại xem.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Clap! This time, the sound just flew away.",
+     "vi": "Bốp! Lần này, âm thanh cứ thế bay đi mất.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It's different!\" said Na. \"The room has an echo.\"",
+     "vi": "\"Khác hẳn ông ạ!\" Na nói. \"Trong kho thì có tiếng vang.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes,\" said Grandpa. \"The sound hits a wall and comes back.\"",
+     "vi": "\"Đúng,\" ông nói. \"Âm thanh đập vào tường rồi quay lại.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Na clapped near the wall and then walked into a basket.",
+     "vi": "Na vỗ tay cạnh bức tường, rồi vấp ngay vào cái thúng.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My ears need more practice,\" she said.",
+     "vi": "\"Tai cháu còn phải tập nhiều,\" cô bé nói.",
+     "audio": "audio/l25.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "📦 🔊 🦇 👩‍🔬 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, a scientist, Ms. Mai, came over.",
+     "vi": "Chiều tối, một nhà khoa học tên Mai ghé qua.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She was studying the bats in the nearby caves.",
+     "vi": "Cô đang nghiên cứu đàn dơi trong các hang gần đó.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many small bats shout all the time when they fly,\" she said.",
+     "vi": "\"Nhiều loài dơi nhỏ vừa bay vừa hét liên tục,\" cô nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't hear anything,\" said Na. She listened very hard.",
+     "vi": "\"Cháu có nghe gì đâu ạ,\" Na nói. Cô bé căng tai hết cỡ.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Their voices are too high for our ears,\" said Ms. Mai.",
+     "vi": "\"Giọng chúng cao quá, tai người không nghe được,\" cô Mai đáp.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She turned on a little black box. Tick, tick, tick!",
+     "vi": "Cô bật một cái hộp đen nhỏ. Tách, tách, tách!",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This box changes their calls into sounds we can hear.\"",
+     "vi": "\"Hộp này đổi tiếng dơi thành âm thanh tai mình nghe được.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The echo tells a bat how near things are.\"",
+     "vi": "\"Tiếng vang cho dơi biết đồ vật ở gần hay xa.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So it sees with sound!\" said Na, amazed.",
+     "vi": "\"Thế là nó nhìn bằng âm thanh!\" Na trầm trồ.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🦟 🦋 🌙 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Late at night, the ticking became very fast.",
+     "vi": "Đến khuya, tiếng tách tách bỗng dồn dập.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is chasing an insect,\" whispered Ms. Mai.",
+     "vi": "\"Nó đang đuổi côn trùng đấy,\" cô Mai thì thầm.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many bats eat mosquitoes all night,\" she said.",
+     "vi": "\"Nhiều loài dơi ăn muỗi suốt đêm,\" cô nói.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good!\" said Na, slapping her leg. \"Eat this one first!\"",
+     "vi": "\"Hay quá!\" Na đập đét vào chân. \"Ăn con này trước đi!\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A pale moth flew by, and the bat turned after it.",
+     "vi": "Một con bướm đêm nhạt màu bay ngang, con dơi ngoặt theo.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, the moth folded its wings and dropped like a stone.",
+     "vi": "Đột nhiên, con bướm cụp cánh, rơi thẳng như hòn đá.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bat flew right over its head.",
+     "vi": "Con dơi vụt qua ngay trên đầu nó.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some moths can hear bats coming,\" said Ms. Mai.",
+     "vi": "\"Có loài bướm đêm nghe được tiếng dơi đang tới,\" cô Mai nói.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Run, little moth!\" said Na. Then she stopped. \"Poor hungry bat.\"",
+     "vi": "\"Chạy đi, bướm ơi!\" Na reo. Rồi em khựng lại. \"Mà dơi đói cũng tội.\"",
+     "audio": "audio/l43.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🌸 🦇 🍈 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa took Na to see his old durian trees.",
+     "vi": "Ông dẫn Na đi xem mấy cây sầu riêng già của ông.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Big bunches of pale flowers had opened in the evening.",
+     "vi": "Từng chùm hoa trắng ngà nở rộ từ chiều tối.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A bat with a long nose landed and licked a flower.",
+     "vi": "Một con dơi mõm dài đậu xuống liếm mật hoa.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look! He is drinking!\" said Na.",
+     "vi": "\"Ông nhìn kìa! Nó đang uống!\" Na nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is a cave nectar bat,\" said Ms. Mai. \"He loves sweet nectar.\"",
+     "vi": "\"Đây là dơi ăn mật hoa sống trong hang,\" cô Mai nói. \"Nó mê mật ngọt.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He finds flowers mostly with his eyes and nose,\" she added.",
+     "vi": "\"Nó tìm hoa chủ yếu bằng mắt và mũi,\" cô nói thêm.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He carries pollen away on his head.\"",
+     "vi": "\"Phấn hoa dính lên đầu, rồi nó mang sang hoa khác.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then the flowers can grow into fruit,\" said Grandpa.",
+     "vi": "\"Nhờ thế hoa mới đậu quả,\" ông nói.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No bats, no durian!\" cried Na. \"Well, far fewer,\" said Grandpa.",
+     "vi": "\"Không dơi, không sầu riêng!\" Na reo. \"Ừ, ít đi nhiều,\" ông nói.",
+     "audio": "audio/l52.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🙈 💇 🪽 🚫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"So bats are blind, but they are clever,\" said Na.",
+     "vi": "\"Vậy là dơi bị mù nhưng thông minh ạ,\" Na nói.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bats are not blind,\" said Ms. Mai. \"All kinds can see.\"",
+     "vi": "\"Dơi không mù đâu,\" cô Mai nói. \"Loài nào cũng nhìn được.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But will they get stuck in my hair?\" asked Na.",
+     "vi": "\"Nhưng chúng có vướng vào tóc cháu không ạ?\" Na hỏi.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is an old story,\" said Ms. Mai. \"They are very good at not hitting things.\"",
+     "vi": "\"Chuyện đồn xưa thôi,\" cô Mai đáp. \"Chúng né vật cản giỏi lắm.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A bat wing is skin over very long finger bones.\"",
+     "vi": "\"Cánh dơi là lớp da căng trên những xương ngón tay rất dài.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are the only mammals that can really fly.\"",
+     "vi": "\"Chúng là loài thú duy nhất biết bay thật sự.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I hold one?\" asked Na, holding out her hand.",
+     "vi": "\"Cháu cầm một con được không ạ?\" Na chìa tay ra.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never,\" said Ms. Mai firmly. \"Wild bats can carry diseases.\"",
+     "vi": "\"Tuyệt đối không,\" cô Mai nghiêm giọng. \"Dơi hoang có thể mang bệnh.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If you find one, don't touch it. Tell an adult.\"",
+     "vi": "\"Gặp dơi thì đừng chạm vào. Hãy báo người lớn.\"",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "🏫 🍈 🦇 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At school, her friend Bin said, \"Bats are monsters!\"",
+     "vi": "Ở lớp, bạn Bin của Na bảo: \"Dơi là quái vật!\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you like durian?\" asked Na.",
+     "vi": "\"Cậu có thích sầu riêng không?\" Na hỏi.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I love it!\" said Bin.",
+     "vi": "\"Mê luôn!\" Bin đáp.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then say thank you to a monster,\" said Na with a grin.",
+     "vi": "\"Thế thì cảm ơn quái vật đi,\" Na cười toe.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the durian season came, Grandpa opened a big yellow fruit.",
+     "vi": "Đến mùa sầu riêng, ông bổ một quả to vàng ruộm.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The smell filled the yard. Na took the sweetest piece.",
+     "vi": "Hương thơm lừng khắp sân. Na lấy múi ngon nhất.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, a small bat flew across the evening sky.",
+     "vi": "Đúng lúc ấy, một con dơi nhỏ chao qua bầu trời chiều.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Na did not hide. She lifted her durian high.",
+     "vi": "Na không trốn nữa. Cô bé giơ cao múi sầu riêng.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thank you, night sky!\" she said softly. \"Thank you, bats!\"",
+     "vi": "\"Cảm ơn trời đêm!\" em khẽ nói. \"Cảm ơn các bạn dơi!\"",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-bats-q1",
+   "type": "choice",
+   "prompt": "What did Grandpa do to help the bat leave?",
+   "promptVi": "Ông làm gì để con dơi bay ra?",
+   "img": "🪟",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He chased it with a broom."
+    },
+    {
+     "text": "He switched off the lamp and opened the window."
+    },
+    {
+     "text": "He caught it with his hands."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-bats-q2",
+   "type": "choice",
+   "prompt": "How do many small bats find things in the dark?",
+   "promptVi": "Nhiều loài dơi nhỏ tìm đồ vật trong tối bằng cách nào?",
+   "img": "📣",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "They feel everything with their wings."
+    },
+    {
+     "text": "They listen to the echoes of their calls."
+    },
+    {
+     "text": "They carry a light."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-bats-q3",
+   "type": "choice",
+   "prompt": "What did the moth do to escape?",
+   "promptVi": "Con bướm đêm làm gì để thoát?",
+   "img": "🦋",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It dropped down fast."
+    },
+    {
+     "text": "It bit the bat."
+    },
+    {
+     "text": "It hid in Na's hair."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-bats-q4",
+   "type": "choice",
+   "prompt": "Why are cave nectar bats good for durian trees?",
+   "promptVi": "Vì sao dơi ăn mật hoa có ích cho sầu riêng?",
+   "img": "🌸",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "They eat the old leaves."
+    },
+    {
+     "text": "They water the trees."
+    },
+    {
+     "text": "They carry pollen from flower to flower."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-bats-q5",
+   "type": "choice",
+   "prompt": "Why did Na thank the bats at the end?",
+   "promptVi": "Vì sao cuối truyện Na cảm ơn loài dơi?",
+   "img": "🍈",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They brought her a present."
+    },
+    {
+     "text": "They did her homework."
+    },
+    {
+     "text": "They help give us durian."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

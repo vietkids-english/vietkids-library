@@ -1,0 +1,143 @@
+{
+  "id": "lib-wh-sleep",
+  "strand": "A",
+  "level": "k",
+  "title": "Why Do We Sleep?",
+  "titleVi": "Vì sao chúng ta phải ngủ?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-sleep",
+  "bytes": 365293,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 499,
+      "sha": "132b6d534df0f5ff"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 14733,
+      "sha": "8cec93253ffa421a"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19149,
+      "sha": "f80a3c89b46dd40f"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 27213,
+      "sha": "c4fef37c5d8873ea"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 21165,
+      "sha": "eb7bc2c7cb90fe45"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 12141,
+      "sha": "0618baa9a98be81d"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 28077,
+      "sha": "4e783c51e6b23ddf"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 29133,
+      "sha": "5d5ad93da7425d31"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14829,
+      "sha": "6f1547fdab3df5d9"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11565,
+      "sha": "cf0b2c7174565a69"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13677,
+      "sha": "a11349bd97fc7254"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11565,
+      "sha": "fb0014f3e50f96ac"
+    },
+    {
+      "path": "audio/w-bed.mp3",
+      "bytes": 9884,
+      "sha": "6fd456f8d4d1ea8f"
+    },
+    {
+      "path": "audio/w-brain.mp3",
+      "bytes": 10604,
+      "sha": "5042e780fd428760"
+    },
+    {
+      "path": "audio/w-grow.mp3",
+      "bytes": 10748,
+      "sha": "3b9487af82ba3df8"
+    },
+    {
+      "path": "audio/w-sleep.mp3",
+      "bytes": 10748,
+      "sha": "7f86f4decc2d411a"
+    },
+    {
+      "path": "audio/w-tummy.mp3",
+      "bytes": 8876,
+      "sha": "1c1fe669efe1b812"
+    },
+    {
+      "path": "audio/w-yawn.mp3",
+      "bytes": 10172,
+      "sha": "78de3f90e39acd52"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 16810,
+      "sha": "d2f7dd91690f7cb5"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20384,
+      "sha": "c587d159ffbca0c6"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19092,
+      "sha": "40a9dd71c2c77603"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15314,
+      "sha": "8a9fbfcd7ee27d01"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 11000,
+      "sha": "1adc38c5adbb213c"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 13850,
+      "sha": "66f6b0da52bd2759"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4065,
+      "sha": "93d41f2c7916a486"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

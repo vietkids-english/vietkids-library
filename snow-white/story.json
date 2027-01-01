@@ -1,0 +1,472 @@
+{
+ "id": "snow-white",
+ "pack": "lib-snow-white",
+ "title": "Snow White",
+ "titleVi": "Nàng Bạch Tuyết",
+ "emoji": "🍎",
+ "level": "g3",
+ "origin": "Brothers Grimm (1812)",
+ "originVi": "Truyện cổ Grimm (1812)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A kind heart finds good friends.",
+  "vi": "Người có lòng tốt sẽ gặp bạn tốt.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "queen",
+   "vi": "hoàng hậu",
+   "img": "👸",
+   "audio": "audio/w-queen.mp3"
+  },
+  {
+   "word": "mirror",
+   "vi": "chiếc gương",
+   "img": "✨",
+   "audio": "audio/w-mirror.mp3"
+  },
+  {
+   "word": "hunter",
+   "vi": "thợ săn",
+   "img": "🏹",
+   "audio": "audio/w-hunter.mp3"
+  },
+  {
+   "word": "forest",
+   "vi": "khu rừng",
+   "img": "🌲",
+   "audio": "audio/w-forest.mp3"
+  },
+  {
+   "word": "dwarf",
+   "vi": "chú lùn",
+   "img": "⛏️",
+   "audio": "audio/w-dwarf.mp3"
+  },
+  {
+   "word": "apple",
+   "vi": "quả táo",
+   "img": "🍎",
+   "audio": "audio/w-apple.mp3"
+  },
+  {
+   "word": "glass",
+   "vi": "thủy tinh",
+   "img": "💎",
+   "audio": "audio/w-glass.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "👸 ✨ 🏰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Snow White is a princess with long black hair.",
+     "vi": "Bạch Tuyết là một nàng công chúa có mái tóc đen dài.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her new mother is the Queen, and the Queen has a magic mirror.",
+     "vi": "Mẹ kế của nàng là hoàng hậu, và hoàng hậu có một chiếc gương thần.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every morning, the Queen asks, \"Mirror, mirror, who is the most beautiful?\"",
+     "vi": "Sáng nào hoàng hậu cũng hỏi: \"Gương kia, gương hỡi, ai là người đẹp nhất?\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are, my Queen,\" says the mirror.",
+     "vi": "\"Tâu hoàng hậu, chính là Người ạ,\" gương đáp.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Snow White is kind, and she feeds the birds at the window.",
+     "vi": "Bạch Tuyết hiền lành, ngày ngày nàng cho chim ăn bên cửa sổ.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sings to the old cat too.",
+     "vi": "Nàng còn hát cho bác mèo già nghe.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏹 🌲 🏃‍♀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One morning, the Queen asks her mirror again.",
+     "vi": "Một sáng nọ, hoàng hậu lại hỏi gương.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Snow White is the most beautiful now,\" says the mirror.",
+     "vi": "\"Bây giờ Bạch Tuyết là người đẹp nhất,\" gương đáp.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Queen is so angry that her crown shakes.",
+     "vi": "Hoàng hậu giận đến nỗi vương miện rung bần bật.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take that girl away!\" she tells a hunter.",
+     "vi": "\"Đem con bé đi!\" mụ bảo người thợ săn.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hunter takes Snow White into the forest.",
+     "vi": "Người thợ săn dẫn Bạch Tuyết vào rừng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But he cannot hurt such a kind girl.",
+     "vi": "Nhưng bác không nỡ làm hại cô gái hiền lành.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Run!\" he says. \"Run, and do not come back!\"",
+     "vi": "\"Chạy đi!\" bác bảo. \"Chạy đi, và đừng quay lại!\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So Snow White runs and runs.",
+     "vi": "Thế là Bạch Tuyết chạy mãi, chạy mãi.",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏠 🛏️ 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "She finds a little house behind the tall trees.",
+     "vi": "Nàng thấy một ngôi nhà nhỏ sau những thân cây cao.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Knock, knock! Nobody answers, so she opens the door.",
+     "vi": "Cộc, cộc! Không ai trả lời, nàng bèn mở cửa.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside, there are seven little chairs and seven little beds.",
+     "vi": "Trong nhà có bảy chiếc ghế nhỏ và bảy chiếc giường nhỏ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She sits on a chair. \"Too small!\" she says.",
+     "vi": "Nàng ngồi thử một chiếc ghế. \"Bé quá!\" nàng nói.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She tries one bed. \"Too short!\"",
+     "vi": "Nàng nằm thử một chiếc giường. \"Ngắn quá!\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She tries another bed. \"Too short!\"",
+     "vi": "Nàng thử chiếc khác. \"Vẫn ngắn quá!\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she lies across three beds. \"Just right!\"",
+     "vi": "Rồi nàng nằm ngang ba chiếc giường. \"Vừa khít!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon she is fast asleep, with her shoes still on.",
+     "vi": "Chẳng mấy chốc nàng ngủ say, chân còn đi nguyên giày.",
+     "audio": "audio/l22.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "⛏️ 🍲 🚪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At night, seven dwarfs come home from work.",
+     "vi": "Tối đến, bảy chú lùn đi làm về.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is in my bed?\" asks one. \"And in my bed? And mine?\"",
+     "vi": "\"Ai nằm giường tôi?\" một chú hỏi. \"Cả giường tôi? Cả giường tôi nữa?\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Snow White wakes up and tells them her sad story.",
+     "vi": "Bạch Tuyết tỉnh dậy và kể câu chuyện buồn của mình.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stay with us,\" they say. \"Can you make soup?\"",
+     "vi": "\"Ở lại với bọn ta,\" các chú nói. \"Cô biết nấu súp không?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, I can!\" she says with a smile.",
+     "vi": "\"Cháu biết ạ!\" nàng mỉm cười đáp.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, the oldest dwarf puts on his grey cap.",
+     "vi": "Sáng ra, chú lùn già nhất đội chiếc mũ xám lên.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Queen is clever,\" he says. \"Do not open the door!\"",
+     "vi": "\"Mụ hoàng hậu ranh ma lắm,\" chú dặn. \"Đừng mở cửa nhé!\"",
+     "audio": "audio/l29.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🍎 👵 😵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "But the mirror tells the Queen everything.",
+     "vi": "Nhưng chiếc gương kể hết cho hoàng hậu nghe.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She puts on an old black shawl and carries a basket.",
+     "vi": "Mụ choàng tấm khăn đen cũ kỹ và xách theo một cái giỏ.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Knock, knock! \"Red apples! Sweet red apples!\"",
+     "vi": "Cộc, cộc! \"Táo đỏ đây! Táo đỏ ngọt đây!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I cannot open the door,\" says Snow White.",
+     "vi": "\"Cháu không được mở cửa đâu,\" Bạch Tuyết nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then open the window, my dear,\" says the old woman.",
+     "vi": "\"Thế thì mở cửa sổ ra, cháu yêu,\" bà già bảo.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The apple is so red and so round.",
+     "vi": "Quả táo mới đỏ và tròn làm sao.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Snow White takes one bite, and down she falls.",
+     "vi": "Bạch Tuyết cắn một miếng, thế là ngã lăn ra.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "💎 🤴 💍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sad dwarfs put her in a glass box.",
+     "vi": "Các chú lùn buồn bã đặt nàng vào hộp kính.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A prince comes by and takes her home.",
+     "vi": "Một chàng hoàng tử đi qua, đưa nàng về.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! One of his men trips on a root.",
+     "vi": "Bịch! Một người hầu vấp phải rễ cây.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The piece of apple jumps out of her mouth!",
+     "vi": "Miếng táo văng ra khỏi miệng nàng!",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Snow White opens her eyes. \"Is it time to make soup?\"",
+     "vi": "Bạch Tuyết mở mắt: \"Đến giờ nấu súp rồi ạ?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon they marry, and the dwarfs dance all night.",
+     "vi": "Ít lâu sau họ cưới nhau, các chú lùn nhảy suốt đêm.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Queen asks her mirror once more.",
+     "vi": "Hoàng hậu lại hỏi gương lần nữa.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Snow White!\" says the mirror, and then it breaks.",
+     "vi": "\"Bạch Tuyết!\" gương đáp, rồi vỡ tan.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "snow-white-q1",
+   "type": "choice",
+   "prompt": "Who tells Snow White to run?",
+   "promptVi": "Ai bảo Bạch Tuyết chạy đi?",
+   "img": "🏹",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The prince."
+    },
+    {
+     "text": "The hunter."
+    },
+    {
+     "text": "The mirror."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "snow-white-q2",
+   "type": "choice",
+   "prompt": "Where does Snow White sleep in the little house?",
+   "promptVi": "Bạch Tuyết ngủ ở đâu trong ngôi nhà nhỏ?",
+   "img": "🛏️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Across three beds."
+    },
+    {
+     "text": "On the table."
+    },
+    {
+     "text": "Under a chair."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "snow-white-q3",
+   "type": "choice",
+   "prompt": "What do the dwarfs tell her?",
+   "promptVi": "Các chú lùn dặn nàng điều gì?",
+   "img": "🚪",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Do not open the door."
+    },
+    {
+     "text": "Do not sing to the birds."
+    },
+    {
+     "text": "Do not make soup."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "snow-white-q4",
+   "type": "choice",
+   "prompt": "How does Snow White wake up?",
+   "promptVi": "Bạch Tuyết tỉnh dậy nhờ đâu?",
+   "img": "💎",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A man trips and the apple jumps out."
+    },
+    {
+     "text": "The Queen gives her water."
+    },
+    {
+     "text": "A bird sings in her ear."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "snow-white-q5",
+   "type": "choice",
+   "prompt": "Why is the Queen angry with Snow White?",
+   "promptVi": "Vì sao hoàng hậu giận Bạch Tuyết?",
+   "img": "👸",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Snow White eats her breakfast."
+    },
+    {
+     "text": "Snow White takes her crown."
+    },
+    {
+     "text": "Snow White is more beautiful than her."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

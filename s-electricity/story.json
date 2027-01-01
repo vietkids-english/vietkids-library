@@ -1,0 +1,666 @@
+{
+ "id": "s-electricity",
+ "pack": "lib-s-electricity",
+ "title": "Where Does Electricity Come From?",
+ "titleVi": "Điện từ đâu đến?",
+ "emoji": "⚡",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Electricity helps us every day. Use it carefully, and do not waste it.",
+  "vi": "Điện giúp ta mỗi ngày. Hãy dùng cẩn thận và đừng lãng phí.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "electricity",
+   "vi": "điện",
+   "img": "⚡",
+   "audio": "audio/w-electricity.mp3"
+  },
+  {
+   "word": "candle",
+   "vi": "cây nến",
+   "img": "🕯️",
+   "audio": "audio/w-candle.mp3"
+  },
+  {
+   "word": "battery",
+   "vi": "pin",
+   "img": "🔋",
+   "audio": "audio/w-battery.mp3"
+  },
+  {
+   "word": "wire",
+   "vi": "dây điện",
+   "img": "➰",
+   "audio": "audio/w-wire.mp3"
+  },
+  {
+   "word": "bulb",
+   "vi": "bóng đèn",
+   "img": "💡",
+   "audio": "audio/w-bulb.mp3"
+  },
+  {
+   "word": "circuit",
+   "vi": "mạch điện",
+   "img": "🔁",
+   "audio": "audio/w-circuit.mp3"
+  },
+  {
+   "word": "switch",
+   "vi": "công tắc",
+   "img": "🔘",
+   "audio": "audio/w-switch.mp3"
+  },
+  {
+   "word": "socket",
+   "vi": "ổ cắm",
+   "img": "🔌",
+   "audio": "audio/w-socket.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "⛈️ 🌀 😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One night, a big storm came.",
+     "vi": "Một đêm, cơn bão lớn kéo đến.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam was watching a cartoon. Mia was drawing a very fat cat.",
+     "vi": "Nam đang xem hoạt hình. Mia đang vẽ một con mèo béo ú.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, click! Everything went black.",
+     "vi": "Bỗng nhiên, tách! Mọi thứ tối om.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The television stopped. The fan slowly stopped too.",
+     "vi": "Ti vi tắt. Quạt cũng quay chậm dần rồi đứng im.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who turned off the world?\" cried Mia.",
+     "vi": "\"Ai tắt cả thế giới rồi?\" Mia kêu.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam stood up to find her. Bump! Their heads met.",
+     "vi": "Nam đứng dậy tìm em. Cốp! Hai cái đầu đụng nhau.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ouch! That is my head!\" said Mia.",
+     "vi": "\"Ui da! Đầu em đấy!\" Mia nói.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is my head too!\" said Nam.",
+     "vi": "\"Cũng là đầu anh đấy!\" Nam đáp.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa walked in and stepped on a toy duck. Squeak!",
+     "vi": "Rồi ông bước vào và giẫm phải con vịt đồ chơi. Chít!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sit still, everybody,\" said Grandpa. \"It is only a power cut.\"",
+     "vi": "\"Cả nhà ngồi yên,\" ông nói. \"Chỉ là mất điện thôi.\"",
+     "audio": "audio/l10.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🕯️ 🚿 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa lit a candle and put it on a plate, far from the curtains.",
+     "vi": "Ông thắp nến, đặt lên đĩa, để xa rèm cửa.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The small yellow light danced on the wall.",
+     "vi": "Đốm sáng vàng nhảy múa trên tường.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa,\" said Nam, \"where did the electricity go?\"",
+     "vi": "\"Ông ơi,\" Nam hỏi, \"điện đi đâu mất rồi ạ?\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe it went to bed,\" said Mia.",
+     "vi": "\"Chắc điện đi ngủ rồi,\" Mia nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa smiled. \"Think about water in a pipe,\" he said.",
+     "vi": "Ông mỉm cười. \"Cháu thử nghĩ đến nước trong ống,\" ông bảo.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Water moves along the pipe and does work for us.\"",
+     "vi": "\"Nước chảy theo ống và làm việc giúp ta.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Electricity moves along a wire. But it needs a loop.\"",
+     "vi": "\"Điện chạy theo dây dẫn. Nhưng nó cần một vòng kín.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A road to go, and a road to come back.\"",
+     "vi": "\"Nó cần đường đi và cả đường về.\"",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🔋 ➰ 💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Grandpa opened a drawer. He found an old battery and some wire.",
+     "vi": "Ông mở ngăn kéo, tìm được một cục pin cũ và ít dây điện.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He also had a tiny torch bulb.",
+     "vi": "Ông còn có một bóng đèn pin bé xíu.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A battery keeps a little electricity ready,\" he said.",
+     "vi": "\"Pin giữ sẵn một chút điện,\" ông nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam held one end of a wire on the top of the battery.",
+     "vi": "Nam giữ một đầu dây lên đỉnh cục pin.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The other end touched the bulb. Nothing happened.",
+     "vi": "Cậu đặt đầu kia vào bóng đèn. Chẳng có gì xảy ra.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Light, please!\" said Mia to the bulb. It did not listen.",
+     "vi": "\"Sáng đi mà!\" Mia năn nỉ bóng đèn. Nó chẳng nghe.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it broken?\" asked Nam.",
+     "vi": "\"Nó hỏng rồi ạ?\" Nam hỏi.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look again,\" said Grandpa. \"Where is the road back to the battery?\"",
+     "vi": "\"Nhìn lại xem,\" ông nói. \"Đường về cục pin đâu?\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looked, and looked, and then his eyes opened wide.",
+     "vi": "Nam nhìn mãi, rồi mắt cậu tròn xoe.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🔁 💡 🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam took a second wire. He joined the bulb to the bottom of the battery.",
+     "vi": "Cậu lấy sợi dây thứ hai, nối bóng đèn với đáy pin.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiny bulb began to shine!",
+     "vi": "Bóng đèn tí hon sáng lên!",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It works! It works!\" shouted Nam.",
+     "vi": "\"Sáng rồi! Sáng rồi!\" Nam reo.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia clapped so hard that the candle shook.",
+     "vi": "Mia vỗ tay mạnh đến nỗi ngọn nến rung rinh.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now the road is a full circle,\" said Grandpa. \"It is called a circuit.\"",
+     "vi": "\"Giờ con đường là một vòng kín,\" ông nói. \"Người ta gọi là mạch điện.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia pulled one wire away, then put it back.",
+     "vi": "Mia rút một sợi dây ra, rồi gắn lại.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Off, on, off, on. She could not stop.",
+     "vi": "Tắt, bật, tắt, bật. Cô bé nghịch không ngừng.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are a switch,\" said Grandpa. \"A switch opens and closes the road.\"",
+     "vi": "\"Cháu là công tắc đấy,\" ông bảo. \"Công tắc làm con đường hở hoặc kín.\"",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🌊 🌬️ ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"But who fills the wires in our house?\" asked Nam.",
+     "vi": "\"Thế ai đưa điện vào dây nhà mình ạ?\" Nam hỏi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Big power stations,\" said Grandpa.",
+     "vi": "\"Các nhà máy điện lớn,\" ông đáp.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In Hoa Binh, there is a huge dam on the Da River.\"",
+     "vi": "\"Ở Hoa Binh có một con đập khổng lồ trên sông Da.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Water rushes down and turns great wheels, round and round.\"",
+     "vi": "\"Nước đổ xuống, làm quay những bánh xe lớn, vòng này qua vòng khác.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The wheels turn machines, and the machines make electricity.\"",
+     "vi": "\"Bánh xe làm quay máy, và máy làm ra điện.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some places use the wind. Some use sunlight or burn coal.\"",
+     "vi": "\"Có nơi dùng gió. Có nơi dùng nắng hoặc đốt than.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then the electricity travels along high wires to our town.\"",
+     "vi": "\"Rồi điện đi theo những đường dây cao về thị trấn.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is a very long road!\" said Mia.",
+     "vi": "\"Đường xa ơi là xa!\" Mia nói.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. Tonight, the storm has broken that road somewhere.\"",
+     "vi": "\"Ừ. Tối nay chắc bão làm đứt đường ấy ở đâu đó rồi.\"",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "home",
+   "art": "🥄 🥢 💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nam made a gap in his circuit. \"Let's test things!\" he said.",
+     "vi": "Nam để một chỗ hở trong mạch. \"Mình thử đồ vật đi!\" cậu nói.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He put a metal spoon across the gap. The bulb shone.",
+     "vi": "Cậu đặt chiếc thìa kim loại nối chỗ hở. Đèn sáng.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia tried a dry wooden chopstick. The bulb stayed dark.",
+     "vi": "Mia thử chiếc đũa gỗ khô. Đèn vẫn tối.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Metal lets electricity pass,\" said Grandpa. \"Dry wood does not.\"",
+     "vi": "\"Kim loại cho điện đi qua,\" ông nói. \"Gỗ khô thì không.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Next, Mia tried a biscuit.",
+     "vi": "Tiếp theo, Mia thử một cái bánh quy.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The bulb stayed dark, so she ate the biscuit.",
+     "vi": "Đèn không sáng, thế là cô bé ăn luôn cái bánh.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Listen,\" said Grandpa seriously. \"Never join a battery's two ends with just a wire.\"",
+     "vi": "\"Nghe này,\" ông nghiêm giọng. \"Đừng bao giờ chỉ dùng dây nối thẳng hai đầu pin.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The wire gets hot.\"",
+     "vi": "\"Dây sẽ nóng ran lên.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Test things only with grown-ups.\"",
+     "vi": "\"Muốn thử gì cũng phải có người lớn.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never put anything into a socket.\"",
+     "vi": "\"Tuyệt đối không chọc thứ gì vào ổ cắm.\"",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "home",
+   "art": "⚠️ 🔌 👷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why not, Grandpa?\" asked Mia.",
+     "vi": "\"Sao lại không được ạ?\" Mia hỏi.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The electricity in a socket is much stronger than in this battery.\"",
+     "vi": "\"Điện trong ổ cắm mạnh hơn điện trong cục pin này rất nhiều.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It can hurt you badly, or even kill.\"",
+     "vi": "\"Nó có thể làm cháu bị thương rất nặng, thậm chí chết người.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Water can carry it too, so keep wet hands away.\"",
+     "vi": "\"Nước cũng dẫn điện, nên tay ướt chớ lại gần.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And if you see a fallen wire, stay far away and tell an adult.\"",
+     "vi": "\"Thấy dây điện đứt rơi xuống thì tránh thật xa và báo người lớn.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked at her hands. Then she hid them behind her back.",
+     "vi": "Mia nhìn hai bàn tay. Rồi giấu luôn ra sau lưng.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look!\" said Nam at the window.",
+     "vi": "\"Kìa!\" Nam đứng bên cửa sổ kêu lên.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A worker was high up on a pole in the rain.",
+     "vi": "Một chú thợ điện đang ở tít trên cột giữa trời mưa.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He is fixing our road,\" whispered Mia. She waved to him.",
+     "vi": "\"Chú ấy đang sửa đường cho nhà mình,\" Mia thì thầm. Cô bé vẫy tay.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "home",
+   "art": "💡 🕯️ 😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "All at once, the lights came on. The fan began to turn.",
+     "vi": "Bỗng đèn bật sáng. Quạt bắt đầu quay.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hooray!\" shouted everyone.",
+     "vi": "\"Hoan hô!\" cả nhà reo.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The television started to talk very loudly.",
+     "vi": "Ti vi bắt đầu nói oang oang.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam looked at the candle, then at Grandpa.",
+     "vi": "Nam nhìn cây nến, rồi nhìn ông.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandpa, can we sit like before for ten more minutes?\"",
+     "vi": "\"Ông ơi, mình ngồi như lúc nãy thêm mười phút được không ạ?\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"With the candle and a story?\" asked Mia.",
+     "vi": "\"Có nến, có chuyện kể nữa nhé?\" Mia hỏi.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa was very surprised, and very happy.",
+     "vi": "Ông vừa ngạc nhiên vừa vui.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nam turned off the television. He turned off the extra lamps, too.",
+     "vi": "Nam tắt ti vi. Cậu tắt luôn mấy bóng đèn thừa.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now we save electricity too,\" he said.",
+     "vi": "\"Thế là mình còn tiết kiệm điện,\" cậu nói.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia reached for the switch. \"I am the switch!\" she said. \"Off!\"",
+     "vi": "Mia với tay tới công tắc. \"Em là công tắc mà!\" cô bé nói. \"Tắt!\"",
+     "audio": "audio/l73.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-electricity-q1",
+   "type": "choice",
+   "prompt": "What did electricity need in Grandpa's story?",
+   "promptVi": "Theo ông, điện cần gì?",
+   "img": "🔁",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A full loop."
+    },
+    {
+     "text": "A big window."
+    },
+    {
+     "text": "A cold room."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-electricity-q2",
+   "type": "choice",
+   "prompt": "Why did the bulb not shine the first time?",
+   "promptVi": "Vì sao lần đầu đèn không sáng?",
+   "img": "💡",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Mia spoke to it."
+    },
+    {
+     "text": "The circuit was not closed."
+    },
+    {
+     "text": "The room was too dark."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-electricity-q3",
+   "type": "choice",
+   "prompt": "Which thing let electricity pass?",
+   "promptVi": "Vật nào cho điện đi qua?",
+   "img": "🥄",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A metal spoon."
+    },
+    {
+     "text": "A biscuit."
+    },
+    {
+     "text": "A wooden chopstick."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-electricity-q4",
+   "type": "choice",
+   "prompt": "What must you never do?",
+   "promptVi": "Con không bao giờ được làm gì?",
+   "img": "⚠️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Look at a candle."
+    },
+    {
+     "text": "Put things into a socket."
+    },
+    {
+     "text": "Turn off a lamp."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "s-electricity-q5",
+   "type": "choice",
+   "prompt": "Why did they turn the lamps off again?",
+   "promptVi": "Vì sao họ lại tắt đèn?",
+   "img": "🕯️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They liked sitting together by candlelight."
+    },
+    {
+     "text": "Grandpa was angry."
+    },
+    {
+     "text": "The storm broke the lamps."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

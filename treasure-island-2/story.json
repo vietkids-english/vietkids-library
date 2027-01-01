@@ -1,0 +1,760 @@
+{
+ "id": "treasure-island-2",
+ "pack": "lib-treasure-island-2",
+ "title": "Treasure Island 2: The Apple Barrel",
+ "titleVi": "Đảo giấu vàng 2: Thùng táo",
+ "emoji": "🍎",
+ "level": "g5",
+ "origin": "Robert Louis Stevenson's novel (1883)",
+ "originVi": "Tiểu thuyết của Robert Louis Stevenson (1883) · Chương 2",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A friendly smile does not always show a true heart.",
+  "vi": "Nụ cười thân thiện không phải lúc nào cũng cho thấy một tấm lòng chân thật.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "galley",
+   "vi": "bếp trên tàu",
+   "img": "🍳",
+   "audio": "audio/w-galley.mp3"
+  },
+  {
+   "word": "mast",
+   "vi": "cột buồm",
+   "img": "⛵",
+   "audio": "audio/w-mast.mp3"
+  },
+  {
+   "word": "barrel",
+   "vi": "cái thùng",
+   "img": "🛢️",
+   "audio": "audio/w-barrel.mp3"
+  },
+  {
+   "word": "bay",
+   "vi": "vịnh",
+   "img": "🏞️",
+   "audio": "audio/w-bay.mp3"
+  },
+  {
+   "word": "honest",
+   "vi": "lương thiện",
+   "img": "😇",
+   "audio": "audio/w-honest.mp3"
+  },
+  {
+   "word": "goat",
+   "vi": "con dê",
+   "img": "🐐",
+   "audio": "audio/w-goat.mp3"
+  },
+  {
+   "word": "cheese",
+   "vi": "phô mai",
+   "img": "🧀",
+   "audio": "audio/w-cheese.mp3"
+  },
+  {
+   "word": "fort",
+   "vi": "pháo đài",
+   "img": "🏰",
+   "audio": "audio/w-fort.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "ship",
+   "art": "⛵ 👦 🦜 🍲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim had an old pirate map, and now he was sailing to the treasure island on the Hispaniola.",
+     "vi": "Jim có một tấm bản đồ cũ của cướp biển, và giờ cậu đang trên tàu Hispaniola tiến về hòn đảo giấu vàng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sea was big and blue, and the wind was strong. Jim learned to tie ropes and climb the tall masts.",
+     "vi": "Biển rộng mênh mông, xanh thẳm, gió thổi mạnh. Jim học buộc dây và trèo lên những cột buồm cao.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His favourite place was the kitchen. On a ship, the kitchen is called the galley.",
+     "vi": "Chỗ cậu thích nhất là căn bếp. Trên tàu, bếp được gọi là \"galley\".",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Silver kept his galley very clean. His pots shone like gold.",
+     "vi": "Silver giữ bếp rất sạch sẽ. Xoong nồi của ông sáng bóng như vàng.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "While he cooked, he told Jim exciting stories about the sea.",
+     "vi": "Vừa nấu ăn, ông vừa kể cho Jim nghe những chuyện hấp dẫn về biển cả.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That parrot is two hundred years old, Jim,\" he said. \"She has seen more bad things than anyone!\"",
+     "vi": "\"Con vẹt ấy hai trăm tuổi rồi đấy, Jim,\" ông nói. \"Nó đã thấy nhiều chuyện xấu hơn bất cứ ai!\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pieces of eight!\" screamed Captain Flint, and Jim laughed.",
+     "vi": "\"Đồng bạc!\" Thuyền trưởng Flint rít lên, và Jim bật cười.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🧑‍✈️ ⛵ 🌞 🎶",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone on the ship liked Silver. The sailors called him Barbecue, and they listened to him more than to the captain.",
+     "vi": "Ai trên tàu cũng quý Silver. Đám thủy thủ gọi ông là \"Barbecue\", và họ nghe lời ông còn hơn nghe thuyền trưởng.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Silver is a good cook,\" Captain Smollett told the doctor. \"But a ship needs only one captain.\"",
+     "vi": "\"Silver là một đầu bếp giỏi,\" thuyền trưởng Smollett nói với bác sĩ. \"Nhưng một con tàu chỉ cần một thuyền trưởng thôi.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The captain was strict, but he was fair. He worked hard day and night.",
+     "vi": "Thuyền trưởng nghiêm khắc nhưng công bằng. Ông làm việc vất vả cả ngày lẫn đêm.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The squire still did not like him. \"That captain is too serious,\" he said. \"This is an adventure!\"",
+     "vi": "Ngài điền chủ vẫn không ưa ông. \"Ông thuyền trưởng ấy nghiêm quá,\" ngài nói. \"Đây là một chuyến phiêu lưu cơ mà!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For many weeks, the Hispaniola sailed south. The days became longer and warmer.",
+     "vi": "Suốt nhiều tuần liền, tàu Hispaniola đi về phương nam. Ngày dài hơn và ấm hơn.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every evening, the sailors sang songs on the deck.",
+     "vi": "Tối nào thủy thủ cũng hát trên boong.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim sang with them. Life was good.",
+     "vi": "Jim hát cùng họ. Cuộc sống thật vui.",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🍎 🛢️ 👦 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One night, near the end of the trip, Jim wanted an apple. There was a big apple barrel on the deck.",
+     "vi": "Một đêm, khi chuyến đi sắp kết thúc, Jim thèm một quả táo. Trên boong có một thùng táo to.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The barrel was nearly empty. Jim had to climb right inside it to reach the last apples.",
+     "vi": "Thùng gần hết táo. Jim phải trèo hẳn vào trong mới với được mấy quả cuối cùng.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was dark and warm in the barrel. The ship moved gently up and down, and Jim felt sleepy.",
+     "vi": "Trong thùng tối và ấm. Con tàu nhè nhẹ dập dềnh, Jim thấy buồn ngủ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the barrel shook. Someone heavy sat down and leaned against it.",
+     "vi": "Rồi chiếc thùng rung lên. Có ai đó nặng nề ngồi xuống và tựa lưng vào nó.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Long John Silver. A young sailor called Dick sat with him.",
+     "vi": "Đó là Long John Silver. Một thủy thủ trẻ tên là Dick ngồi cùng ông.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim was going to jump out and say hello. But then he heard Silver's words, and he stayed very still.",
+     "vi": "Jim định nhảy ra chào. Nhưng rồi cậu nghe thấy những lời Silver nói, và cậu ngồi im thin thít.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🦜 🤫 👂 🛢️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I sailed with Flint,\" Silver said quietly. \"Many men on this ship were Flint's men too.\"",
+     "vi": "\"Ta từng đi biển với Flint,\" Silver nói khẽ. \"Nhiều người trên tàu này cũng từng là người của Flint.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now listen, Dick. Join us, and you will be rich. The treasure will be ours.\"",
+     "vi": "\"Nghe này, Dick. Theo bọn ta, cậu sẽ giàu to. Kho báu sẽ là của chúng ta.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, I will join you,\" said Dick.",
+     "vi": "\"Vâng, tôi sẽ theo các ông,\" Dick nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Israel Hands came and sat down too. \"When do we take the ship, Barbecue?\" he asked.",
+     "vi": "Rồi Israel Hands cũng đến ngồi xuống. \"Khi nào chúng ta cướp tàu, Barbecue?\" hắn hỏi.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet,\" said Silver. \"First, let the squire and the doctor find the treasure for us.",
+     "vi": "\"Chưa được,\" Silver đáp. \"Trước hết, cứ để ngài điền chủ và bác sĩ tìm kho báu giúp ta.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, when the gold is on the ship, it will be our turn.\"",
+     "vi": "Rồi khi vàng đã lên tàu, sẽ đến lượt chúng ta.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Inside the barrel, Jim's heart was beating like a drum. Silver was a pirate!",
+     "vi": "Trong thùng, tim Jim đập như trống. Silver là cướp biển!",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🍎 🏝️ 👦 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Dick, my boy,\" said Silver, \"get me an apple from that barrel.\"",
+     "vi": "\"Dick này,\" Silver nói, \"lấy cho ta một quả táo trong cái thùng kia.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim could not move. He could not breathe.",
+     "vi": "Jim không thể cử động. Cậu không thở nổi.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was nowhere to hide!",
+     "vi": "Chẳng còn chỗ nào mà trốn!",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dick stood up. Jim heard his feet come closer, one step, two steps...",
+     "vi": "Dick đứng dậy. Jim nghe tiếng chân hắn tiến lại gần, một bước, hai bước...",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, a shout came from the top of the mast. \"Land! Land ho!\"",
+     "vi": "Đúng lúc đó, một tiếng hét vang lên từ đỉnh cột buồm. \"Đất liền! Thấy đất liền rồi!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone ran to the side of the ship. Dick forgot the apple, and Silver forgot it too.",
+     "vi": "Mọi người chạy ùa ra mạn tàu. Dick quên mất quả táo, Silver cũng quên luôn.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim climbed quietly out of the barrel. Far away, in the moonlight, he saw a dark island with two hills.",
+     "vi": "Jim lặng lẽ trèo ra khỏi thùng. Xa xa dưới ánh trăng, cậu thấy một hòn đảo tối sẫm với hai ngọn đồi.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🕯️ 👦 👨‍⚕️ 🧑‍✈️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Silver came to Jim with a big smile. \"Look, Jim! That is the island!\"",
+     "vi": "Silver đến bên Jim, cười tươi. \"Nhìn kìa, Jim! Hòn đảo đấy!\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim smiled back, but his hands were shaking.",
+     "vi": "Jim cười đáp lại, nhưng tay cậu run bần bật.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, he found the doctor. \"Please bring the captain and the squire to the cabin,\" he whispered. \"I have terrible news.\"",
+     "vi": "Lát sau, cậu tìm gặp bác sĩ. \"Bác làm ơn gọi thuyền trưởng và ngài điền chủ vào buồng,\" cậu thì thầm. \"Cháu có tin khủng khiếp.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the cabin, Jim told them everything.",
+     "vi": "Trong buồng, Jim kể cho họ nghe mọi chuyện.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The squire's face went red. \"Captain, you were right, and I was a fool. I am sorry.\"",
+     "vi": "Mặt ngài điền chủ đỏ bừng. \"Thuyền trưởng, ông nói đúng, còn tôi là đồ ngốc. Tôi xin lỗi.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Captain Smollett did not get angry. \"We cannot go home now,\" he said. \"They will not let us.\"",
+     "vi": "Thuyền trưởng Smollett không nổi giận. \"Giờ chúng ta không thể quay về,\" ông nói. \"Chúng không để ta đi đâu.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So we must be clever. We will act as if we know nothing.",
+     "vi": "\"Vậy nên ta phải khôn ngoan. Chúng ta sẽ làm như không biết gì cả.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And Jim, you will be our eyes and ears.\"",
+     "vi": "Còn Jim, cháu sẽ là tai mắt của chúng ta.\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🏝️ ⛵ 🚣 ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, the Hispaniola stopped in a quiet bay. The island was green and wild, with tall trees and grey rocks.",
+     "vi": "Buổi sáng, tàu Hispaniola thả neo trong một vịnh yên tĩnh. Hòn đảo xanh rì, hoang vu, với cây cao và đá xám.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The air was hot and heavy. It smelled of wet leaves and mud.",
+     "vi": "Không khí nóng nực, ngột ngạt. Có mùi lá ướt và bùn.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim did not like it.",
+     "vi": "Jim không thích chút nào.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sailors were grumpy, and they did not want to work.",
+     "vi": "Đám thủy thủ cáu kỉnh, chẳng muốn làm việc.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let them go to the island this afternoon,\" said Captain Smollett. \"Then they will be happy again for a while.\"",
+     "vi": "\"Chiều nay cứ cho chúng lên đảo,\" thuyền trưởng Smollett nói. \"Như thế chúng sẽ vui vẻ trở lại được một lúc.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thirteen men climbed into two small boats with Silver.",
+     "vi": "Mười ba người cùng Silver xuống hai chiếc thuyền nhỏ.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, Jim had an idea, and it was not a very good one. He jumped into one of the boats too!",
+     "vi": "Bỗng Jim nảy ra một ý, mà chẳng phải ý hay ho gì. Cậu cũng nhảy xuống một chiếc thuyền!",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌴 👦 🐍 👂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When the boat reached the beach, Jim jumped out and ran straight into the trees.",
+     "vi": "Thuyền vừa chạm bờ, Jim nhảy ra và chạy thẳng vào rừng.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Jim! Jim!\" Silver shouted behind him. But Jim did not stop.",
+     "vi": "\"Jim! Jim!\" Silver gọi với theo. Nhưng Jim không dừng lại.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The island was full of strange things. Bright birds flew up from the grass, and a snake moved under a rock.",
+     "vi": "Hòn đảo đầy những điều lạ lùng. Chim sặc sỡ vụt bay lên khỏi đám cỏ, một con rắn trườn dưới tảng đá.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Jim heard voices. He hid behind a big tree and looked out carefully.",
+     "vi": "Rồi Jim nghe tiếng người. Cậu nấp sau một gốc cây to và thận trọng nhìn ra.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Silver was talking to Tom, an honest sailor. \"Join us, Tom,\" Silver said softly. \"It is better for you.\"",
+     "vi": "Silver đang nói chuyện với Tom, một thủy thủ lương thiện. \"Theo bọn ta đi, Tom,\" Silver nói nhỏ nhẹ. \"Thế tốt cho anh hơn.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Tom. \"I am an honest man, and I will stay honest.\" He turned and walked away.",
+     "vi": "\"Không,\" Tom đáp. \"Tôi là người lương thiện, và tôi sẽ sống lương thiện.\" Anh quay lưng bỏ đi.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim did not wait to see more. He ran and ran, deeper into the island.",
+     "vi": "Jim không đợi xem tiếp. Cậu chạy, chạy mãi, sâu vào trong đảo.",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🧔 👦 ~😮 🌲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, Jim stopped under a hill to rest. Then he saw something move between the trees.",
+     "vi": "Cuối cùng, Jim dừng lại nghỉ dưới chân một ngọn đồi. Rồi cậu thấy có gì đó chuyển động giữa những thân cây.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Was it a bear? Was it a monkey? No, it was a man!",
+     "vi": "Gấu chăng? Khỉ chăng? Không, là một người đàn ông!",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His skin was burnt brown by the sun. His clothes were made of old sail and goat skin.",
+     "vi": "Da ông cháy nắng nâu sạm. Quần áo ông làm từ buồm cũ và da dê.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who are you?\" asked Jim.",
+     "vi": "\"Ông là ai?\" Jim hỏi.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am poor Ben Gunn, I am,\" the man said. \"I have not talked to a person for three years.\"",
+     "vi": "\"Tôi là Ben Gunn tội nghiệp đây,\" người đàn ông nói. \"Đã ba năm nay tôi chưa được nói chuyện với ai.\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Three years! Were you in a shipwreck?\"",
+     "vi": "\"Ba năm! Ông bị đắm tàu à?\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, mate. My shipmates left me here, all alone.\"",
+     "vi": "\"Không phải, cậu bạn ạ. Các bạn đi tàu bỏ tôi lại đây, một mình trơ trọi.\"",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🧀 🧔 👦 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"You don't have a piece of cheese, do you?\" Ben asked.",
+     "vi": "\"Cậu không có miếng phô mai nào đâu nhỉ?\" Ben hỏi.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many nights, I dreamed of cheese. Toasted cheese, mostly. Then I woke up, and I was still here.\"",
+     "vi": "\"Bao nhiêu đêm, tôi mơ thấy phô mai. Phô mai nướng là nhiều nhất. Rồi tôi tỉnh dậy, vẫn ở đây.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim laughed. \"If I get back to my friends, you will have lots of cheese.\"",
+     "vi": "Jim bật cười. \"Nếu cháu về được với các bạn, ông sẽ có thật nhiều phô mai.\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben looked at him carefully. \"Is that Flint's ship? Is Silver there?\"",
+     "vi": "Ben nhìn cậu kỹ lưỡng. \"Có phải tàu của Flint không? Silver có ở đó không?\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim trusted him, so he told him everything.",
+     "vi": "Jim tin ông, nên kể cho ông nghe hết.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben's blue eyes shone. \"Listen, Jim. I am rich, and I have a secret.",
+     "vi": "Đôi mắt xanh của Ben sáng lên. \"Nghe này, Jim. Tôi giàu lắm, và tôi có một bí mật.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell your squire that Ben Gunn can help him.\"",
+     "vi": "Hãy bảo ngài điền chủ của cậu rằng Ben Gunn có thể giúp ngài.\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want only two things: a little money, and a ride home to England.\"",
+     "vi": "\"Tôi chỉ muốn hai thứ: một ít tiền, và một chỗ trên tàu về nước Anh.\"",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🏴 🧔 👦 💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Boom! A loud bang came from the bay, and birds flew up from every tree.",
+     "vi": "Đùng! Một tiếng nổ lớn vang lên từ phía vịnh, chim chóc bay vụt lên khỏi mọi tán cây.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your friends are fighting now,\" said Ben.",
+     "vi": "\"Các bạn cậu đang đánh nhau rồi đấy,\" Ben nói.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Over the trees, Jim saw a flag. It was the British flag, above an old log house.",
+     "vi": "Phía trên rặng cây, Jim thấy một lá cờ. Đó là cờ nước Anh, tung bay trên một ngôi nhà gỗ cũ.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Those are your friends,\" said Ben. \"Silver would fly the pirate flag. Go to them, Jim.\"",
+     "vi": "\"Đó là các bạn cậu,\" Ben nói. \"Silver thì sẽ treo cờ cướp biển. Đến với họ đi, Jim.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If you need me, my little boat is under the white rock by the sea. Don't forget my cheese!\"",
+     "vi": "\"Nếu cần tôi, chiếc thuyền nhỏ của tôi ở dưới tảng đá trắng bên bờ biển. Đừng quên phô mai của tôi nhé!\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he ran into the trees as quickly as a goat.",
+     "vi": "Rồi ông chạy vụt vào rừng, nhanh như một con dê.",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🏠 👨‍⚕️ 👦 🏳️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim ran to the log house. It stood on a little hill, inside a tall wooden fence.",
+     "vi": "Jim chạy đến ngôi nhà gỗ. Nó nằm trên một ngọn đồi nhỏ, bên trong hàng rào gỗ cao.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the gate, Doctor Livesey threw his arms around him. \"Jim! We thought we had lost you!\"",
+     "vi": "Ở cổng, bác sĩ Livesey ôm chầm lấy cậu. \"Jim! Chúng ta tưởng mất cháu rồi!\"",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "While Jim was away, his friends took food and guns and left the ship. Now this log house was their fort.",
+     "vi": "Trong lúc Jim đi vắng, các bạn cậu đã mang lương thực, súng ống và rời tàu. Giờ ngôi nhà gỗ này là pháo đài của họ.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim told them about Ben Gunn.",
+     "vi": "Jim kể cho họ nghe về Ben Gunn.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The doctor smiled and touched his pocket. \"I always carry a little cheese,\" he said.",
+     "vi": "Bác sĩ mỉm cười, sờ tay vào túi. \"Ta lúc nào cũng mang theo một ít phô mai,\" ông nói.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, a pirate came to the gate with a white flag.",
+     "vi": "Tối hôm đó, một tên cướp biển cầm cờ trắng đến trước cổng.",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Long John Silver wants to talk,\" he said.",
+     "vi": "\"Long John Silver muốn nói chuyện,\" hắn nói.",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p12.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "treasure-island-2-q1",
+   "type": "choice",
+   "prompt": "Why did Jim climb into the apple barrel?",
+   "promptVi": "Vì sao Jim trèo vào thùng táo?",
+   "img": "🍎",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He wanted to hide from the captain."
+    },
+    {
+     "text": "He wanted to sleep there."
+    },
+    {
+     "text": "He wanted one of the last apples."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "treasure-island-2-q2",
+   "type": "choice",
+   "prompt": "What did Jim learn inside the barrel?",
+   "promptVi": "Ở trong thùng, Jim biết được điều gì?",
+   "img": "👂",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The map was not real."
+    },
+    {
+     "text": "Silver and many sailors were pirates."
+    },
+    {
+     "text": "The ship had a hole in it."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "treasure-island-2-q3",
+   "type": "choice",
+   "prompt": "What saved Jim when Dick came for an apple?",
+   "promptVi": "Điều gì đã cứu Jim khi Dick đến lấy táo?",
+   "img": "🏝️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The captain called Dick."
+    },
+    {
+     "text": "A sailor saw land."
+    },
+    {
+     "text": "The parrot screamed."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "treasure-island-2-q4",
+   "type": "choice",
+   "prompt": "What did Ben Gunn dream about on the island?",
+   "promptVi": "Trên đảo, Ben Gunn hay mơ thấy gì?",
+   "img": "🧀",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Apples."
+    },
+    {
+     "text": "Fish."
+    },
+    {
+     "text": "Cheese."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "treasure-island-2-q5",
+   "type": "choice",
+   "prompt": "How did Ben Gunn know that Jim's friends were in the log house?",
+   "promptVi": "Làm sao Ben Gunn biết các bạn của Jim ở trong ngôi nhà gỗ?",
+   "img": "🏴",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Silver told him so."
+    },
+    {
+     "text": "He saw the doctor at the gate."
+    },
+    {
+     "text": "It had the British flag, not the pirate flag."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

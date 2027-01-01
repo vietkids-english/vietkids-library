@@ -1,0 +1,133 @@
+{
+  "id": "lib-pl-eiffel",
+  "strand": "A",
+  "level": "k",
+  "title": "The Eiffel Tower",
+  "titleVi": "Tháp Eiffel",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách địa danh VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pl-eiffel",
+  "bytes": 381061,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 475,
+      "sha": "54290e0352459ee8"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 37293,
+      "sha": "01c2c8c6dc66c485"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 26061,
+      "sha": "408987253f74ea11"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 37677,
+      "sha": "ef4cfbb88dce4550"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 20493,
+      "sha": "9da271c53a71482d"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 19245,
+      "sha": "b7fe8e3c2f057e6f"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 19437,
+      "sha": "7f924fd018b76c0b"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13773,
+      "sha": "37cc4b570bc3a5e9"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 9165,
+      "sha": "3c1b3e80a329c01d"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12237,
+      "sha": "c2d4755c7bc25d50"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15068,
+      "sha": "0cb8566ca85add9f"
+    },
+    {
+      "path": "audio/w-france.mp3",
+      "bytes": 11324,
+      "sha": "f7e554166b5b0f1e"
+    },
+    {
+      "path": "audio/w-iron.mp3",
+      "bytes": 10028,
+      "sha": "51742d20583f4078"
+    },
+    {
+      "path": "audio/w-lights.mp3",
+      "bytes": 10892,
+      "sha": "28ed043abc01807a"
+    },
+    {
+      "path": "audio/w-steps.mp3",
+      "bytes": 10316,
+      "sha": "c94ca7637672c3de"
+    },
+    {
+      "path": "audio/w-tall.mp3",
+      "bytes": 9020,
+      "sha": "f6726550c65802f7"
+    },
+    {
+      "path": "audio/w-tower.mp3",
+      "bytes": 10172,
+      "sha": "105ed56d1853f5ad"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 20352,
+      "sha": "11193718d20bf7db"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 12754,
+      "sha": "f8029680a3801ff0"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 26184,
+      "sha": "811293892c1efe18"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28168,
+      "sha": "74e7f0c30004cfc8"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 17346,
+      "sha": "c4bcdd8bcc4adaa9"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3581,
+      "sha": "7f3008630d859d33"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,730 @@
+{
+ "id": "treasure-island-3",
+ "pack": "lib-treasure-island-3",
+ "title": "Treasure Island 3: Ben Gunn's Secret",
+ "titleVi": "Đảo giấu vàng 3: Bí mật của Ben Gunn",
+ "emoji": "💰",
+ "level": "g5",
+ "origin": "Robert Louis Stevenson's novel (1883)",
+ "originVi": "Tiểu thuyết của Robert Louis Stevenson (1883) · Chương 3",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Courage and honesty are worth more than gold.",
+  "vi": "Lòng dũng cảm và sự trung thực quý hơn vàng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "fence",
+   "vi": "hàng rào",
+   "img": "🚧",
+   "audio": "audio/w-fence.mp3"
+  },
+  {
+   "word": "anchor",
+   "vi": "mỏ neo",
+   "img": "⚓",
+   "audio": "audio/w-anchor.mp3"
+  },
+  {
+   "word": "quarrel",
+   "vi": "cãi nhau",
+   "img": "😠",
+   "audio": "audio/w-quarrel.mp3"
+  },
+  {
+   "word": "ghost",
+   "vi": "hồn ma",
+   "img": "👻",
+   "audio": "audio/w-ghost.mp3"
+  },
+  {
+   "word": "furious",
+   "vi": "giận điên lên",
+   "img": "😡",
+   "audio": "audio/w-furious.mp3"
+  },
+  {
+   "word": "useless",
+   "vi": "vô dụng",
+   "img": "🚫",
+   "audio": "audio/w-useless.mp3"
+  },
+  {
+   "word": "cave",
+   "vi": "hang động",
+   "img": "🏔️",
+   "audio": "audio/w-cave.mp3"
+  },
+  {
+   "word": "share",
+   "vi": "phần chia",
+   "img": "🤲",
+   "audio": "audio/w-share.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "island",
+   "art": "🏳️ 🦯 🧑‍✈️ ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim was safe with his friends in the log house. But Long John Silver and the pirates still wanted the map.",
+     "vi": "Jim đã an toàn cùng các bạn trong ngôi nhà gỗ. Nhưng Long John Silver và bọn cướp biển vẫn muốn có tấm bản đồ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next morning, Silver came to the fence with a white flag. He sat down on the sand.",
+     "vi": "Sáng hôm sau, Silver cầm cờ trắng đến bên hàng rào. Ông ta ngồi phịch xuống cát.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give us the map,\" he said with a smile, \"and we will let you go home. That is a fair deal.\"",
+     "vi": "\"Đưa bản đồ cho chúng tôi,\" ông ta cười nói, \"rồi chúng tôi sẽ để các người về nhà. Thế là sòng phẳng.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Captain Smollett. \"Put down your guns, and I will take you home to England. That is my deal.\"",
+     "vi": "\"Không,\" thuyền trưởng Smollett đáp. \"Các anh bỏ súng xuống, tôi sẽ đưa các anh về Anh. Đó là điều kiện của tôi.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Silver's smile went away. \"Then we will come and take it!\" he shouted.",
+     "vi": "Nụ cười trên mặt Silver biến mất. \"Thế thì chúng tôi sẽ đến mà lấy!\" ông ta quát.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He could not stand up on the soft sand. He had to crawl to the fence and pull himself up.",
+     "vi": "Ông ta không đứng dậy nổi trên cát lún. Ông ta phải bò đến hàng rào rồi vịn vào mà đứng lên.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🏠 👨‍⚕️ 👦 🚪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An hour later, the pirates came. There was smoke and shouting everywhere.",
+     "vi": "Một giờ sau, bọn cướp biển kéo đến. Khói và tiếng la hét khắp nơi.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fight was short, and the pirates ran back into the trees. But Captain Smollett hurt his leg.",
+     "vi": "Trận đánh diễn ra chóng vánh, rồi bọn cướp biển chạy về rừng. Nhưng thuyền trưởng Smollett bị thương ở chân.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the afternoon, the doctor put the map in his pocket and walked out of the gate alone.",
+     "vi": "Buổi chiều, bác sĩ cho tấm bản đồ vào túi rồi một mình đi ra khỏi cổng.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where is he going?\" Jim asked.",
+     "vi": "\"Bác ấy đi đâu thế ạ?\" Jim hỏi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"To see Ben Gunn, I think,\" said the squire.",
+     "vi": "\"Ta nghĩ là đi gặp Ben Gunn,\" ngài điền chủ đáp.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he remembered Ben's little boat under the white rock.",
+     "vi": "Rồi cậu nhớ đến chiếc thuyền nhỏ của Ben dưới tảng đá trắng.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had a brave idea, and a silly one too.",
+     "vi": "Cậu nảy ra một ý dũng cảm, mà cũng dại dột nữa.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not tell anyone. When nobody was looking, he climbed over the fence.",
+     "vi": "Cậu không nói với ai. Lúc không ai để ý, cậu trèo qua hàng rào.",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🛶 👦 🌙 ⛵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim found Ben's boat under the white rock. It was tiny and round, like a basket made of goat skin.",
+     "vi": "Jim tìm thấy chiếc thuyền của Ben dưới tảng đá trắng. Nó bé xíu, tròn tròn, như một cái thúng làm bằng da dê.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When it was dark, he pushed it into the water.",
+     "vi": "Khi trời tối, cậu đẩy thuyền xuống nước.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little boat spun round and round. It was very hard to paddle!",
+     "vi": "Chiếc thuyền nhỏ cứ xoay tít. Chèo nó khó kinh khủng!",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, he reached the Hispaniola. Two pirates were on the ship, and they were having a loud quarrel.",
+     "vi": "Cuối cùng, cậu cũng đến được tàu Hispaniola. Trên tàu có hai tên cướp biển, chúng đang cãi nhau ầm ĩ.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim took out his knife and cut the thick anchor rope, little by little.",
+     "vi": "Jim rút dao ra và cắt sợi dây neo to, từng chút một.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Snap! The rope broke, and the big ship began to move slowly with the water.",
+     "vi": "Phựt! Sợi dây đứt, và con tàu lớn bắt đầu chầm chậm trôi theo dòng nước.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the water pulled Jim's little boat too, out into the open sea.",
+     "vi": "Nhưng dòng nước cũng cuốn chiếc thuyền nhỏ của Jim đi, trôi ra biển khơi.",
+     "audio": "audio/l21.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "🌅 ⛵ 👦 🏴‍☠️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim was so tired that he fell asleep in the tiny boat.",
+     "vi": "Jim mệt đến mức ngủ thiếp đi trong chiếc thuyền bé xíu.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he woke up, the sun was shining. The Hispaniola was very near, but it moved strangely.",
+     "vi": "Khi cậu tỉnh dậy, mặt trời đã lên cao. Tàu Hispaniola ở rất gần, nhưng nó đi một cách kỳ lạ.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It turned left, then right, then left again. Nobody was steering it!",
+     "vi": "Nó quay sang trái, rồi sang phải, rồi lại sang trái. Chẳng có ai lái cả!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the ship came close, Jim jumped. He caught a rope and climbed up onto the deck.",
+     "vi": "Khi con tàu lại gần, Jim nhảy lên. Cậu bám được một sợi dây và trèo lên boong.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Israel Hands was sitting against the side. He was hurt and very tired.",
+     "vi": "Israel Hands đang ngồi dựa vào mạn tàu. Hắn bị thương và rất mệt.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim could not see the other pirate anywhere.",
+     "vi": "Jim không thấy tên cướp biển kia đâu cả.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim pulled down the pirate flag and threw it into the sea. \"No more pirates on this ship!\" he said.",
+     "vi": "Jim kéo lá cờ cướp biển xuống và ném xuống biển. \"Trên tàu này không còn cướp biển nữa!\" cậu nói.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "⛵ 👦 🏴‍☠️ 🐱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Help me sail the ship into a quiet bay,\" said Jim. \"Then I will give you food and clean your cuts.\"",
+     "vi": "\"Hãy giúp tôi lái tàu vào một vịnh yên tĩnh,\" Jim nói. \"Rồi tôi sẽ cho ông ăn và rửa vết thương cho ông.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All right, Captain Hawkins,\" said Hands with a strange smile.",
+     "vi": "\"Được thôi, thuyền trưởng Hawkins,\" Hands nói với nụ cười kỳ lạ.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hands told Jim what to do, and Jim steered the ship. It was hard work, but Jim loved it.",
+     "vi": "Hands chỉ cho Jim cách làm, và Jim lái tàu. Việc vất vả lắm, nhưng Jim thích mê.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But when Jim looked back, Hands was not sitting still. He was moving quietly towards Jim.",
+     "vi": "Nhưng khi Jim ngoảnh lại, Hands không còn ngồi yên. Hắn đang lặng lẽ tiến về phía Jim.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim ran to the mast and climbed up as fast as a cat.",
+     "vi": "Jim chạy đến cột buồm và trèo lên nhanh như mèo.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hands tried to follow him, but his leg was hurt. He climbed slowly, with an angry face.",
+     "vi": "Hands cố trèo theo, nhưng chân hắn bị thương. Hắn trèo chậm chạp, mặt hằm hằm.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "ship",
+   "art": "🌊 👦 ⛵ 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Just then, the ship touched the sand at the bottom of the bay. It leaned over to one side.",
+     "vi": "Đúng lúc ấy, con tàu chạm vào bãi cát dưới đáy vịnh. Nó nghiêng hẳn sang một bên.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hands lost his hold and fell into the shallow water with a big splash.",
+     "vi": "Hands tuột tay, rơi xuống vùng nước nông, nước bắn tung tóe.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stood up, wet and angry. Then he walked to the beach and ran into the trees.",
+     "vi": "Hắn đứng dậy, ướt sũng và tức tối. Rồi hắn lội vào bờ và chạy vào rừng.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim sat on the mast for a long time. His legs were shaking.",
+     "vi": "Jim ngồi trên cột buồm một lúc lâu. Chân cậu run lẩy bẩy.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he smiled. \"I took back the ship!\" he said. \"The pirates cannot leave the island now.\"",
+     "vi": "Rồi cậu mỉm cười. \"Mình đã giành lại con tàu!\" cậu nói. \"Giờ bọn cướp biển không thể rời đảo được nữa.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He climbed down and walked back towards the log house. The night was dark and quiet.",
+     "vi": "Cậu trèo xuống và đi bộ về phía ngôi nhà gỗ. Đêm tối, im lặng.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🦜 👦 ~😱 🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Jim opened the door. \"My friends will be so happy to see me,\" he thought.",
+     "vi": "Jim mở cửa. \"Các bạn mình sẽ mừng lắm khi gặp mình,\" cậu nghĩ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pieces of eight! Pieces of eight!\" screamed a voice in the dark.",
+     "vi": "\"Đồng bạc! Đồng bạc!\" một giọng rít lên trong bóng tối.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Captain Flint, the parrot! Then the fire showed Long John Silver and five pirates.",
+     "vi": "Đó là Thuyền trưởng Flint, con vẹt! Rồi ánh lửa soi rõ Long John Silver và năm tên cướp biển.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Well, well, it's Jim Hawkins,\" said Silver with a smile. \"What a nice surprise!\"",
+     "vi": "\"Chà chà, Jim Hawkins đây mà,\" Silver cười. \"Thật là bất ngờ thú vị!\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Where were Jim's friends? Silver said that the doctor came with a white flag and gave him the map.",
+     "vi": "Các bạn của Jim đâu? Silver kể rằng bác sĩ đã cầm cờ trắng đến và đưa bản đồ cho ông ta.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then all of Jim's friends left the log house.",
+     "vi": "Rồi tất cả các bạn của Jim rời khỏi ngôi nhà gỗ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why?\" thought Jim. \"Why did the doctor do that?\"",
+     "vi": "\"Tại sao?\" Jim nghĩ. \"Tại sao bác sĩ lại làm thế?\"",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "night",
+   "art": "👦 💪 🦜 🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The other pirates were angry. \"Where is our ship?\" they shouted.",
+     "vi": "Bọn cướp biển kia tức giận. \"Tàu của bọn ta đâu?\" chúng quát.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim was afraid, but he spoke bravely. \"I was in the apple barrel. I heard your plan.",
+     "vi": "Jim sợ lắm, nhưng cậu vẫn dũng cảm lên tiếng. \"Tôi đã ở trong thùng táo. Tôi nghe hết kế hoạch của các người.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And I cut the ship loose. Now it is where you will never find it.\"",
+     "vi": "Và chính tôi đã cắt dây thả tàu. Giờ nó đang ở nơi các người không bao giờ tìm thấy.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pirates moved towards him. But Silver stood in front of Jim.",
+     "vi": "Bọn cướp biển tiến về phía cậu. Nhưng Silver đứng chắn trước mặt Jim.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Leave the boy alone,\" said Silver. \"He is braver than all of you. I like him.\"",
+     "vi": "\"Để thằng bé yên,\" Silver nói. \"Nó dũng cảm hơn tất cả bọn mày. Tao thích nó.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, Silver whispered to Jim, \"Help me, and I will help you. The game is not over yet.\"",
+     "vi": "Lát sau, Silver thì thầm với Jim: \"Giúp ta, rồi ta sẽ giúp cháu. Ván cờ này chưa kết thúc đâu.\"",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌳 👻 🎵 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, the pirates went to find the treasure. Silver held the map, and Jim walked next to him.",
+     "vi": "Sáng hôm sau, bọn cướp biển đi tìm kho báu. Silver cầm bản đồ, Jim đi bên cạnh ông ta.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The map showed a very tall tree on a hill. The pirates climbed up, hot and excited.",
+     "vi": "Bản đồ chỉ một cái cây rất cao trên đồi. Bọn cướp biển leo lên, nóng nực và háo hức.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a thin, high voice sang from the trees. It was an old pirate song!",
+     "vi": "Bỗng có một giọng hát cao, mảnh vang lên từ trong rừng. Đó là một bài hát cướp biển cũ!",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pirates turned white. \"It's Flint!\" one of them cried. \"It's Flint's ghost!\"",
+     "vi": "Bọn cướp biển tái mét. \"Flint đấy!\" một tên kêu lên. \"Hồn ma của Flint!\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Silver listened carefully. \"That is not a ghost,\" he said. \"It is Ben Gunn's voice. And who is afraid of Ben Gunn?\"",
+     "vi": "Silver lắng nghe kỹ. \"Không phải ma đâu,\" ông ta nói. \"Đó là giọng Ben Gunn. Mà ai sợ Ben Gunn chứ?\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim almost smiled. He knew that Ben was playing a trick.",
+     "vi": "Jim suýt mỉm cười. Cậu biết Ben đang bày trò.",
+     "audio": "audio/l59.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "island",
+   "art": "🕳️ 🏴‍☠️ ~😡 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, they found the place. But there was already a big hole in the ground.",
+     "vi": "Cuối cùng, họ đã tìm thấy chỗ đó. Nhưng dưới đất đã có sẵn một cái hố to.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The hole was empty! There were only some broken boxes and one small coin.",
+     "vi": "Cái hố trống trơn! Chỉ có mấy cái hòm vỡ và một đồng xu nhỏ.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pirates were furious. \"Silver, you knew!\" they shouted, and they turned towards him and Jim.",
+     "vi": "Bọn cướp biển giận điên lên. \"Silver, mày biết từ trước!\" chúng hét lên, rồi quay về phía ông ta và Jim.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Silver moved closer to Jim. \"Stand by me, boy,\" he said quietly.",
+     "vi": "Silver xích lại gần Jim. \"Đứng sát ta, nhóc,\" ông ta nói khẽ.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, there were loud bangs from the bushes. The doctor, Ben Gunn and an honest sailor ran out.",
+     "vi": "Đúng lúc đó, có những tiếng nổ lớn từ bụi cây. Bác sĩ, Ben Gunn và một thủy thủ lương thiện lao ra.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The pirates ran away down the hill as fast as they could.",
+     "vi": "Bọn cướp biển chạy thục mạng xuống đồi.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Jim!\" cried the doctor. \"Thank goodness you are safe!\"",
+     "vi": "\"Jim!\" bác sĩ reo lên. \"Ơn trời, cháu an toàn rồi!\"",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "cave",
+   "art": "💰 🧔 👦 🧀",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Jim learned Ben Gunn's secret. Long before the ship came, Ben found Flint's treasure.",
+     "vi": "Rồi Jim biết được bí mật của Ben Gunn. Từ lâu trước khi con tàu đến, Ben đã tìm thấy kho báu của Flint.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Day after day, he carried the gold to his cave on the hill. So the map was useless!",
+     "vi": "Ngày này qua ngày khác, ông mang vàng về hang của mình trên đồi. Vậy là tấm bản đồ đã vô dụng!",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That is why I gave the map to Silver,\" said the doctor. \"Then we all moved to Ben's cave.\"",
+     "vi": "\"Vì thế ta mới đưa bản đồ cho Silver,\" bác sĩ nói. \"Rồi tất cả chúng ta chuyển đến hang của Ben.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cave was full of gold. There were coins from England, France, Spain and many other countries.",
+     "vi": "Hang đầy vàng. Có tiền của Anh, Pháp, Tây Ban Nha và nhiều nước khác.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The squire shook Jim's hand. \"You saved us all, my brave boy.\"",
+     "vi": "Ngài điền chủ bắt tay Jim. \"Cháu đã cứu tất cả chúng ta, cậu bé dũng cảm của ta.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Ben Gunn sat in a corner with a big piece of cheese. He looked like the happiest man in the world.",
+     "vi": "Ben Gunn ngồi trong góc với một miếng phô mai to. Trông ông như người hạnh phúc nhất thế gian.",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  },
+  {
+   "scene": "sea",
+   "art": "⛵+ 🌙 🦜 💰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "For many days, they carried the gold to the Hispaniola. Then, at last, they sailed away from the island.",
+     "vi": "Suốt nhiều ngày, họ chuyển vàng lên tàu Hispaniola. Rồi cuối cùng, họ giương buồm rời đảo.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the way home, the ship stopped at a busy port.",
+     "vi": "Trên đường về, tàu ghé một hải cảng đông đúc.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That night, Long John Silver quietly slipped away in a small boat.",
+     "vi": "Đêm đó, Long John Silver lặng lẽ chuồn đi trên một chiếc thuyền nhỏ.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took one bag of gold coins and his parrot. \"Good,\" said the doctor. \"We are lucky that he took so little.\"",
+     "vi": "Ông ta mang theo một túi tiền vàng và con vẹt. \"Tốt,\" bác sĩ nói. \"Hắn lấy có chừng ấy là may cho chúng ta rồi.\"",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Back in England, everyone got a share of the gold. Ben Gunn got his money too, and lots of cheese.",
+     "vi": "Về đến Anh, ai cũng được chia vàng. Ben Gunn cũng nhận được phần tiền của mình, và thật nhiều phô mai.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jim never went back to Treasure Island. But sometimes, in bad dreams, he still heard a parrot's voice.",
+     "vi": "Jim không bao giờ quay lại Đảo giấu vàng. Nhưng đôi khi, trong những giấc mơ xấu, cậu vẫn nghe tiếng một con vẹt.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Pieces of eight! Pieces of eight!\"",
+     "vi": "\"Đồng bạc! Đồng bạc!\"",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p12.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "treasure-island-3-q1",
+   "type": "choice",
+   "prompt": "How did Jim take the ship away from the pirates?",
+   "promptVi": "Jim đã lấy con tàu khỏi tay bọn cướp biển bằng cách nào?",
+   "img": "⛵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He cut the anchor rope at night."
+    },
+    {
+     "text": "He asked Silver for it."
+    },
+    {
+     "text": "He paid the pirates with gold."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "treasure-island-3-q2",
+   "type": "choice",
+   "prompt": "What did the pirates find under the tall tree?",
+   "promptVi": "Bọn cướp biển tìm thấy gì dưới cái cây cao?",
+   "img": "🕳️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A big box of gold."
+    },
+    {
+     "text": "An empty hole."
+    },
+    {
+     "text": "A sleeping parrot."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "treasure-island-3-q3",
+   "type": "choice",
+   "prompt": "Who sang the old pirate song in the trees?",
+   "promptVi": "Ai hát bài hát cướp biển cũ trong rừng?",
+   "img": "🎵",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Ben Gunn."
+    },
+    {
+     "text": "Captain Flint."
+    },
+    {
+     "text": "Doctor Livesey."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "treasure-island-3-q4",
+   "type": "choice",
+   "prompt": "Why did the doctor give the map to Silver?",
+   "promptVi": "Vì sao bác sĩ đưa bản đồ cho Silver?",
+   "img": "🗺️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The map was wet and broken."
+    },
+    {
+     "text": "Silver was his good friend."
+    },
+    {
+     "text": "Ben Gunn had already moved the treasure."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "treasure-island-3-q5",
+   "type": "choice",
+   "prompt": "Why did Silver protect Jim from the other pirates?",
+   "promptVi": "Vì sao Silver bảo vệ Jim khỏi bọn cướp biển khác?",
+   "img": "🦜",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He wanted Jim to help him later."
+    },
+    {
+     "text": "Jim was his son."
+    },
+    {
+     "text": "The doctor paid him."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

@@ -1,0 +1,572 @@
+{
+ "id": "oops-1-03",
+ "pack": "lib-oops-1-03",
+ "title": "Say Cheese!",
+ "titleVi": "Cười lên nào!",
+ "emoji": "📸",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 3",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A funny moment can be a happy memory.",
+  "vi": "Khoảnh khắc ngộ nghĩnh cũng là kỷ niệm vui.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "camera",
+   "vi": "máy ảnh",
+   "img": "📷",
+   "audio": "audio/w-camera.mp3"
+  },
+  {
+   "word": "smile",
+   "vi": "cười",
+   "img": "😊",
+   "audio": "audio/w-smile.mp3"
+  },
+  {
+   "word": "cheese",
+   "vi": "phô mai",
+   "img": "🧀",
+   "audio": "audio/w-cheese.mp3"
+  },
+  {
+   "word": "butterfly",
+   "vi": "con bướm",
+   "img": "🦋",
+   "audio": "audio/w-butterfly.mp3"
+  },
+  {
+   "word": "nose",
+   "vi": "cái mũi",
+   "img": "👃",
+   "audio": "audio/w-nose.mp3"
+  },
+  {
+   "word": "thumb",
+   "vi": "ngón tay cái",
+   "img": "👍",
+   "audio": "audio/w-thumb.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "📷 👨 🌞",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today is class photo day.",
+     "vi": "Hôm nay lớp chụp ảnh.",
+     "audio": "audio/a01.mp3",
+     "say": 2.36
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam's dad brings a very old camera.",
+     "vi": "Bố của Minh Nam mang đến một chiếc máy ảnh cũ mèm.",
+     "audio": "audio/a02.mp3",
+     "say": 2.45
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "This camera is older than me!",
+     "vi": "Máy ảnh này còn nhiều tuổi hơn cả bác!",
+     "audio": "audio/a03.mp3",
+     "say": 1.85
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone wants to look good.",
+     "vi": "Ai cũng muốn lên hình thật đẹp.",
+     "audio": "audio/a04.mp3",
+     "say": 1.53
+    },
+    {
+     "who": "narrator",
+     "en": "Bao Ngoc brushes her hair. Once. Twice. Three times.",
+     "vi": "Bảo Ngọc chải tóc. Một lần. Hai lần. Ba lần.",
+     "audio": "audio/a05.mp3",
+     "say": 4.25
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "I don't need a brush. I am always ready.",
+     "vi": "Tớ chẳng cần lược. Lúc nào tớ cũng sẵn sàng.",
+     "audio": "audio/a06.mp3",
+     "say": 2.38
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🤪 📸 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "Stand still, please. Big smile! Say cheese!",
+     "vi": "Đứng yên nào. Cười thật tươi! Nói phô mai đi!",
+     "audio": "audio/a07.mp3",
+     "say": 3.91
+    },
+    {
+     "who": "narrator",
+     "en": "Click! But Vu makes a monkey face.",
+     "vi": "Tách! Nhưng Vũ lại làm mặt khỉ.",
+     "audio": "audio/a08.mp3",
+     "say": 2.38
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Vu! You are not a monkey!",
+     "vi": "Vũ! Cậu có phải khỉ đâu!",
+     "audio": "audio/a09.mp3",
+     "say": 2.05
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "I know. Monkeys are not so handsome.",
+     "vi": "Tớ biết chứ. Khỉ làm sao đẹp trai thế này.",
+     "audio": "audio/a10.mp3",
+     "say": 2.72
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "OK. One more time.",
+     "vi": "Được rồi. Chụp lại lần nữa.",
+     "audio": "audio/a11.mp3",
+     "say": 1.52
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌼 🤧 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Khoa finds a beautiful flower. He wants it in the photo.",
+     "vi": "Khoa tìm được một bông hoa đẹp. Bạn muốn hoa cũng lên hình.",
+     "audio": "audio/a12.mp3",
+     "say": 3.15
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "Ready? Say cheese!",
+     "vi": "Sẵn sàng chưa? Nói phô mai nào!",
+     "audio": "audio/a13.mp3",
+     "say": 1.63
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Ah... ah... ah-choo!",
+     "vi": "Hắt... hắt... hắt xì!",
+     "audio": "audio/a14.mp3",
+     "say": 1.44
+    },
+    {
+     "who": "narrator",
+     "en": "Click! Khoa's glasses are flying.",
+     "vi": "Tách! Kính của Khoa bay lên trời.",
+     "audio": "audio/a15.mp3",
+     "say": 2.55
+    },
+    {
+     "who": "narrator",
+     "en": "Hai Anh does not say anything. She is drawing.",
+     "vi": "Hải Anh chẳng nói gì. Bạn đang vẽ.",
+     "audio": "audio/a16.mp3",
+     "say": 2.91
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "OK... one more time.",
+     "vi": "Được rồi... thêm một lần nữa.",
+     "audio": "audio/a17.mp3",
+     "say": 1.16
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "💇 😴 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Wait! Khoa's sneeze blew my hair!",
+     "vi": "Khoan! Cú hắt xì của Khoa thổi tung tóc tớ rồi!",
+     "audio": "audio/x01.mp3",
+     "say": 2.55
+    },
+    {
+     "who": "narrator",
+     "en": "Bao Ngoc brushes again. Ten times. Twenty times. Thirty times.",
+     "vi": "Bảo Ngọc lại chải. Mười lần. Hai mươi lần. Ba mươi lần.",
+     "audio": "audio/x02.mp3",
+     "say": 4.02
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "Your hair is very nice now, Bao Ngoc.",
+     "vi": "Tóc cháu đẹp lắm rồi, Ngọc ơi.",
+     "audio": "audio/x03.mp3",
+     "say": 2.55
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Nice is not enough. It must be perfect.",
+     "vi": "Đẹp thôi chưa đủ. Phải hoàn hảo cơ.",
+     "audio": "audio/x04.mp3",
+     "say": 2.73
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone sits on the grass. Vu falls asleep.",
+     "vi": "Cả lớp ngồi bệt xuống cỏ. Vũ ngủ gật luôn.",
+     "audio": "audio/x05.mp3",
+     "say": 3.56
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Mmm... five more minutes, Mum...",
+     "vi": "Ưm... cho con ngủ thêm năm phút nữa, mẹ ơi...",
+     "audio": "audio/x06.mp3",
+     "say": 1.74
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Done! Now my hair is perfect! Where is my comb?",
+     "vi": "Xong! Giờ tóc tớ hoàn hảo rồi! Lược của tớ đâu nhỉ?",
+     "audio": "audio/x07.mp3",
+     "say": 3.42
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Um... it is in your hair.",
+     "vi": "Ờm... nó đang nằm trong tóc cậu đấy.",
+     "audio": "audio/x08.mp3",
+     "say": 1.46
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "I know. It is part of my style.",
+     "vi": "Tớ biết. Kiểu tóc mới của tớ đấy.",
+     "audio": "audio/x09.mp3",
+     "say": 2.36
+    }
+   ],
+   "img": "img/x1.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🦋 👃 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Minh Nam has his best smile.",
+     "vi": "Lần này Minh Nam nở nụ cười đẹp nhất.",
+     "audio": "audio/a18.mp3",
+     "say": 2.37
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "Perfect! Say cheese!",
+     "vi": "Tuyệt đẹp! Nói phô mai nào!",
+     "audio": "audio/a19.mp3",
+     "say": 1.98
+    },
+    {
+     "who": "narrator",
+     "en": "But a butterfly sits on his nose.",
+     "vi": "Nhưng một con bướm đậu xuống mũi bạn.",
+     "audio": "audio/a20.mp3",
+     "say": 1.6
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Don't worry. I am very cool. I am not moving.",
+     "vi": "Đừng lo. Tớ ngầu lắm. Tớ không nhúc nhích đâu.",
+     "audio": "audio/a21.mp3",
+     "say": 2.64
+    },
+    {
+     "who": "narrator",
+     "en": "The butterfly climbs up his nose.",
+     "vi": "Con bướm bò dần lên mũi bạn.",
+     "audio": "audio/a22.mp3",
+     "say": 1.87
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Aaah! I am moving! I am moving!",
+     "vi": "Á á! Tớ nhúc nhích đây! Tớ nhúc nhích đây!",
+     "audio": "audio/a23.mp3",
+     "say": 3.28
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🧀 👧 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "Cheese, everyone! Cheese, cheese, cheese!",
+     "vi": "Phô mai nào cả lớp! Phô mai, phô mai, phô mai!",
+     "audio": "audio/a24.mp3",
+     "say": 3.12
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Excuse me. Where is the cheese?",
+     "vi": "Bác ơi. Phô mai đâu ạ?",
+     "audio": "audio/a25.mp3",
+     "say": 2.12
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "What cheese?",
+     "vi": "Phô mai nào?",
+     "audio": "audio/a26.mp3",
+     "say": 0.8
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "You say cheese, cheese, cheese! Now I am very hungry.",
+     "vi": "Bác cứ nói phô mai, phô mai, phô mai! Giờ cháu đói lắm rồi.",
+     "audio": "audio/a27.mp3",
+     "say": 3.24
+    },
+    {
+     "who": "narrator",
+     "en": "Vu gives her some bread. It is from his bag. It is very old.",
+     "vi": "Vũ đưa bạn mẩu bánh mì. Lấy trong cặp ra. Cũ lắm rồi.",
+     "audio": "audio/a28.mp3",
+     "say": 3.65
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "No, thank you. I can wait.",
+     "vi": "Thôi, cảm ơn cậu. Tớ chờ được.",
+     "audio": "audio/a29.mp3",
+     "say": 1.82
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "📷 😲 🎨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, everyone is perfect. No monkey. No sneeze. No butterfly.",
+     "vi": "Cuối cùng cả lớp hoàn hảo. Không khỉ. Không hắt hơi. Không bướm.",
+     "audio": "audio/a30.mp3",
+     "say": 5.43
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam's dad presses the button. Click!",
+     "vi": "Bố Minh Nam bấm nút. Tách!",
+     "audio": "audio/a31.mp3",
+     "say": 2.1
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "Oh. The cap is still on the camera.",
+     "vi": "Ôi. Bác quên chưa tháo nắp ống kính.",
+     "audio": "audio/a32.mp3",
+     "say": 2.27
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "The cap?! Then we have no photos!",
+     "vi": "Cái nắp á?! Thế là chẳng có tấm nào!",
+     "audio": "audio/a33.mp3",
+     "say": 2.0
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🎨 👧 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Hai Anh shows her pictures. The monkey face. The sneeze. The butterfly.",
+     "vi": "Rồi Hải Anh giơ tranh ra. Mặt khỉ. Cú hắt xì. Con bướm.",
+     "audio": "audio/a34.mp3",
+     "say": 4.93
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Hai Anh! These are better than photos!",
+     "vi": "Hải Anh ơi! Tranh này còn đẹp hơn ảnh!",
+     "audio": "audio/a35.mp3",
+     "say": 2.57
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Look, my hungry face! It is perfect!",
+     "vi": "Nhìn mặt tớ lúc đói này! Chuẩn luôn!",
+     "audio": "audio/a36.mp3",
+     "say": 2.82
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Is that my nose? It is a very cool nose.",
+     "vi": "Mũi tớ đấy à? Cái mũi ngầu phết.",
+     "audio": "audio/a37.mp3",
+     "say": 2.5
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "field",
+   "art": "👍 📷 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "OK! Now let's take a real photo. Say cheese!",
+     "vi": "Rồi! Giờ mình chụp một tấm thật nhé. Nói phô mai nào!",
+     "audio": "audio/a38.mp3",
+     "say": 3.57
+    },
+    {
+     "who": "narrator",
+     "en": "Click! One week later, the photo is here.",
+     "vi": "Tách! Một tuần sau, ảnh về đến nơi.",
+     "audio": "audio/a39.mp3",
+     "say": 2.78
+    },
+    {
+     "who": "narrator",
+     "name": "Dad",
+     "en": "It is a very nice thumb.",
+     "vi": "Ngón tay cái này chụp đẹp đấy.",
+     "audio": "audio/a40.mp3",
+     "say": 1.79
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Dad! That is your thumb!",
+     "vi": "Bố ơi! Đó là ngón tay cái của bố!",
+     "audio": "audio/a41.mp3",
+     "say": 1.98
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a42.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-03-q1",
+   "type": "choice",
+   "prompt": "What is on Minh Nam's nose?",
+   "promptVi": "Cái gì đậu trên mũi Minh Nam?",
+   "img": "🦋",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A flower"
+    },
+    {
+     "text": "A butterfly"
+    },
+    {
+     "text": "A snail"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-03-q2",
+   "type": "choice",
+   "prompt": "What does Cherry want?",
+   "promptVi": "Cherry muốn gì?",
+   "img": "🧀",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Cheese"
+    },
+    {
+     "text": "A camera"
+    },
+    {
+     "text": "A brush"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "oops-1-03-q3",
+   "type": "choice",
+   "prompt": "Who draws the funny pictures?",
+   "promptVi": "Ai vẽ những bức tranh ngộ nghĩnh?",
+   "img": "🎨",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Hai Anh"
+    },
+    {
+     "text": "Khoa"
+    },
+    {
+     "text": "Bao Ngoc"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "oops"
+}

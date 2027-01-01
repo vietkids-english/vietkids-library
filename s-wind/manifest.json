@@ -1,0 +1,148 @@
+{
+  "id": "lib-s-wind",
+  "strand": "B",
+  "level": "g2",
+  "title": "What Is Wind?",
+  "titleVi": "Gió là gì?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-wind",
+  "bytes": 407764,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 527,
+      "sha": "e37b53f9c5fa533d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 24717,
+      "sha": "284205c3bafcf458"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 21837,
+      "sha": "3ad81d6c41c37d66"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24621,
+      "sha": "94d9f18d27f1c76b"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 27789,
+      "sha": "7ad3f10d1d22be33"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 14445,
+      "sha": "e3faa7e3feb37ba3"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 29517,
+      "sha": "4b47e61a3294e89a"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 25773,
+      "sha": "0393700c275fb425"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27309,
+      "sha": "942d3b96efc742ba"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12620,
+      "sha": "3537e3360cd738f0"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11757,
+      "sha": "c7e98fe86c02f0ec"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11757,
+      "sha": "3833a922d79fcf7d"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12764,
+      "sha": "6f3c9f108d5a75d3"
+    },
+    {
+      "path": "audio/w-air.mp3",
+      "bytes": 9596,
+      "sha": "75f2bfea96a40362"
+    },
+    {
+      "path": "audio/w-feel.mp3",
+      "bytes": 9884,
+      "sha": "347ebbd0c8bcb1d9"
+    },
+    {
+      "path": "audio/w-kite.mp3",
+      "bytes": 9884,
+      "sha": "b7bb39fe73828da0"
+    },
+    {
+      "path": "audio/w-storm.mp3",
+      "bytes": 10604,
+      "sha": "784bce337f127cc0"
+    },
+    {
+      "path": "audio/w-strong.mp3",
+      "bytes": 10604,
+      "sha": "9d4d33dd5e5d1edb"
+    },
+    {
+      "path": "audio/w-wind.mp3",
+      "bytes": 9884,
+      "sha": "a9d9cec95aafa1c3"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 10950,
+      "sha": "a64fc4dbe5b77c03"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22770,
+      "sha": "cd818e81c861bba6"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20898,
+      "sha": "e6fab8bce2616cec"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 6674,
+      "sha": "0034905b94566b86"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 23406,
+      "sha": "0840f9bbcd5cb634"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 13050,
+      "sha": "47cd2a1fa9fdff0a"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4127,
+      "sha": "ffb71c7ca769cbb6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

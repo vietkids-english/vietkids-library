@@ -1,0 +1,678 @@
+{
+ "id": "h-clean-beach",
+ "pack": "lib-h-clean-beach",
+ "title": "The Plastic Beach",
+ "titleVi": "Bãi biển đầy rác nhựa",
+ "emoji": "🏖️",
+ "level": "g4",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A clean beach is not made in one day. It is made every day.",
+  "vi": "Bãi biển sạch không làm xong trong một ngày. Ngày nào cũng phải làm.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "beach",
+   "vi": "bãi biển",
+   "img": "🏖️",
+   "audio": "audio/w-beach.mp3"
+  },
+  {
+   "word": "bottle",
+   "vi": "cái chai",
+   "img": "🍾",
+   "audio": "audio/w-bottle.mp3"
+  },
+  {
+   "word": "rubbish",
+   "vi": "rác",
+   "img": "🗑️",
+   "audio": "audio/w-rubbish.mp3"
+  },
+  {
+   "word": "glove",
+   "vi": "găng tay",
+   "img": "🧤",
+   "audio": "audio/w-glove.mp3"
+  },
+  {
+   "word": "slipper",
+   "vi": "chiếc dép",
+   "img": "👡",
+   "audio": "audio/w-slipper.mp3"
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "🦆",
+   "audio": "audio/w-duck.mp3"
+  },
+  {
+   "word": "glass",
+   "vi": "thủy tinh",
+   "img": "⚠️",
+   "audio": "audio/w-glass.mp3"
+  },
+  {
+   "word": "team",
+   "vi": "đội",
+   "img": "👫",
+   "audio": "audio/w-team.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "🏖️ 🍾 😵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia took her friend Leo to Grandma's village by the sea.",
+     "vi": "Mia dẫn bạn Leo về làng biển quê bà.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You will love our beach,\" she said. \"It is soft and white!\"",
+     "vi": "\"Cậu sẽ mê bãi biển quê tớ,\" bạn khoe. \"Cát trắng mịn luôn!\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo threw off his shoes and ran.",
+     "vi": "Leo đá văng giày rồi chạy ào ra.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Beach, here I come!\" he shouted.",
+     "vi": "\"Biển ơi, tớ tới đây!\" bạn hét.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His foot landed on an old plastic bottle.",
+     "vi": "Chân bạn đạp trúng một cái chai nhựa cũ.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Whoosh! His legs went up, and his bottom went down.",
+     "vi": "Vèo! Hai chân chổng lên trời, còn mông thì tiếp đất.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ow!\" said Leo. \"Your soft beach is very hard.\"",
+     "vi": "\"Ui da!\" Leo kêu. \"Bãi cát mịn của cậu cứng quá.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia looked around, and her face turned red.",
+     "vi": "Mia nhìn quanh, mặt đỏ bừng.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were bags, cups and bottles everywhere.",
+     "vi": "Đâu đâu cũng là túi ni lông, cốc nhựa và chai lọ.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👵 🧺 🌅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Let's go home,\" said Leo. \"This is not a beach. It is a bin.\"",
+     "vi": "\"Mình về thôi,\" Leo bảo. \"Đây đâu phải bãi biển. Đây là thùng rác.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia wanted to cry. Then she saw someone far away.",
+     "vi": "Mia muốn khóc. Đúng lúc ấy, bạn thấy có người ở đằng xa.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Grandma, with a big sack on her back.",
+     "vi": "Đó là bà, lưng đeo một cái bao to.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She bent down, picked up a cup, and stood up again.",
+     "vi": "Bà cúi xuống, nhặt cái cốc, rồi lại đứng lên.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Grandma, what are you doing?\" called Mia.",
+     "vi": "\"Bà ơi, bà làm gì thế ạ?\" Mia gọi.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What I do every morning,\" said Grandma.",
+     "vi": "\"Thì việc sáng nào bà cũng làm,\" bà đáp.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People call me the Rubbish Lady,\" she laughed.",
+     "vi": "\"Người ta gọi bà là bà nhặt rác đấy,\" bà cười khà khà.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't you feel sad?\" asked Mia.",
+     "vi": "\"Bà không buồn ạ?\" Mia hỏi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sad? I am the only lady here with a special name!\" said Grandma.",
+     "vi": "\"Buồn gì? Cả làng có mỗi bà là có biệt danh oách thế!\" bà đáp.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🦀 🐌 🏁",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo watched Grandma for a long time. Her back was very bent.",
+     "vi": "Leo nhìn bà rất lâu. Lưng bà còng hẳn xuống.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"She cannot do it all alone,\" he said quietly.",
+     "vi": "\"Một mình bà làm sao xuể,\" bạn nói khẽ.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But it is so boring,\" said Mia.",
+     "vi": "\"Nhưng mà chán lắm,\" Mia nói.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not if it is a game!\" said Leo.",
+     "vi": "\"Biến nó thành trò chơi thì hết chán!\" Leo nói.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo drew a long line in the sand with a stick.",
+     "vi": "Leo lấy que vạch một đường dài trên cát.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Team Crab takes this side. Team Snail takes that side.\"",
+     "vi": "\"Đội Cua lo bên này. Đội Ốc lo bên kia.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The team with more rubbish wins.\"",
+     "vi": "\"Đội nào nhặt nhiều rác hơn thì thắng.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am a crab,\" said Mia quickly. \"You can be the snail.\"",
+     "vi": "\"Tớ là cua,\" Mia giành ngay. \"Cậu làm ốc đi.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon, three children from the village ran over to join them.",
+     "vi": "Chẳng mấy chốc, ba bạn nhỏ trong làng cũng chạy tới nhập bọn.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "👢 🦆 👡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "After that, everyone hunted for treasure.",
+     "vi": "Thế là cả bọn đua nhau săn kho báu.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo found one black boot with sand inside.",
+     "vi": "Leo vớ được một chiếc ủng đen đầy cát.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Somewhere, a man is hopping,\" he said.",
+     "vi": "\"Giờ này chắc có chú nào đang nhảy lò cò,\" bạn đoán.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia found a yellow rubber duck with one eye.",
+     "vi": "Mia tìm thấy một con vịt nhựa vàng chột mắt.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She washed it and put it in her pocket.",
+     "vi": "Bạn rửa sạch rồi đút vào túi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Team Crab found a left slipper. Team Snail found a left slipper too.",
+     "vi": "Sau đó đội Cua nhặt được chiếc dép trái. Đội Ốc cũng được một chiếc dép trái.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At the end, there were eleven left slippers and not one right one.",
+     "vi": "Cuối cùng có mười một chiếc dép trái, chẳng có nổi một chiếc phải.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Where do the right ones go?\" asked Mia.",
+     "vi": "\"Thế dép phải đi đâu hết rồi?\" Mia hỏi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody knew. It is still a big mystery.",
+     "vi": "Không ai biết. Đến giờ vẫn là bí ẩn lớn.",
+     "audio": "audio/l36.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "⚠️ 🧤 ✋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Suddenly, something shiny flashed near Leo's foot.",
+     "vi": "Bỗng có vật gì loé sáng gần chân Leo.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a piece of broken glass. Near it lay an old needle.",
+     "vi": "Một mảnh thủy tinh vỡ. Cạnh đó còn có cái kim tiêm cũ.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo reached out his hand.",
+     "vi": "Leo thò tay ra.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop!\" Grandma's voice was loud and sharp.",
+     "vi": "\"Đừng!\" Bà quát to.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never touch sharp things. Step back and call a grown-up.\"",
+     "vi": "\"Đồ sắc nhọn tuyệt đối không được sờ. Lùi ra rồi gọi người lớn.\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo stepped back. His heart was beating fast.",
+     "vi": "Leo lùi lại, tim đập thình thịch.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma used long metal tongs and put the things in a hard box.",
+     "vi": "Bà dùng cái kẹp sắt dài gắp chúng bỏ vào hộp cứng.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she gave every child gloves and told them to wear shoes.",
+     "vi": "Rồi bà phát găng tay cho từng đứa và bắt đi giày vào.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now you are real rubbish hunters,\" she said.",
+     "vi": "\"Giờ mới ra dáng thợ săn rác,\" bà bảo.",
+     "audio": "audio/l45.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "⚖️ 🏆 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At sunset, the two teams started to argue.",
+     "vi": "Chiều xuống, hai đội bắt đầu cãi nhau.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Our sack is bigger!\" said Mia.",
+     "vi": "\"Bao đội tớ to hơn!\" Mia nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yours is full of air!\" said Leo. \"Ours is heavier.\"",
+     "vi": "\"Bao cậu toàn không khí!\" Leo cãi. \"Bao đội tớ nặng hơn.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fish seller lent them her old scale.",
+     "vi": "Cô bán cá cho mượn cái cân cũ.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Team Crab had eight kilos. Team Snail had nine kilos.",
+     "vi": "Đội Cua được tám cân. Đội Ốc được chín cân.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Snails win!\" Leo jumped up and down.",
+     "vi": "\"Ốc thắng rồi!\" Leo nhảy cẫng lên.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait,\" said the fish seller. \"There is one more sack.\"",
+     "vi": "\"Khoan,\" cô bán cá nói. \"Còn một bao nữa.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma's sack had twenty kilos.",
+     "vi": "Bao của bà nặng hai mươi cân.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She beat both teams put together.",
+     "vi": "Một mình bà thắng cả hai đội cộng lại.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am an old crab,\" said Grandma, and she winked.",
+     "vi": "\"Bà là cua già mà,\" bà nháy mắt.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🌊 🦷 🗑️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, Leo ran to the beach first.",
+     "vi": "Sáng hôm sau, Leo chạy ra biển sớm nhất.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sea had brought new rubbish in the night.",
+     "vi": "Đêm qua sóng lại đánh rác mới vào.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was not as much, but it was there.",
+     "vi": "Không nhiều bằng, nhưng vẫn là rác.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo sat down. \"All that work for nothing,\" he said.",
+     "vi": "Leo ngồi phịch xuống. \"Làm cả ngày mà công cốc,\" bạn nói.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma sat down next to him.",
+     "vi": "Bà ngồi xuống cạnh bạn.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did you brush your teeth yesterday?\" she asked.",
+     "vi": "\"Hôm qua cháu có đánh răng không?\" bà hỏi.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Of course,\" said Leo.",
+     "vi": "\"Có chứ ạ,\" Leo đáp.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And today? I brush my teeth every day too.\"",
+     "vi": "\"Hôm nay thì sao? Ngày nào bà cũng đánh răng đấy thôi.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo thought about it. Then he stood up.",
+     "vi": "Leo nghĩ một lúc rồi đứng dậy.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That day, they put two bins on the beach and brought their own water bottles.",
+     "vi": "Hôm ấy, bọn trẻ đặt hai thùng rác ngoài bãi và mang theo bình nước riêng.",
+     "audio": "audio/l65.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🏆 🦆 🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One month later, Mia and Leo came back.",
+     "vi": "Một tháng sau, Mia và Leo quay lại.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Sunday. They could not believe their eyes.",
+     "vi": "Hôm đó là Chủ nhật. Hai bạn không tin nổi vào mắt mình.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fish seller was there with a sack.",
+     "vi": "Cô bán cá đang xách bao đi nhặt.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Fishermen, parents and little children were there too.",
+     "vi": "Các chú đánh cá, bố mẹ và trẻ con cũng có mặt.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Every Sunday now,\" said Grandma proudly.",
+     "vi": "\"Giờ Chủ nhật nào cũng thế,\" bà tự hào khoe.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The best team gets the champion cup for one week.\"",
+     "vi": "\"Đội giỏi nhất được giữ cúp vô địch một tuần.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What cup?\" asked Leo.",
+     "vi": "\"Cúp nào ạ?\" Leo hỏi.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma held up the yellow duck with one eye.",
+     "vi": "Bà giơ cao con vịt vàng chột mắt.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia laughed, and her eyes were a little wet.",
+     "vi": "Mia bật cười mà mắt rưng rưng.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Leo grabbed a sack. \"That duck is mine!\"",
+     "vi": "Leo chộp ngay cái bao. \"Con vịt đó là của tớ!\"",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-clean-beach-q1",
+   "type": "choice",
+   "prompt": "What made Leo fall on the first day?",
+   "promptVi": "Ngày đầu Leo ngã vì cái gì?",
+   "img": "🍾",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A wet rock."
+    },
+    {
+     "text": "A plastic bottle."
+    },
+    {
+     "text": "A big crab."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-clean-beach-q2",
+   "type": "choice",
+   "prompt": "What did the children never find?",
+   "promptVi": "Bọn trẻ không tìm được thứ gì?",
+   "img": "👡",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A left slipper."
+    },
+    {
+     "text": "A boot."
+    },
+    {
+     "text": "A right slipper."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-clean-beach-q3",
+   "type": "choice",
+   "prompt": "What should you do when you see broken glass?",
+   "promptVi": "Thấy mảnh thủy tinh vỡ thì nên làm gì?",
+   "img": "⚠️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Pick it up fast."
+    },
+    {
+     "text": "Cover it with sand."
+    },
+    {
+     "text": "Step back and call a grown-up."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-clean-beach-q4",
+   "type": "choice",
+   "prompt": "Who collected the most rubbish?",
+   "promptVi": "Ai nhặt được nhiều rác nhất?",
+   "img": "⚖️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Team Crab."
+    },
+    {
+     "text": "Team Snail."
+    },
+    {
+     "text": "Grandma."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-clean-beach-q5",
+   "type": "choice",
+   "prompt": "Why did Grandma talk about brushing teeth?",
+   "promptVi": "Vì sao bà nhắc chuyện đánh răng?",
+   "img": "🌊",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Leo had dirty teeth."
+    },
+    {
+     "text": "Some jobs must be done again every day."
+    },
+    {
+     "text": "She sold toothbrushes."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "values"
+}

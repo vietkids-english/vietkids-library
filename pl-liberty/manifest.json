@@ -1,0 +1,133 @@
+{
+  "id": "lib-pl-liberty",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Statue of Liberty",
+  "titleVi": "Tượng Nữ thần Tự do",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách địa danh VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pl-liberty",
+  "bytes": 350976,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 476,
+      "sha": "0a321cc11b5fc09d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 30285,
+      "sha": "e89aa78916b6ac30"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 18573,
+      "sha": "d063563c5a95d73c"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 29229,
+      "sha": "b51758383666fbc1"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 24525,
+      "sha": "d6206390a9325a80"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 28749,
+      "sha": "3344afe8582c1ada"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 21357,
+      "sha": "5acd6840611b0b3f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 15021,
+      "sha": "9f6a1ecd02b2cbea"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 10989,
+      "sha": "646a3fe676bc10b0"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12333,
+      "sha": "e34da0f51d04a782"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13101,
+      "sha": "2e3a764b8413243e"
+    },
+    {
+      "path": "audio/w-crown.mp3",
+      "bytes": 11036,
+      "sha": "dd3a32d793126320"
+    },
+    {
+      "path": "audio/w-gift.mp3",
+      "bytes": 10460,
+      "sha": "25244211582c29d3"
+    },
+    {
+      "path": "audio/w-green.mp3",
+      "bytes": 10604,
+      "sha": "05575d2aad8f7a87"
+    },
+    {
+      "path": "audio/w-island.mp3",
+      "bytes": 11036,
+      "sha": "83138c0aa304dec4"
+    },
+    {
+      "path": "audio/w-statue.mp3",
+      "bytes": 11900,
+      "sha": "cce8270d7a8f7d38"
+    },
+    {
+      "path": "audio/w-torch.mp3",
+      "bytes": 9740,
+      "sha": "1f3b92dc88e909c6"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 6774,
+      "sha": "477370ed1ebf867b"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19712,
+      "sha": "ccc165b3476aa116"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20014,
+      "sha": "b837c117cca04e55"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 15430,
+      "sha": "04e36126f9904b06"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 15754,
+      "sha": "262b549a4297efc8"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3878,
+      "sha": "05da7aba35a8d976"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

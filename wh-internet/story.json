@@ -1,0 +1,765 @@
+{
+ "id": "wh-internet",
+ "pack": "lib-wh-internet",
+ "title": "How Does the Internet Work?",
+ "titleVi": "Internet hoạt động như thế nào?",
+ "emoji": "🌐",
+ "level": "g5",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The internet is a long road made by many people. Think before you send, and ask a grown-up when you are not sure.",
+  "vi": "Internet là con đường dài do rất nhiều người làm nên. Hãy nghĩ trước khi gửi, và hỏi người lớn khi chưa chắc.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "internet",
+   "vi": "mạng internet",
+   "img": "🌐",
+   "audio": "audio/w-internet.mp3"
+  },
+  {
+   "word": "network",
+   "vi": "mạng lưới",
+   "img": "🕸️",
+   "audio": "audio/w-network.mp3"
+  },
+  {
+   "word": "cable",
+   "vi": "dây cáp",
+   "img": "🔌",
+   "audio": "audio/w-cable.mp3"
+  },
+  {
+   "word": "packet",
+   "vi": "gói dữ liệu",
+   "img": "📦",
+   "audio": "audio/w-packet.mp3"
+  },
+  {
+   "word": "router",
+   "vi": "bộ phát wifi",
+   "img": "📶",
+   "audio": "audio/w-router.mp3"
+  },
+  {
+   "word": "server",
+   "vi": "máy chủ",
+   "img": "💻",
+   "audio": "audio/w-server.mp3"
+  },
+  {
+   "word": "engineer",
+   "vi": "kỹ sư",
+   "img": "👷",
+   "audio": "audio/w-engineer.mp3"
+  },
+  {
+   "word": "password",
+   "vi": "mật khẩu",
+   "img": "🔒",
+   "audio": "audio/w-password.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🐱 📸 📨 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mochi the cat yawned, and Leo took a photo just in time.",
+     "vi": "Mèo Mochi ngáp một cái, và Leo chụp đúng ngay khoảnh khắc ấy.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The face was wonderful. It looked like a tiger with a toothache.",
+     "vi": "Cái mặt tuyệt vời. Trông như con hổ đang đau răng.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Uncle Bin must see this!\" said Leo. Uncle Bin lived far away in America.",
+     "vi": "\"Phải cho chú Bin xem mới được!\" Leo nói. Chú Bin sống tít bên Mỹ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pressed one button. One second later, the tablet went ping.",
+     "vi": "Cậu bấm một nút. Một giây sau, máy kêu ting.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ha ha ha!\" wrote Uncle Bin.",
+     "vi": "\"Ha ha ha!\" chú Bin nhắn lại.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo stared at the message, then at the window.",
+     "vi": "Leo nhìn chằm chằm tin nhắn, rồi nhìn ra cửa sổ.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "America was across the world. A plane took about a whole day to get there.",
+     "vi": "Nước Mỹ ở tận bên kia Trái Đất. Máy bay đi mất chừng cả một ngày.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How did my cat get there so fast?\" he asked. Mochi licked a paw and said nothing.",
+     "vi": "\"Sao con mèo của mình đến đó nhanh thế?\" cậu hỏi. Mochi liếm chân, chẳng nói gì.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🔌 🗄️ 🧶 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo decided to follow the cat. He crawled behind the big cabinet.",
+     "vi": "Leo quyết định lần theo con mèo. Cậu bò ra sau cái tủ to.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were wires, dust and one lost sock.",
+     "vi": "Ở đó có dây nhợ, bụi và một chiếc tất thất lạc.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you in there?\" he whispered to the photo.",
+     "vi": "\"Mày ở trong đó hả?\" cậu thì thầm gọi bức ảnh.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The door opened. It was Hoa from next door, who was an engineer.",
+     "vi": "Cửa mở. Đó là chị Hoa nhà bên, một kỹ sư.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Leo, why are your legs sticking out of the furniture?\"",
+     "vi": "\"Leo, sao chân em thò ra khỏi tủ thế kia?\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I'm looking for Mochi's face. It went into a wire, and I want to see where it comes out.\"",
+     "vi": "\"Em tìm mặt con Mochi. Nó chui vào dây, em muốn xem nó ra ở đâu.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa laughed so much that she had to hold her glasses.",
+     "vi": "Chị Hoa cười đến phải giữ kính.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You won't find it there,\" she said. \"But you have started in a good place. Come out.\"",
+     "vi": "\"Em không tìm thấy trong đó đâu,\" chị nói. \"Nhưng em bắt đầu đúng chỗ rồi đấy. Chui ra đi.\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📶 🕸️ 🌐 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hoa pointed at a small white box with two little horns on the shelf.",
+     "vi": "Chị Hoa chỉ cái hộp trắng nhỏ có hai cái sừng bé trên kệ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is your router, the Wi-Fi box. Your tablet talks to it with invisible radio waves. That is Wi-Fi.\"",
+     "vi": "\"Đây là router, bộ phát wifi nhà em. Máy của em nói chuyện với nó bằng sóng vô tuyến vô hình.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo waved his hand through the air. He could not feel anything.",
+     "vi": "Leo khua tay trong không khí. Cậu chẳng thấy gì.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then a cable carries the message out of your house,\" said Hoa.",
+     "vi": "\"Sau đó một sợi dây cáp mang tin ra khỏi nhà,\" chị Hoa nói.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"To the internet!\" said Leo. \"Where is the internet?\"",
+     "vi": "\"Ra internet ạ!\" Leo reo. \"Internet ở đâu hả chị?\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It isn't one place. A network is a group of connected computers.\"",
+     "vi": "\"Nó không nằm ở một chỗ. Mạng lưới là một nhóm máy tính được nối với nhau.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Schools can have one. The internet is a network of networks.\"",
+     "vi": "\"Trường học có thể có một mạng. Internet là mạng của các mạng.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo pictured a giant spider web with Mochi stuck in it.",
+     "vi": "Leo tưởng tượng một mạng nhện khổng lồ, còn Mochi mắc dính trong đó.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🧩 📦 👂 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Does my photo fly in one piece?\" asked Leo.",
+     "vi": "\"Ảnh của em bay nguyên một tấm ạ?\" Leo hỏi.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa shook her head. She had a plan, and she needed twelve children.",
+     "vi": "Chị Hoa lắc đầu. Chị có một kế, và cần mười hai bạn nhỏ.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She printed Mochi's face, cut it into twelve pieces and wrote a number on each back.",
+     "vi": "Chị in mặt Mochi ra, cắt thành mười hai mảnh, đánh số sau lưng.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Each friend ran to Leo with one piece, by a different path.",
+     "vi": "Mỗi bạn cầm một mảnh, chạy tới chỗ Leo theo một đường khác nhau.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Number seven came first. Number two stopped to pat a dog.",
+     "vi": "Mảnh số bảy về đầu tiên. Số hai còn dừng lại vuốt ve con chó.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo used the numbers to build the face. But one ear was missing!",
+     "vi": "Leo ghép mặt theo số. Nhưng thiếu mất một cái tai!",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Send number five again!\" he shouted, and soon the ear arrived.",
+     "vi": "\"Gửi lại mảnh số năm!\" cậu hét, và lát sau cái tai đến nơi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Real photos travel in small pieces like these,\" said Hoa. \"Each one is a packet.\"",
+     "vi": "\"Ảnh thật cũng đi thành nhiều mảnh nhỏ như thế,\" chị Hoa nói. \"Mỗi mảnh gọi là một gói dữ liệu.\"",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚦 👮 ↪️ ~🙂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hoa took Leo to the busy street corner near their house.",
+     "vi": "Chị Hoa dẫn Leo ra ngã tư đông đúc gần nhà.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A traffic officer stood there, waving motorbikes this way and that.",
+     "vi": "Một chú cảnh sát giao thông đang đứng đó, khoát tay cho xe máy chạy lối này lối kia.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Between you and Uncle Bin, there are many routers,\" said Hoa.",
+     "vi": "\"Giữa em và chú Bin có rất nhiều router, hay bộ định tuyến,\" chị Hoa nói.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bigger ones than ours. They work a bit like that officer.\"",
+     "vi": "\"Chúng to hơn cái ở nhà mình. Chúng làm việc hơi giống chú cảnh sát kia.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each packet carries an address. A router reads it and sends the packet on its way.\"",
+     "vi": "\"Mỗi gói mang một địa chỉ. Router đọc địa chỉ rồi chỉ đường cho gói đi tiếp.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What if one road is full?\" asked Leo.",
+     "vi": "\"Lỡ một đường bị tắc thì sao ạ?\" Leo hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then the next packet can go another way.\"",
+     "vi": "\"Thì gói sau đi đường khác.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo ran round the corner and back, being a very fast packet. He nearly hit a fruit cart.",
+     "vi": "Leo chạy vòng qua góc phố rồi quay lại, đóng vai gói dữ liệu siêu tốc. Cậu suýt tông vào xe trái cây.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🌊 🔌 🐠 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Sunday, they sat on a beach. Hoa picked up a piece of old garden hose.",
+     "vi": "Chủ nhật, hai chị em ra biển. Chị Hoa nhặt một khúc vòi tưới cũ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many internet cables under the sea are about this thick,\" she said.",
+     "vi": "\"Nhiều sợi cáp internet dưới biển chỉ to cỡ này,\" chị nói.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That thin? Don't the sharks mind?\"",
+     "vi": "\"Bé thế ạ? Cá mập không phiền sao chị?\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Inside are glass threads as fine as hair. Messages race through them as flashes of light.\"",
+     "vi": "\"Bên trong là những sợi thủy tinh mảnh như tóc. Tin nhắn lao đi trong đó dưới dạng những chớp sáng.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There are hundreds of these cables. Some cross whole oceans.\"",
+     "vi": "\"Có hàng trăm tuyến cáp như vậy. Có tuyến vượt cả đại dương.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at the water. Somewhere under the waves, perhaps, his cat had swum to America.",
+     "vi": "Leo nhìn ra mặt nước. Biết đâu dưới sóng kia, con mèo của cậu đã bơi sang Mỹ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not the whole cat,\" said Hoa, who could guess. \"Only tiny blinks of light.\"",
+     "vi": "\"Không phải nguyên con mèo đâu,\" chị Hoa đoán được liền bảo. \"Chỉ là những chớp sáng tí xíu.\"",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "⚓ 🚢 🔧 ~🐢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can a cable break?\" asked Leo.",
+     "vi": "\"Cáp có đứt được không chị?\" Leo hỏi.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. Sometimes a ship's anchor catches one. The ground under the sea can move, too.\"",
+     "vi": "\"Có chứ. Đôi khi neo tàu móc phải. Đáy biển cũng có lúc chuyển động.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The cables near Viet Nam have been damaged several times.\"",
+     "vi": "\"Cáp gần Việt Nam đã mấy lần bị hỏng.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is that why my cartoons stop?\" asked Leo.",
+     "vi": "\"Vì thế mà phim hoạt hình của em cứ đứng ạ?\" Leo hỏi.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sometimes. Other cables must do extra work, so the internet can get slow.\"",
+     "vi": "\"Cũng có lúc. Các tuyến khác phải gánh thêm, nên mạng có thể chậm.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a special ship sails out. Its crew finds the broken place and pulls up the cable.",
+     "vi": "Thế là một con tàu chuyên dụng ra khơi. Thủy thủ tìm chỗ hỏng rồi kéo cáp lên.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They join the glass threads very carefully. It can take days or weeks.",
+     "vi": "Họ nối các sợi thủy tinh thật tỉ mỉ. Có khi mất nhiều ngày, nhiều tuần.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will never shout at the tablet again,\" said Leo. He thought a moment. \"Maybe only once.\"",
+     "vi": "\"Em sẽ không bao giờ quát cái máy nữa,\" Leo nói. Cậu nghĩ một lát. \"Chắc chỉ một lần thôi.\"",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🏢 💻 ☁️ ~😯",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next week, Hoa took Leo to visit the place where she worked. It was cool and noisy inside.",
+     "vi": "Tuần sau, chị Hoa dẫn Leo đến chỗ chị làm. Bên trong mát lạnh và ù ù.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tall metal cupboards stood in long rows, full of blinking lights.",
+     "vi": "Những tủ sắt cao xếp thành hàng dài, đèn nhấp nháy chi chít.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"These computers are called servers,\" said Hoa. \"They keep things and send them when someone asks.\"",
+     "vi": "\"Những máy này gọi là máy chủ,\" chị Hoa nói. \"Chúng cất giữ đồ, ai hỏi thì gửi.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is my cartoon in there?\" asked Leo.",
+     "vi": "\"Phim hoạt hình của em có trong đó không ạ?\" Leo hỏi.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Perhaps not these ones, but it lives on servers like them.\"",
+     "vi": "\"Có lẽ không ở mấy máy này, nhưng nó nằm trên những máy giống thế.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum says our photos are in the cloud,\" said Leo.",
+     "vi": "\"Mẹ em bảo ảnh nhà em ở trên mây,\" Leo nói.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hoa smiled. \"The cloud is a nice name for other people's computers, in buildings like this.\"",
+     "vi": "Chị Hoa mỉm cười. \"Đám mây là tên gọi cho hay thôi. Thật ra là máy tính của người khác, đặt trong những tòa nhà thế này.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked up at the ceiling, a little sad.",
+     "vi": "Leo ngước nhìn trần nhà, hơi tiếc.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🕰️ 💡 🎁 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the way home, Hoa told him an old story.",
+     "vi": "Trên đường về, chị Hoa kể một chuyện xưa.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1969, people in America tried to send the first message between two faraway computers.",
+     "vi": "Năm 1969, người Mỹ thử gửi tin nhắn đầu tiên giữa hai máy tính ở xa nhau.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They wanted to type the word \"LOGIN\".",
+     "vi": "Họ định gõ chữ \"LOGIN\", nghĩa là đăng nhập.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The system crashed after two letters, so the first message was only \"LO\".",
+     "vi": "Gõ được hai chữ cái thì hệ thống sập, nên tin đầu tiên chỉ là \"LO\".",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's worse than my spelling!\" said Leo.",
+     "vi": "\"Còn tệ hơn em viết chính tả!\" Leo nói.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Twenty years later, in 1989, Tim Berners-Lee had the idea of the World Wide Web.",
+     "vi": "Hai mươi năm sau, năm 1989, Tim Berners-Lee nảy ra ý tưởng về World Wide Web.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The web is the pages and links that we visit using the internet.",
+     "vi": "Web là các trang và đường dẫn mà ta ghé xem nhờ internet.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was later given to the world for free, so anyone could build a page.",
+     "vi": "Về sau, web được tặng cho cả thế giới, không lấy tiền, nên ai cũng làm trang được.",
+     "audio": "audio/l71.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🔒 🏠 🙅 ~🤫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Leo wanted to send one more photo. This one showed him at the front gate.",
+     "vi": "Về đến nhà, Leo muốn gửi thêm một tấm. Tấm này chụp cậu trước cổng.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait,\" said Hoa. \"Who will see it? Can people tell where you live?\"",
+     "vi": "\"Khoan,\" chị Hoa nói. \"Ai sẽ xem? Người ta có đoán được nhà em ở đâu không?\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can delete it later,\" said Leo.",
+     "vi": "\"Lát em xóa cũng được mà,\" Leo nói.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Maybe not. Another person can save it or send it on. Then it is very hard to get back.\"",
+     "vi": "\"Chưa chắc đâu. Người khác có thể lưu lại hay gửi đi tiếp. Lúc đó khó lấy lại lắm.\"",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo thought of twelve children running in twelve directions with his picture.",
+     "vi": "Leo hình dung mười hai bạn cầm ảnh mình chạy đi mười hai hướng.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Never give your address or password to strangers,\" said Hoa. \"When you're not sure, ask a grown-up.\"",
+     "vi": "\"Đừng đưa địa chỉ hay mật khẩu cho người lạ,\" chị Hoa dặn. \"Chưa chắc thì hỏi người lớn.\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo put the gate photo away and showed Mum first.",
+     "vi": "Leo cất tấm ảnh cổng đi và đưa mẹ xem trước đã.",
+     "audio": "audio/l78.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐈 😾 🏃 ~🤣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, the tablet went ping again. Uncle Bin had sent a photo.",
+     "vi": "Tối ấy, máy lại kêu ting. Chú Bin gửi ảnh sang.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It showed his huge black cat, yawning with every tooth out.",
+     "vi": "Đó là mèo nhà chú, một con đen to đùng, đang ngáp nhe đủ cả hàm răng.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo put the tablet on the floor. \"Look, Mochi. A friend from America!\"",
+     "vi": "Leo đặt máy xuống sàn. \"Mochi nhìn này. Bạn từ Mỹ sang chơi!\"",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mochi looked. Her back went up, her tail grew fat, and she growled.",
+     "vi": "Mochi nhìn. Lưng nó cong lên, đuôi xù ra, miệng gầm gừ.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He isn't in there!\" said Leo. \"It's only packets!\"",
+     "vi": "\"Nó có ở trong đó đâu!\" Leo bảo. \"Toàn gói dữ liệu thôi mà!\"",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mochi did not care about packets. She hit the screen with her paw.",
+     "vi": "Mochi chẳng cần biết gói với ghém. Nó tát vào màn hình một phát.",
+     "audio": "audio/l84.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo turned it off and picked up a toy mouse.",
+     "vi": "Leo tắt máy, nhặt con chuột đồ chơi lên.",
+     "audio": "audio/l85.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some things cross the world in a second. Chasing is better in one room.",
+     "vi": "Có thứ đi vòng quanh thế giới chỉ trong một giây. Còn chơi đuổi bắt thì ở chung một phòng vui hơn.",
+     "audio": "audio/l86.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-internet-q1",
+   "type": "choice",
+   "prompt": "What did Leo send to Uncle Bin?",
+   "promptVi": "Leo gửi gì cho chú Bin?",
+   "img": "🐱",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A toy mouse."
+    },
+    {
+     "text": "A piece of garden hose."
+    },
+    {
+     "text": "A photo of his cat's face."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-internet-q2",
+   "type": "choice",
+   "prompt": "What happens to a photo before it travels?",
+   "promptVi": "Bức ảnh bị làm sao trước khi lên đường?",
+   "img": "📦",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "It is cut into small packets."
+    },
+    {
+     "text": "It is turned into water."
+    },
+    {
+     "text": "It is put in an envelope."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-internet-q3",
+   "type": "choice",
+   "prompt": "What do routers do?",
+   "promptVi": "Bộ định tuyến làm gì?",
+   "img": "🚦",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Repair ships."
+    },
+    {
+     "text": "Take photos of cats."
+    },
+    {
+     "text": "Send packets on their way."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-internet-q4",
+   "type": "choice",
+   "prompt": "What is the cloud really?",
+   "promptVi": "\"Đám mây\" thật ra là gì?",
+   "img": "☁️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Computers in other places."
+    },
+    {
+     "text": "A box under the sea."
+    },
+    {
+     "text": "Water in the sky."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-internet-q5",
+   "type": "choice",
+   "prompt": "Why did Hoa stop Leo from sending the gate photo?",
+   "promptVi": "Vì sao chị Hoa ngăn Leo gửi ảnh trước cổng?",
+   "img": "🔒",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The photo was too old."
+    },
+    {
+     "text": "It is hard to get back, and it may show where he lives."
+    },
+    {
+     "text": "Uncle Bin does not like gates."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

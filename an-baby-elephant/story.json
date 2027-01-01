@@ -1,0 +1,514 @@
+{
+ "id": "an-baby-elephant",
+ "pack": "lib-an-baby-elephant",
+ "title": "Little Elephant Finds His Way",
+ "titleVi": "Voi con tìm đường",
+ "emoji": "🐘",
+ "level": "g3",
+ "origin": "VietKids English Animal (original)",
+ "originVi": "Truyện động vật VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you are lost, stay calm and listen.",
+  "vi": "Khi bị lạc, hãy bình tĩnh và lắng nghe.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "trunk",
+   "vi": "cái vòi",
+   "img": "🐘",
+   "audio": "audio/w-trunk.mp3"
+  },
+  {
+   "word": "herd",
+   "vi": "đàn",
+   "img": "👨‍👩‍👧",
+   "audio": "audio/w-herd.mp3"
+  },
+  {
+   "word": "ground",
+   "vi": "mặt đất",
+   "img": "🌍",
+   "audio": "audio/w-ground.mp3"
+  },
+  {
+   "word": "butterfly",
+   "vi": "con bướm",
+   "img": "🦋",
+   "audio": "audio/w-butterfly.mp3"
+  },
+  {
+   "word": "lost",
+   "vi": "bị lạc",
+   "img": "😟",
+   "audio": "audio/w-lost.mp3"
+  },
+  {
+   "word": "shadow",
+   "vi": "cái bóng",
+   "img": "👤",
+   "audio": "audio/w-shadow.mp3"
+  },
+  {
+   "word": "rumble",
+   "vi": "tiếng ì ầm",
+   "img": "🔊",
+   "audio": "audio/w-rumble.mp3"
+  },
+  {
+   "word": "quiet",
+   "vi": "yên lặng",
+   "img": "🤫",
+   "audio": "audio/w-quiet.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🐘 🌳 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bon is a baby elephant in Yok Don forest.",
+     "vi": "Bon là một chú voi con ở rừng Yok Đôn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has a new, funny nose. It is his trunk.",
+     "vi": "Chú có cái mũi ngộ nghĩnh. Đó là cái vòi.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wants to drink with it, like Mum.",
+     "vi": "Chú muốn uống nước bằng vòi, giống mẹ.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The trunk goes left. The trunk goes right.",
+     "vi": "Vòi quơ sang trái. Vòi quơ sang phải.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bon steps on it. Bump!",
+     "vi": "Bon giẫm luôn lên vòi. Uỵch!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who put that there?\" says Bon.",
+     "vi": "\"Ai để cái này ở đây thế?\" Bon kêu.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You did,\" says Mum. \"It is on your face.\"",
+     "vi": "\"Con đấy,\" mẹ nói. \"Nó mọc trên mặt con mà.\"",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "👂 🦶 🔊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At noon, Mum stands very still.",
+     "vi": "Buổi trưa, mẹ đứng im phăng phắc.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What are you doing?\" asks Bon.",
+     "vi": "\"Mẹ làm gì thế ạ?\" Bon hỏi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am listening to your aunt,\" says Mum.",
+     "vi": "\"Mẹ đang nghe dì con nói,\" mẹ đáp.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But she is far away!\"",
+     "vi": "\"Nhưng dì ở xa lắm mà!\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Elephants can talk in very low voices,\" says Mum.",
+     "vi": "\"Loài voi nói được bằng tiếng rất trầm,\" mẹ bảo.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sound goes through the ground.\"",
+     "vi": "\"Tiếng ấy truyền qua mặt đất.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We can hear it with our feet.\"",
+     "vi": "\"Mình nghe được bằng chân.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bon looks at his foot. \"Hello?\" he says to it.",
+     "vi": "Bon nhìn bàn chân. \"A lô?\" chú gọi nó.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🦋 🏃 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then a blue butterfly comes.",
+     "vi": "Rồi một chú bướm xanh bay tới.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It sits on Bon's nose, and he sneezes.",
+     "vi": "Bướm đậu lên mũi làm Bon hắt hơi.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Puff! Off it flies.",
+     "vi": "Phù! Bướm bay vút đi.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait for me!\" says Bon.",
+     "vi": "\"Đợi tớ với!\" Bon gọi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Left, right, round the trees, he runs and runs.",
+     "vi": "Trái, phải, vòng qua gốc cây, chú chạy mãi, chạy mãi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, the butterfly flies up high.",
+     "vi": "Cuối cùng, bướm bay tít lên cao.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bon stops and looks back.",
+     "vi": "Bon dừng lại, ngoái nhìn.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum?\" he says. There is no Mum.",
+     "vi": "\"Mẹ ơi?\" chú gọi. Chẳng thấy mẹ đâu.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bon is lost.",
+     "vi": "Bon bị lạc rồi.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌙 🌲 😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun goes down, and the forest gets dark.",
+     "vi": "Mặt trời lặn, khu rừng tối dần.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bon sees a long, black shadow.",
+     "vi": "Bon thấy một cái bóng đen dài ngoằng.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it a snake?\" It is only a stick.",
+     "vi": "\"Rắn chăng?\" Hóa ra chỉ là cái que.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sees a shadow with big arms.",
+     "vi": "Chú thấy một cái bóng giơ cánh tay to tướng.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it a monster?\" It is only a tree.",
+     "vi": "\"Quái vật chăng?\" Hóa ra chỉ là cái cây.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bon wants to cry and run.",
+     "vi": "Bon muốn khóc và bỏ chạy.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But where can he run?",
+     "vi": "Nhưng biết chạy đi đâu?",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wants his mum, and her warm, long trunk.",
+     "vi": "Chú nhớ mẹ, nhớ cái vòi dài ấm áp của mẹ.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🤫 🦶 🌟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Bon thinks of Mum at noon.",
+     "vi": "Bon chợt nhớ đến mẹ lúc ban trưa.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stops. He stands very still.",
+     "vi": "Chú dừng lại. Chú đứng thật im.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He closes his eyes and waits.",
+     "vi": "Chú nhắm mắt chờ đợi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "First, he hears only his own tummy.",
+     "vi": "Lúc đầu, chú chỉ nghe tiếng bụng mình.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Quiet, tummy!\" says Bon.",
+     "vi": "\"Bụng im nào!\" Bon bảo.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then something comes through the ground.",
+     "vi": "Rồi có gì đó truyền tới qua mặt đất.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rumble, rumble. His feet can feel it!",
+     "vi": "Ì ầm, ì ầm. Chân chú cảm thấy được!",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bon, where are you?\" says the rumble.",
+     "vi": "\"Bon ơi, con ở đâu?\" tiếng ì ầm gọi.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It is Mum!",
+     "vi": "Là mẹ đấy!",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐘 🤗 🦋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bon walks to the sound.",
+     "vi": "Bon đi về phía có tiếng gọi.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stops, listens and walks again.",
+     "vi": "Chú dừng, lắng nghe, rồi lại đi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, he sees big grey legs. It is the herd!",
+     "vi": "Cuối cùng, chú thấy những cái chân xám to. Đàn voi đây rồi!",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bon hugs Mum's trunk with his little trunk.",
+     "vi": "Bon dùng cái vòi bé xíu ôm lấy vòi mẹ.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, he does not step on it.",
+     "vi": "Lần này chú không giẫm lên vòi nữa.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the morning, the blue butterfly comes back.",
+     "vi": "Sáng ra, chú bướm xanh quay lại.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It sits on Bon's nose.",
+     "vi": "Bướm đậu lên mũi Bon.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bon looks at it, and then he looks at Mum.",
+     "vi": "Bon nhìn bướm, rồi nhìn mẹ.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not today,\" says Bon.",
+     "vi": "\"Hôm nay thì không đâu,\" Bon nói.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "an-baby-elephant-q1",
+   "type": "choice",
+   "prompt": "What is Bon's funny new nose?",
+   "promptVi": "Cái mũi ngộ nghĩnh của Bon là gì?",
+   "img": "🐘",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "His tail"
+    },
+    {
+     "text": "His ear"
+    },
+    {
+     "text": "His trunk"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "an-baby-elephant-q2",
+   "type": "choice",
+   "prompt": "How can elephants hear a very low voice far away?",
+   "promptVi": "Voi nghe tiếng rất trầm ở xa bằng cách nào?",
+   "img": "🦶",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "With their feet on the ground"
+    },
+    {
+     "text": "With their tails"
+    },
+    {
+     "text": "With their eyes"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "an-baby-elephant-q3",
+   "type": "choice",
+   "prompt": "Why does Bon get lost?",
+   "promptVi": "Vì sao Bon bị lạc?",
+   "img": "🦋",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He sleeps in a tree."
+    },
+    {
+     "text": "He runs after a butterfly."
+    },
+    {
+     "text": "He swims in the sea."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-baby-elephant-q4",
+   "type": "choice",
+   "prompt": "What does Bon do to find Mum?",
+   "promptVi": "Bon làm gì để tìm mẹ?",
+   "img": "🤫",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He runs very fast."
+    },
+    {
+     "text": "He stands still and listens."
+    },
+    {
+     "text": "He climbs a tree."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "an-baby-elephant-q5",
+   "type": "choice",
+   "prompt": "Why does Bon say, \"Not today\"?",
+   "promptVi": "Vì sao Bon nói \"Hôm nay thì không\"?",
+   "img": "🌅",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He is not an elephant."
+    },
+    {
+     "text": "He wants to sleep on the butterfly."
+    },
+    {
+     "text": "He does not want to get lost again."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "animal"
+}

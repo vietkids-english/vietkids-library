@@ -1,0 +1,723 @@
+{
+ "id": "pp-hawking",
+ "pack": "lib-pp-hawking",
+ "title": "Stephen Hawking's Universe",
+ "titleVi": "Vũ trụ của Stephen Hawking",
+ "emoji": "🌌",
+ "level": "g5",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A body can have limits, but curiosity can travel very far. Never stop asking big questions.",
+  "vi": "Cơ thể có thể có giới hạn, nhưng trí tò mò đi được rất xa. Đừng ngừng đặt câu hỏi lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "universe",
+   "vi": "vũ trụ",
+   "img": "🌌",
+   "audio": "audio/w-universe.mp3"
+  },
+  {
+   "word": "black hole",
+   "vi": "hố đen",
+   "img": "⚫",
+   "audio": "audio/w-black-hole.mp3"
+  },
+  {
+   "word": "wheelchair",
+   "vi": "xe lăn",
+   "img": "♿",
+   "audio": "audio/w-wheelchair.mp3"
+  },
+  {
+   "word": "disease",
+   "vi": "căn bệnh",
+   "img": "🏥",
+   "audio": "audio/w-disease.mp3"
+  },
+  {
+   "word": "computer voice",
+   "vi": "giọng nói máy tính",
+   "img": "🔊",
+   "audio": "audio/w-computer-voice.mp3"
+  },
+  {
+   "word": "curious",
+   "vi": "tò mò",
+   "img": "🤔",
+   "audio": "audio/w-curious.mp3"
+  },
+  {
+   "word": "gravity",
+   "vi": "lực hấp dẫn",
+   "img": "🍎",
+   "audio": "audio/w-gravity.mp3"
+  },
+  {
+   "word": "weightless",
+   "vi": "không trọng lượng",
+   "img": "🎈",
+   "audio": "audio/w-weightless.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "space",
+   "art": "🕰️ 🔧 👦 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Mum, who was Stephen Hawking?\" asked Minh. They were sitting outside, looking at the stars.",
+     "vi": "\"Mẹ ơi, Stephen Hawking là ai ạ?\" Minh hỏi. Hai mẹ con đang ngồi ngoài hiên ngắm sao.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Someone who asked very big questions,\" said Mum. \"He was born in Oxford, England, on the eighth of January, 1942.\"",
+     "vi": "\"Một người đặt những câu hỏi rất lớn,\" mẹ đáp. \"Ông sinh ở Oxford, nước Anh, ngày mùng tám tháng Giêng năm 1942.\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His house was full of books. At meals, the family often sat together, each person reading.",
+     "vi": "Nhà ông đầy sách. Đến bữa ăn, cả nhà thường ngồi bên nhau, mỗi người đọc một cuốn.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Reading at dinner!\" said Minh. \"Can we do that?\" \"Not with soup,\" said Mum.",
+     "vi": "\"Vừa ăn vừa đọc ạ!\" Minh nói. \"Nhà mình làm thế được không?\" \"Ăn canh thì không,\" mẹ đáp.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Young Stephen liked to take clocks and radios apart. He wanted to know how they worked.",
+     "vi": "Cậu bé Stephen thích tháo đồng hồ và đài ra. Cậu muốn biết chúng hoạt động thế nào.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Putting them back together was harder. He often had some pieces left over.",
+     "vi": "Lắp lại mới khó. Nhiều khi cậu lắp xong mà vẫn thừa ra mấy món.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🏫 ✏️ 💻 ~😆",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At school, Stephen was not the top pupil. His marks were often in the middle of the class.",
+     "vi": "Ở trường, Stephen không phải học sinh đứng đầu. Điểm của cậu thường ở mức giữa lớp.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His handwriting was so untidy that teachers had trouble reading it.",
+     "vi": "Chữ cậu xấu đến mức thầy cô đọc rất vất vả.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My writing is untidy too,\" said Minh hopefully.",
+     "vi": "\"Chữ con cũng xấu mà,\" Minh nói đầy hy vọng.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That alone won't make you a scientist,\" said Mum.",
+     "vi": "\"Chỉ thế thôi thì chưa thành nhà khoa học được đâu,\" mẹ đáp.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But his friends noticed how his mind worked. They gave him a nickname: Einstein.",
+     "vi": "Nhưng bạn bè nhận ra đầu óc cậu rất khác. Họ đặt biệt danh cho cậu: Einstein.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When he was sixteen, he and his friends built a simple computer with a teacher's help.",
+     "vi": "Năm mười sáu tuổi, được một thầy giáo giúp, cậu cùng các bạn làm một chiếc máy tính đơn giản.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It could really do maths. In those days, that was amazing.",
+     "vi": "Nó tính toán được thật. Thời ấy, đó là chuyện phi thường.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🚣 🎓 🔭 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At seventeen, Stephen went to Oxford University to study physics. Physics asks how nature works.",
+     "vi": "Mười bảy tuổi, Stephen vào Đại học Oxford học vật lý. Vật lý tìm hiểu tự nhiên vận hành ra sao.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He joined the rowing club. He was small and light, so he did not row.",
+     "vi": "Ông tham gia câu lạc bộ chèo thuyền. Ông nhỏ và nhẹ nên không cầm chèo.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was the person who sat in the boat, steered and shouted to the team.",
+     "vi": "Ông là người ngồi trên thuyền để lái và hô cho cả đội.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He just sat and shouted?\" said Minh. \"That's a great job!\"",
+     "vi": "\"Chỉ ngồi và hét thôi ạ?\" Minh nói. \"Việc ấy sướng thế!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After Oxford, he went to Cambridge University. He was curious about the whole universe.",
+     "vi": "Học xong ở Oxford, ông sang Đại học Cambridge. Ông tò mò về cả vũ trụ.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "How did it begin? Has it always been there? Will it end one day?",
+     "vi": "Vũ trụ bắt đầu thế nào? Nó có luôn ở đó không? Rồi một ngày nó có kết thúc?",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody had all the answers. That was exactly why he liked it.",
+     "vi": "Chưa ai trả lời được hết. Chính vì thế mà ông thích.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🏥 🌳 😔 ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Then something went wrong,\" said Mum quietly.",
+     "vi": "\"Rồi có chuyện chẳng lành,\" mẹ nói khẽ.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Stephen began to trip and fall. His speech became less clear. Tying his shoes was suddenly difficult.",
+     "vi": "Stephen bắt đầu vấp ngã. Ông nói kém rõ dần. Bỗng nhiên buộc dây giày cũng khó.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He went into hospital for many tests. Soon after his twenty-first birthday, the doctors had the answer.",
+     "vi": "Ông vào viện làm nhiều xét nghiệm. Ít lâu sau sinh nhật hai mươi mốt tuổi, bác sĩ có câu trả lời.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had a disease that would slowly stop his muscles from working.",
+     "vi": "Ông mắc một căn bệnh khiến các cơ dần dần ngừng hoạt động.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They thought he might live for about two more years.",
+     "vi": "Họ cho rằng ông có lẽ chỉ sống thêm chừng hai năm.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh did not make a joke this time. He moved closer to his mother.",
+     "vi": "Lần này Minh không đùa nữa. Cậu nhích lại sát mẹ.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was he scared?\" he asked.",
+     "vi": "\"Ông ấy có sợ không mẹ?\" cậu hỏi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He was very unhappy,\" said Mum. \"For a while, studying seemed to have no point.\"",
+     "vi": "\"Ông buồn lắm,\" mẹ đáp. \"Có một thời gian, ông thấy học cũng chẳng để làm gì.\"",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "space",
+   "art": "💐 👫 📚 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Around that time, Stephen was getting to know a young woman called Jane Wilde.",
+     "vi": "Vào khoảng ấy, Stephen đang làm quen với một cô gái tên Jane Wilde.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Jane was cheerful and strong. She knew about the disease, and she did not run away.",
+     "vi": "Jane vui vẻ và mạnh mẽ. Cô biết về căn bệnh, và cô không bỏ đi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They decided to get married. Now Stephen needed a job, so he needed to finish his studies.",
+     "vi": "Hai người quyết định cưới nhau. Giờ Stephen cần việc làm, nghĩa là phải học cho xong.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So he started working hard again?\" asked Minh.",
+     "vi": "\"Thế là ông lại học chăm ạ?\" Minh hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very hard. He had a reason now.\"",
+     "vi": "\"Chăm lắm. Giờ ông đã có lý do.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The years passed. The two years ended, and Stephen was still there.",
+     "vi": "Năm tháng trôi qua. Hạn hai năm đã hết, mà Stephen vẫn còn đó.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His illness grew worse, but more slowly than the doctors had feared. He and Jane had three children.",
+     "vi": "Bệnh nặng dần, nhưng chậm hơn bác sĩ lo ngại. Ông và Jane có ba người con.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "space",
+   "art": "⚫ 🌌 🧠 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Holding a pen became impossible. So Stephen learned to work inside his head.",
+     "vi": "Cầm bút dần trở thành việc không thể. Thế là Stephen tập làm việc ngay trong đầu.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He made pictures of space in his mind and turned them around, again and again.",
+     "vi": "Ông dựng hình ảnh vũ trụ trong trí óc rồi xoay đi xoay lại.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His favourite puzzle was the black hole. \"What is that?\" asked Minh.",
+     "vi": "Câu đố ông thích nhất là hố đen. \"Hố đen là gì ạ?\" Minh hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It can form when a very big star falls in on itself. Its gravity becomes terribly strong.\"",
+     "vi": "\"Nó có thể hình thành khi một ngôi sao rất lớn sụp vào trong. Lực hấp dẫn trở nên mạnh khủng khiếp.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Come too near, and nothing gets out, not even light.\"",
+     "vi": "\"Đến quá gần thì không gì thoát ra được, kể cả ánh sáng.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh looked up nervously. \"Is there one near our house?\"",
+     "vi": "Minh lo lắng ngước lên. \"Gần nhà mình có cái nào không mẹ?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" laughed Mum. \"The ones we know are very, very far away.\"",
+     "vi": "\"Không,\" mẹ cười. \"Những hố đen ta biết đều ở xa tít tắp.\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "space",
+   "art": "✨ ⚫ 💡 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"For years, people thought black holes only swallowed things,\" said Mum.",
+     "vi": "\"Suốt nhiều năm, người ta nghĩ hố đen chỉ biết nuốt,\" mẹ kể.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1974, Stephen used difficult maths to show something surprising.",
+     "vi": "Năm 1974, Stephen dùng những phép toán khó để chỉ ra một điều bất ngờ.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A black hole should give off a very weak glow. It is not completely black!",
+     "vi": "Hố đen hẳn phải phát ra một thứ gì đó rất yếu, như ánh mờ. Nó không đen hoàn toàn!",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Very, very slowly, it loses energy. After a very, very long time, it could even disappear.",
+     "vi": "Nó mất dần năng lượng, rất rất chậm. Sau một thời gian cực kỳ dài, thậm chí nó có thể biến mất.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many scientists were shocked. Then they checked the maths, and more and more of them agreed.",
+     "vi": "Nhiều nhà khoa học sửng sốt. Rồi họ kiểm tra lại phép tính, và ngày càng nhiều người đồng ý.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today this is called Hawking radiation.",
+     "vi": "Ngày nay nó được gọi là bức xạ Hawking.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Has anyone seen it?\"",
+     "vi": "\"Đã ai nhìn thấy chưa ạ?\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not yet from a real black hole. It's far too weak.\"",
+     "vi": "\"Từ hố đen thật thì chưa. Nó yếu quá.\"",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🔊 💻 ♿ ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1985, Stephen became very ill with a lung infection. An operation saved him, but he lost his voice.",
+     "vi": "Năm 1985, Stephen ốm nặng vì viêm phổi. Một ca mổ cứu được ông, nhưng ông mất giọng nói.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, he spelled words by raising his eyebrows at letters.",
+     "vi": "Lúc đầu, ông đánh vần bằng cách nhướn mày khi được chỉ đúng chữ.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he got a computer. He chose words with a small switch in his hand.",
+     "vi": "Rồi ông có máy tính. Ông chọn từ bằng một công tắc nhỏ trong tay.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, when his hand grew too weak, he used a muscle in his cheek.",
+     "vi": "Về sau, khi tay quá yếu, ông dùng một cơ ở má.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Word by word, he built a sentence. Then a computer voice said it aloud.",
+     "vi": "Từng từ một, ông ghép thành câu. Rồi giọng máy tính đọc to lên.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The voice sounded American, and he kept it for good.",
+     "vi": "Giọng ấy nghe như người Mỹ, và ông giữ nó mãi.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why? He was English!\" said Minh.",
+     "vi": "\"Sao thế ạ? Ông là người Anh mà!\" Minh nói.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He felt it was his own voice now.\"",
+     "vi": "\"Ông coi đó là giọng của chính mình rồi.\"",
+     "audio": "audio/l58.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "space",
+   "art": "📘 👧 🎉 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1988, his book A Brief History of Time came out. It sold millions of copies.",
+     "vi": "Năm 1988, cuốn Lược sử thời gian của ông ra đời. Sách bán được hàng triệu bản.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Later, he and his daughter Lucy wrote adventure stories about space for children.",
+     "vi": "Sau này, ông cùng con gái Lucy viết truyện phiêu lưu vũ trụ cho thiếu nhi.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He also loved jokes. In 2009, he gave a party for people who could travel through time.",
+     "vi": "Ông còn rất thích đùa. Năm 2009, ông mở tiệc mời những người du hành thời gian.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were balloons and drinks. But he sent the invitations only after the party was over.",
+     "vi": "Có bóng bay và đồ uống. Nhưng tiệc tan rồi ông mới gửi giấy mời.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh frowned. Then he got it. \"Only a time traveller could come!\"",
+     "vi": "Minh nhíu mày. Rồi cậu hiểu ra. \"Chỉ người du hành thời gian mới đến được!\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Right. And do you know how many came?\"",
+     "vi": "\"Đúng. Con biết có bao nhiêu người đến không?\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A hundred?\"",
+     "vi": "\"Một trăm ạ?\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody at all. He waited and waited, but not one guest came.\"",
+     "vi": "\"Chẳng một ai. Ông đợi mãi mà không có vị khách nào đến.\"",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🎈 ✈️ 🌟 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At sixty-five, Stephen flew in a special plane. It climbed and dived so that people inside felt weightless.",
+     "vi": "Sáu mươi lăm tuổi, Stephen lên một máy bay đặc biệt. Nó vút lên rồi bổ xuống, khiến người bên trong như không trọng lượng.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For the first time in decades, he was out of his wheelchair, floating and turning. His face was full of joy.",
+     "vi": "Lần đầu sau mấy chục năm, ông rời xe lăn, lơ lửng và xoay tròn. Gương mặt ông rạng rỡ.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Being in that chair never stopped him from being curious,\" said Mum.",
+     "vi": "\"Ngồi trên chiếc xe ấy không ngăn được ông tò mò,\" mẹ nói.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He still travelled, gave talks and teased his friends. People said he drove his wheelchair rather fast.",
+     "vi": "Ông vẫn đi xa, diễn thuyết và trêu bạn bè. Người ta kể ông lái xe lăn khá nhanh.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He died on the fourteenth of March, 2018. He was seventy-six.",
+     "vi": "Ông qua đời ngày mười bốn tháng Ba năm 2018, thọ bảy mươi sáu tuổi.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had lived more than fifty years longer than the doctors expected.",
+     "vi": "Ông đã sống lâu hơn bác sĩ dự đoán hơn năm mươi năm.",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌟 👩 👦 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh and Mum sat without talking while more stars came out.",
+     "vi": "Minh và mẹ ngồi yên lặng trong lúc sao hiện ra mỗi lúc một nhiều.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Mum spoke softly. \"He once said, 'Remember to look up at the stars and not down at your feet.'\"",
+     "vi": "Rồi mẹ khẽ nói: \"Ông từng nói: 'Hãy nhớ ngước nhìn các vì sao chứ đừng cúi nhìn chân mình.'\"",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh looked up. His feet were itchy from mosquitoes, but he did not look down.",
+     "vi": "Minh ngước lên. Chân bị muỗi đốt ngứa ran, nhưng cậu không cúi xuống.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have a big question,\" he said at last.",
+     "vi": "\"Con có một câu hỏi lớn,\" mãi sau cậu nói.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"About the universe?\"",
+     "vi": "\"Về vũ trụ à?\"",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"About black holes. Can one swallow homework?\"",
+     "vi": "\"Về hố đen ạ. Nó có nuốt được bài tập về nhà không?\"",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mum laughed. \"Not yours. Go and do it, and save your next question for tomorrow.\"",
+     "vi": "Mẹ bật cười. \"Bài của con thì không. Đi làm bài đi, câu sau để mai hỏi.\"",
+     "audio": "audio/l79.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-hawking-q1",
+   "type": "choice",
+   "prompt": "What did young Stephen like to do with clocks and radios?",
+   "promptVi": "Hồi nhỏ Stephen thích làm gì với đồng hồ và đài?",
+   "img": "🔧",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "Take them apart."
+    },
+    {
+     "text": "Sell them."
+    },
+    {
+     "text": "Paint them."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-hawking-q2",
+   "type": "choice",
+   "prompt": "What did Stephen do in the rowing club?",
+   "promptVi": "Stephen làm gì ở câu lạc bộ chèo thuyền?",
+   "img": "🚣",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "He rowed the fastest."
+    },
+    {
+     "text": "He steered and shouted to the team."
+    },
+    {
+     "text": "He built the boats."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-hawking-q3",
+   "type": "choice",
+   "prompt": "What did he show about black holes in 1974?",
+   "promptVi": "Năm 1974 ông chỉ ra điều gì về hố đen?",
+   "img": "⚫",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "They never change at all."
+    },
+    {
+     "text": "They are made of ice."
+    },
+    {
+     "text": "They give off a very weak glow."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-hawking-q4",
+   "type": "choice",
+   "prompt": "How did he speak after 1985?",
+   "promptVi": "Sau năm 1985 ông nói bằng cách nào?",
+   "img": "🔊",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "By writing with a pen."
+    },
+    {
+     "text": "By using sign language."
+    },
+    {
+     "text": "With a computer voice."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-hawking-q5",
+   "type": "choice",
+   "prompt": "Why did he send the party invitations after the party?",
+   "promptVi": "Vì sao tiệc tan ông mới gửi giấy mời?",
+   "img": "🎉",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He did not like his friends."
+    },
+    {
+     "text": "He forgot the date."
+    },
+    {
+     "text": "Only a time traveller could come."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

@@ -1,0 +1,720 @@
+{
+ "id": "h-promise",
+ "pack": "lib-h-promise",
+ "title": "Tom's Promise",
+ "titleVi": "Lời hứa của Tom",
+ "emoji": "🤝",
+ "level": "g4",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A promise is small when you say it. It gets big when it is hard to keep.",
+  "vi": "Lời hứa nói ra thì nhỏ. Đến lúc khó giữ thì nó mới lớn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "promise",
+   "vi": "lời hứa",
+   "img": "🤝",
+   "audio": "audio/w-promise.mp3"
+  },
+  {
+   "word": "fraction",
+   "vi": "phân số",
+   "img": "➗",
+   "audio": "audio/w-fraction.mp3"
+  },
+  {
+   "word": "library",
+   "vi": "thư viện",
+   "img": "📚",
+   "audio": "audio/w-library.mp3"
+  },
+  {
+   "word": "player",
+   "vi": "cầu thủ",
+   "img": "🏃",
+   "audio": "audio/w-player.mp3"
+  },
+  {
+   "word": "quarter",
+   "vi": "một phần tư",
+   "img": "🍕",
+   "audio": "audio/w-quarter.mp3"
+  },
+  {
+   "word": "goalkeeper",
+   "vi": "thủ môn",
+   "img": "🧤",
+   "audio": "audio/w-goalkeeper.mp3"
+  },
+  {
+   "word": "honest",
+   "vi": "thật lòng",
+   "img": "💛",
+   "audio": "audio/w-honest.mp3"
+  },
+  {
+   "word": "test",
+   "vi": "bài kiểm tra",
+   "img": "📝",
+   "audio": "audio/w-test.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🎂 ➗ 😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Monday, Lan had to draw one quarter of a cake.",
+     "vi": "Hôm thứ Hai, Lan phải vẽ một phần tư cái bánh.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She drew a lovely cake with candles.",
+     "vi": "Bạn vẽ một cái bánh có nến thật đẹp.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she cut it into three pieces. One was fat, two were thin.",
+     "vi": "Rồi bạn cắt nó làm ba. Một miếng béo ú, hai miếng gầy nhom.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom looked over her shoulder. \"Why is that quarter so fat?\"",
+     "vi": "Tom ngó qua vai bạn. \"Sao miếng một phần tư này mập thế?\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It was hungry,\" said Lan. She did not smile.",
+     "vi": "\"Tại nó đói,\" Lan đáp. Bạn không cười nổi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We have a test on Friday,\" she whispered. \"I will get zero.\"",
+     "vi": "\"Thứ Sáu kiểm tra rồi,\" bạn thì thầm. \"Tớ sẽ được không điểm mất.\"",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum will not shout. She will just look at me.\"",
+     "vi": "\"Mẹ sẽ không mắng. Mẹ chỉ nhìn tớ thôi.\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom stopped laughing. He knew that kind of look.",
+     "vi": "Tom thôi cười. Bạn biết cái kiểu nhìn ấy.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🤝 📅 📚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I can help you,\" said Tom. \"I am good at fractions.\"",
+     "vi": "\"Tớ giúp cậu được,\" Tom nói. \"Phân số tớ giỏi lắm.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When?\" asked Lan.",
+     "vi": "\"Bao giờ?\" Lan hỏi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Thursday, after school, in the library.\"",
+     "vi": "\"Thứ Năm, tan học, ở thư viện.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You always have football,\" she said.",
+     "vi": "\"Cậu lúc nào chẳng đá bóng,\" bạn nói.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not this Thursday. There is no practice.\"",
+     "vi": "\"Thứ Năm này thì không. Đội nghỉ tập.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you promise?\" She held up her little finger.",
+     "vi": "\"Cậu hứa nhé?\" Lan giơ ngón tay út lên.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom hooked his little finger around hers.",
+     "vi": "Tom móc ngón út của mình vào ngón út của bạn.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I promise,\" he said. It was easy.",
+     "vi": "\"Tớ hứa,\" bạn nói. Nói thì dễ.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If you forget, your finger will turn green,\" said Lan.",
+     "vi": "\"Cậu mà quên là ngón tay xanh lè đấy,\" Lan dọa.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For the first time that day, Lan smiled.",
+     "vi": "Lần đầu tiên trong ngày, Lan mỉm cười.",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "⚽ 📣 😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Thursday, the bell rang, and Tom picked up his maths book.",
+     "vi": "Thứ Năm, trống tan trường vang lên, Tom ôm sách toán đứng dậy.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then his friend Nam ran in, shouting.",
+     "vi": "Bỗng bạn Nam chạy xộc vào, la ầm ĩ.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tom! Big news! The famous player is coming to our field!\"",
+     "vi": "\"Tom ơi! Tin nóng! Chú cầu thủ nổi tiếng sắp đến sân mình!\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom dropped his pencil. It was his favourite player!",
+     "vi": "Tom đánh rơi cả bút chì. Đó là cầu thủ bạn mê nhất!",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Once, Tom cut his own hair to look like him.",
+     "vi": "Có lần Tom còn tự cắt tóc cho giống chú.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It did not go well at all.",
+     "vi": "Vụ đó thì thất bại thê thảm.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He will play with us for one hour!\" said Nam.",
+     "vi": "\"Chú sẽ đá với bọn mình một tiếng!\" Nam nói.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The whole team was already running to the field.",
+     "vi": "Cả đội đã ùa hết ra sân.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🚶 ↔️ 💭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tom stood on the path.",
+     "vi": "Tom đứng sững giữa lối đi.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The field was on his left. The library was on his right.",
+     "vi": "Sân bóng ở bên trái. Thư viện ở bên phải.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His left foot stepped towards the field.",
+     "vi": "Chân trái bước về phía sân.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His right foot said no.",
+     "vi": "Chân phải nhất định không chịu.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lan can wait one day,\" said a little voice in his head.",
+     "vi": "\"Lan chờ thêm một hôm cũng được,\" một giọng nhỏ trong đầu bảo.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The test is tomorrow,\" said another voice.",
+     "vi": "\"Mai kiểm tra rồi,\" một giọng khác cãi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But he is here today!\"",
+     "vi": "\"Nhưng chú chỉ đến hôm nay!\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You said, I promise.\"",
+     "vi": "\"Cậu đã nói: Tớ hứa.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then came a loud cheer. He had arrived.",
+     "vi": "Ngoài sân rộ lên tiếng reo. Chú đến rồi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom wanted to cry.",
+     "vi": "Tom muốn khóc.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked at his little finger for a long time.",
+     "vi": "Bạn nhìn ngón tay út thật lâu.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he ran to the right, very fast.",
+     "vi": "Rồi bạn chạy vụt sang phải.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📚 🚪 😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan was closing her bag.",
+     "vi": "Trong thư viện, Lan đang kéo khóa cặp.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She had heard the cheering too.",
+     "vi": "Bạn cũng nghe thấy tiếng reo ngoài kia.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He will not come,\" she told herself. \"Who would?\"",
+     "vi": "\"Cậu ấy không đến đâu,\" Lan tự nhủ. \"Ai mà đến được chứ?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the door banged open.",
+     "vi": "Đúng lúc ấy, cửa bật mở đánh rầm.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom stood there, red and breathing like an old dog.",
+     "vi": "Tom đứng đó, mặt đỏ gay, thở như chú chó già.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sorry,\" he puffed. \"My left foot was slow.\"",
+     "vi": "\"Xin lỗi,\" bạn thở hổn hển. \"Tại cái chân trái của tớ lề mề.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shh!\" said the librarian.",
+     "vi": "\"Suỵt!\" cô thủ thư nhắc.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan stared at him. \"But the famous player is here!\"",
+     "vi": "Lan tròn mắt nhìn bạn. \"Nhưng chú cầu thủ nổi tiếng đến mà!\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know,\" said Tom quietly.",
+     "vi": "\"Tớ biết,\" Tom khẽ nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not say anything more. He just sat down and opened the book.",
+     "vi": "Bạn không nói gì thêm, chỉ ngồi xuống và giở sách ra.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan slowly took out her pencil.",
+     "vi": "Lan lặng lẽ lấy bút chì ra.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🍞 ➗ 😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Cakes on paper did not work, so Tom had an idea.",
+     "vi": "Vẽ bánh trên giấy không ăn thua, Tom bèn nghĩ ra một kế.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom took a real bread roll out of his bag, and they went outside.",
+     "vi": "Tom lấy trong cặp ra một ổ bánh mì thật, rồi hai bạn ra vườn.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He cut it into eight equal pieces.",
+     "vi": "Bạn cắt nó thành tám miếng bằng nhau.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each piece is one eighth.\"",
+     "vi": "\"Mỗi miếng là một phần tám.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now give me two eighths.\"",
+     "vi": "\"Giờ đưa tớ hai phần tám nào.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan picked up two pieces. \"Is this also one quarter?\"",
+     "vi": "Lan nhặt hai miếng. \"Thế này cũng là một phần tư đúng không?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes!\" shouted Tom.",
+     "vi": "\"Đúng!\" Tom reo.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan was so happy that she ate the quarter.",
+     "vi": "Lan sướng quá, ăn luôn một phần tư.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is four eighths?\"",
+     "vi": "\"Thế bốn phần tám là gì?\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One half,\" said Lan, and she ate that too.",
+     "vi": "\"Một phần hai,\" Lan đáp, rồi ăn nốt.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop eating the maths!\" said Tom.",
+     "vi": "\"Đừng ăn hết toán của tớ!\" Tom kêu.",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📝 9️⃣ 😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On Friday, Lan got nine out of ten.",
+     "vi": "Thứ Sáu, Lan được chín điểm.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tom! Look! Nine!\"",
+     "vi": "\"Tom! Xem này! Chín điểm!\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom was glad for her. But behind him, Nam was talking loudly.",
+     "vi": "Tom mừng cho bạn. Nhưng phía sau, Nam đang kể oang oang.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The famous player showed me how to kick! He shook my hand!\"",
+     "vi": "\"Chú cầu thủ nổi tiếng dạy tớ sút đấy! Chú còn bắt tay tớ nữa!\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom's smile became small.",
+     "vi": "Nụ cười của Tom nhỏ dần.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan saw it. \"Are you still sad about yesterday?\"",
+     "vi": "Lan nhận ra. \"Cậu vẫn buồn chuyện hôm qua à?\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wanted to say no. But he was honest. \"Yes.\"",
+     "vi": "Bạn định nói không. Nhưng bạn nói thật lòng: \"Ừ.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you sorry that you helped me?\"",
+     "vi": "\"Cậu có tiếc vì đã giúp tớ không?\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. I am glad, and I am sad. Both.\"",
+     "vi": "\"Không. Tớ mừng, mà tớ cũng buồn. Cả hai.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan nodded. Sometimes keeping your word costs something real.",
+     "vi": "Lan gật đầu. Có khi giữ lời là phải mất đi một thứ thật.",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "⚽ 🧤 😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan could not bring the famous player back.",
+     "vi": "Lan chẳng thể mời chú cầu thủ nổi tiếng quay lại.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But on Monday, she stood up in front of the class.",
+     "vi": "Nhưng sang thứ Hai, bạn đứng lên trước cả lớp.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Football after school,\" she said. \"Everybody! For Tom.\"",
+     "vi": "\"Tan học mình đá bóng,\" bạn nói. \"Cả lớp nhé! Đá vì Tom.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And who will be the goalkeeper?\" asked Nam.",
+     "vi": "\"Thế ai bắt gôn?\" Nam hỏi.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Me,\" said Lan.",
+     "vi": "\"Tớ,\" Lan đáp.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She was a truly terrible goalkeeper.",
+     "vi": "Bạn bắt gôn dở ơi là dở.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One ball went between her legs.",
+     "vi": "Một quả chui qua háng bạn.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One hit her on the bottom.",
+     "vi": "Một quả trúng ngay vào mông.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she shut her eyes and ran away.",
+     "vi": "Rồi bạn nhắm tịt mắt bỏ chạy.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tom laughed so much that he fell on the grass.",
+     "vi": "Tom cười đến lăn ra cỏ.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are terrible!\"",
+     "vi": "\"Cậu bắt dở kinh khủng!\" Tom hét.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know!\" said Lan. \"But I promise I will practise.\"",
+     "vi": "\"Tớ biết!\" Lan nói. \"Nhưng tớ hứa sẽ tập.\"",
+     "audio": "audio/l82.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-promise-q1",
+   "type": "choice",
+   "prompt": "What did Tom promise Lan?",
+   "promptVi": "Tom đã hứa gì với Lan?",
+   "img": "🤝",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "To help her with fractions on Thursday."
+    },
+    {
+     "text": "To teach her football on Friday."
+    },
+    {
+     "text": "To bring her a cake on Monday."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-promise-q2",
+   "type": "choice",
+   "prompt": "Why was it hard for Tom to keep his promise?",
+   "promptVi": "Vì sao Tom khó giữ lời?",
+   "img": "⚽",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "His favourite player came to the field."
+    },
+    {
+     "text": "The library was closed."
+    },
+    {
+     "text": "He forgot all about fractions."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "h-promise-q3",
+   "type": "choice",
+   "prompt": "What did they use to learn fractions?",
+   "promptVi": "Hai bạn học phân số bằng gì?",
+   "img": "🍞",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A football."
+    },
+    {
+     "text": "A real bread roll."
+    },
+    {
+     "text": "A box of pencils."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-promise-q4",
+   "type": "choice",
+   "prompt": "How did Tom feel on Friday?",
+   "promptVi": "Thứ Sáu Tom thấy thế nào?",
+   "img": "💛",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Not sad at all."
+    },
+    {
+     "text": "Angry with Lan."
+    },
+    {
+     "text": "Glad and sad at the same time."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-promise-q5",
+   "type": "choice",
+   "prompt": "Why did Lan ask the class to play football?",
+   "promptVi": "Vì sao Lan rủ cả lớp đá bóng?",
+   "img": "🧤",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She wanted to make Tom happy."
+    },
+    {
+     "text": "The famous player asked her to."
+    },
+    {
+     "text": "She was a great goalkeeper."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "values"
+}

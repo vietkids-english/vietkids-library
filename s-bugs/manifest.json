@@ -1,0 +1,148 @@
+{
+  "id": "lib-s-bugs",
+  "strand": "B",
+  "level": "g1",
+  "title": "Tiny Bugs",
+  "titleVi": "Những con bọ nhỏ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện khoa học VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/s-bugs",
+  "bytes": 458156,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 540,
+      "sha": "ed369dfbcf80f0e2"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27501,
+      "sha": "e19d775066ac5c64"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 17517,
+      "sha": "4d88f473c7779778"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 24909,
+      "sha": "ad58eb5db4b45bbe"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 24141,
+      "sha": "7e781789ca9b68b0"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 15405,
+      "sha": "19076a71cfd16157"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 51885,
+      "sha": "aa8b39f2fc0e5dc0"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 25773,
+      "sha": "2129d86061d1f0e6"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 31149,
+      "sha": "3bd66ba30b1df88d"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 16077,
+      "sha": "90eb66e11f766caf"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14060,
+      "sha": "0b901fc3101e1293"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15021,
+      "sha": "3f8fa48e87f6bad8"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13052,
+      "sha": "250801ed0c4f8bee"
+    },
+    {
+      "path": "audio/w-ant.mp3",
+      "bytes": 9164,
+      "sha": "321fc796ba55c603"
+    },
+    {
+      "path": "audio/w-bee.mp3",
+      "bytes": 9884,
+      "sha": "62d029dffed25451"
+    },
+    {
+      "path": "audio/w-insect.mp3",
+      "bytes": 10892,
+      "sha": "d4ff26df2368b6e9"
+    },
+    {
+      "path": "audio/w-ladybug.mp3",
+      "bytes": 10892,
+      "sha": "cfcc08f7f8eddd29"
+    },
+    {
+      "path": "audio/w-legs.mp3",
+      "bytes": 11036,
+      "sha": "0c6f538392793ba7"
+    },
+    {
+      "path": "audio/w-magnifying-glass.mp3",
+      "bytes": 16076,
+      "sha": "b0759e810ce1984b"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 23368,
+      "sha": "3c856b60accf5237"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 14268,
+      "sha": "d2b566802a554030"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 23594,
+      "sha": "df0bc9f71bdffa9c"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14306,
+      "sha": "67561a72d4abe0c7"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 16464,
+      "sha": "712c641c2d80ecf0"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 17048,
+      "sha": "23d0f67d3bb20daa"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4134,
+      "sha": "5f5505dcb54e3112"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,197 @@
+{
+ "id": "h-hello",
+ "pack": "lib-h-hello",
+ "title": "Say Hello!",
+ "titleVi": "Chào hỏi nào!",
+ "emoji": "👋",
+ "level": "k",
+ "origin": "VietKids English Good Habits (original)",
+ "originVi": "Truyện nề nếp VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Say hello with a smile. It makes everyone happy!",
+  "vi": "Chào hỏi bằng nụ cười, ai cũng vui!",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "hello",
+   "vi": "xin chào",
+   "img": "👋",
+   "audio": "audio/w-hello.mp3"
+  },
+  {
+   "word": "good morning",
+   "vi": "chào buổi sáng",
+   "img": "🌅",
+   "audio": "audio/w-good-morning.mp3"
+  },
+  {
+   "word": "goodbye",
+   "vi": "tạm biệt",
+   "img": "👋",
+   "audio": "audio/w-goodbye.mp3"
+  },
+  {
+   "word": "smile",
+   "vi": "mỉm cười",
+   "img": "😊",
+   "audio": "audio/w-smile.mp3"
+  },
+  {
+   "word": "teacher",
+   "vi": "cô giáo",
+   "img": "👩‍🏫",
+   "audio": "audio/w-teacher.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "home",
+   "art": "^🌅 👧+ ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It is morning. Lan is happy.",
+     "vi": "Trời sáng rồi. Lan thật vui.",
+     "audio": "audio/l01.mp3"
+    }
+   ],
+   "img": "img/v00.webp"
+  },
+  {
+   "scene": "home",
+   "art": "👵 👧 ~👋",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Good morning, Grandma!",
+     "vi": "Cháu chào bà buổi sáng ạ!",
+     "audio": "audio/l02.mp3"
+    }
+   ],
+   "img": "img/v01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "👮 👧 ~👋",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Hello, Mr. Policeman!",
+     "vi": "Cháu chào chú công an ạ!",
+     "audio": "audio/l03.mp3"
+    }
+   ],
+   "img": "img/v02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫+ 👧 ~👋",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Good morning, teacher!",
+     "vi": "Em chào cô buổi sáng ạ!",
+     "audio": "audio/l04.mp3"
+    }
+   ],
+   "img": "img/v03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👦🏾 👧 ~👋",
+   "lines": [
+    {
+     "who": "sam",
+     "en": "Hi, Leo!",
+     "vi": "Chào Leo!",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "pu",
+     "en": "Hi, Lan!",
+     "vi": "Chào Lan!",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/v04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👩‍🏫 ~😊 👧 ~😊 👦🏾 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone smiles. Hello makes a happy day!",
+     "vi": "Ai cũng mỉm cười. Lời chào làm ngày thêm vui!",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/v05.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "h-hello-q1",
+   "type": "choice",
+   "prompt": "What does Lan say to Grandma?",
+   "promptVi": "Lan nói gì với bà?",
+   "img": "👵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "img": "😡"
+    },
+    {
+     "img": "👋"
+    },
+    {
+     "img": "😴"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "h-hello-q2",
+   "type": "choice",
+   "prompt": "Who does Lan see at school?",
+   "promptVi": "Lan gặp ai ở trường?",
+   "img": "🏫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "img": "👮"
+    },
+    {
+     "img": "👵"
+    },
+    {
+     "img": "👩‍🏫"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "h-hello-q3",
+   "type": "choice",
+   "prompt": "How does everyone feel?",
+   "promptVi": "Mọi người thấy thế nào?",
+   "img": "👋",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "img": "😊"
+    },
+    {
+     "img": "😢"
+    },
+    {
+     "img": "😡"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "values"
+}

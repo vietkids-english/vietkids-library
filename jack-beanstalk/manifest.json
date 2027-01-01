@@ -1,0 +1,158 @@
+{
+  "id": "lib-jack-beanstalk",
+  "strand": "B",
+  "level": "g2",
+  "title": "Jack and the Beanstalk",
+  "titleVi": "Jack và cây đậu thần",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ Anh (Joseph Jacobs, 1890) (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/jack-beanstalk",
+  "bytes": 529084,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 556,
+      "sha": "52c4b8ac8975bf39"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 31245,
+      "sha": "3a29d0b3a9f127e1"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 28173,
+      "sha": "dac35bee1541a363"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 29325,
+      "sha": "e146515f7a9361fe"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 33741,
+      "sha": "921d7d484665223c"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 27885,
+      "sha": "ab44c3136d0c4d86"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 14829,
+      "sha": "ff1202bbd45ca18a"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 31053,
+      "sha": "745ec3ddb530be59"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 37485,
+      "sha": "87505ceecf0a191d"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 24141,
+      "sha": "5cd0a3fe157684fb"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13197,
+      "sha": "b1184caa5a0a9c2f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12141,
+      "sha": "a686879bdc27986b"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11085,
+      "sha": "968a09089deb945e"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11853,
+      "sha": "20a375e8f7687ad5"
+    },
+    {
+      "path": "audio/w-beans.mp3",
+      "bytes": 9740,
+      "sha": "48927170ff664c01"
+    },
+    {
+      "path": "audio/w-castle.mp3",
+      "bytes": 11036,
+      "sha": "33a578a4a0a2925b"
+    },
+    {
+      "path": "audio/w-climb.mp3",
+      "bytes": 10892,
+      "sha": "0cba51ea7fcfa16d"
+    },
+    {
+      "path": "audio/w-cow.mp3",
+      "bytes": 10172,
+      "sha": "d4e04e55a0a30471"
+    },
+    {
+      "path": "audio/w-giant.mp3",
+      "bytes": 10748,
+      "sha": "45dabacaa3e107e6"
+    },
+    {
+      "path": "audio/w-hen.mp3",
+      "bytes": 9452,
+      "sha": "260f3f2452015c58"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 24094,
+      "sha": "4dde9966cd57a096"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 20604,
+      "sha": "b6df0da122a2da58"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 28164,
+      "sha": "74d92b49e408308f"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 14942,
+      "sha": "2af7838932ba6722"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 24466,
+      "sha": "3c65a77acef99dcf"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 21028,
+      "sha": "aa57fd8f40716757"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 22284,
+      "sha": "0fcf74b88cbca11b"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4753,
+      "sha": "79859f8ed712b1c5"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

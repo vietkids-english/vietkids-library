@@ -1,0 +1,711 @@
+{
+ "id": "wh-aurora",
+ "pack": "lib-wh-aurora",
+ "title": "Why Does the Sky Glow at the Poles?",
+ "titleVi": "Vì sao có cực quang?",
+ "emoji": "🌌",
+ "level": "g5",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Science does not make the sky less wonderful. When we understand it, we can admire it even more.",
+  "vi": "Khoa học không làm bầu trời bớt kỳ diệu. Càng hiểu, ta càng thêm trân trọng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "aurora",
+   "vi": "cực quang",
+   "img": "🌌",
+   "audio": "audio/w-aurora.mp3"
+  },
+  {
+   "word": "solar wind",
+   "vi": "gió Mặt Trời",
+   "img": "☀️",
+   "audio": "audio/w-solar-wind.mp3"
+  },
+  {
+   "word": "magnet",
+   "vi": "nam châm",
+   "img": "🧲",
+   "audio": "audio/w-magnet.mp3"
+  },
+  {
+   "word": "compass",
+   "vi": "la bàn",
+   "img": "🧭",
+   "audio": "audio/w-compass.mp3"
+  },
+  {
+   "word": "shield",
+   "vi": "tấm khiên",
+   "img": "🛡️",
+   "audio": "audio/w-shield.mp3"
+  },
+  {
+   "word": "gas",
+   "vi": "chất khí",
+   "img": "🎈",
+   "audio": "audio/w-gas.mp3"
+  },
+  {
+   "word": "particle",
+   "vi": "hạt tí hon",
+   "img": "✨",
+   "audio": "audio/w-particle.mp3"
+  },
+  {
+   "word": "storm",
+   "vi": "cơn bão",
+   "img": "⚡",
+   "audio": "audio/w-storm.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "snow",
+   "art": "📞 🌌 👧 ~😍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One evening in January, Mia's cousin Ella called from Tromso, a city in the far north of Norway.",
+     "vi": "Một tối tháng Giêng, chị họ Ella gọi cho Mia từ Tromso, một thành phố ở tận phía bắc Na Uy.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look up!\" cried Ella. Then she turned her phone to the sky.",
+     "vi": "\"Nhìn lên này!\" Ella reo. Rồi chị xoay điện thoại lên trời.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia stopped breathing for a moment. Huge green ribbons were waving above the snowy mountains.",
+     "vi": "Mia nín thở. Những dải lụa xanh khổng lồ đang uốn lượn trên các ngọn núi tuyết.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The edges were pink. The lights folded like curtains, faded, and then jumped bright again.",
+     "vi": "Viền dải sáng màu hồng. Ánh sáng gấp nếp như rèm cửa, mờ đi, rồi bỗng bừng lên.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is somebody doing that with lamps?\" asked Mia.",
+     "vi": "\"Có ai lấy đèn làm ra thế à chị?\" Mia hỏi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Nobody!\" Ella laughed. \"It's the aurora. People here call it the northern lights.\"",
+     "vi": "\"Chẳng ai cả!\" Ella cười. \"Đó là cực quang. Ở đây người ta gọi là ánh sáng phương bắc.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🦊 ❄️ 🌌 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia ran to Dr. Kim, her mum's friend, who was having tea in the kitchen.",
+     "vi": "Mia chạy đến tìm dì Kim, bạn của mẹ, đang uống trà trong bếp.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What did people think it was, long ago?\" she asked.",
+     "vi": "\"Ngày xưa người ta nghĩ đó là gì hả dì?\" bạn hỏi.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They had many ideas,\" said Dr. Kim. \"Finnish people call these lights fox fires.\"",
+     "vi": "\"Họ nghĩ ra nhiều điều lắm,\" dì Kim nói. \"Người Phần Lan gọi thứ ánh sáng này là lửa cáo.\"",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The old story says a magic fox ran across the north. Its big tail swept the snow.\"",
+     "vi": "\"Truyện cổ kể rằng có con cáo thần chạy khắp phương bắc. Cái đuôi to của nó quét qua tuyết.\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sparks flew up into the sky, and the sky caught fire.\"",
+     "vi": "\"Tia lửa bắn lên trời, thế là bầu trời bừng sáng.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I like that fox,\" said Mia. \"Did it really happen?\"",
+     "vi": "\"Cháu thích con cáo đó,\" Mia nói. \"Có thật thế không dì?\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No,\" said Dr. Kim with a smile. \"The true story starts much farther away. It starts at the Sun.\"",
+     "vi": "\"Không,\" dì Kim mỉm cười. \"Chuyện thật bắt đầu ở một nơi xa hơn nhiều. Nó bắt đầu từ Mặt Trời.\"",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "☀️ 💨 🌍 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dr. Kim held up an orange. \"This is the Sun,\" she said. She gave Mia a small lime. \"This is the Earth.\"",
+     "vi": "Dì Kim giơ quả cam lên. \"Đây là Mặt Trời,\" dì nói. Dì đưa Mia quả chanh nhỏ. \"Đây là Trái Đất.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Sun gives us light and heat,\" said Mia.",
+     "vi": "\"Mặt Trời cho mình ánh sáng và hơi ấm ạ,\" Mia nói.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, and something else. It is always blowing out very tiny pieces, much too small to see.\"",
+     "vi": "\"Đúng, và còn một thứ nữa. Nó luôn thổi ra những mảnh cực nhỏ, mắt thường không thể thấy.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We call these pieces particles. Together, they make the solar wind.\"",
+     "vi": "\"Ta gọi chúng là các hạt. Hợp lại, chúng tạo thành gió Mặt Trời.\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia blew hard at the lime. It rolled off the table, and the cat chased it.",
+     "vi": "Mia phồng má thổi quả chanh. Quả chanh lăn khỏi bàn, con mèo đuổi theo.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it faster than our wind?\" she asked.",
+     "vi": "\"Nó có nhanh hơn gió ở chỗ mình không ạ?\" bạn hỏi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Much faster. But space is very big, so it usually needs a few days to reach us.\"",
+     "vi": "\"Nhanh hơn nhiều. Nhưng vũ trụ rộng lắm, nên thường phải vài ngày nó mới tới chỗ ta.\"",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🧲 🧭 ✨ ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, Dr. Kim put a magnet on the table and covered it with white paper.",
+     "vi": "Tiếp theo, dì Kim đặt thanh nam châm lên bàn rồi phủ tờ giấy trắng.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shake a little iron powder on top,\" she said. \"Gently!\"",
+     "vi": "\"Cháu rắc chút mạt sắt lên trên đi,\" dì nói. \"Nhẹ tay nhé!\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia shook the box, then tapped the paper. The black powder moved by itself!",
+     "vi": "Mia lắc hộp, rồi gõ nhẹ tờ giấy. Lớp mạt đen tự chuyển động!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It made long curved lines, from one end of the magnet to the other.",
+     "vi": "Chúng xếp thành những đường cong dài, từ đầu này sang đầu kia của nam châm.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You can't see a magnet's power,\" said Dr. Kim, \"but now you see its shape.\"",
+     "vi": "\"Cháu không nhìn thấy lực của nam châm,\" dì Kim nói, \"nhưng giờ cháu thấy được hình dạng của nó.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Earth is a giant magnet too. So a compass needle points north.\"",
+     "vi": "\"Trái Đất cũng là một nam châm khổng lồ. Vì thế kim la bàn mới chỉ hướng bắc.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She gave Mia a compass. Mia turned around, but the needle kept pointing the same way.",
+     "vi": "Dì đưa Mia chiếc la bàn. Mia xoay một vòng, nhưng cây kim vẫn chỉ về một phía.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🛡️ 🌍 ☀️ ~💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"So what happens when the solar wind meets our giant magnet?\" asked Dr. Kim.",
+     "vi": "\"Thế khi gió Mặt Trời gặp nam châm khổng lồ của chúng ta thì sao?\" dì Kim hỏi.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia thought. \"The magnet pushes it away?\"",
+     "vi": "Mia nghĩ. \"Nam châm đẩy nó ra ạ?\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mostly, yes. The magnet's power reaches far into space, like an invisible shield around the Earth.\"",
+     "vi": "\"Phần lớn là thế. Lực từ vươn rất xa vào vũ trụ, như một tấm khiên vô hình quanh Trái Đất.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Most of the solar wind flows around it, like river water around a big rock.\"",
+     "vi": "\"Phần lớn gió Mặt Trời chảy vòng qua, như nước sông chảy quanh tảng đá lớn.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But the shield bends down near the North Pole and the South Pole.\"",
+     "vi": "\"Nhưng gần cực Bắc và cực Nam, tấm khiên ấy chúi xuống.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There, some particles can slide down towards the poles, deep into our air.\"",
+     "vi": "\"Ở đó, một số hạt có thể trượt xuống phía hai cực, lọt sâu vào không khí.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Like children on a slide!\" said Mia.",
+     "vi": "\"Như trẻ con chơi cầu trượt ấy ạ!\" Mia nói.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very fast children,\" said Dr. Kim.",
+     "vi": "\"Những đứa trẻ trượt nhanh khủng khiếp,\" dì Kim đáp.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🎈 💡 🌌 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"But why is there light?\" asked Mia.",
+     "vi": "\"Nhưng sao lại phát sáng hả dì?\" Mia hỏi.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The air is made of gases,\" said Dr. Kim. \"The fast particles crash into them, high above our heads.\"",
+     "vi": "\"Không khí gồm nhiều chất khí,\" dì Kim nói. \"Những hạt lao nhanh va vào chúng, tít trên đầu ta.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The gases get extra energy. Then they give it away as light.\"",
+     "vi": "\"Các chất khí nhận thêm năng lượng. Rồi chúng nhả năng lượng ấy ra thành ánh sáng.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She pointed at a bright green tube on a shop across the street. \"It's a little like that lamp.\"",
+     "vi": "Dì chỉ ống đèn xanh sáng rực ở cửa hàng bên kia đường. \"Hơi giống cái đèn kia.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oxygen can glow green or red. Nitrogen can glow blue or purple.\"",
+     "vi": "\"Khí ô-xy có thể phát sáng xanh lục hoặc đỏ. Khí ni-tơ có thể phát sáng xanh lam hoặc tím.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"How high is it? As high as a plane?\"",
+     "vi": "\"Cao chừng nào ạ? Bằng máy bay không dì?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Much higher. About one hundred to three hundred kilometres. Planes fly at only about ten.\"",
+     "vi": "\"Cao hơn nhiều. Khoảng một trăm đến ba trăm ki-lô-mét. Máy bay chỉ bay cỡ mười thôi.\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🐧 🌌 🌏 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia looked at her lime again. \"The Earth has two poles. So are there lights at the bottom too?\"",
+     "vi": "Mia lại nhìn quả chanh. \"Trái Đất có hai cực. Thế ở cực dưới cũng có ánh sáng ạ?\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good thinking! We call them the southern lights. People can watch them from Antarctica.\"",
+     "vi": "\"Cháu suy luận giỏi! Đó là ánh sáng phương nam. Ở Nam Cực người ta ngắm được.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sometimes people in the south of Australia or New Zealand see them too.\"",
+     "vi": "\"Đôi khi người ở miền nam Úc hay New Zealand cũng thấy.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Often the north and the south glow at the same time.\"",
+     "vi": "\"Thường thì phía bắc và phía nam sáng cùng một lúc.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do the penguins look up?\" asked Mia.",
+     "vi": "\"Chim cánh cụt có ngẩng lên xem không ạ?\" Mia hỏi.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have never asked one,\" said Dr. Kim.",
+     "vi": "\"Dì chưa hỏi con nào cả,\" dì Kim đáp.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And Viet Nam?\" asked Mia. Dr. Kim shook her head. \"It's almost impossible here. We are too near the equator.\"",
+     "vi": "\"Còn Việt Nam thì sao ạ?\" Mia hỏi. Dì Kim lắc đầu. \"Ở đây gần như không thể. Mình ở gần xích đạo quá.\"",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🔬 🧲 👨 ~🤨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Who found all this out?\" asked Mia.",
+     "vi": "\"Ai tìm ra mấy chuyện này ạ?\" Mia hỏi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many people. One was Kristian Birkeland, a scientist from Norway. He climbed cold mountains to study the lights.\"",
+     "vi": "\"Nhiều người lắm. Trong đó có Kristian Birkeland, nhà khoa học Na Uy. Ông leo núi lạnh giá để nghiên cứu ánh sáng ấy.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then, around the year 1900, he built a little Earth in a glass box.\"",
+     "vi": "\"Rồi khoảng năm 1900, ông làm một Trái Đất tí hon trong hộp kính.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It was a ball with a magnet inside. He took most of the air out of the box and used electricity.\"",
+     "vi": "\"Đó là quả cầu có nam châm bên trong. Ông hút gần hết không khí trong hộp ra rồi phóng điện.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rings of light appeared around the ball's poles!\"",
+     "vi": "\"Những vòng sáng hiện ra quanh hai cực quả cầu!\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Did everyone cheer?\"",
+     "vi": "\"Thế mọi người có reo hò không ạ?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. Many scientists did not believe him. Years later, satellites showed that his big idea was mostly right.\"",
+     "vi": "\"Không. Nhiều nhà khoa học không tin ông. Nhiều năm sau, vệ tinh cho thấy ý lớn của ông phần lớn là đúng.\"",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "⚡ 📨 🌌 ~😲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Sometimes the Sun has a storm,\" said Dr. Kim. \"It throws out much more than usual.\"",
+     "vi": "\"Đôi khi Mặt Trời nổi bão,\" dì Kim nói. \"Nó ném ra nhiều hơn bình thường rất nhiều.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In 1859, there was a very big one. People saw auroras very far from the poles, not so far from the equator.\"",
+     "vi": "\"Năm 1859 có một trận rất lớn. Người ta thấy cực quang ở rất xa hai cực, không cách xích đạo bao nhiêu.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Telegraph machines went wrong. Some gave off sparks.\"",
+     "vi": "\"Máy điện báo trục trặc. Có máy còn tóe lửa.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some workers even turned off their batteries and still sent messages, using electricity from the storm!\"",
+     "vi": "\"Có nhân viên còn ngắt pin mà vẫn gửi được tin, nhờ dòng điện do cơn bão tạo ra!\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia's eyes grew wide. \"What if it happens now?\"",
+     "vi": "Mia tròn mắt. \"Nếu bây giờ xảy ra thì sao ạ?\"",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It could hurt satellites and power lines. So scientists watch the Sun and warn people early.\"",
+     "vi": "\"Nó có thể làm hỏng vệ tinh và đường dây điện. Vì thế các nhà khoa học canh Mặt Trời để báo sớm.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia frowned at the window. \"Grumpy Sun,\" she said.",
+     "vi": "Mia cau mày nhìn ra cửa sổ. \"Ông Mặt Trời khó tính quá,\" bạn nói.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "🔭 🌍 🌌 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That evening, Mia asked one more question. \"Is our planet the only one with these lights?\"",
+     "vi": "Tối đó, Mia hỏi thêm một câu: \"Chỉ hành tinh mình có ánh sáng đó thôi ạ?\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not at all,\" said Dr. Kim. \"Jupiter and Saturn have huge auroras near their poles.\"",
+     "vi": "\"Không đâu,\" dì Kim đáp. \"Sao Mộc và sao Thổ có cực quang khổng lồ gần hai cực.\"",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Jupiter has a very strong magnet. Its auroras are bigger than our whole Earth!\"",
+     "vi": "\"Sao Mộc có từ trường rất mạnh. Cực quang của nó to hơn cả Trái Đất!\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can I see them from here?\"",
+     "vi": "\"Ở đây cháu nhìn thấy được không ạ?\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not with your eyes. Scientists use special telescopes in space.\"",
+     "vi": "\"Mắt thường thì không. Các nhà khoa học dùng kính thiên văn đặc biệt ngoài vũ trụ.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia thought about the invisible shield, the fast little particles and the glowing gases.",
+     "vi": "Mia nghĩ về tấm khiên vô hình, những hạt tí hon lao nhanh và các chất khí phát sáng.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know all about the lights,\" she said. \"Now I just have to see them.\"",
+     "vi": "\"Cháu biết hết về ánh sáng ấy rồi,\" bạn nói. \"Giờ chỉ còn thiếu được tận mắt thấy.\"",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "snow",
+   "art": "☁️ 🥶 🌌 ~🥰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next winter, Mia flew to Tromso with her mum. She wanted to see the lights with her own eyes.",
+     "vi": "Mùa đông sau, Mia cùng mẹ bay đến Tromso. Bạn muốn tận mắt thấy ánh sáng ấy.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first night was cloudy. The second night was cloudy. The third night was very, very cloudy.",
+     "vi": "Đêm đầu tiên nhiều mây. Đêm thứ hai nhiều mây. Đêm thứ ba thì mây dày đặc.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I came so far,\" said Mia, \"and all I can see is your red nose.\"",
+     "vi": "\"Em đi xa thế,\" Mia nói, \"mà chỉ thấy mỗi cái mũi đỏ của chị.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yours is redder,\" said Ella.",
+     "vi": "\"Mũi em còn đỏ hơn,\" Ella đáp.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the last night, Ella shook her awake. The clouds had opened.",
+     "vi": "Đêm cuối cùng, Ella lay bạn dậy. Mây đã tan.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Green light poured across the whole sky, without any sound. Mia held Ella's hand and could not speak.",
+     "vi": "Ánh sáng xanh tuôn khắp bầu trời, không một tiếng động. Mia nắm tay chị, không nói nên lời.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, she whispered, \"Hello, solar wind. You came a long way too.\"",
+     "vi": "Mãi sau bạn mới thì thầm: \"Chào gió Mặt Trời. Bạn cũng đi xa lắm nhỉ.\"",
+     "audio": "audio/l77.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-aurora-q1",
+   "type": "choice",
+   "prompt": "Where does the solar wind come from?",
+   "promptVi": "Gió Mặt Trời từ đâu tới?",
+   "img": "☀️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "From the clouds."
+    },
+    {
+     "text": "From the Sun."
+    },
+    {
+     "text": "From the North Pole."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-aurora-q2",
+   "type": "choice",
+   "prompt": "What shape did the iron powder show?",
+   "promptVi": "Mạt sắt cho thấy điều gì?",
+   "img": "🧲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Curved lines around the magnet."
+    },
+    {
+     "text": "A fox with a big tail."
+    },
+    {
+     "text": "A square box."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-aurora-q3",
+   "type": "choice",
+   "prompt": "Which gas can glow green?",
+   "promptVi": "Chất khí nào có thể phát sáng xanh lục?",
+   "img": "🎈",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Oxygen."
+    },
+    {
+     "text": "Steam."
+    },
+    {
+     "text": "Nitrogen."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-aurora-q4",
+   "type": "choice",
+   "prompt": "What did Birkeland build?",
+   "promptVi": "Birkeland đã làm gì?",
+   "img": "🔬",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "A tall tower to catch lightning."
+    },
+    {
+     "text": "A little Earth with a magnet in a glass box."
+    },
+    {
+     "text": "A big balloon to fly to the aurora."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "wh-aurora-q5",
+   "type": "choice",
+   "prompt": "Why is it hard to see an aurora in Viet Nam?",
+   "promptVi": "Vì sao ở Việt Nam khó thấy cực quang?",
+   "img": "🌏",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Viet Nam has no gases in its air."
+    },
+    {
+     "text": "Viet Nam is far from the poles."
+    },
+    {
+     "text": "The Sun does not shine there at night."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

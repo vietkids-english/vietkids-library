@@ -1,0 +1,508 @@
+{
+ "id": "wh-volcano",
+ "pack": "lib-wh-volcano",
+ "title": "Why Do Volcanoes Erupt?",
+ "titleVi": "Vì sao núi lửa phun trào?",
+ "emoji": "🌋",
+ "level": "g3",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The Earth is always changing. Scientists watch it and help keep people safe.",
+  "vi": "Trái Đất luôn đổi thay. Các nhà khoa học theo dõi nó để giúp mọi người được an toàn.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "volcano",
+   "vi": "núi lửa",
+   "img": "🌋",
+   "audio": "audio/w-volcano.mp3"
+  },
+  {
+   "word": "bottle",
+   "vi": "cái chai",
+   "img": "🍾",
+   "audio": "audio/w-bottle.mp3"
+  },
+  {
+   "word": "magma",
+   "vi": "mắc-ma",
+   "img": "🔥",
+   "audio": "audio/w-magma.mp3"
+  },
+  {
+   "word": "bubble",
+   "vi": "bọt khí",
+   "img": "🔵",
+   "audio": "audio/w-bubble.mp3"
+  },
+  {
+   "word": "lava",
+   "vi": "dung nham",
+   "img": "♨️",
+   "audio": "audio/w-lava.mp3"
+  },
+  {
+   "word": "ash",
+   "vi": "tro",
+   "img": "🌫️",
+   "audio": "audio/w-ash.mp3"
+  },
+  {
+   "word": "coffee",
+   "vi": "cà phê",
+   "img": "☕",
+   "audio": "audio/w-coffee.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "hill",
+   "art": "🍾 💥 💦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo has a bottle of orange soda.",
+     "vi": "Leo có một chai nước ngọt vị cam.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He is very thirsty.",
+     "vi": "Cậu đang khát khô cả cổ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But first, he shakes the bottle. Shake, shake, shake!",
+     "vi": "Nhưng cậu lắc cái chai trước đã. Lắc, lắc, lắc!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Leo, wait!\" says Dr. Kim.",
+     "vi": "\"Leo, khoan đã!\" cô Kim gọi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Too late. He opens it.",
+     "vi": "Muộn mất rồi. Cậu vặn nắp ra.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boom! Soda flies everywhere.",
+     "vi": "Boom! Nước ngọt phun tung tóe.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His hair is wet. The cat is wet.",
+     "vi": "Tóc cậu ướt. Con mèo cũng ướt.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is that?\" says Leo. \"A soda monster?\"",
+     "vi": "\"Cái gì thế ạ?\" Leo kêu. \"Quái vật nước ngọt à?\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a bit like a volcano,\" says Dr. Kim.",
+     "vi": "\"Hơi giống núi lửa đấy,\" cô Kim nói.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🔥 🌍 ⛰️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"A volcano has soda inside?\" asks Leo.",
+     "vi": "\"Trong núi lửa có nước ngọt ạ?\" Leo hỏi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No!\" laughs Dr. Kim. \"It has very hot rock.\"",
+     "vi": "\"Không đâu!\" cô Kim cười. \"Trong đó là đá nóng bỏng.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Deep under our feet, the Earth is very hot.\"",
+     "vi": "\"Sâu dưới chân ta, Trái Đất nóng lắm.\"",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In some places, rock melts there.\"",
+     "vi": "\"Ở vài nơi, đá dưới đó chảy ra.\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It gets soft and thick, like porridge.\"",
+     "vi": "\"Nó mềm và sệt, giống như cháo đặc.\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We call this hot rock magma.\"",
+     "vi": "\"Đá chảy ấy gọi là mắc-ma.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looks at his feet.",
+     "vi": "Leo nhìn xuống chân mình.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stands on one leg. \"Hot, hot, hot!\" he says.",
+     "vi": "Cậu co một chân lên. \"Nóng, nóng, nóng!\" cậu kêu.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not worry. It is very far down.\"",
+     "vi": "\"Đừng lo. Nó ở sâu lắm.\"",
+     "audio": "audio/l18.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🔵 ⬆️ 🌋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why does magma come up?\" asks Leo.",
+     "vi": "\"Sao mắc-ma lại trào lên ạ?\" Leo hỏi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is lighter than the rock around it,\" says Dr. Kim.",
+     "vi": "\"Vì nó nhẹ hơn đá xung quanh,\" cô Kim đáp.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So it goes up, very slowly.\"",
+     "vi": "\"Nên nó dâng lên, từ từ thôi.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It has gas in it too, like your soda.\"",
+     "vi": "\"Trong đó còn có khí, giống chai nước của cháu.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Near the top, the gas makes big bubbles.\"",
+     "vi": "\"Lên gần miệng núi, khí nở thành bọt to.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The bubbles push and push.\"",
+     "vi": "\"Bọt khí cứ đẩy, đẩy mãi.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Push, push, push!\" says Leo, and he pushes the fridge.",
+     "vi": "\"Đẩy, đẩy, đẩy!\" Leo vừa nói vừa đẩy cái tủ lạnh.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fridge does not move.",
+     "vi": "Cái tủ lạnh chẳng nhúc nhích.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🌋 ♨️ 🌫️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Then the volcano erupts!\" says Dr. Kim.",
+     "vi": "\"Thế là núi lửa phun!\" cô Kim nói.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Gas, ash and hot rock can shoot out.\"",
+     "vi": "\"Khí, tro và đá nóng có thể bắn ra.\"",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Outside, we call the melted rock lava.\"",
+     "vi": "\"Ra khỏi mặt đất, đá chảy được gọi là dung nham.\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lava can run down like a red river.\"",
+     "vi": "\"Dung nham có thể chảy như một dòng sông đỏ.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ash is like grey dust. It can fly very far.\"",
+     "vi": "\"Tro giống bụi xám. Nó bay được rất xa.\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Magma inside, lava outside,\" says Leo.",
+     "vi": "\"Bên trong là mắc-ma, bên ngoài là dung nham,\" Leo nhẩm.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good!\" says Dr. Kim.",
+     "vi": "\"Giỏi lắm!\" cô Kim khen.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My soda is lava!\" says Leo, and he licks his arm.",
+     "vi": "\"Nước ngọt của cháu là dung nham!\" Leo nói rồi liếm tay.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "🏝️ 🌱 ☕",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Lava gets cold and turns into rock,\" says Dr. Kim.",
+     "vi": "\"Dung nham nguội đi thì thành đá,\" cô Kim nói.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In the sea, it can pile up and make new islands.\"",
+     "vi": "\"Giữa biển, đá chồng lên có thể thành đảo mới.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are there volcanoes in Viet Nam?\" asks Leo.",
+     "vi": "\"Việt Nam có núi lửa không ạ?\" Leo hỏi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, very old, quiet ones in the Central Highlands.\"",
+     "vi": "\"Có, những ngọn rất già, đã ngủ yên ở Tây Nguyên.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"After a very long time, their rock turns into red soil.\"",
+     "vi": "\"Qua thời gian rất dài, đá của chúng thành đất đỏ.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Coffee grows very well in it.\"",
+     "vi": "\"Cà phê trồng ở đất ấy tốt lắm.\"",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim drinks her coffee. \"Thank you, old volcano!\"",
+     "vi": "Cô Kim nhấp cà phê. \"Cảm ơn núi lửa già nhé!\"",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "hill",
+   "art": "📏 📢 🍾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Can we know when a volcano will erupt?\" asks Leo.",
+     "vi": "\"Mình có biết trước lúc núi lửa phun không ạ?\" Leo hỏi.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A volcano can give signs,\" says Dr. Kim.",
+     "vi": "\"Núi lửa có thể để lộ dấu hiệu,\" cô Kim đáp.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Scientists measure the shaking and the gas.\"",
+     "vi": "\"Các nhà khoa học đo độ rung và đo khí.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then they can warn people early, and people move away.\"",
+     "vi": "\"Rồi họ có thể báo sớm để người dân đi nơi khác.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo gets a second bottle.",
+     "vi": "Leo lấy ra chai thứ hai.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He shakes it, and stops.",
+     "vi": "Cậu lắc nó, rồi khựng lại.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mum! This is your early warning!\"",
+     "vi": "\"Mẹ ơi! Con báo sớm cho mẹ đây!\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Everybody move back!\" he shouts.",
+     "vi": "\"Mọi người lùi ra!\" cậu hét.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mum runs. The wet cat runs faster.",
+     "vi": "Mẹ chạy. Con mèo ướt còn chạy nhanh hơn.",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-volcano-q1",
+   "type": "choice",
+   "prompt": "What happens when Leo opens the first bottle?",
+   "promptVi": "Leo mở chai thứ nhất thì sao?",
+   "img": "🍾",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The bottle sings."
+    },
+    {
+     "text": "A fish jumps out."
+    },
+    {
+     "text": "Soda flies everywhere."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-volcano-q2",
+   "type": "choice",
+   "prompt": "What do we call melted rock under the ground?",
+   "promptVi": "Đá chảy dưới lòng đất gọi là gì?",
+   "img": "🔥",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Ice"
+    },
+    {
+     "text": "Porridge"
+    },
+    {
+     "text": "Magma"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-volcano-q3",
+   "type": "choice",
+   "prompt": "What do we call it when it comes out?",
+   "promptVi": "Khi trào ra ngoài, nó gọi là gì?",
+   "img": "♨️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Mud"
+    },
+    {
+     "text": "Soda"
+    },
+    {
+     "text": "Lava"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-volcano-q4",
+   "type": "choice",
+   "prompt": "What grows well in the red soil?",
+   "promptVi": "Cây gì mọc tốt trên đất đỏ?",
+   "img": "☕",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Snow"
+    },
+    {
+     "text": "Seaweed"
+    },
+    {
+     "text": "Coffee"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-volcano-q5",
+   "type": "choice",
+   "prompt": "How can scientists help people?",
+   "promptVi": "Các nhà khoa học giúp mọi người thế nào?",
+   "img": "📢",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They drink the lava."
+    },
+    {
+     "text": "They shake the mountain."
+    },
+    {
+     "text": "They warn them early."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

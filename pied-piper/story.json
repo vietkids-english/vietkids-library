@@ -1,0 +1,678 @@
+{
+ "id": "pied-piper",
+ "pack": "lib-pied-piper",
+ "title": "The Pied Piper of Hamelin",
+ "titleVi": "Người thổi sáo thành Hamelin",
+ "emoji": "🪈",
+ "level": "g4",
+ "origin": "German legend (Brothers Grimm, 1816)",
+ "originVi": "Truyền thuyết Đức, truyện cổ Grimm",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A promise is a promise. Keep your word.",
+  "vi": "Đã hứa là phải làm. Hãy giữ lời.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "rat",
+   "vi": "con chuột",
+   "img": "🐀",
+   "audio": "audio/w-rat.mp3"
+  },
+  {
+   "word": "mayor",
+   "vi": "thị trưởng",
+   "img": "🎩",
+   "audio": "audio/w-mayor.mp3"
+  },
+  {
+   "word": "pipe",
+   "vi": "cây sáo",
+   "img": "🪈",
+   "audio": "audio/w-pipe.mp3"
+  },
+  {
+   "word": "gold",
+   "vi": "vàng",
+   "img": "🪙",
+   "audio": "audio/w-gold.mp3"
+  },
+  {
+   "word": "river",
+   "vi": "dòng sông",
+   "img": "🏞️",
+   "audio": "audio/w-river.mp3"
+  },
+  {
+   "word": "promise",
+   "vi": "lời hứa",
+   "img": "🤝",
+   "audio": "audio/w-promise.mp3"
+  },
+  {
+   "word": "mountain",
+   "vi": "ngọn núi",
+   "img": "⛰️",
+   "audio": "audio/w-mountain.mp3"
+  },
+  {
+   "word": "sorry",
+   "vi": "xin lỗi",
+   "img": "🙇",
+   "audio": "audio/w-sorry.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🐀 🧀 🎩 🐈",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, the town of Hamelin had a big problem: rats!",
+     "vi": "Ngày xưa, thành Hamelin gặp một nạn lớn: chuột!",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were rats in the beds and rats in the bread.",
+     "vi": "Chuột trên giường, chuột trong ổ bánh mì.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They ate the cheese before people could cut it.",
+     "vi": "Người ta chưa kịp cắt phô mai, chúng đã xơi hết.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One baker put on his hat. The hat said, \"Squeak!\"",
+     "vi": "Ông thợ bánh đội mũ lên đầu. Cái mũ kêu: \"Chít!\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A rat family was sleeping inside it.",
+     "vi": "Cả một gia đình chuột đang ngủ trong đó.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Get the cat!\" shouted the baker's wife.",
+     "vi": "\"Gọi mèo ra đây!\" bà vợ hét.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the cat was on the highest shelf, shaking.",
+     "vi": "Nhưng con mèo đang run cầm cập trên cái giá cao nhất.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Meow,\" it said, which meant, \"You get them!\"",
+     "vi": "\"Meo,\" nó kêu, nghĩa là: \"Ông bà tự đi mà bắt!\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, nobody could sleep because little feet ran over their noses.",
+     "vi": "Đêm đến chẳng ai ngủ được, vì những bàn chân bé xíu cứ chạy qua mũi.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏛️ 🎩 🪈 🪙 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The people marched to the town hall.",
+     "vi": "Dân chúng kéo nhau đến tòa thị chính.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do something!\" they shouted at the mayor.",
+     "vi": "\"Ông phải làm gì đi chứ!\" họ quát thị trưởng.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fat mayor was eating a very big pie.",
+     "vi": "Ông thị trưởng béo ú đang chén một cái bánh nhân to đùng.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am thinking,\" he said with his mouth full.",
+     "vi": "\"Ta đang nghĩ đây,\" ông nói, mồm đầy bánh.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Knock, knock! A stranger walked in.",
+     "vi": "Cốc, cốc! Một người lạ bước vào.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His coat was half red and half yellow, and he carried a pipe.",
+     "vi": "Áo anh ta nửa đỏ nửa vàng, tay cầm một cây sáo.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can take all your rats away,\" he said. \"My price is one thousand gold coins.\"",
+     "vi": "\"Tôi có thể đưa hết chuột đi,\" anh nói. \"Giá là một nghìn đồng vàng.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One thousand?\" cried the mayor. \"I will give you fifty thousand!\"",
+     "vi": "\"Một nghìn ấy à?\" thị trưởng kêu. \"Ta cho anh năm mươi nghìn!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One thousand is enough,\" said the piper. \"Do you promise?\"",
+     "vi": "\"Một nghìn là đủ,\" người thổi sáo nói. \"Ông hứa chứ?\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I promise!\"",
+     "vi": "\"Ta hứa!\"",
+     "audio": "audio/l19.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🪈 🐀 🚪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The piper stepped into the street and began to play.",
+     "vi": "Người thổi sáo bước ra phố và cất tiếng sáo.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tune was quick and bright. To rats, it sounded like dinner.",
+     "vi": "Điệu nhạc nhanh và vui. Lũ chuột nghe như tiếng gọi ăn cơm.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out they came from every house.",
+     "vi": "Chúng ùn ùn chui ra từ mọi nhà.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Big rats, small rats, grey rats, brown rats!",
+     "vi": "Chuột to, chuột nhỏ, chuột xám, chuột nâu!",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One jumped out of a boot.",
+     "vi": "Một con nhảy ra từ chiếc ủng.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "An old rat with no teeth came out of the teapot.",
+     "vi": "Một lão chuột rụng hết răng bò ra từ ấm trà.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The fattest rat ran out of the mayor's kitchen, with a sausage!",
+     "vi": "Con béo nhất phóng ra từ bếp nhà thị trưởng, mồm tha khúc xúc xích!",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My sausage!\" shouted the mayor from the window.",
+     "vi": "\"Xúc xích của ta!\" thị trưởng hét từ cửa sổ.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody stopped. The long grey line followed the music down the hill.",
+     "vi": "Chẳng con nào dừng. Hàng chuột xám dài ngoằng theo tiếng sáo xuống dốc.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏞️ 🐀 🔔 🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The piper walked to the wide River Weser.",
+     "vi": "Người thổi sáo đi đến dòng sông Weser rộng mênh mông.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He stood on the bank and played one long, high note.",
+     "vi": "Anh đứng trên bờ, thổi một tiếng thật cao, thật dài.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Splash! The rats jumped in and began to swim.",
+     "vi": "Tõm! Lũ chuột nhảy xuống và bơi.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water carried them far, far away.",
+     "vi": "Dòng nước cuốn chúng đi xa, thật xa.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Not one rat came back.",
+     "vi": "Không một con nào quay lại.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In Hamelin, the bells rang and rang.",
+     "vi": "Ở Hamelin, chuông đổ liên hồi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People danced in the square and hugged their neighbours.",
+     "vi": "Người ta nhảy múa giữa quảng trường, ôm chầm lấy hàng xóm.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cat came down from the shelf and walked like a hero.",
+     "vi": "Con mèo tụt khỏi giá, đi đứng oai phong như anh hùng.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are free!\" cried the baker, and he threw his hat in the air.",
+     "vi": "\"Thoát rồi!\" ông thợ bánh reo lên, tung mũ lên trời.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, the hat did not squeak.",
+     "vi": "Lần này, cái mũ không kêu chít nữa.",
+     "audio": "audio/l38.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🎩 🪙 🤝 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next day, the piper came for his money.",
+     "vi": "Hôm sau, người thổi sáo đến lấy tiền.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A thousand gold coins, please,\" he said.",
+     "vi": "\"Xin ông một nghìn đồng vàng,\" anh nói.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mayor looked out of the window. No rats.",
+     "vi": "Thị trưởng ngó ra cửa sổ. Sạch bóng chuột.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A thousand? For a little song?\" He laughed.",
+     "vi": "\"Một nghìn? Cho một bài nhạc bé tí?\" Ông cười.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Here are fifty. Buy yourself a nice lunch.\"",
+     "vi": "\"Đây, năm mươi đồng. Đi mà ăn một bữa cho ngon.\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You said fifty thousand. I asked for one thousand.\"",
+     "vi": "\"Ông bảo cho năm mươi nghìn. Tôi chỉ xin một nghìn.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The rats are gone,\" said the mayor. \"They can't come back.\"",
+     "vi": "\"Chuột đi hết rồi,\" thị trưởng nói. \"Chúng có quay lại được đâu.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The piper's face became very still.",
+     "vi": "Mặt người thổi sáo bỗng lạnh tanh.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A promise is a promise,\" he said softly.",
+     "vi": "\"Đã hứa là phải làm,\" anh khẽ nói.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know other tunes.\"",
+     "vi": "\"Tôi còn biết những điệu khác.\"",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🪈 👧 👦 🦵 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Early the next morning, the music began again.",
+     "vi": "Sáng sớm hôm sau, tiếng sáo lại vang lên.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a new tune, sweet and soft.",
+     "vi": "Đó là một điệu mới, ngọt ngào êm ái.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The grown-ups did not wake up.",
+     "vi": "Người lớn không ai thức giấc.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But every child jumped out of bed.",
+     "vi": "Nhưng đứa trẻ nào cũng bật khỏi giường.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the music, they saw hills made of cake and ponies that could fly.",
+     "vi": "Trong tiếng nhạc, chúng như thấy đồi bánh ngọt và ngựa con biết bay.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Laughing and dancing, they followed the piper out of the town gate.",
+     "vi": "Vừa cười vừa nhảy, chúng theo người thổi sáo ra khỏi cổng thành.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A boy called Hans came last. He walked with a crutch.",
+     "vi": "Cậu bé tên Hans đi sau cùng. Cậu phải chống nạng.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wait for me!\" he called. \"Please wait!\"",
+     "vi": "\"Đợi em với!\" cậu gọi. \"Đợi em với mà!\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He went as fast as he could, but the others were too far ahead.",
+     "vi": "Cậu cố đi thật nhanh, nhưng các bạn đã xa quá rồi.",
+     "audio": "audio/l57.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "⛰️ 🙇 🪙 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hans saw a door open in a great mountain.",
+     "vi": "Hans thấy một cánh cửa mở ra giữa ngọn núi lớn.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The children danced inside, and the door closed.",
+     "vi": "Lũ trẻ nhảy múa đi vào, rồi cửa đóng lại.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He went home alone and told everyone.",
+     "vi": "Cậu một mình quay về kể cho mọi người.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mothers and fathers cried. The mayor did not want any pie.",
+     "vi": "Các ông bố bà mẹ òa khóc. Thị trưởng chẳng còn thiết ăn bánh.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is my fault,\" he said. \"I broke my promise.\"",
+     "vi": "\"Lỗi tại ta,\" ông nói. \"Ta đã nuốt lời.\"",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We said nothing,\" said the baker. \"It is our fault too.\"",
+     "vi": "\"Chúng tôi thấy mà làm thinh,\" ông thợ bánh nói. \"Chúng tôi cũng có lỗi.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mayor sold his gold chain. Everyone gave some coins.",
+     "vi": "Thị trưởng bán sợi dây chuyền vàng. Mỗi người góp một ít.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Hans led them to the mountain.",
+     "vi": "Hans dẫn đường đưa họ đến chân núi.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Piper!\" they called together. \"We are very sorry!\"",
+     "vi": "\"Anh thổi sáo ơi!\" họ cùng gọi. \"Chúng tôi xin lỗi!\"",
+     "audio": "audio/l66.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "⛰️ 🌸 🍰 🤝 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People tell many endings to this old story. In ours, the people waited all day.",
+     "vi": "Người xưa kể truyện này với nhiều cái kết. Trong kết của chúng ta, mọi người đã đợi suốt cả ngày.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nothing happened. Then Hans heard a soft note.",
+     "vi": "Chẳng thấy gì. Rồi Hans nghe một tiếng sáo khe khẽ.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mountain opened, and the children ran out!",
+     "vi": "Núi mở ra, và lũ trẻ ùa ra!",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They had flowers in their hair and cake on their chins.",
+     "vi": "Tóc đứa nào cũng cài hoa, cằm đứa nào cũng dính bánh.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hans!\" they cried. \"We saved a big piece for you!\"",
+     "vi": "\"Hans ơi!\" chúng reo. \"Bọn tớ để phần cậu miếng to lắm!\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mayor gave the piper the whole sack.",
+     "vi": "Thị trưởng đưa người thổi sáo cả bao tiền.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The piper counted one thousand coins and gave back the rest.",
+     "vi": "Anh đếm đúng một nghìn đồng, còn lại trả hết.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I only want what you promised,\" he said.",
+     "vi": "\"Tôi chỉ lấy đúng số ông đã hứa,\" anh nói.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "From that day, the people of Hamelin always kept their word.",
+     "vi": "Từ hôm ấy, người thành Hamelin luôn luôn giữ lời.",
+     "audio": "audio/l75.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pied-piper-q1",
+   "type": "choice",
+   "prompt": "What was the problem in Hamelin?",
+   "promptVi": "Thành Hamelin gặp nạn gì?",
+   "img": "🐀",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "There were too many rats."
+    },
+    {
+     "text": "The cats were too noisy."
+    },
+    {
+     "text": "There was no bread."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pied-piper-q2",
+   "type": "choice",
+   "prompt": "Where did the rats go?",
+   "promptVi": "Lũ chuột đi đâu?",
+   "img": "🏞️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Into the river."
+    },
+    {
+     "text": "Into the town hall."
+    },
+    {
+     "text": "Into the mountain."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pied-piper-q3",
+   "type": "choice",
+   "prompt": "Why did the piper play a second tune?",
+   "promptVi": "Vì sao người thổi sáo thổi điệu thứ hai?",
+   "img": "🤝",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The rats came back."
+    },
+    {
+     "text": "The mayor did not keep his promise."
+    },
+    {
+     "text": "The children asked for a song."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pied-piper-q4",
+   "type": "choice",
+   "prompt": "Why was Hans left behind?",
+   "promptVi": "Vì sao Hans bị bỏ lại?",
+   "img": "🦵",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He could not walk fast."
+    },
+    {
+     "text": "He did not hear the music."
+    },
+    {
+     "text": "He did not like the piper."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pied-piper-q5",
+   "type": "choice",
+   "prompt": "What did the people learn?",
+   "promptVi": "Người dân rút ra điều gì?",
+   "img": "🙇",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "They must never listen to music."
+    },
+    {
+     "text": "They must keep more cats."
+    },
+    {
+     "text": "They must keep their word."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "fairy"
+}

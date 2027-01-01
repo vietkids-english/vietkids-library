@@ -1,0 +1,732 @@
+{
+ "id": "s-tides",
+ "pack": "lib-s-tides",
+ "title": "Why the Sea Comes and Goes",
+ "titleVi": "Vì sao nước biển lên xuống",
+ "emoji": "🌊",
+ "level": "g4",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "The Moon's pull is the main cause of tides. Always check the tide before you play by the sea.",
+  "vi": "Sức hút của Mặt Trăng là nguyên nhân chính của thủy triều. Ra biển chơi nhớ xem con nước.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "tide",
+   "vi": "thủy triều",
+   "img": "🌊",
+   "audio": "audio/w-tide.mp3"
+  },
+  {
+   "word": "castle",
+   "vi": "lâu đài",
+   "img": "🏰",
+   "audio": "audio/w-castle.mp3"
+  },
+  {
+   "word": "Moon",
+   "vi": "Mặt Trăng",
+   "img": "🌙",
+   "audio": "audio/w-moon.mp3"
+  },
+  {
+   "word": "pull",
+   "vi": "kéo",
+   "img": "🧲",
+   "audio": "audio/w-pull.mp3"
+  },
+  {
+   "word": "higher",
+   "vi": "cao hơn",
+   "img": "⬆️",
+   "audio": "audio/w-higher.mp3"
+  },
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "🦀",
+   "audio": "audio/w-crab.mp3"
+  },
+  {
+   "word": "starfish",
+   "vi": "sao biển",
+   "img": "⭐",
+   "audio": "audio/w-starfish.mp3"
+  },
+  {
+   "word": "fisherman",
+   "vi": "ngư dân",
+   "img": "🎣",
+   "audio": "audio/w-fisherman.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "beach",
+   "art": "🏰 🍚 😭",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia built a sandcastle all morning.",
+     "vi": "Mia xây lâu đài cát suốt cả buổi sáng.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had four tall towers, a long wall and a shell door.",
+     "vi": "Lâu đài có bốn tháp cao, một bức tường dài và cửa bằng vỏ sò.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A small stick was the king. \"Wait here, Your Majesty,\" she said.",
+     "vi": "Một cái que làm nhà vua. \"Ngài đợi ở đây nhé,\" bạn dặn.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After lunch, she ran back to the beach.",
+     "vi": "Ăn trưa xong, bạn chạy ù ra bãi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She stopped and rubbed her eyes.",
+     "vi": "Bạn khựng lại, dụi mắt.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Where was the castle?",
+     "vi": "Lâu đài đâu rồi?",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was only a soft, round lump of sand under the water.",
+     "vi": "Chỉ còn một đống cát tròn nhũn dưới làn nước.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The king was floating away.",
+     "vi": "Nhà vua đang trôi bồng bềnh ra xa.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sea ate my castle!\" cried Mia.",
+     "vi": "\"Biển ăn mất lâu đài của cháu rồi!\" Mia khóc òa.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🏰 🌊 😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia was not going to lose.",
+     "vi": "Mia đâu chịu thua.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She built a bigger castle with a deep ditch.",
+     "vi": "Bạn xây tòa lâu đài to hơn, có con hào sâu.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now try,\" she said to the sea.",
+     "vi": "\"Giờ thì thử đi,\" bạn thách biển.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sea tried.",
+     "vi": "Biển thử liền.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The first wave filled the ditch.",
+     "vi": "Con sóng thứ nhất đổ đầy hào.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The second wave climbed over it.",
+     "vi": "Con sóng thứ hai trèo qua.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The third one took the door and two towers.",
+     "vi": "Con thứ ba cuỗm mất cái cửa và hai cái tháp.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop it!\" Mia stamped her foot. \"You are a bad sea!\"",
+     "vi": "\"Thôi đi!\" Mia giậm chân. \"Biển xấu lắm!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why do you need my castle?\"",
+     "vi": "\"Sao cậu cứ lấy lâu đài của tớ?\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The sea said, \"Whoosh,\" and took the last tower.",
+     "vi": "Biển đáp \"ào\" một tiếng, rồi lấy nốt cái tháp cuối.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia sat down in the wet sand and hugged her knees.",
+     "vi": "Mia ngồi phịch xuống cát ướt, bó gối.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🎣 📏 🌊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "An old fisherman was mending a net under a tree.",
+     "vi": "Dưới gốc cây, một ông lão đánh cá đang ngồi vá lưới.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Grandpa Ba, a fisherman for forty years.",
+     "vi": "Đó là ông Ba, đi biển đã bốn mươi năm.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sea is not angry with you,\" he said.",
+     "vi": "\"Biển không ghét gì cháu đâu,\" ông nói.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is only the tide coming in.\"",
+     "vi": "\"Chỉ là thủy triều đang lên thôi.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What is the tide?\"",
+     "vi": "\"Thủy triều là gì ạ?\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He pushed a stick into the sand by the water.",
+     "vi": "Ông cắm cái que xuống cát sát mép nước.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Watch this stick,\" he said.",
+     "vi": "\"Cháu canh cái que này nhé,\" ông bảo.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia watched. After a while, water was all around it.",
+     "vi": "Mia canh. Một lúc sau, nước đã vây quanh cái que.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sea walked up the beach!\"",
+     "vi": "\"Biển bò lên bãi!\"",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It goes up for hours. Then it goes down.\"",
+     "vi": "\"Nó lên mấy tiếng liền, rồi lại rút xuống.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We call that high tide and low tide.\"",
+     "vi": "\"Người ta gọi là nước lớn, nước ròng.\"",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🌙 🍊 🧲",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"But who moves all that water?\" asked Mia.",
+     "vi": "\"Nhưng ai đẩy được ngần ấy nước ạ?\" Mia hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa Ba pointed at a pale shape in the blue sky.",
+     "vi": "Ông Ba chỉ lên một hình mờ nhạt giữa trời xanh.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Moon!\"",
+     "vi": "\"Mặt Trăng đấy!\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But it has no hands!\" said Mia.",
+     "vi": "\"Nó làm gì có tay!\" Mia cãi.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It does not need hands to pull.\"",
+     "vi": "\"Kéo thì cần gì tay.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He took an orange and put a wet cloth around it.",
+     "vi": "Ông lấy quả cam, bọc quanh bằng chiếc khăn ướt.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The orange is the Earth. The cloth is the sea.\"",
+     "vi": "\"Quả cam là Trái Đất. Khăn là biển.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia held a lime. \"I am the Moon.\"",
+     "vi": "Mia cầm quả chanh. \"Cháu làm Mặt Trăng.\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa puffed the cloth out towards the lime.",
+     "vi": "Ông kéo khăn phồng ra về phía quả chanh.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he did the other side too.",
+     "vi": "Rồi ông kéo phồng cả phía đối diện.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So many beaches get two high tides daily. Some get one.\"",
+     "vi": "\"Vì thế nhiều bãi biển ngày hai lần nước lớn. Có nơi chỉ một lần.\"",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🌕 ☀️ ⬆️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Some nights later, the Moon was round and bright.",
+     "vi": "Vài hôm sau, buổi tối, trăng tròn vành vạnh, sáng trưng.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia and Grandpa went to look.",
+     "vi": "Mia cùng ông ra xem.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water was much higher than before.",
+     "vi": "Nước dâng cao hơn hẳn.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It almost reached the coconut trees!",
+     "vi": "Nó gần chạm tới rặng dừa!",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is the Moon pulling harder?\" asked Mia.",
+     "vi": "\"Mặt Trăng kéo mạnh hơn ạ?\" Mia hỏi.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tonight it has a helper,\" said Grandpa. \"The Sun.\"",
+     "vi": "\"Đêm nay nó có người giúp,\" ông đáp. \"Mặt Trời.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The Sun pulls too, but less than the Moon.\"",
+     "vi": "\"Mặt Trời cũng hút, nhưng yếu hơn Mặt Trăng.\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"At full moon, the Sun, Earth and Moon make a line.\"",
+     "vi": "\"Ngày trăng tròn, Mặt Trời, Trái Đất và Mặt Trăng thẳng hàng.\"",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So they work together, and the tide is bigger.\"",
+     "vi": "\"Thế là hai bên góp sức, con nước lớn hơn.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This also happens at new moon.\"",
+     "vi": "\"Ngày không trăng đầu tháng cũng vậy.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Two against one castle,\" said Mia. \"That is not fair!\"",
+     "vi": "\"Hai đánh một cái lâu đài,\" Mia nói. \"Chơi thế không công bằng!\"",
+     "audio": "audio/l53.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "🦀 ⭐ 👡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next morning, the sea had gone far out.",
+     "vi": "Sáng hôm sau, biển đã rút ra xa tít.",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There were black rocks and small, clear pools.",
+     "vi": "Đá đen lộ ra, xen những vũng nước trong veo.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia saw snails, tiny fish and an orange starfish.",
+     "vi": "Mia thấy ốc, cá con và một con sao biển màu cam.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They got left behind!\"",
+     "vi": "\"Chúng bị bỏ quên rồi!\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are waiting,\" said Grandpa. \"The sea will come back for them.\"",
+     "vi": "\"Chúng đang đợi đấy,\" ông nói. \"Biển sẽ quay lại đón.\"",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look, but leave them there.\"",
+     "vi": "\"Xem thôi, cứ để chúng ở đó.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, Grandpa shouted, \"Ow! Ow!\"",
+     "vi": "Bỗng ông kêu toáng lên: \"Ái! Ái!\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A crab was holding on to his sandal.",
+     "vi": "Một con cua đang kẹp chặt chiếc dép của ông.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He shook his foot, and the crab shook with it.",
+     "vi": "Ông vẩy chân, con cua cũng đu đưa theo.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia laughed until she had to sit down.",
+     "vi": "Mia cười đến mức phải ngồi bệt xuống.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"After forty years,\" he said, \"crabs still don't respect me.\"",
+     "vi": "\"Bốn mươi năm rồi,\" ông than, \"mà cua vẫn chẳng nể ông.\"",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "⛵ ⏰ ⚠️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia saw a small sandy hill far out, with many shells.",
+     "vi": "Mia thấy xa xa có một cồn cát nhỏ đầy vỏ sò.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She started to run. Grandpa caught her hand.",
+     "vi": "Bạn vừa toan chạy thì ông chộp lấy tay.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Look behind you first,\" he said.",
+     "vi": "\"Ngó lại phía sau đã,\" ông nói.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rising water fills the low places first.\"",
+     "vi": "\"Nước lên thì ngập chỗ trũng trước.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then you are on a little island, and the way home is under water.\"",
+     "vi": "\"Thế là cháu đứng trên hòn đảo tí hon, còn đường về thì chìm mất.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia stopped. \"Has it happened to you?\"",
+     "vi": "Mia khựng lại. \"Ông bị thế bao giờ chưa ạ?\"",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Once, when I was young. I was very frightened.\"",
+     "vi": "\"Một lần, hồi còn trẻ. Ông sợ lắm.\"",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not smile this time.",
+     "vi": "Lần này ông không cười.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fishermen must know the tide times to stay safe.\"",
+     "vi": "\"Ngư dân phải thuộc giờ con nước mới an toàn.\"",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Always ask a grown-up, and stay near.\"",
+     "vi": "\"Cháu nhớ hỏi người lớn và đừng đi xa.\"",
+     "audio": "audio/l74.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "beach",
+   "art": "⏰ 🏰 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That week, Grandpa taught Mia about tide times.",
+     "vi": "Tuần ấy, ông dạy Mia xem giờ con nước.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"High tide comes a little later each day,\" he said.",
+     "vi": "\"Mỗi ngày nước lớn đến muộn hơn một chút,\" ông bảo.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On Sunday, she waited until the water began to go down.",
+     "vi": "Chủ nhật, bạn đợi đến khi nước bắt đầu rút.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she built the best castle of the summer.",
+     "vi": "Rồi bạn xây tòa lâu đài đẹp nhất mùa hè.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It had six towers and a new king. She had all afternoon.",
+     "vi": "Có sáu tháp và vua mới. Bạn còn cả buổi chiều.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After dinner, the water came back, step by step.",
+     "vi": "Cơm tối xong, nước bắt đầu quay lại, từng bước một.",
+     "audio": "audio/l80.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This time, Mia did not stamp her foot.",
+     "vi": "Lần này Mia không giậm chân.",
+     "audio": "audio/l81.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She looked up at the Moon and waved.",
+     "vi": "Bạn ngước lên vẫy Mặt Trăng.",
+     "audio": "audio/l82.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Take it now,\" she said. \"I'm finished.\"",
+     "vi": "\"Lấy đi,\" bạn nói. \"Tớ chơi xong rồi.\"",
+     "audio": "audio/l83.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandpa laughed and dropped his net.",
+     "vi": "Ông cười rơi cả lưới.",
+     "audio": "audio/l84.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-tides-q1",
+   "type": "choice",
+   "prompt": "What happened to Mia's first castle?",
+   "promptVi": "Lâu đài đầu tiên của Mia bị làm sao?",
+   "img": "🏰",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "The tide washed it away."
+    },
+    {
+     "text": "A crab broke it."
+    },
+    {
+     "text": "The wind blew it to a tree."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-tides-q2",
+   "type": "choice",
+   "prompt": "What mainly causes the tides?",
+   "promptVi": "Cái gì chủ yếu gây ra thủy triều?",
+   "img": "🌙",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The wind from the hills."
+    },
+    {
+     "text": "The fish in the sea."
+    },
+    {
+     "text": "The pull of the Moon."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-tides-q3",
+   "type": "choice",
+   "prompt": "Why was the water so high at full moon?",
+   "promptVi": "Vì sao trăng tròn nước lên cao thế?",
+   "img": "🌕",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "The Sun and the Moon pulled together."
+    },
+    {
+     "text": "The Earth stopped turning."
+    },
+    {
+     "text": "It rained all night."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-tides-q4",
+   "type": "choice",
+   "prompt": "Why did Grandpa stop Mia from running to the sandy hill?",
+   "promptVi": "Vì sao ông ngăn Mia chạy ra cồn cát?",
+   "img": "⚠️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "It was time for lunch."
+    },
+    {
+     "text": "There were no shells there."
+    },
+    {
+     "text": "The rising water could cut off her way back."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-tides-q5",
+   "type": "choice",
+   "prompt": "Why did Mia not get angry about her last castle?",
+   "promptVi": "Vì sao lần cuối Mia không giận?",
+   "img": "⏰",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She had all afternoon and knew the water would come."
+    },
+    {
+     "text": "The sea never reached it."
+    },
+    {
+     "text": "Grandpa built a stone wall."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

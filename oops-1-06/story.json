@@ -1,0 +1,508 @@
+{
+ "id": "oops-1-06",
+ "pack": "lib-oops-1-06",
+ "title": "The Ghost Says Beep",
+ "titleVi": "Con ma kêu bíp",
+ "emoji": "👻",
+ "level": "g3",
+ "origin": "VietKids English Oops Class",
+ "originVi": "The Oops Class · Tập 6",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Look closely before you feel scared.",
+  "vi": "Hãy nhìn cho kỹ rồi hẵng sợ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "ghost",
+   "vi": "con ma",
+   "img": "👻",
+   "audio": "audio/w-ghost.mp3"
+  },
+  {
+   "word": "robot",
+   "vi": "rô-bốt",
+   "img": "🤖",
+   "audio": "audio/w-robot.mp3"
+  },
+  {
+   "word": "floor",
+   "vi": "sàn nhà",
+   "img": "🧹",
+   "audio": "audio/w-floor.mp3"
+  },
+  {
+   "word": "watch",
+   "vi": "đồng hồ đeo tay",
+   "img": "⌚",
+   "audio": "audio/w-watch.mp3"
+  },
+  {
+   "word": "cupboard",
+   "vi": "cái tủ",
+   "img": "🗄️",
+   "audio": "audio/w-cupboard.mp3"
+  },
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🌧️ ⌚ 😎",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It rains all day. The classroom is a little dark.",
+     "vi": "Trời mưa cả ngày. Lớp học hơi tối.",
+     "audio": "audio/a01.mp3",
+     "say": 2.61
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam has a new watch. It can do many things.",
+     "vi": "Minh Nam có đồng hồ mới. Nó làm được nhiều thứ lắm.",
+     "audio": "audio/a02.mp3",
+     "say": 2.88
+    },
+    {
+     "who": "narrator",
+     "en": "But he can't use it. Not yet.",
+     "vi": "Nhưng bạn chưa biết dùng. Chưa đâu.",
+     "audio": "audio/a03.mp3",
+     "say": 1.94
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "This is a perfect day for ghosts. Woooo!",
+     "vi": "Hôm nay đúng là ngày của ma. Hú hú!",
+     "audio": "audio/a04.mp3",
+     "say": 3.49
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Ghosts? I am not scared. I am never scared.",
+     "vi": "Ma á? Tớ không sợ. Tớ chẳng bao giờ sợ.",
+     "audio": "audio/a05.mp3",
+     "say": 3.59
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👻 🚪 🔊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then, in the hall... something says beep.",
+     "vi": "Rồi ngoài hành lang... có tiếng gì đó kêu bíp.",
+     "audio": "audio/a06.mp3",
+     "say": 2.71
+    },
+    {
+     "who": "narrator",
+     "en": "There it is again. It is coming!",
+     "vi": "Lại nữa kìa. Nó đang đến!",
+     "audio": "audio/a07.mp3",
+     "say": 1.87
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Look! Something white!",
+     "vi": "Nhìn kìa! Có cái gì trắng trắng!",
+     "audio": "audio/a08.mp3",
+     "say": 1.37
+    },
+    {
+     "who": "narrator",
+     "en": "A white thing moves on the floor. It has no feet.",
+     "vi": "Một vật trắng lướt trên sàn. Nó không có chân.",
+     "audio": "audio/a09.mp3",
+     "say": 2.3
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "Don't worry! I will protect you all!",
+     "vi": "Đừng lo! Tớ sẽ bảo vệ tất cả!",
+     "audio": "audio/a10.mp3",
+     "say": 2.47
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Then why are you behind me?",
+     "vi": "Thế sao cậu lại đứng sau lưng tớ?",
+     "audio": "audio/a11.mp3",
+     "say": 1.69
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "📏 👻 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "A real ghost! Hold still, please. I want to measure you.",
+     "vi": "Ma thật kìa! Đứng yên nhé. Tớ muốn đo cậu.",
+     "audio": "audio/a12.mp3",
+     "say": 3.5
+    },
+    {
+     "who": "narrator",
+     "en": "The ghost turns around. It goes away from Khoa.",
+     "vi": "Con ma quay đầu. Nó lảng khỏi Khoa.",
+     "audio": "audio/a13.mp3",
+     "say": 3.11
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "It is a shy ghost.",
+     "vi": "Con ma này nhát.",
+     "audio": "audio/a14.mp3",
+     "say": 1.32
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Hello, ghost. I'm Cherry. I'm from Canada.",
+     "vi": "Chào bạn ma. Tớ là Cherry. Tớ đến từ Canada.",
+     "audio": "audio/a15.mp3",
+     "say": 3.06
+    },
+    {
+     "who": "narrator",
+     "en": "The ghost answers.",
+     "vi": "Con ma trả lời.",
+     "audio": "audio/a16.mp3",
+     "say": 1.03
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "It says hello! It's very polite.",
+     "vi": "Nó chào lại kìa! Lịch sự ghê.",
+     "audio": "audio/a17.mp3",
+     "say": 2.96
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👟 🍪 👻",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now the ghost goes to Vu. It hits his chair.",
+     "vi": "Giờ con ma tiến về phía Vũ. Nó húc vào ghế của Vũ.",
+     "audio": "audio/a18.mp3",
+     "say": 3.2
+    },
+    {
+     "who": "narrator",
+     "en": "Vu drops a biscuit. The ghost eats it up.",
+     "vi": "Vũ làm rơi một cái bánh quy. Con ma ăn sạch.",
+     "audio": "audio/a19.mp3",
+     "say": 2.49
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Help! It eats biscuits! And I am full of biscuits!",
+     "vi": "Cứu tớ! Nó ăn bánh quy! Mà bụng tớ đầy bánh quy!",
+     "audio": "audio/a20.mp3",
+     "say": 3.67
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "I will... I will guard the cupboard!",
+     "vi": "Tớ... tớ đi canh cái tủ!",
+     "audio": "audio/a21.mp3",
+     "say": 1.73
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam jumps into the cupboard and shuts the door.",
+     "vi": "Minh Nam nhảy tọt vào tủ rồi đóng cửa lại.",
+     "audio": "audio/a22.mp3",
+     "say": 2.52
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👻 🪑 💃",
+   "lines": [
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "Look! It goes round the chair. Round and round.",
+     "vi": "Nhìn kìa! Nó chạy quanh cái ghế. Vòng rồi lại vòng.",
+     "audio": "audio/a23.mp3",
+     "say": 3.42
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Is it dancing?",
+     "vi": "Nó đang múa à?",
+     "audio": "audio/a24.mp3",
+     "say": 0.76
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Ghosts don't dance like that.",
+     "vi": "Ma không múa kiểu đấy.",
+     "audio": "audio/a25.mp3",
+     "say": 1.46
+    },
+    {
+     "who": "narrator",
+     "en": "Minh Nam is very quiet in the cupboard.",
+     "vi": "Minh Nam ngồi trong tủ im thin thít.",
+     "audio": "audio/a26.mp3",
+     "say": 2.12
+    },
+    {
+     "who": "narrator",
+     "en": "Soon, everyone forgets about him.",
+     "vi": "Một lúc sau, chẳng ai nhớ đến bạn nữa.",
+     "audio": "audio/a27.mp3",
+     "say": 2.34
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🧹 🤖 👧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Hai Anh watches the floor. It is very clean now.",
+     "vi": "Hải Anh nhìn sàn nhà. Sàn sạch bong.",
+     "audio": "audio/a28.mp3",
+     "say": 3.07
+    },
+    {
+     "who": "narrator",
+     "name": "Hai Anh",
+     "en": "It is not eating you. It is cleaning.",
+     "vi": "Nó không ăn cậu đâu. Nó đang dọn nhà.",
+     "audio": "audio/a29.mp3",
+     "say": 2.14
+    },
+    {
+     "who": "narrator",
+     "en": "She pulls the white cloth. Under it, there is a little robot.",
+     "vi": "Bạn kéo tấm vải trắng ra. Bên dưới là một chú rô-bốt nhỏ.",
+     "audio": "audio/a30.mp3",
+     "say": 3.45
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "And that is the tablecloth from the teachers' room!",
+     "vi": "Còn kia là khăn trải bàn ở phòng giáo viên!",
+     "audio": "audio/a31.mp3",
+     "say": 2.13
+    },
+    {
+     "who": "narrator",
+     "name": "Khoa",
+     "en": "So the ghost is a vacuum cleaner.",
+     "vi": "Vậy con ma là máy hút bụi.",
+     "audio": "audio/a32.mp3",
+     "say": 2.05
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "school",
+   "art": "👨 🤖 ❓",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then Mr Hung comes to the door.",
+     "vi": "Đúng lúc đó thầy Hùng ló đầu vào.",
+     "audio": "audio/a33.mp3",
+     "say": 1.99
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "Excuse me. Have you seen my robot?",
+     "vi": "Xin lỗi. Các con có thấy rô-bốt của thầy đâu không?",
+     "audio": "audio/a34.mp3",
+     "say": 1.96
+    },
+    {
+     "who": "narrator",
+     "name": "Cherry",
+     "en": "Is it your ghost, Mr Hung?",
+     "vi": "Con ma này của thầy ạ, thầy Hùng?",
+     "audio": "audio/a35.mp3",
+     "say": 1.42
+    },
+    {
+     "who": "narrator",
+     "name": "Mr Hung",
+     "en": "It is new. It likes to run away.",
+     "vi": "Nó mới mua. Nó thích đi trốn lắm.",
+     "audio": "audio/a36.mp3",
+     "say": 2.36
+    },
+    {
+     "who": "narrator",
+     "en": "Now everyone is happy. The robot goes home.",
+     "vi": "Thế là ai cũng vui. Chú rô-bốt được về nhà.",
+     "audio": "audio/a37.mp3",
+     "say": 3.68
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "I knew it. I was not scared.",
+     "vi": "Tớ biết ngay mà. Tớ có sợ đâu.",
+     "audio": "audio/a38.mp3",
+     "say": 1.61
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🗄️ ⌚ 😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Wait. What is that? It is in the cupboard.",
+     "vi": "Khoan. Tiếng gì thế? Nó ở trong tủ.",
+     "audio": "audio/a39.mp3",
+     "say": 2.86
+    },
+    {
+     "who": "narrator",
+     "name": "Vu",
+     "en": "Another ghost!",
+     "vi": "Lại một con ma nữa!",
+     "audio": "audio/a40.mp3",
+     "say": 0.69
+    },
+    {
+     "who": "narrator",
+     "en": "Bao Ngoc opens the door. It is Minh Nam.",
+     "vi": "Bảo Ngọc mở cửa. Là Minh Nam.",
+     "audio": "audio/a41.mp3",
+     "say": 2.58
+    },
+    {
+     "who": "narrator",
+     "name": "Minh Nam",
+     "en": "It's my watch! I can't make it stop!",
+     "vi": "Tại đồng hồ của tớ! Tớ không tắt được nó!",
+     "audio": "audio/a42.mp3",
+     "say": 2.09
+    },
+    {
+     "who": "narrator",
+     "name": "Bao Ngoc",
+     "en": "Are you still guarding the cupboard?",
+     "vi": "Cậu vẫn đang canh tủ đấy à?",
+     "audio": "audio/a43.mp3",
+     "say": 1.37
+    },
+    {
+     "who": "narrator",
+     "name": "Everyone",
+     "en": "Oops!",
+     "vi": "Ối!",
+     "audio": "audio/a44.mp3",
+     "say": 1.3
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "oops-1-06-q1",
+   "type": "choice",
+   "prompt": "What is the ghost?",
+   "promptVi": "Con ma thật ra là gì?",
+   "img": "🤖",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A cat"
+    },
+    {
+     "text": "A cleaning robot"
+    },
+    {
+     "text": "A white bird"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-06-q2",
+   "type": "choice",
+   "prompt": "Where does Minh Nam hide?",
+   "promptVi": "Minh Nam trốn ở đâu?",
+   "img": "🗄️",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In the hall"
+    },
+    {
+     "text": "In the cupboard"
+    },
+    {
+     "text": "Under a desk"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "oops-1-06-q3",
+   "type": "choice",
+   "prompt": "What says beep in the cupboard?",
+   "promptVi": "Cái gì kêu bíp trong tủ?",
+   "img": "⌚",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Minh Nam's watch"
+    },
+    {
+     "text": "The robot"
+    },
+    {
+     "text": "A phone"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "series": "oops"
+}

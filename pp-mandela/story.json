@@ -1,0 +1,660 @@
+{
+ "id": "pp-mandela",
+ "pack": "lib-pp-mandela",
+ "title": "Nelson Mandela's Long Walk",
+ "titleVi": "Chặng đường dài của Nelson Mandela",
+ "emoji": "✊",
+ "level": "g4",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A strong heart can forgive. Fairness is worth a long, long walk.",
+  "vi": "Trái tim mạnh mẽ biết tha thứ. Công bằng đáng để đi một chặng đường rất dài.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "village",
+   "vi": "ngôi làng",
+   "img": "🏘️",
+   "audio": "audio/w-village.mp3"
+  },
+  {
+   "word": "sheep",
+   "vi": "con cừu",
+   "img": "🐑",
+   "audio": "audio/w-sheep.mp3"
+  },
+  {
+   "word": "school",
+   "vi": "trường học",
+   "img": "🏫",
+   "audio": "audio/w-school.mp3"
+  },
+  {
+   "word": "law",
+   "vi": "luật",
+   "img": "📜",
+   "audio": "audio/w-law.mp3"
+  },
+  {
+   "word": "prison",
+   "vi": "nhà tù",
+   "img": "🔒",
+   "audio": "audio/w-prison.mp3"
+  },
+  {
+   "word": "vote",
+   "vi": "bỏ phiếu",
+   "img": "🗳️",
+   "audio": "audio/w-vote.mp3"
+  },
+  {
+   "word": "president",
+   "vi": "tổng thống",
+   "img": "🏛️",
+   "audio": "audio/w-president.mp3"
+  },
+  {
+   "word": "forgive",
+   "vi": "tha thứ",
+   "img": "🤝",
+   "audio": "audio/w-forgive.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "town",
+   "art": "🐑 🌄 🐴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago, a boy lived in a small village in South Africa.",
+     "vi": "Ngày xưa, ở một ngôi làng nhỏ tại Nam Phi có một cậu bé.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His name was Rolihlahla. People say it means \"troublemaker.\"",
+     "vi": "Cậu tên Rolihlahla. Người ta bảo tên ấy nghĩa là \"kẻ gây rắc rối\".",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looked after sheep and calves on the green hills.",
+     "vi": "Cậu chăn cừu, chăn bê trên những quả đồi xanh.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He played stick fighting with his friends.",
+     "vi": "Cậu chơi đấu gậy với bạn bè.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He swam in cold rivers and ran in the sun.",
+     "vi": "Cậu bơi dưới sông lạnh, chạy rong dưới nắng.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One day, he tried to ride a donkey.",
+     "vi": "Một hôm, cậu thử cưỡi lừa.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The donkey did not like this idea.",
+     "vi": "Con lừa không khoái ý đó.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It threw him straight into a thorny bush!",
+     "vi": "Nó hất cậu thẳng vào bụi gai!",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His friends laughed, and his cheeks burned.",
+     "vi": "Bạn bè cười ầm, còn cậu nóng bừng cả mặt.",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏫 👖 ✂️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When he was about seven, he got big news. He was going to school.",
+     "vi": "Chừng bảy tuổi, cậu được tin lớn: cậu sắp đi học.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But he had no school trousers.",
+     "vi": "Ngặt nỗi cậu không có quần mặc đến lớp.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His father took a pair of his own trousers and cut them at the knees.",
+     "vi": "Cha lấy quần của mình, cắt ngang đầu gối.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were still much too wide, so he tied them with string.",
+     "vi": "Quần vẫn rộng thùng thình, cha buộc lại bằng dây.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The boy felt like a king in them.",
+     "vi": "Mặc vào, cậu thấy mình oai như vua.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "On the first day, the teacher gave each child an English name.",
+     "vi": "Ngày đầu tiên, cô giáo đặt cho mỗi trò một tên tiếng Anh.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His new name was Nelson.",
+     "vi": "Tên mới của cậu là Nelson.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not know why. But he kept it all his life.",
+     "vi": "Cậu chẳng hiểu vì sao. Nhưng cái tên ấy theo cậu suốt đời.",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "town",
+   "art": "📜 🚫 🏖️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Nelson grew up and went to the big city.",
+     "vi": "Nelson lớn lên rồi ra thành phố.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There he saw something very wrong.",
+     "vi": "Ở đó anh thấy một điều rất sai trái.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Unfair laws put people apart because of their skin colour.",
+     "vi": "Những luật bất công chia rẽ người ta vì màu da.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "This system was called apartheid.",
+     "vi": "Chế độ ấy gọi là apartheid, phân biệt chủng tộc.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Black people and white people had different schools.",
+     "vi": "Người da đen và người da trắng phải học trường khác nhau.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They had different benches and even different beaches.",
+     "vi": "Ghế ngồi cũng riêng, đến bãi biển cũng riêng.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The best ones were for white people.",
+     "vi": "Những thứ tốt nhất dành cho người da trắng.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Most Black people could not vote at all.",
+     "vi": "Phần lớn người da đen không hề được bỏ phiếu.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Imagine a bench that says who can sit on it.",
+     "vi": "Thử tưởng tượng một cái ghế mà cũng kén người ngồi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nelson could not get used to it.",
+     "vi": "Nelson không sao chịu quen được.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "town",
+   "art": "⚖️ ✊ 👥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He studied hard and became a lawyer.",
+     "vi": "Anh học hành chăm chỉ và trở thành luật sư.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With a friend, Oliver Tambo, he opened a law office.",
+     "vi": "Anh cùng người bạn Oliver Tambo mở một văn phòng luật.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was one of the first ones run by Black lawyers in the country.",
+     "vi": "Đó là một trong những văn phòng đầu tiên trong nước do luật sư da đen điều hành.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every morning, poor people waited outside the door.",
+     "vi": "Sáng nào người nghèo cũng ngồi đợi ngoài cửa.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some had lost their homes. Some were in trouble for walking in the wrong place.",
+     "vi": "Người thì mất nhà. Người thì gặp rắc rối vì đi nhầm chỗ.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nelson listened to them and helped.",
+     "vi": "Nelson lắng nghe và giúp họ.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But one lawyer cannot fix a bad law at a desk.",
+     "vi": "Nhưng một luật sư ngồi bàn giấy không sửa nổi luật xấu.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he joined big protests with many others.",
+     "vi": "Thế là anh cùng rất nhiều người đứng lên phản đối.",
+     "audio": "audio/l35.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🔒 ⛏️ 🍅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The leaders of the country did not like that.",
+     "vi": "Những người cầm quyền không thích chuyện đó.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nelson was arrested, and he spent twenty-seven years in prison.",
+     "vi": "Nelson bị bắt, và ở tù hai mươi bảy năm.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "For many years he lived on Robben Island.",
+     "vi": "Nhiều năm ông bị giam trên đảo Robben.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His room was very small, with a mat on the floor.",
+     "vi": "Phòng giam bé tí, chỉ có tấm chiếu trên sàn.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "By day, he broke stones under the hot sun.",
+     "vi": "Ban ngày, ông đập đá dưới nắng gắt.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, he studied.",
+     "vi": "Ban đêm, ông học bài.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He also made a little garden and grew tomatoes.",
+     "vi": "Ông còn làm một mảnh vườn nhỏ trồng cà chua.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Think of it: red tomatoes inside grey walls!",
+     "vi": "Cứ nghĩ mà xem: cà chua đỏ giữa bốn bức tường xám!",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He missed his children very much. Still, he did not give up.",
+     "vi": "Ông nhớ con da diết. Vậy mà ông không bỏ cuộc.",
+     "audio": "audio/l44.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🌍 🔓 ✊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Outside, people did not forget him.",
+     "vi": "Bên ngoài, người ta không quên ông.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "All over the world, they marched and sang.",
+     "vi": "Khắp thế giới, người ta tuần hành và ca hát.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Free Nelson Mandela!\" they shouted.",
+     "vi": "\"Trả tự do cho Nelson Mandela!\" họ hô vang.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Year after year, the voices grew louder.",
+     "vi": "Năm này qua năm khác, tiếng hô mỗi lúc một to.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, in February 1990, the prison gate opened.",
+     "vi": "Cuối cùng, tháng Hai năm 1990, cổng tù mở ra.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was seventy-one years old now.",
+     "vi": "Lúc ấy ông đã bảy mươi mốt tuổi.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A tall man with grey hair walked out into the sun.",
+     "vi": "Một người đàn ông cao, tóc hoa râm, bước ra giữa nắng.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had gone in as a younger man with black hair.",
+     "vi": "Ngày vào tù, tóc ông còn đen nhánh.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He raised his fist high in the air.",
+     "vi": "Ông giơ cao nắm tay.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Thousands of people cried and danced.",
+     "vi": "Hàng nghìn người vừa khóc vừa nhảy múa.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🗳️ 🤝 🏛️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Many people thought, \"Now he will punish his enemies.\"",
+     "vi": "Nhiều người nghĩ: \"Phen này ông ấy sẽ trả thù.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not. He chose to talk with them.",
+     "vi": "Ông không làm thế. Ông chọn ngồi lại nói chuyện.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wanted to forgive, so the country would not fight.",
+     "vi": "Ông muốn tha thứ, để đất nước khỏi đánh nhau.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He even drank tea with people who had been against him.",
+     "vi": "Ông còn ngồi uống trà với cả những người từng chống lại mình.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That was not easy. It was very brave.",
+     "vi": "Điều đó không dễ chút nào. Phải rất can đảm.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1994, people of every colour could vote together.",
+     "vi": "Năm 1994, người mọi màu da cùng được đi bỏ phiếu.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lines were very, very long.",
+     "vi": "Hàng người dài, dài dằng dặc.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some old people had waited their whole lives for this day.",
+     "vi": "Có cụ già đã chờ cả đời mới đến ngày này.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was seventy-five, and he had never voted before.",
+     "vi": "Mandela bảy mươi lăm tuổi, và chưa từng được đi bầu.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And Nelson Mandela became president.",
+     "vi": "Và Nelson Mandela trở thành tổng thống.",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "town",
+   "art": "🏉 🎉 ⏱️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1995, he wore the green shirt of the rugby team, the Springboks.",
+     "vi": "Năm 1995, ông mặc chiếc áo xanh của đội bóng bầu dục Springboks.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Many Black people had never liked that team.",
+     "vi": "Trước đó nhiều người da đen chẳng ưa gì đội này.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The crowd saw the shirt and roared his name.",
+     "vi": "Cả sân thấy chiếc áo liền reo vang tên ông.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The team won, and the whole country cheered.",
+     "vi": "Đội thắng, cả nước hò reo.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now his birthday, the eighteenth of July, is Mandela Day.",
+     "vi": "Giờ sinh nhật ông, ngày 18 tháng Bảy, là Ngày Mandela.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People spend sixty-seven minutes helping others.",
+     "vi": "Người ta dành sáu mươi bảy phút giúp người khác.",
+     "audio": "audio/l70.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia and Leo cleaned Grandma's yard. Leo kept checking his watch.",
+     "vi": "Mia và Leo dọn sân cho bà. Leo cứ liếc đồng hồ mãi.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he forgot it. When he looked again, two hours had gone!",
+     "vi": "Rồi bạn quên luôn. Lúc nhìn lại, hai tiếng đã trôi qua!",
+     "audio": "audio/l72.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-mandela-q1",
+   "type": "choice",
+   "prompt": "What did the donkey do to the boy?",
+   "promptVi": "Con lừa đã làm gì cậu bé?",
+   "img": "🐴",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It ate his trousers."
+    },
+    {
+     "text": "It took him to school."
+    },
+    {
+     "text": "It threw him into a thorny bush."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-mandela-q2",
+   "type": "choice",
+   "prompt": "Who gave him the name Nelson?",
+   "promptVi": "Ai đặt cho cậu tên Nelson?",
+   "img": "🏫",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "His friend."
+    },
+    {
+     "text": "His father."
+    },
+    {
+     "text": "His teacher."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-mandela-q3",
+   "type": "choice",
+   "prompt": "What was apartheid?",
+   "promptVi": "Apartheid là gì?",
+   "img": "📜",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A kind of sport."
+    },
+    {
+     "text": "Unfair laws that put people apart."
+    },
+    {
+     "text": "A small village."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-mandela-q4",
+   "type": "choice",
+   "prompt": "What did he grow in prison?",
+   "promptVi": "Trong tù ông trồng gì?",
+   "img": "🍅",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Tomatoes."
+    },
+    {
+     "text": "Bananas."
+    },
+    {
+     "text": "Roses."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-mandela-q5",
+   "type": "choice",
+   "prompt": "Why did he forgive his enemies?",
+   "promptVi": "Vì sao ông tha thứ?",
+   "img": "🤝",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He forgot what happened."
+    },
+    {
+     "text": "He wanted the country to live in peace."
+    },
+    {
+     "text": "He was afraid of them."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

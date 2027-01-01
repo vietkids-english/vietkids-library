@@ -1,0 +1,600 @@
+{
+ "id": "vn-grateful-tiger",
+ "pack": "lib-vn-grateful-tiger",
+ "title": "The Grateful Tiger",
+ "titleVi": "Con hổ có nghĩa",
+ "emoji": "🐅",
+ "level": "g4",
+ "origin": "Vietnamese folk tale \"Con ho co nghia\" (Vu Trinh, 18th century)",
+ "originVi": "Truyện cổ Việt Nam (Vũ Trinh, thế kỷ 18)",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Even a wild animal can remember kindness. So should we.",
+  "vi": "Loài vật còn biết nhớ ơn, người càng nên thế.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "tiger",
+   "vi": "con hổ",
+   "img": "🐅",
+   "audio": "audio/w-tiger.mp3"
+  },
+  {
+   "word": "midwife",
+   "vi": "bà đỡ",
+   "img": "👵",
+   "audio": "audio/w-midwife.mp3"
+  },
+  {
+   "word": "forest",
+   "vi": "khu rừng",
+   "img": "🌲",
+   "audio": "audio/w-forest.mp3"
+  },
+  {
+   "word": "cub",
+   "vi": "hổ con",
+   "img": "🐯",
+   "audio": "audio/w-cub.mp3"
+  },
+  {
+   "word": "silver",
+   "vi": "bạc",
+   "img": "🥈",
+   "audio": "audio/w-silver.mp3"
+  },
+  {
+   "word": "woodcutter",
+   "vi": "người tiều phu",
+   "img": "🌳",
+   "audio": "audio/w-woodcutter.mp3"
+  },
+  {
+   "word": "bone",
+   "vi": "khúc xương",
+   "img": "🦴",
+   "audio": "audio/w-bone.mp3"
+  },
+  {
+   "word": "grateful",
+   "vi": "biết ơn",
+   "img": "🙏",
+   "audio": "audio/w-grateful.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🌧️ 🚪 🐅 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Long ago in Dong Trieu, there lived an old midwife, Mrs. Tran.",
+     "vi": "Ngày xưa ở huyện Đông Triều có một bà đỡ già họ Trần.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She helped mothers when their babies were born.",
+     "vi": "Bà chuyên đỡ đẻ cho các sản phụ.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One rainy night, someone knocked at her door. Bang! Bang!",
+     "vi": "Một đêm mưa gió, có ai đập cửa. Rầm! Rầm!",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who is it?\" she called. There was no answer.",
+     "vi": "\"Ai đấy?\" bà hỏi. Không ai trả lời.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some people have no manners,\" she said, and she opened the door.",
+     "vi": "\"Người đâu mà vô ý thế,\" bà lẩm bẩm rồi mở cửa.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was not a person at all. It was a huge tiger!",
+     "vi": "Đâu phải người. Một con hổ to lù lù!",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mrs. Tran wanted to scream, but only a tiny squeak came out.",
+     "vi": "Bà Trần muốn hét mà chỉ bật ra được tiếng \"ít\" bé xíu.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiger sat politely in the rain and waited.",
+     "vi": "Con hổ ngồi ngoài mưa, lễ phép chờ.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐅 🌲 👵 ~💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The tiger did not bite. It gently pulled her sleeve.",
+     "vi": "Con hổ không cắn. Nó khẽ ngoạm tay áo bà mà kéo.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mrs. Tran just had time to grab her bag.",
+     "vi": "Bà Trần chỉ kịp vơ lấy túi đồ nghề.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then it pushed its back under her, and up she went!",
+     "vi": "Rồi nó luồn lưng xuống dưới, hất nhẹ, thế là bà ngồi trên lưng hổ!",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiger jumped over rocks and streams. She was as light as a leaf to it.",
+     "vi": "Hổ nhảy qua đá, qua suối. Nó cõng bà nhẹ như chiếc lá.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mrs. Tran shut her eyes, but she held her bag tight.",
+     "vi": "Bà Trần nhắm tịt mắt, tay vẫn ôm khư khư túi đồ nghề.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Slow down!\" she shouted. \"I am an old woman, not a basket of fish!\"",
+     "vi": "\"Chậm lại!\" bà mắng. \"Ta là bà già, chứ có phải giỏ cá đâu!\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiger slowed down a little and looked sorry.",
+     "vi": "Hổ chạy chậm lại một tí, trông có vẻ biết lỗi.",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌿 🐅 💧 ~😢",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last they stopped under a big old tree.",
+     "vi": "Cuối cùng họ dừng dưới một cây cổ thụ.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A mother tiger lay on the leaves. She was moaning and scratching the ground.",
+     "vi": "Một con hổ cái nằm trên đám lá, rên rỉ, cào đất.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her baby could not come out.",
+     "vi": "Nó đau đẻ mà mãi chưa sinh được.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The father tiger held Mrs. Tran's hand with his big paw.",
+     "vi": "Hổ đực lấy bàn chân to tướng nắm tay bà Trần.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Tears fell from his eyes. Now she understood.",
+     "vi": "Nước mắt nó nhỏ xuống. Giờ thì bà hiểu rồi.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So you came for a midwife,\" she said softly. \"Don't cry, big boy.\"",
+     "vi": "\"Ra là anh đi tìm bà đỡ,\" bà dịu dàng nói. \"Đừng khóc, anh chàng to xác.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She took medicine from her bag and mixed it with stream water.",
+     "vi": "Bà lấy thuốc trong túi ra, hoà với nước suối.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she rubbed the mother's belly, slowly and gently.",
+     "vi": "Rồi bà xoa bụng hổ mẹ, chậm rãi, nhẹ nhàng.",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐯 🎉 🥈 ~😊",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Just before morning, a little cub was born.",
+     "vi": "Gần sáng, một chú hổ con chào đời.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A healthy baby!\" said Mrs. Tran. \"And what a loud voice!\"",
+     "vi": "\"Mẹ tròn con vuông!\" bà Trần nói. \"Lại còn to mồm ra phết!\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The father tiger was wild with joy.",
+     "vi": "Hổ đực mừng cuống quýt.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He rolled on his back and let the cub bite his ear.",
+     "vi": "Nó lăn ngửa ra, để con cắn tai.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The mother closed her eyes and rested happily.",
+     "vi": "Hổ mẹ nhắm mắt nằm nghỉ, sung sướng.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the father went to the foot of a tree and dug.",
+     "vi": "Rồi hổ đực đến gốc cây mà đào.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out came a big lump of silver. He pushed it towards her.",
+     "vi": "Một cục bạc to lòi ra. Nó đẩy về phía bà.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"For me?\" she asked. The tiger nodded his heavy head.",
+     "vi": "\"Cho già đấy à?\" bà hỏi. Hổ gật cái đầu nặng trịch.",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐅 👋 🍚",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He carried her back to the edge of the forest. This time he walked.",
+     "vi": "Hổ đưa bà về đến bìa rừng. Lần này nó đi bộ.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her village was near.",
+     "vi": "Làng bà đã ở ngay đó.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Go home now, Father Tiger,\" she said. \"Your family is waiting.\"",
+     "vi": "\"Thôi, bác hổ về đi,\" bà nói. \"Vợ con đang đợi đấy.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiger gave one long roar, like a big goodbye.",
+     "vi": "Hổ gầm một tiếng dài, như lời chào tạm biệt.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he turned and was gone.",
+     "vi": "Rồi nó quay đi, mất hút.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That year the rice did not grow, and many people were hungry.",
+     "vi": "Năm ấy mất mùa, nhiều người đói.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With the silver, Mrs. Tran bought rice for herself and her neighbours.",
+     "vi": "Có bạc, bà Trần mua gạo cho mình và cho cả hàng xóm.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A tiger paid for your dinner,\" she told them.",
+     "vi": "\"Cơm các bác ăn là do hổ trả tiền đấy,\" bà bảo.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌳 🌲 🦴 ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "People also tell a story from Lang Giang.",
+     "vi": "Ở vùng Lạng Giang, người ta lại kể một chuyện khác.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A woodcutter saw the bushes shaking and quickly climbed a tree.",
+     "vi": "Một bác tiều thấy bụi cây rung bần bật, vội leo tót lên cây.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Below him, a tiger was jumping and rolling on the ground.",
+     "vi": "Bên dưới, một con hổ đang nhảy chồm chồm, lăn lộn trên đất.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It put its paw in its mouth again and again.",
+     "vi": "Nó cứ thò chân vào miệng cào mãi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A big cow bone was stuck in its throat.",
+     "vi": "Một khúc xương bò to mắc ngang họng nó.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The woodcutter's legs said, \"Stay up here!\" His heart said, \"Help it.\"",
+     "vi": "Đôi chân bác bảo: \"Cứ ở trên này!\" Trái tim bác lại bảo: \"Cứu nó đi.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last he came down. \"Don't bite,\" he said. \"I will help you.\"",
+     "vi": "Cuối cùng bác tụt xuống. \"Đừng cắn nhé,\" bác nói. \"Tôi giúp cho.\"",
+     "audio": "audio/l46.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🤲 🦴 🐅 ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The tiger looked at him. Then it opened its mouth very wide.",
+     "vi": "Hổ nhìn bác, rồi há miệng thật to.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The woodcutter put his whole arm inside. He did not look at the teeth.",
+     "vi": "Bác tiều thò cả cánh tay vào, không dám nhìn hàm răng.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hold still,\" he said. \"Almost... got it!\"",
+     "vi": "\"Ngồi im nào,\" bác nói. \"Sắp được... được rồi!\"",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Out came the bone. It was as long as his hand.",
+     "vi": "Khúc xương lôi ra dài bằng cả bàn tay.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiger took a deep, happy breath.",
+     "vi": "Hổ thở phào một cái khoan khoái.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My house is by the old well,\" the woodcutter joked.",
+     "vi": "\"Nhà tôi ở cạnh giếng cổ đấy,\" bác đùa.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If you catch something good, remember me!\"",
+     "vi": "\"Kiếm được món gì ngon thì nhớ đến tôi nhé!\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiger looked at him for a long time, and then it left.",
+     "vi": "Hổ nhìn bác hồi lâu rồi bỏ đi.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🚪 🦌 🙏 ~😌",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning, he heard a roar at his door.",
+     "vi": "Sáng hôm sau, bác nghe tiếng gầm ngoài cửa.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A deer lay there. It was a gift of food.",
+     "vi": "Trước cửa có một con nai, món quà hổ mang đến.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The tiger had remembered! For many years, the gifts kept coming.",
+     "vi": "Hổ đã nhớ lời! Suốt bao năm, quà vẫn đều đều đem tới.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the old man died, the tiger came to his grave.",
+     "vi": "Khi ông lão qua đời, hổ đến bên mộ.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It put its head on the ground and roared sadly.",
+     "vi": "Nó dụi đầu xuống đất, gầm lên buồn bã.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every year on that day, it left a gift by the door.",
+     "vi": "Năm nào đến ngày giỗ, nó cũng để quà trước cửa.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "People still tell these two old tales today. Even animals remember kindness.",
+     "vi": "Đến nay người ta vẫn kể hai chuyện xưa này. Loài vật còn biết nhớ ơn.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So we should be grateful too.",
+     "vi": "Vậy chúng ta cũng nên biết ơn.",
+     "audio": "audio/l62.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-grateful-tiger-q1",
+   "type": "choice",
+   "prompt": "What was Mrs. Tran's job?",
+   "promptVi": "Bà Trần làm nghề gì?",
+   "img": "👵",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "A midwife."
+    },
+    {
+     "text": "A cook."
+    },
+    {
+     "text": "A farmer."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-grateful-tiger-q2",
+   "type": "choice",
+   "prompt": "What did the father tiger give her?",
+   "promptVi": "Hổ đực tặng bà cái gì?",
+   "img": "🥈",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A lump of silver."
+    },
+    {
+     "text": "A deer."
+    },
+    {
+     "text": "A basket of fish."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-grateful-tiger-q3",
+   "type": "choice",
+   "prompt": "What was wrong with the second tiger?",
+   "promptVi": "Con hổ thứ hai bị làm sao?",
+   "img": "🦴",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "It was lost."
+    },
+    {
+     "text": "A bone was stuck in its throat."
+    },
+    {
+     "text": "Its paw was broken."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-grateful-tiger-q4",
+   "type": "choice",
+   "prompt": "Why did the first tiger take Mrs. Tran away?",
+   "promptVi": "Vì sao con hổ thứ nhất cõng bà Trần đi?",
+   "img": "🐯",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "His wife needed help to have a baby."
+    },
+    {
+     "text": "He could not find his home."
+    },
+    {
+     "text": "He wanted to eat her."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-grateful-tiger-q5",
+   "type": "choice",
+   "prompt": "What do both stories teach us?",
+   "promptVi": "Cả hai chuyện dạy ta điều gì?",
+   "img": "🙏",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "Never go out at night."
+    },
+    {
+     "text": "Climb trees quickly."
+    },
+    {
+     "text": "Remember kindness."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

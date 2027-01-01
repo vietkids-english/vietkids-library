@@ -1,0 +1,173 @@
+{
+  "id": "lib-vn-tiger-wisdom",
+  "strand": "B",
+  "level": "g1",
+  "title": "The Tiger Wants Wisdom",
+  "titleVi": "Trí khôn của ta đây",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện cổ tích Việt Nam (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/vn-tiger-wisdom",
+  "bytes": 607600,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 620,
+      "sha": "c09e2ce238b92e68"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 31533,
+      "sha": "0915de08fc1377e8"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 28461,
+      "sha": "eabc02466ccb6956"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18285,
+      "sha": "a2a0206fe128ccfd"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 26157,
+      "sha": "adc91dc73f45a647"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 9933,
+      "sha": "4d65656f1b6de03f"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 22508,
+      "sha": "19e7fb51c80a6c5f"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 37773,
+      "sha": "1520e1938ece5289"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 35181,
+      "sha": "1dfd9570b4873a65"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 27981,
+      "sha": "eb622e58e5922650"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 19341,
+      "sha": "7291f68775a322b3"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 20973,
+      "sha": "0e188aabaf3cde4f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 16749,
+      "sha": "0fbfb605f02eec54"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15213,
+      "sha": "6b22ef3bd801d102"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12333,
+      "sha": "716f17e40869581e"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13581,
+      "sha": "a10eff1af39f1753"
+    },
+    {
+      "path": "audio/w-buffalo.mp3",
+      "bytes": 10172,
+      "sha": "96547efe5bdb9ba9"
+    },
+    {
+      "path": "audio/w-farmer.mp3",
+      "bytes": 10892,
+      "sha": "4448860c14aba319"
+    },
+    {
+      "path": "audio/w-rope.mp3",
+      "bytes": 10028,
+      "sha": "cbda737db966f018"
+    },
+    {
+      "path": "audio/w-stripes.mp3",
+      "bytes": 11324,
+      "sha": "13f8b1ee9daeff3e"
+    },
+    {
+      "path": "audio/w-tiger.mp3",
+      "bytes": 11036,
+      "sha": "6ed783c4f5485ed3"
+    },
+    {
+      "path": "audio/w-wisdom.mp3",
+      "bytes": 11612,
+      "sha": "c4e876dba6537d41"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 42862,
+      "sha": "0bd861892a81650d"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22168,
+      "sha": "b0d9a983c48dd603"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 16530,
+      "sha": "848bd26c4c14d7f8"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 28864,
+      "sha": "5d6bcd68753f8fb0"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 27784,
+      "sha": "303bde00a78fd64b"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 25686,
+      "sha": "c866c6d6083f09e1"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 16940,
+      "sha": "3413b02573422e87"
+    },
+    {
+      "path": "img/v07.webp",
+      "bytes": 19708,
+      "sha": "60847f8bc901c48a"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5372,
+      "sha": "9d26559a5cdfceb1"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

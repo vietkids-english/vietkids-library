@@ -1,0 +1,173 @@
+{
+  "id": "lib-big-carrot",
+  "strand": "A",
+  "level": "k",
+  "title": "The Big Carrot",
+  "titleVi": "Củ cà rốt khổng lồ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Cốt truyện: Truyện dân gian Nga \"Củ cải khổng lồ\" (phạm vi công cộng). Lời tiếng Anh VietKids English tự viết lại. Giọng: Kokoro-82M.",
+  "path": "library/big-carrot",
+  "bytes": 453873,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 645,
+      "sha": "eb4ea6099e93d592"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 13293,
+      "sha": "b925839664e296a4"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 19437,
+      "sha": "7851d6dd680785e3"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 15212,
+      "sha": "68fbe15137b4997e"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 15500,
+      "sha": "426bb282c7cf5e9b"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 16845,
+      "sha": "468df3adc11902dc"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 14348,
+      "sha": "5c032bde5b373503"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 12764,
+      "sha": "521444aa72b337c2"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 12332,
+      "sha": "f0e722edf3b70936"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 9837,
+      "sha": "1a3b5865f431f4a6"
+    },
+    {
+      "path": "audio/l10.mp3",
+      "bytes": 16749,
+      "sha": "7f81b48271e060a6"
+    },
+    {
+      "path": "audio/l11.mp3",
+      "bytes": 23469,
+      "sha": "3bebb133a8a0a0d5"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27117,
+      "sha": "3f87d4e3d1714390"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12813,
+      "sha": "137f19756d6c46b2"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 14541,
+      "sha": "9516339ce26cdc1f"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12909,
+      "sha": "8647eec39ae74585"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12764,
+      "sha": "c2ecd783c203ccb4"
+    },
+    {
+      "path": "audio/w-big.mp3",
+      "bytes": 9596,
+      "sha": "ebdc3474789a520d"
+    },
+    {
+      "path": "audio/w-carrot.mp3",
+      "bytes": 10172,
+      "sha": "7993efac3a7a7fd9"
+    },
+    {
+      "path": "audio/w-grandma.mp3",
+      "bytes": 11612,
+      "sha": "801bd5ba9bd6d452"
+    },
+    {
+      "path": "audio/w-grandpa.mp3",
+      "bytes": 11900,
+      "sha": "84c1524786b9a0c8"
+    },
+    {
+      "path": "audio/w-mouse.mp3",
+      "bytes": 10892,
+      "sha": "b40c067b888cea57"
+    },
+    {
+      "path": "audio/w-pull.mp3",
+      "bytes": 10028,
+      "sha": "ca91112d51ac9fca"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 14918,
+      "sha": "c21914ac19ae07ce"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 26630,
+      "sha": "85a25d36bfaffb67"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 19742,
+      "sha": "ebfccc944ce06fa4"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 27934,
+      "sha": "f4ff5a177ceb0cce"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 15548,
+      "sha": "09b066f8980f715c"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 18402,
+      "sha": "ed1f570befc083e9"
+    },
+    {
+      "path": "img/v06.webp",
+      "bytes": 10526,
+      "sha": "44d2afb7044b9baf"
+    },
+    {
+      "path": "story.json",
+      "bytes": 5398,
+      "sha": "0d3a5c814c040c87"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

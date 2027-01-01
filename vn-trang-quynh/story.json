@@ -1,0 +1,612 @@
+{
+ "id": "vn-trang-quynh",
+ "pack": "lib-vn-trang-quynh",
+ "title": "Trang Quynh and the Stone Sprouts",
+ "titleVi": "Trạng Quỳnh: Món mầm đá",
+ "emoji": "🍚",
+ "level": "g4",
+ "origin": "Vietnamese funny tale about Trang Quynh",
+ "originVi": "Truyện cười dân gian Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "When you are really hungry, simple food tastes wonderful.",
+  "vi": "Khi đói thật sự, món đơn sơ cũng hoá ngon.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "lord",
+   "vi": "chúa",
+   "img": "👑",
+   "audio": "audio/w-lord.mp3"
+  },
+  {
+   "word": "hungry",
+   "vi": "đói",
+   "img": "😋",
+   "audio": "audio/w-hungry.mp3"
+  },
+  {
+   "word": "dish",
+   "vi": "món ăn",
+   "img": "🍽️",
+   "audio": "audio/w-dish.mp3"
+  },
+  {
+   "word": "stone",
+   "vi": "hòn đá",
+   "img": "⛰️",
+   "audio": "audio/w-stone.mp3"
+  },
+  {
+   "word": "pot",
+   "vi": "cái nồi",
+   "img": "🍲",
+   "audio": "audio/w-pot.mp3"
+  },
+  {
+   "word": "sauce",
+   "vi": "nước chấm, tương",
+   "img": "🏺",
+   "audio": "audio/w-sauce.mp3"
+  },
+  {
+   "word": "bowl",
+   "vi": "cái bát",
+   "img": "🥣",
+   "audio": "audio/w-bowl.mp3"
+  },
+  {
+   "word": "wonderful",
+   "vi": "tuyệt vời",
+   "img": "🌟",
+   "audio": "audio/w-wonderful.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "👑 🍗 😩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Once there was a lord who had too much good food.",
+     "vi": "Ngày xưa có một ông chúa thừa mứa của ngon vật lạ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His table was full of chicken, fish, crab and sweet cakes.",
+     "vi": "Mâm của chúa đầy gà, cá, cua và bánh ngọt.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But every day he only sighed.",
+     "vi": "Vậy mà ngày nào chúa cũng chỉ thở dài.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Chicken again?\" he said. He pushed the chicken away.",
+     "vi": "\"Lại gà à?\" Chúa đẩy đĩa gà ra.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fish again? Take it away! It is looking at me.\"",
+     "vi": "\"Lại cá à? Bưng đi! Nó cứ nhìn ta chằm chằm.\"",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A servant quietly turned the fish around.",
+     "vi": "Một người hầu lặng lẽ quay đầu con cá đi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The cooks ran in and out all day. Their legs were very tired.",
+     "vi": "Các đầu bếp chạy ra chạy vào cả ngày, chân mỏi rã rời.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am never hungry,\" said the lord sadly. \"Nothing is new. Nothing is good.\"",
+     "vi": "\"Ta chẳng bao giờ thấy đói,\" chúa buồn bã nói. \"Chẳng có gì mới. Chẳng có gì ngon.\"",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🧔 ⛰️ 💡",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One day, Trang Quynh came to visit.",
+     "vi": "Một hôm, Trạng Quỳnh đến thăm.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quynh was not rich. But he was clever and loved a good joke.",
+     "vi": "Quỳnh không giàu, nhưng thông minh và thích đùa.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Quynh,\" said the lord, \"is there a dish I have never tried?\"",
+     "vi": "\"Này Quỳnh,\" chúa hỏi, \"có món nào ta chưa được nếm không?\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quynh thought a moment. His eyes began to shine.",
+     "vi": "Quỳnh nghĩ một lát. Mắt ông sáng lên.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Have you ever tried stone sprouts, my lord?\"",
+     "vi": "\"Bẩm chúa, chúa đã xơi mầm đá bao giờ chưa ạ?\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stone sprouts! No, never. Are they good?\"",
+     "vi": "\"Mầm đá! Chưa bao giờ. Ngon không?\"",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very, very good,\" said Quynh. \"But they take a long time to cook.\"",
+     "vi": "\"Ngon tuyệt trần đời,\" Quỳnh thưa. \"Chỉ có điều nấu lâu lắm ạ.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can wait!\" said the lord. \"Cook them tomorrow.\"",
+     "vi": "\"Ta đợi được!\" chúa nói. \"Mai nấu luôn.\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "⛰️ 👃 🥬",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, Quynh sat down beside a pile of river stones.",
+     "vi": "Về nhà, Quỳnh ngồi xuống bên đống đá cuội.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He chose them slowly, like someone choosing sweet potatoes at the market.",
+     "vi": "Ông lựa từng hòn, như người ta đi chợ chọn khoai.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He knocked on one. Clonk! He smelled another one.",
+     "vi": "Ông gõ một hòn. Cốc! Ông lại ngửi một hòn khác.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This one is too old,\" he said. \"This one is young and sweet.\"",
+     "vi": "\"Hòn này già quá,\" ông nói. \"Hòn này còn non, ngọt lắm.\"",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh, his little kitchen helper, watched with his mouth open.",
+     "vi": "Chú bé Minh phụ bếp há hốc miệng nhìn.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Uncle, can people really eat stones?\"",
+     "vi": "\"Bác ơi, đá mà cũng ăn được thật ạ?\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Shh,\" said Quynh. \"Wash them well, and make a big fire.\"",
+     "vi": "\"Suỵt,\" Quỳnh bảo. \"Rửa cho sạch, rồi đun lửa thật to.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he quietly put something into a little jar.",
+     "vi": "Rồi ông lặng lẽ cho thứ gì đó vào một cái lọ nhỏ.",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌅 🍲 🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next morning the lord arrived very early.",
+     "vi": "Sáng hôm sau, chúa đến thật sớm.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He ate no breakfast, so he could enjoy the new dish.",
+     "vi": "Chúa nhịn bữa sáng, để bụng thưởng thức món mới.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A big pot was bubbling on the fire. Blub, blub, blub!",
+     "vi": "Trên bếp, nồi to sôi sùng sục. Lục bục, lục bục!",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It smells like water,\" said the lord.",
+     "vi": "\"Ngửi cứ như mùi nước lã,\" chúa nói.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The smell comes last, my lord,\" said Quynh.",
+     "vi": "\"Bẩm, mùi thơm đến sau cùng ạ,\" Quỳnh đáp.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lord took a little cake from his sleeve.",
+     "vi": "Chúa lấy trong tay áo ra một cái bánh nhỏ.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no!\" cried Quynh. \"Eat that cake, and you cannot taste the sprouts!\"",
+     "vi": "\"Chết, chớ!\" Quỳnh kêu. \"Xơi bánh vào là mất hết vị mầm đá!\"",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lord looked at the cake for a long time. Then he put it back.",
+     "vi": "Chúa ngắm cái bánh hồi lâu rồi cất đi.",
+     "audio": "audio/l32.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🕛 🥁 ⛰️ ~😫",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Noon came. The lord's stomach began to speak.",
+     "vi": "Đến trưa, bụng chúa bắt đầu lên tiếng.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are they soft yet?\" asked the lord.",
+     "vi": "\"Mềm chưa?\" chúa hỏi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quynh tapped a stone with his chopsticks. Clonk! \"Not yet, my lord.\"",
+     "vi": "Quỳnh gõ đũa vào hòn đá. Cốc! \"Bẩm chưa ạ.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One hour later, the stomach was louder. Grrr!",
+     "vi": "Một giờ sau, bụng chúa réo to hơn. Ọc ọc!",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are they soft now?\" asked the lord. Clonk! \"Not yet.\"",
+     "vi": "\"Giờ mềm chưa?\" chúa hỏi. Cốc! \"Chưa ạ.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In the afternoon, the lord's stomach sounded like a big drum.",
+     "vi": "Đến chiều, bụng chúa kêu như đánh trống.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He counted the flies, and then he counted them again.",
+     "vi": "Chúa đếm ruồi, đếm xong lại đếm lại.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Uncle, did you hear thunder?\" asked Minh.",
+     "vi": "\"Bác ơi, bác có nghe tiếng sấm không?\" Minh hỏi.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That was my stomach!\" said the lord. \"Tap the stone again!\"",
+     "vi": "\"Bụng ta đấy!\" chúa nói. \"Gõ lại hòn đá xem!\"",
+     "audio": "audio/l41.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🌙 🍚 🏺 ~😮",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun went down, and the stones were still hard.",
+     "vi": "Mặt trời lặn mà đá vẫn cứng như đá.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The lord lay on the mat. \"I am dying of hunger,\" he said.",
+     "vi": "Chúa nằm lăn ra chiếu. \"Ta đói chết mất,\" chúa rên.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then please eat some rice first,\" said Quynh. \"The stones can cook while you eat.\"",
+     "vi": "\"Vậy xin chúa xơi tạm lưng cơm,\" Quỳnh thưa. \"Chúa cứ ăn, đá cứ ninh.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He brought a simple tray. There was white rice and boiled greens.",
+     "vi": "Ông bưng ra một mâm đơn sơ, có cơm trắng và rau luộc.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was also the little jar.",
+     "vi": "Lại thêm cái lọ nhỏ nọ.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Rice and greens? That is food for farmers,\" said the lord.",
+     "vi": "\"Cơm với rau? Đồ nhà quê,\" chúa chê.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But his hand was already holding the chopsticks.",
+     "vi": "Nhưng tay chúa đã cầm đôi đũa lên rồi.",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🥣 🥣 🥣 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The lord ate one bowl. Then he ate another.",
+     "vi": "Chúa ăn hết một bát, rồi thêm bát nữa.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He ate so fast that rice stuck to his moustache.",
+     "vi": "Chúa và nhanh đến nỗi cơm dính đầy ria.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh had never seen a lord eat like that.",
+     "vi": "Minh chưa từng thấy ông chúa nào ăn kiểu ấy.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"More!\" he said. After the fourth bowl, he shouted, \"What is this wonderful dish?\"",
+     "vi": "\"Nữa!\" Đến bát thứ tư, chúa reo lên: \"Món gì mà tuyệt thế này?\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is only bean sauce, my lord,\" said Quynh.",
+     "vi": "\"Bẩm, chỉ là tương thôi ạ,\" Quỳnh thưa.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bean sauce?\" cried the lord. \"My cooks have bean sauce. It never tastes like this!\"",
+     "vi": "\"Tương ấy à?\" chúa kêu. \"Bếp ta cũng có tương. Có bao giờ ngon thế này!\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sauce is the same,\" said Quynh with a smile. \"But today you are hungry.\"",
+     "vi": "\"Tương thì vẫn thế ạ,\" Quỳnh cười. \"Chỉ có hôm nay chúa đói.\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When you are hungry, everything is delicious!\"",
+     "vi": "\"Đã đói thì ăn gì cũng ngon ạ!\"",
+     "audio": "audio/l56.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🚶 🌳 🍚 ~😄",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The lord looked at the pot of stones. Then he began to laugh.",
+     "vi": "Chúa nhìn nồi đá, rồi phá ra cười.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Quynh, you tricked me!\" he said.",
+     "vi": "\"Quỳnh ơi, khanh lừa ta!\" chúa nói.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only a little, my lord.\"",
+     "vi": "\"Bẩm, chỉ một tí tẹo thôi ạ.\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next day, the lord walked around the lake before lunch.",
+     "vi": "Hôm sau, trước bữa trưa, chúa đi bộ quanh hồ.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was puffing and sweating. Then he ate rice and greens happily.",
+     "vi": "Chúa thở phì phò, mồ hôi nhễ nhại. Rồi chúa ăn cơm rau ngon lành.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His palace cooks could not believe their eyes.",
+     "vi": "Các đầu bếp trong phủ không tin nổi vào mắt mình.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "After the meal, he asked Quynh, \"And the stone sprouts? Are they ready?\"",
+     "vi": "Ăn xong, chúa hỏi Quỳnh: \"Thế còn mầm đá? Chín chưa?\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quynh shook his head seriously. \"Not yet, my lord. Maybe next year.\"",
+     "vi": "Quỳnh nghiêm trang lắc đầu: \"Bẩm chưa. Có lẽ sang năm ạ.\"",
+     "audio": "audio/l64.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-trang-quynh-q1",
+   "type": "choice",
+   "prompt": "Why did the lord sigh at his table?",
+   "promptVi": "Vì sao chúa thở dài bên mâm cơm?",
+   "img": "🍗",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He was never hungry."
+    },
+    {
+     "text": "His cooks went home."
+    },
+    {
+     "text": "He had no food."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-trang-quynh-q2",
+   "type": "choice",
+   "prompt": "What did Quynh say he would cook?",
+   "promptVi": "Quỳnh bảo sẽ nấu món gì?",
+   "img": "🍲",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Stone sprouts."
+    },
+    {
+     "text": "Crab soup."
+    },
+    {
+     "text": "Sweet cakes."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-trang-quynh-q3",
+   "type": "choice",
+   "prompt": "What did Quynh stop the lord from eating?",
+   "promptVi": "Quỳnh ngăn chúa ăn thứ gì?",
+   "img": "🍰",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A banana."
+    },
+    {
+     "text": "A boiled egg."
+    },
+    {
+     "text": "A little cake."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-trang-quynh-q4",
+   "type": "choice",
+   "prompt": "What was in the little jar?",
+   "promptVi": "Trong cái lọ nhỏ có gì?",
+   "img": "🏺",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Honey."
+    },
+    {
+     "text": "Bean sauce."
+    },
+    {
+     "text": "Stone soup."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vn-trang-quynh-q5",
+   "type": "choice",
+   "prompt": "Why did the simple meal taste so good?",
+   "promptVi": "Vì sao bữa cơm đơn sơ lại ngon thế?",
+   "img": "💡",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The stones were soft."
+    },
+    {
+     "text": "The lord was very hungry."
+    },
+    {
+     "text": "The sauce was made of gold."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

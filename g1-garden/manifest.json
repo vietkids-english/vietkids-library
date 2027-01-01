@@ -1,0 +1,143 @@
+{
+  "id": "lib-g1-garden",
+  "strand": "B",
+  "level": "g1",
+  "title": "In the Garden",
+  "titleVi": "Trong khu vườn",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách tập đọc VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/g1-garden",
+  "bytes": 425263,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 505,
+      "sha": "ea911bf9c32fcffd"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 13293,
+      "sha": "7006ee9bbc9cd57a"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 20301,
+      "sha": "11525789d3f89aec"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 23853,
+      "sha": "48b5ed02a19e4439"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 14445,
+      "sha": "0ac9845482af7953"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 23949,
+      "sha": "cb81050e9cfa7ae8"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 25581,
+      "sha": "40b2370117c21ce2"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 38637,
+      "sha": "b7a03a5bf409719a"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12237,
+      "sha": "0d0e064a466b3b9f"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11757,
+      "sha": "8ca05379163f96cc"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12621,
+      "sha": "7d00fee16040eeac"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12620,
+      "sha": "cca23e763e035b82"
+    },
+    {
+      "path": "audio/w-bee.mp3",
+      "bytes": 9884,
+      "sha": "62d029dffed25451"
+    },
+    {
+      "path": "audio/w-bird.mp3",
+      "bytes": 10460,
+      "sha": "3015421081257583"
+    },
+    {
+      "path": "audio/w-butterfly.mp3",
+      "bytes": 12476,
+      "sha": "e5711c1b89643eb7"
+    },
+    {
+      "path": "audio/w-flower.mp3",
+      "bytes": 10892,
+      "sha": "41ef1bde0104a6bf"
+    },
+    {
+      "path": "audio/w-garden.mp3",
+      "bytes": 11180,
+      "sha": "33ddeae6d5b9f19a"
+    },
+    {
+      "path": "audio/w-tree.mp3",
+      "bytes": 9884,
+      "sha": "152c8270b4fcd1dd"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 26534,
+      "sha": "a2ba16c0dbfd7c82"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 19472,
+      "sha": "c316238c4c6d1293"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 18908,
+      "sha": "f51b0bf7ea310b91"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 24808,
+      "sha": "d4c1a30800667c46"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 29420,
+      "sha": "65b15366eae0d316"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 27654,
+      "sha": "c6445ef86b5759f0"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3892,
+      "sha": "d767462fd6d3c16d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

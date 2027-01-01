@@ -1,0 +1,644 @@
+{
+ "id": "s-space-station",
+ "pack": "lib-s-space-station",
+ "title": "Life on a Space Station",
+ "titleVi": "Cuộc sống trên trạm vũ trụ",
+ "emoji": "🛰️",
+ "level": "g5",
+ "origin": "VietKids English Science (original)",
+ "originVi": "Truyện khoa học VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Astronauts work as a team and solve problems far from home. Science and teamwork take us to the stars.",
+  "vi": "Phi hành gia làm việc theo nhóm và giải quyết khó khăn ở rất xa nhà. Khoa học và tinh thần đồng đội đưa ta tới các vì sao.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "astronaut",
+   "vi": "phi hành gia",
+   "img": "🧑‍🚀",
+   "audio": "audio/w-astronaut.mp3"
+  },
+  {
+   "word": "space station",
+   "vi": "trạm vũ trụ",
+   "img": "🛰️",
+   "audio": "audio/w-space-station.mp3"
+  },
+  {
+   "word": "orbit",
+   "vi": "quỹ đạo",
+   "img": "🔄",
+   "audio": "audio/w-orbit.mp3"
+  },
+  {
+   "word": "float",
+   "vi": "lơ lửng",
+   "img": "🎈",
+   "audio": "audio/w-float.mp3"
+  },
+  {
+   "word": "gravity",
+   "vi": "trọng lực",
+   "img": "⬇️",
+   "audio": "audio/w-gravity.mp3"
+  },
+  {
+   "word": "spacewalk",
+   "vi": "chuyến đi bộ ngoài không gian",
+   "img": "🌌",
+   "audio": "audio/w-spacewalk.mp3"
+  },
+  {
+   "word": "helmet",
+   "vi": "mũ bảo hiểm, mũ du hành",
+   "img": "⛑️",
+   "audio": "audio/w-helmet.mp3"
+  },
+  {
+   "word": "muscle",
+   "vi": "cơ bắp",
+   "img": "💪",
+   "audio": "audio/w-muscle.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "space",
+   "art": "👧 👦 📺 🧑‍🚀 ~🤩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was the most exciting Friday of the year. Mai and Bo sat right in front of a big screen.",
+     "vi": "Đó là ngày thứ Sáu náo nức nhất trong năm. Mai và Bo ngồi ngay trước một màn hình lớn.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their class had a video call with a real space station! Mai had ten questions in her notebook.",
+     "vi": "Lớp các em được gọi video lên tận trạm vũ trụ! Mai ghi sẵn mười câu hỏi trong vở.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The screen went black. Then it went white. Then a woman appeared, and she was upside down.",
+     "vi": "Màn hình tối đen. Rồi trắng xóa. Rồi một người phụ nữ hiện ra, đầu chúc xuống đất.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello, Earth!\" she said. \"My name is Anna. I am an astronaut.\"",
+     "vi": "\"Xin chào Trái Đất!\" cô nói. \"Cô tên là Anna. Cô là phi hành gia.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She turned herself over with one finger. Her curly hair waved around her head like seaweed.",
+     "vi": "Cô chỉ đẩy nhẹ một ngón tay là xoay người lại được. Mái tóc xoăn bồng bềnh quanh đầu như rong biển.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bo whispered, \"She needs a hair band.\" The whole class giggled.",
+     "vi": "Bo thì thầm: \"Cô ấy cần cái chun buộc tóc.\" Cả lớp cười khúc khích.",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "space",
+   "art": "👧 ✋ 🍎 🧑‍🚀 ~🤔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mai put up her hand first. \"Anna, why do you float? Is there no gravity in space?\"",
+     "vi": "Mai giơ tay đầu tiên. \"Cô Anna ơi, sao cô lơ lửng được ạ? Trên vũ trụ không có trọng lực phải không ạ?\"",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good question! Many people think that,\" said Anna. \"But there is gravity here. It is almost as strong as yours.\"",
+     "vi": "\"Câu hỏi hay đấy! Nhiều người nghĩ thế,\" cô Anna nói. \"Nhưng ở đây vẫn có trọng lực. Nó mạnh gần bằng chỗ các cháu.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then why don't you fall?\" asked Mai.",
+     "vi": "\"Thế sao cô không rơi ạ?\" Mai hỏi.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am falling! The station and I are falling all the time.",
+     "vi": "\"Cô đang rơi đấy! Cả trạm và cô lúc nào cũng rơi.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But we move sideways very fast. So we keep falling around the Earth and never hit it.\"",
+     "vi": "Nhưng các cô bay ngang rất nhanh. Vì thế cứ rơi vòng quanh Trái Đất mà không bao giờ chạm đất.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She let go of an apple. It did not drop. It stayed beside her nose.",
+     "vi": "Cô thả một quả táo. Nó không rơi xuống. Nó cứ ở ngay cạnh mũi cô.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The apple is falling with me,\" she said. \"So we both float.\"",
+     "vi": "\"Quả táo rơi cùng với cô,\" cô nói. \"Thế nên cả hai cùng lơ lửng.\"",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌍 🛰️ 🌅 ^✨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Come to the window,\" said Anna, and she carried the camera with her.",
+     "vi": "\"Lại đây ngắm cửa sổ nào,\" cô Anna nói rồi mang máy quay đi theo.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The class saw the Earth, huge and blue, with white clouds. A thin line of orange light grew along its edge.",
+     "vi": "Cả lớp nhìn thấy Trái Đất xanh và to vô cùng, điểm mây trắng. Một vệt sáng cam mảnh lớn dần ở mép.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We are about four hundred kilometres up,\" she said. \"One orbit around the Earth takes only about ninety minutes.\"",
+     "vi": "\"Cô đang ở cao khoảng bốn trăm ki-lô-mét,\" cô nói. \"Bay một vòng quỹ đạo quanh Trái Đất chỉ mất khoảng chín mươi phút.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mai did some quick maths. \"Then you see many sunrises in one day!\"",
+     "vi": "Mai nhẩm tính thật nhanh. \"Thế thì một ngày cô thấy mặt trời mọc nhiều lần lắm!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sixteen,\" said Anna. \"Sixteen sunrises and sixteen sunsets, every single day.\"",
+     "vi": "\"Mười sáu lần,\" cô Anna đáp. \"Ngày nào cũng mười sáu lần mặt trời mọc và mười sáu lần mặt trời lặn.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"So do you go to bed sixteen times?\" asked Bo.",
+     "vi": "\"Thế cô đi ngủ mười sáu lần ạ?\" Bo hỏi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No! We follow a clock. When it says night, we close the window covers and sleep.\"",
+     "vi": "\"Không đâu! Các cô sống theo đồng hồ. Đến giờ tối thì đóng nắp cửa sổ rồi đi ngủ.\"",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🌮 🧂 💧 🧑‍🚀 ~😋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"I'm having lunch now,\" said Anna. \"Would you like to see?\"",
+     "vi": "\"Cô đang ăn trưa đây,\" cô Anna nói. \"Các cháu xem không?\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She took out a flat, soft tortilla. \"No bread here. Bread makes crumbs, and crumbs float into machines and eyes.\"",
+     "vi": "Cô lấy ra một chiếc bánh tortilla dẹt và mềm. \"Ở đây không ăn bánh mì. Bánh mì có vụn, vụn bay vào máy móc và vào mắt.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Even salt was strange. It was in a little bottle of water, so it could not fly away.",
+     "vi": "Đến muối cũng lạ. Muối được pha vào nước trong một lọ nhỏ để khỏi bay lung tung.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Anna squeezed her drink bag. A shiny ball of water came out and wobbled in the air.",
+     "vi": "Rồi cô Anna bóp túi nước. Một quả cầu nước long lanh chui ra, rung rinh giữa không trung.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She opened her mouth and caught it. Gulp! The class clapped.",
+     "vi": "Cô há miệng đớp lấy. Ực! Cả lớp vỗ tay.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Don't try this at dinner,\" said Miss Hoa quickly. Bo looked very disappointed.",
+     "vi": "\"Ăn cơm ở nhà đừng thử nhé,\" cô Hoa vội dặn. Bo trông tiu nghỉu hẳn.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🚽 💧 ♻️ ~😳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now it was Bo's turn. He stood up, very serious. \"How do you go to the toilet?\"",
+     "vi": "Giờ đến lượt Bo. Cậu đứng dậy, mặt rất nghiêm túc. \"Cô đi vệ sinh thế nào ạ?\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mai hid her face behind her notebook. But Anna laughed. \"Every class asks me that!",
+     "vi": "Mai lấy vở che mặt. Nhưng cô Anna cười phá lên. \"Lớp nào cũng hỏi cô câu đó!",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Our toilet uses moving air. It pulls everything in the right direction. You really don't want it to float.",
+     "vi": "Nhà vệ sinh trên này dùng luồng gió. Nó hút mọi thứ đi đúng hướng. Các cháu không muốn thứ đó bay lơ lửng đâu.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And water is precious here. Machines clean almost all of it, even our sweat and our pee.\"",
+     "vi": "Trên này nước rất quý. Máy lọc lại gần hết, cả mồ hôi lẫn nước tiểu của các cô.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you drink it?\" Bo's eyes were huge.",
+     "vi": "\"Cô uống nước đó ạ?\" Mắt Bo tròn xoe.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes. After cleaning, it is very clean water. Today's coffee was yesterday's coffee!\"",
+     "vi": "\"Ừ. Lọc xong thì nước sạch lắm. Cà phê hôm nay chính là cà phê hôm qua đấy!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ewwww!\" shouted the whole class happily.",
+     "vi": "\"Eo ơi!\" cả lớp thích thú hét lên.",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🏃‍♀️ 💪 🦴 🛏️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What do you do after lunch?\" asked Miss Hoa.",
+     "vi": "\"Ăn trưa xong cô làm gì?\" cô Hoa hỏi.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Experiments, repairs, and then sport. I must exercise for about two hours every day.\"",
+     "vi": "\"Làm thí nghiệm, sửa chữa, rồi tập thể thao. Ngày nào cô cũng phải tập khoảng hai tiếng.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She showed them a running machine. Wide straps pulled her down, or she would fly off with the first step.",
+     "vi": "Cô cho cả lớp xem máy chạy bộ. Mấy dây đai to kéo cô xuống, không thì bước đầu tiên đã bay mất.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Here, my legs have almost no work to do,\" she explained. \"So every muscle gets lazy, and my bones get weaker.\"",
+     "vi": "\"Ở đây chân cô gần như chẳng phải làm gì,\" cô giải thích. \"Thế là cơ nào cũng lười ra, còn xương thì yếu đi.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And where do you sleep?\" asked Mai.",
+     "vi": "\"Thế cô ngủ ở đâu ạ?\" Mai hỏi.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In a sleeping bag tied to the wall,\" said Anna.",
+     "vi": "\"Trong túi ngủ buộc vào vách,\" cô Anna nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"If I don't tie it, I may wake up with my nose against a fan.\"",
+     "vi": "\"Không buộc thì lúc dậy có khi mũi cô đang dí vào cái quạt.\"",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🧑‍🚀 🌌 ⛑️ ~😨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mai read her last question. \"Is your job ever scary?\"",
+     "vi": "Mai đọc câu hỏi cuối. \"Công việc của cô có lúc nào đáng sợ không ạ?\"",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Anna was quiet for a moment. \"A spacewalk can be. Let me tell you a true story.",
+     "vi": "Cô Anna im lặng một lúc. \"Đi bộ ngoài không gian có thể rất đáng sợ. Cô kể cho các cháu một chuyện có thật nhé.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 2013, an Italian astronaut was working outside the station. Suddenly he felt water at the back of his head.",
+     "vi": "Năm 2013, một phi hành gia người Ý đang làm việc bên ngoài trạm. Bỗng anh thấy có nước sau gáy.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was inside his helmet! And water in space does not run down. It sticks to your face.",
+     "vi": "Nước ở ngay trong mũ của anh ấy! Mà trên vũ trụ nước không chảy xuống. Nó bám vào mặt.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The water grew bigger. It covered his eyes and his nose. He could not wipe it away.",
+     "vi": "Khối nước to dần. Nó trùm lên mắt và mũi anh. Anh không lau đi được.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the Sun went down, and everything turned black.\"",
+     "vi": "Rồi mặt trời lặn, xung quanh tối đen như mực.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody in the class moved. Bo held Mai's chair very tightly.",
+     "vi": "Cả lớp không ai nhúc nhích. Bo bám chặt vào ghế của Mai.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🧑‍🚀 🚪 🤝 ~😮‍💨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"What did he do?\" whispered Mai.",
+     "vi": "\"Rồi chú ấy làm thế nào ạ?\" Mai thì thào.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He stayed calm. He could hardly see or hear. But his safety cable went back to the door.",
+     "vi": "\"Anh ấy giữ bình tĩnh. Anh gần như không nhìn, không nghe được gì. Nhưng dây an toàn của anh nối về tận cửa.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He felt the cable pulling gently. Hand after hand, he found his way in the dark.",
+     "vi": "Anh cảm thấy sợi dây khẽ kéo mình. Cứ lần từng tay một, anh tìm được đường trong bóng tối.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His partner came in and closed the door. They filled the room with air, and friends quickly took off his helmet.\"",
+     "vi": "Người bạn đi cùng vào theo rồi đóng cửa lại. Họ bơm không khí vào phòng, và đồng đội nhanh tay tháo mũ cho anh.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was he all right?\" asked Mai.",
+     "vi": "\"Chú ấy có sao không ạ?\" Mai hỏi.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He was wet, but he was fine. That is why we never work alone, and we practise again and again.\"",
+     "vi": "\"Ướt nhẹp nhưng bình an. Vì thế các cô không bao giờ làm một mình, và cứ tập đi tập lại.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The class breathed out. Bo let go of the chair.",
+     "vi": "Cả lớp thở phào. Bo buông cái ghế ra.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🎈 🌍 🧑‍🚀 🦵",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"When will you come home?\" asked Miss Hoa.",
+     "vi": "\"Bao giờ cô về nhà?\" cô Hoa hỏi.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Next month,\" said Anna. \"A small spacecraft will bring me down. A big parachute will open at the end.\"",
+     "vi": "\"Tháng sau,\" cô Anna đáp. \"Một con tàu nhỏ sẽ đưa cô xuống. Cuối chặng sẽ bung một chiếc dù to.\"",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then will you run home?\" asked Bo.",
+     "vi": "\"Thế cô chạy một mạch về nhà ạ?\" Bo hỏi.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I wish! After many months up here, my legs will feel weak and strange. Helpers may have to carry me.",
+     "vi": "\"Ước gì được thế! Ở trên này nhiều tháng, chân cô sẽ yếu và lạ lẫm. Có khi phải có người khiêng.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "My arms will feel heavy. Even a cup will feel heavy.",
+     "vi": "Tay cô sẽ thấy nặng trĩu. Đến cái cốc cũng thấy nặng.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some astronauts let go of things in the air and expect them to float. Crash!",
+     "vi": "Có phi hành gia về rồi vẫn buông đồ giữa chừng, tưởng nó sẽ lơ lửng. Xoảng!",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It takes weeks of walking and training to feel like an Earth person again.\"",
+     "vi": "Phải đi bộ và tập luyện hàng tuần mới thấy mình lại là người Trái Đất.\"",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "space",
+   "art": "🏠 🌌 🛰️ 👧 👦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Before the call ended, Anna looked at them. \"When I look down, I can't see lines between countries.",
+     "vi": "Trước khi tắt máy, cô Anna nhìn các em. \"Khi nhìn xuống, cô không thấy đường ranh giới nào giữa các nước.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "I just see one home. Please look after it.\" Then the screen went black.",
+     "vi": "Cô chỉ thấy một ngôi nhà chung. Các cháu giữ gìn nó nhé.\" Rồi màn hình tắt.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "That evening, Miss Hoa sent a message. The space station would pass over their town at seven.",
+     "vi": "Tối hôm đó, cô Hoa nhắn tin. Bảy giờ trạm vũ trụ sẽ bay ngang qua thị trấn.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mai and Bo waited in the yard. Suddenly, a bright dot moved quietly across the sky.",
+     "vi": "Mai và Bo ra sân chờ. Bỗng một chấm sáng lặng lẽ lướt qua bầu trời.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"That's her!\" cried Mai, and she waved with both arms.",
+     "vi": "\"Cô ấy kìa!\" Mai reo lên, vẫy cả hai tay.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bo waved too. \"Good night, Anna,\" he said. \"Good night, and good night, and fourteen more good nights!\"",
+     "vi": "Bo cũng vẫy. \"Chúc cô Anna ngủ ngon,\" cậu nói. \"Ngủ ngon, ngủ ngon, và thêm mười bốn lần ngủ ngon nữa!\"",
+     "audio": "audio/l67.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "s-space-station-q1",
+   "type": "choice",
+   "prompt": "Why does Anna float on the space station?",
+   "promptVi": "Vì sao cô Anna lơ lửng trên trạm vũ trụ?",
+   "img": "🎈",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "She and the station are always falling around the Earth."
+    },
+    {
+     "text": "The station is full of special air."
+    },
+    {
+     "text": "There is no gravity at all up there."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-space-station-q2",
+   "type": "choice",
+   "prompt": "Why don't astronauts eat bread?",
+   "promptVi": "Vì sao phi hành gia không ăn bánh mì?",
+   "img": "🍞",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The crumbs can float into machines and eyes."
+    },
+    {
+     "text": "Bread tastes bad in space."
+    },
+    {
+     "text": "Bread is too heavy to carry."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s-space-station-q3",
+   "type": "choice",
+   "prompt": "What problem did the Italian astronaut have?",
+   "promptVi": "Phi hành gia người Ý gặp sự cố gì?",
+   "img": "⛑️",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "His safety cable broke."
+    },
+    {
+     "text": "He lost his gloves."
+    },
+    {
+     "text": "Water got into his helmet."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-space-station-q4",
+   "type": "choice",
+   "prompt": "How did he find his way back?",
+   "promptVi": "Chú ấy tìm đường về bằng cách nào?",
+   "img": "🚪",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He waited for the sun to rise."
+    },
+    {
+     "text": "He used a big torch."
+    },
+    {
+     "text": "He followed his safety cable."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "s-space-station-q5",
+   "type": "choice",
+   "prompt": "Why will Anna's legs be weak when she comes home?",
+   "promptVi": "Vì sao khi về chân cô Anna sẽ yếu?",
+   "img": "🦵",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She did not sleep for many months."
+    },
+    {
+     "text": "The parachute will hurt them."
+    },
+    {
+     "text": "They had very little work to do in space."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "science"
+}

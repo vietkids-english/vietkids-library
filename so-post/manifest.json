@@ -1,0 +1,158 @@
+{
+  "id": "lib-so-post",
+  "strand": "B",
+  "level": "g2",
+  "title": "A Letter for Grandma",
+  "titleVi": "Lá thư gửi bà",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-post",
+  "bytes": 473208,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 601,
+      "sha": "458a376bf6ab8d56"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 26061,
+      "sha": "07a78197edc9c2a4"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 20109,
+      "sha": "facd50a06e41eeeb"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18189,
+      "sha": "48dca814c9687d15"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 14445,
+      "sha": "d492962626d63607"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25965,
+      "sha": "595549bedb919e3e"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 18572,
+      "sha": "3b5ab11aeac62c07"
+    },
+    {
+      "path": "audio/l07.mp3",
+      "bytes": 21453,
+      "sha": "c96e4e31c90c722b"
+    },
+    {
+      "path": "audio/l08.mp3",
+      "bytes": 27597,
+      "sha": "24cbbea980785321"
+    },
+    {
+      "path": "audio/l09.mp3",
+      "bytes": 26061,
+      "sha": "2860fe12ec3ad177"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 33357,
+      "sha": "6c8cd9ddeb15f647"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12141,
+      "sha": "4241f2375bb95700"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 16077,
+      "sha": "956055649f30cd06"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 16941,
+      "sha": "c4c3652347cbc73f"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12429,
+      "sha": "d8c311961623ec8a"
+    },
+    {
+      "path": "audio/w-address.mp3",
+      "bytes": 10460,
+      "sha": "4c8d18d3e42ba36a"
+    },
+    {
+      "path": "audio/w-envelope.mp3",
+      "bytes": 10604,
+      "sha": "805859efd4c0dda6"
+    },
+    {
+      "path": "audio/w-letter.mp3",
+      "bytes": 9740,
+      "sha": "ffd746d43f31b929"
+    },
+    {
+      "path": "audio/w-post-office.mp3",
+      "bytes": 13340,
+      "sha": "7ef7883620683a01"
+    },
+    {
+      "path": "audio/w-postman.mp3",
+      "bytes": 10028,
+      "sha": "f1e1f3ba9cd1d68f"
+    },
+    {
+      "path": "audio/w-stamp.mp3",
+      "bytes": 10748,
+      "sha": "ec91bb21176f5dbb"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 15130,
+      "sha": "09fef54bb2ee51f2"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 18686,
+      "sha": "21610f6456907cbd"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20328,
+      "sha": "47937f8b3c6df01f"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 11898,
+      "sha": "660126ed17402253"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 20994,
+      "sha": "9fefbd189866d79b"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 26532,
+      "sha": "71523fb553fa0f21"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4722,
+      "sha": "f22fc0dfbd3061c4"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

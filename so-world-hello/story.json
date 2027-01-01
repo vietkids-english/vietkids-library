@@ -1,0 +1,490 @@
+{
+ "id": "so-world-hello",
+ "pack": "lib-so-world-hello",
+ "title": "Hello, World!",
+ "titleVi": "Xin chào thế giới!",
+ "emoji": "🌍",
+ "level": "g3",
+ "origin": "VietKids English Social (original)",
+ "originVi": "Truyện xã hội VietKids English tự sáng tác",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A smile is a friendly hello for everyone.",
+  "vi": "Nụ cười là lời chào thân thiện với mọi người.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "country",
+   "vi": "đất nước",
+   "img": "🌏",
+   "audio": "audio/w-country.mp3"
+  },
+  {
+   "word": "language",
+   "vi": "ngôn ngữ",
+   "img": "🗣️",
+   "audio": "audio/w-language.mp3"
+  },
+  {
+   "word": "kangaroo",
+   "vi": "chuột túi",
+   "img": "🦘",
+   "audio": "audio/w-kangaroo.mp3"
+  },
+  {
+   "word": "giraffe",
+   "vi": "hươu cao cổ",
+   "img": "🦒",
+   "audio": "audio/w-giraffe.mp3"
+  },
+  {
+   "word": "bow",
+   "vi": "cúi chào",
+   "img": "🙇",
+   "audio": "audio/w-bow.mp3"
+  },
+  {
+   "word": "smile",
+   "vi": "nụ cười",
+   "img": "😊",
+   "audio": "audio/w-smile.mp3"
+  },
+  {
+   "word": "forget",
+   "vi": "quên",
+   "img": "🤔",
+   "audio": "audio/w-forget.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "school",
+   "art": "🌏 🎒 😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Today is World Day in Miss Hoa's class.",
+     "vi": "Hôm nay lớp cô Hoa tổ chức Ngày Thế giới.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Every child has a country and a hello to show.",
+     "vi": "Mỗi bạn giới thiệu một đất nước và một lời chào.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you ready?\" asks Miss Hoa.",
+     "vi": "\"Các con sẵn sàng chưa?\" cô Hoa hỏi.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes!\" says everyone. \"Yes,\" says Leo, very quietly.",
+     "vi": "\"Rồi ạ!\" cả lớp đáp. \"Rồi ạ,\" Leo lí nhí.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He looks in his backpack. He finds a sock and an old banana.",
+     "vi": "Bạn lục ba lô. Chỉ thấy một chiếc tất và quả chuối cũ.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But where is his homework? It is at home, on his bed!",
+     "vi": "Còn bài chuẩn bị đâu? Nó đang nằm trên giường ở nhà!",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh no, I always forget!\" says Leo.",
+     "vi": "\"Thôi chết, mình toàn quên!\" Leo than.",
+     "audio": "audio/l07.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🐾 🇦🇺 🦘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mia goes first.",
+     "vi": "Mia lên đầu tiên.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My country is Australia,\" she says.",
+     "vi": "\"Nước của tớ là nước Úc,\" bạn nói.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In Australia, we say G'day!\"",
+     "vi": "\"Ở Úc, bọn tớ chào là G'day!\"",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We have kangaroos. A baby kangaroo sits in its mum's pouch.\"",
+     "vi": "\"Nước tớ có chuột túi. Chuột túi con ngồi trong túi mẹ.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Mia jumps like a kangaroo, one, two, three.",
+     "vi": "Rồi Mia nhảy như chuột túi, một, hai, ba.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone says, \"G'day, Mia!\"",
+     "vi": "Cả lớp đồng thanh: \"G'day, Mia!\"",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo claps, but his tummy feels funny.",
+     "vi": "Leo vỗ tay, nhưng trong bụng cứ nôn nao.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is nearly my turn,\" he thinks. \"What can I say?\"",
+     "vi": "\"Sắp đến lượt mình rồi,\" bạn nghĩ. \"Nói gì bây giờ?\"",
+     "audio": "audio/l15.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🇯🇵 🙇 💥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next is Minh.",
+     "vi": "Tiếp theo là Minh.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My country today is Japan,\" says Minh.",
+     "vi": "\"Hôm nay nước của tớ là Nhật Bản,\" Minh nói.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People there say Konnichiwa, and they bow.\"",
+     "vi": "\"Người Nhật chào là Konnichiwa, rồi cúi người.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh bows very low to Nam. Nam bows very low too.",
+     "vi": "Minh cúi thật thấp chào Nam. Nam cũng cúi thật thấp.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Bump! Their heads meet in the middle.",
+     "vi": "Cốp! Hai cái đầu đụng nhau ở giữa.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hello! Ouch!\" says Nam, and he rubs his head.",
+     "vi": "\"Xin chào! Ui da!\" Nam vừa kêu vừa xoa đầu.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bow, but not so near,\" says Miss Hoa with a smile.",
+     "vi": "\"Cúi thì cúi, nhưng đứng xa ra nhé,\" cô Hoa cười bảo.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Even Leo laughs, but only for a moment.",
+     "vi": "Cả Leo cũng cười, nhưng chỉ được một lát.",
+     "audio": "audio/l23.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🇰🇪 🦒 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Then it is Lan's turn.",
+     "vi": "Rồi đến lượt Lan.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Jambo!\" says Lan. \"That is hello in Kenya.\"",
+     "vi": "\"Jambo!\" Lan nói. \"Đó là lời chào ở Kenya.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Kenya has giraffes, and a giraffe is very, very tall.\"",
+     "vi": "\"Kenya có hươu cao cổ, cao ơi là cao.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It eats leaves from the tops of trees.\"",
+     "vi": "\"Nó ăn lá tận trên ngọn cây.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan puts her arm up high to make a long neck.",
+     "vi": "Lan giơ tay thật cao làm cái cổ dài.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Jambo, Lan!\" shouts the class.",
+     "vi": "\"Jambo, Lan!\" cả lớp hô to.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Jambo,\" says Leo in a very small voice.",
+     "vi": "\"Jambo,\" Leo lí nhí theo.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He wants to hide behind a giraffe.",
+     "vi": "Bạn chỉ muốn trốn sau lưng một chú hươu cao cổ.",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "school",
+   "art": "🇧🇷 ⚽ 🍰",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ben comes next, with a football under his arm.",
+     "vi": "Ben lên tiếp, nách kẹp quả bóng.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ola!\" says Ben. \"That is hello in Brazil.\"",
+     "vi": "\"Ola!\" Ben nói. \"Đó là lời chào ở Brazil.\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He has little cheese breads for everyone.",
+     "vi": "Bạn mang bánh mì phô mai bé xíu mời cả lớp.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo eats one very, very slowly.",
+     "vi": "Leo ăn một cái, nhai thật chậm, thật chậm.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When your mouth is full, you cannot talk!",
+     "vi": "Miệng đầy thì đâu phải nói!",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And now, Leo!\" says Miss Hoa.",
+     "vi": "\"Nào, giờ đến Leo!\" cô Hoa gọi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo swallows. His face is red, and his legs shake.",
+     "vi": "Leo nuốt ực. Mặt đỏ bừng, chân run run.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walks to the front with nothing in his hands.",
+     "vi": "Bạn bước lên, hai tay trống trơn.",
+     "audio": "audio/l39.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "school",
+   "art": "😊 🌏 🎉",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Leo looks at the class. He cannot say a word.",
+     "vi": "Leo nhìn cả lớp. Bạn chẳng nói được lời nào.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So he does the only thing he can do. He smiles.",
+     "vi": "Thế là bạn làm việc duy nhất làm được. Bạn cười.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mia smiles back, then Minh, then everyone.",
+     "vi": "Mia cười đáp lại, rồi Minh, rồi cả lớp.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh!\" says Leo. \"A smile is hello in every country!\"",
+     "vi": "\"A!\" Leo reo. \"Nước nào cũng chào nhau bằng nụ cười!\"",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What a good idea,\" says Miss Hoa.",
+     "vi": "\"Ý hay quá,\" cô Hoa khen.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There are about two hundred countries and over seven thousand languages.\"",
+     "vi": "\"Thế giới có khoảng hai trăm nước và hơn bảy nghìn thứ tiếng.\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And one smile works for all!\" says Leo.",
+     "vi": "\"Mà một nụ cười dùng được cho tất cả!\" Leo nói.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he finds the old banana, and everyone laughs again.",
+     "vi": "Rồi bạn lôi quả chuối cũ ra, cả lớp lại cười.",
+     "audio": "audio/l47.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "so-world-hello-q1",
+   "type": "choice",
+   "prompt": "What does Leo forget?",
+   "promptVi": "Leo quên cái gì?",
+   "img": "🎒",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "His homework."
+    },
+    {
+     "text": "His lunch."
+    },
+    {
+     "text": "His shoes."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "so-world-hello-q2",
+   "type": "choice",
+   "prompt": "What happens when Minh and Nam bow?",
+   "promptVi": "Minh và Nam cúi chào thì sao?",
+   "img": "🙇",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "They fall asleep."
+    },
+    {
+     "text": "They drop a cake."
+    },
+    {
+     "text": "They bump their heads."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-world-hello-q3",
+   "type": "choice",
+   "prompt": "Which hello is from Kenya?",
+   "promptVi": "Lời chào nào ở Kenya?",
+   "img": "🦒",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Ola."
+    },
+    {
+     "text": "Konnichiwa."
+    },
+    {
+     "text": "Jambo."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-world-hello-q4",
+   "type": "choice",
+   "prompt": "What does Leo do in front of the class?",
+   "promptVi": "Leo làm gì trước lớp?",
+   "img": "😊",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He hops."
+    },
+    {
+     "text": "He sings."
+    },
+    {
+     "text": "He smiles."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "so-world-hello-q5",
+   "type": "choice",
+   "prompt": "Why does Leo eat the cheese bread very slowly?",
+   "promptVi": "Vì sao Leo ăn bánh thật chậm?",
+   "img": "🍰",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The bread is too hot."
+    },
+    {
+     "text": "He does not want to talk yet."
+    },
+    {
+     "text": "He does not like cheese."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "social"
+}

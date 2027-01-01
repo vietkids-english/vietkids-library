@@ -1,0 +1,138 @@
+{
+  "id": "lib-h-tidy",
+  "strand": "B",
+  "level": "g1",
+  "title": "Toys Away!",
+  "titleVi": "Cất đồ chơi nào!",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện nề nếp VietKids English tự sáng tác: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/h-tidy",
+  "bytes": 403981,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 470,
+      "sha": "98e4f73e33e712e3"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 36140,
+      "sha": "a2b89f8382b539ea"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 26157,
+      "sha": "68ed7de127285263"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 33261,
+      "sha": "9a16f820b1435ee2"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 21645,
+      "sha": "76bc60b0fc7819a8"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 25869,
+      "sha": "7cc551472fc702a9"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 24813,
+      "sha": "d9c00ab8d90e2996"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 18189,
+      "sha": "049544d42c662745"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11469,
+      "sha": "879d8f573ecdf792"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12141,
+      "sha": "34051604747ef3ea"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 13293,
+      "sha": "3e169b3a0e8ea545"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13052,
+      "sha": "7639dc1138777bd4"
+    },
+    {
+      "path": "audio/w-box.mp3",
+      "bytes": 9884,
+      "sha": "e8ee72a258833376"
+    },
+    {
+      "path": "audio/w-floor.mp3",
+      "bytes": 10460,
+      "sha": "e73f54ba4f335d87"
+    },
+    {
+      "path": "audio/w-messy.mp3",
+      "bytes": 10172,
+      "sha": "c153be10e8e7c34b"
+    },
+    {
+      "path": "audio/w-tidy-up.mp3",
+      "bytes": 11612,
+      "sha": "3d3384cd46908258"
+    },
+    {
+      "path": "audio/w-toys.mp3",
+      "bytes": 11180,
+      "sha": "d4746c8fe9d063b5"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 14864,
+      "sha": "02a919b88439b868"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 22306,
+      "sha": "9bb8f1614cdb816b"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 16854,
+      "sha": "aa60e8b9dd0b4ebf"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 18050,
+      "sha": "49265927d216fc3b"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 21670,
+      "sha": "8cf92f9c4c8fdfb2"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 16604,
+      "sha": "e0c1e3cd76bf92fe"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3826,
+      "sha": "766a529b46b487aa"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

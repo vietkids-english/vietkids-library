@@ -1,0 +1,133 @@
+{
+  "id": "lib-pl-fuji",
+  "strand": "A",
+  "level": "k",
+  "title": "Mount Fuji",
+  "titleVi": "Núi Phú Sĩ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Sách địa danh VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/pl-fuji",
+  "bytes": 353041,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 474,
+      "sha": "a29593853ebc1e4d"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 25197,
+      "sha": "cb1bb152a5144b93"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 31053,
+      "sha": "e551401f449a3c69"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 27981,
+      "sha": "7e63727fc57f920d"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 23853,
+      "sha": "52f696070b619ce2"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 24237,
+      "sha": "a9f574e5d3c25360"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 27405,
+      "sha": "e80cfff28e57ad8e"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12237,
+      "sha": "f2076a2b5b485630"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13677,
+      "sha": "63c82feb7c8d9cc9"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 15021,
+      "sha": "c2462f08ca34f882"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12620,
+      "sha": "07c081125833ebd1"
+    },
+    {
+      "path": "audio/w-climb.mp3",
+      "bytes": 11324,
+      "sha": "5c09ba146a761e8a"
+    },
+    {
+      "path": "audio/w-japan.mp3",
+      "bytes": 11036,
+      "sha": "e463536768292b30"
+    },
+    {
+      "path": "audio/w-lake.mp3",
+      "bytes": 9452,
+      "sha": "aa8d8884cbac1978"
+    },
+    {
+      "path": "audio/w-mountain.mp3",
+      "bytes": 10892,
+      "sha": "a3f367503c32c5de"
+    },
+    {
+      "path": "audio/w-snow.mp3",
+      "bytes": 10316,
+      "sha": "81eb9df93f4c28b8"
+    },
+    {
+      "path": "audio/w-top.mp3",
+      "bytes": 9452,
+      "sha": "19a97100de616de8"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 6876,
+      "sha": "99a5f0b255e69605"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 5914,
+      "sha": "83deaf41c699851c"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 18416,
+      "sha": "5827844be1ae39fe"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 27698,
+      "sha": "b3f77a537eb7a14f"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 14246,
+      "sha": "a64cdede415988db"
+    },
+    {
+      "path": "story.json",
+      "bytes": 3664,
+      "sha": "a5ccac32dd94ba4b"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

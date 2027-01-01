@@ -1,0 +1,143 @@
+{
+  "id": "lib-wh-dog-tail",
+  "strand": "A",
+  "level": "k",
+  "title": "Why Do Dogs Wag Their Tails?",
+  "titleVi": "Vì sao chó vẫy đuôi?",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/wh-dog-tail",
+  "bytes": 399641,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 500,
+      "sha": "96006a83b0e6343e"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 19149,
+      "sha": "5b644899a5b1883e"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 20301,
+      "sha": "87d027f77bed336b"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 18669,
+      "sha": "c24c860f00e1fa49"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 18573,
+      "sha": "9246b92421fe12cf"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 23277,
+      "sha": "e7b66ab1318fdd1a"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 26637,
+      "sha": "6960ee402363c526"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 43917,
+      "sha": "fbdd64a599f1ba4e"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 14829,
+      "sha": "fe6f3605110fa4cf"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 15405,
+      "sha": "7bcc83115a44d717"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 12429,
+      "sha": "9a6cd7a8700f3f2e"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 15501,
+      "sha": "a2bc884a261641ec"
+    },
+    {
+      "path": "audio/w-dog.mp3",
+      "bytes": 10460,
+      "sha": "65884091eb25a7e5"
+    },
+    {
+      "path": "audio/w-gentle.mp3",
+      "bytes": 11612,
+      "sha": "5a7c79a0a289908d"
+    },
+    {
+      "path": "audio/w-happy.mp3",
+      "bytes": 10604,
+      "sha": "839a1f3921a2719a"
+    },
+    {
+      "path": "audio/w-scared.mp3",
+      "bytes": 10892,
+      "sha": "00473b351415fd9c"
+    },
+    {
+      "path": "audio/w-tail.mp3",
+      "bytes": 9884,
+      "sha": "8702facfe70e4deb"
+    },
+    {
+      "path": "audio/w-wag.mp3",
+      "bytes": 10316,
+      "sha": "2764279602c79f6f"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 21506,
+      "sha": "e8dfad930c55a101"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 13772,
+      "sha": "9ff565bc04ecf2a0"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 21404,
+      "sha": "0866a63b857ee530"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 9464,
+      "sha": "b4cabce3defa3653"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 24726,
+      "sha": "e3b4786c903ee1a5"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 11688,
+      "sha": "43d0fc0f5b354306"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4126,
+      "sha": "2632cc9c94c346ce"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

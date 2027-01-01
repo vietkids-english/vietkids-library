@@ -1,0 +1,708 @@
+{
+ "id": "wh-glow",
+ "pack": "lib-wh-glow",
+ "title": "Why Do Some Animals Glow?",
+ "titleVi": "Vì sao có con vật phát sáng?",
+ "emoji": "✨",
+ "level": "g4",
+ "origin": "VietKids English Why Books (original)",
+ "originVi": "Bộ sách hỏi đáp \"Vì sao?\" VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Some animals make their own light. Keep the night dark enough for them.",
+  "vi": "Có loài vật tự làm ra ánh sáng. Hãy để đêm đủ tối cho chúng.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "glow",
+   "vi": "phát sáng",
+   "img": "✨",
+   "audio": "audio/w-glow.mp3"
+  },
+  {
+   "word": "firefly",
+   "vi": "đom đóm",
+   "img": "🐞",
+   "audio": "audio/w-firefly.mp3"
+  },
+  {
+   "word": "light",
+   "vi": "ánh sáng",
+   "img": "💡",
+   "audio": "audio/w-light.mp3"
+  },
+  {
+   "word": "flashlight",
+   "vi": "đèn pin",
+   "img": "🔦",
+   "audio": "audio/w-flashlight.mp3"
+  },
+  {
+   "word": "nose",
+   "vi": "cái mũi",
+   "img": "👃",
+   "audio": "audio/w-nose.mp3"
+  },
+  {
+   "word": "sea",
+   "vi": "biển",
+   "img": "🌊",
+   "audio": "audio/w-sea.mp3"
+  },
+  {
+   "word": "squid",
+   "vi": "con mực",
+   "img": "🦑",
+   "audio": "audio/w-squid.mp3"
+  },
+  {
+   "word": "dark",
+   "vi": "bóng tối",
+   "img": "🌑",
+   "audio": "audio/w-dark.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "night",
+   "art": "🌑 😨 🔦",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At Grandma's house, all the lamps went out at once.",
+     "vi": "Đang ở nhà bà thì đèn đóm tắt phụt.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can't see!\" cried Lan. \"Something is touching me!\"",
+     "vi": "\"Em chẳng thấy gì!\" Lan kêu. \"Có cái gì đang sờ em!\"",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is me,\" said her brother Minh. \"That is my foot.\"",
+     "vi": "\"Anh đây,\" Minh, anh trai em, đáp. \"Chân anh đấy.\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I don't like the dark.\"",
+     "vi": "\"Em ghét bóng tối.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am not scared at all,\" said Minh.",
+     "vi": "\"Anh chẳng sợ tí nào,\" Minh nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a gecko said, \"Tsk, tsk,\" and Minh jumped onto the bed.",
+     "vi": "Đúng lúc con thạch sùng tắc lưỡi, và Minh nhảy tót lên giường.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma laughed. \"Get your flashlight,\" she said.",
+     "vi": "Bà cười. \"Lấy đèn pin ra,\" bà bảo.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan held on to Grandma's shirt.",
+     "vi": "Lan túm chặt vạt áo bà.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Let's go and find some better lamps.\"",
+     "vi": "\"Bà cháu mình đi tìm loại đèn xịn hơn.\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🐞 ✨ 🌾",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Outside, the night was black and warm.",
+     "vi": "Ngoài trời đêm đen và ấm.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, Lan saw nothing.",
+     "vi": "Lúc đầu Lan chẳng thấy gì.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then a tiny green light blinked by the pond.",
+     "vi": "Rồi một đốm sáng xanh bé xíu chớp lên bên bờ ao.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then another one, and another.",
+     "vi": "Thêm một đốm, rồi lại một đốm nữa.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon the whole garden was winking at her.",
+     "vi": "Chẳng mấy chốc cả vườn như nháy mắt với em.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stars fell into the garden!\" she said.",
+     "vi": "\"Sao rơi xuống vườn kìa!\" em reo.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Fireflies,\" said Grandma. \"Small beetles with a lamp at the back.\"",
+     "vi": "\"Đom đóm đấy,\" bà nói. \"Loài bọ cánh cứng nhỏ xíu, đít đeo đèn.\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan giggled. \"A lamp on their bottom?\"",
+     "vi": "Lan cười rúc rích. \"Đèn ở mông á?\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is it hot? Do they burn their bottoms?\"",
+     "vi": "\"Thế có nóng không ạ? Chúng có bị bỏng mông không?\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No. It is a cold light.\"",
+     "vi": "\"Không. Đó là ánh sáng lạnh.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Two things mix inside, with air, and they glow.\"",
+     "vi": "\"Trong bụng chúng có chất gặp không khí thì phát sáng.\"",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🔦 🐞 👃",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Why do they blink?\" asked Minh.",
+     "vi": "\"Sao chúng cứ chớp chớp thế ạ?\" Minh hỏi.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They are talking,\" said Grandma. \"They are looking for friends.\"",
+     "vi": "\"Chúng đang nói chuyện đấy,\" bà đáp. \"Chúng gọi bạn.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Each kind of firefly has its own way of blinking.\"",
+     "vi": "\"Mỗi loài đom đóm có một kiểu nháy riêng.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I can talk firefly,\" said Minh.",
+     "vi": "\"Cháu biết nói tiếng đom đóm,\" Minh khoe.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He switched his flashlight on and off. Blink. Blink, blink.",
+     "vi": "Bạn bật tắt đèn pin. Chớp. Chớp chớp.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One light flew closer and closer.",
+     "vi": "Một đốm sáng bay lại mỗi lúc một gần.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then it landed right on his nose.",
+     "vi": "Rồi nó đậu ngay chóp mũi bạn.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh stood very still. His eyes crossed.",
+     "vi": "Minh đứng im phăng phắc. Hai mắt lác xệch vào giữa.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not even dare to sneeze.",
+     "vi": "Đến hắt xì bạn cũng chẳng dám.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What did you tell it?\" asked Lan.",
+     "vi": "\"Anh nói gì với nó thế?\" Lan hỏi.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I think I said my nose is free.\"",
+     "vi": "\"Chắc anh vừa bảo mũi anh còn chỗ trống.\"",
+     "audio": "audio/l31.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🌊 ✨ 🏖️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Are there other lamps like this?\" asked Lan.",
+     "vi": "\"Còn con gì có đèn nữa không bà?\" Lan hỏi.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma sat on the step and told them about the sea.",
+     "vi": "Bà ngồi xuống bậc thềm, kể chuyện biển.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"On some nights, the waves shine blue.\"",
+     "vi": "\"Có đêm, sóng biển sáng xanh.\"",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Tiny living things float in the water, too small to see well.\"",
+     "vi": "\"Trong nước có những sinh vật tí hon lơ lửng, bé đến mức khó thấy.\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"When the water moves them, they glow.\"",
+     "vi": "\"Nước khuấy động là chúng phát sáng.\"",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh closed his eyes to see it. In his mind, he kicked a sparkling wave.",
+     "vi": "Minh nhắm mắt hình dung. Trong đầu, bạn đá vào con sóng loé lấp lánh.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He walked and left blue footprints behind him.",
+     "vi": "Bạn bước đi, để lại sau lưng những dấu chân xanh.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I want to have a bath in that!\"",
+     "vi": "\"Cháu muốn tắm trong đó!\"",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then you would be a glowing boy,\" said Grandma.",
+     "vi": "\"Thế thì cháu thành cậu bé phát sáng,\" bà nói.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🐟 🔦 🌑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"And far, far down in the sea, it is always night,\" said Grandma.",
+     "vi": "\"Còn tít dưới đáy biển sâu thì lúc nào cũng là đêm,\" bà kể.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"There lives a fish with a fishing rod on its head.\"",
+     "vi": "\"Ở đó có loài cá mang cần câu trên đầu.\"",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Who gave it a rod?\" said Lan.",
+     "vi": "\"Ai cho nó cần câu ạ?\" Lan hỏi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It grew there. At the end is a small light.\"",
+     "vi": "\"Tự mọc đấy. Đầu cần có một đốm đèn nhỏ.\"",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"A little fish sees the light. 'How pretty!' it thinks.\"",
+     "vi": "\"Cá con thấy đèn. Nó nghĩ: 'Đẹp quá!'\"",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It swims closer.\"",
+     "vi": "\"Nó bơi lại gần.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan held her breath.",
+     "vi": "Lan nín thở.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma clapped her hands. \"Snap! Dinner.\"",
+     "vi": "Bà vỗ tay đánh bốp. \"Đớp! Xong bữa tối.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan screamed and then laughed.",
+     "vi": "Lan hét toáng rồi cười khanh khách.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is called an anglerfish,\" said Grandma. \"Never follow a strange lamp.\"",
+     "vi": "\"Nó tên là cá cần câu,\" bà nói. \"Đèn lạ thì chớ có đi theo.\"",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🦑 🎆 👻",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Some squid and jellyfish can glow too,\" said Grandma.",
+     "vi": "\"Một số loài mực và sứa cũng phát sáng,\" bà kể tiếp.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Why? Don't they want to hide?\"",
+     "vi": "\"Sao thế ạ? Chúng không muốn trốn à?\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Light can help them hide.\"",
+     "vi": "\"Ánh sáng lại giúp chúng trốn đấy.\"",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"One kind of squid throws out a bright cloud at its enemy.\"",
+     "vi": "\"Có loài mực phun một đám mây sáng vào mặt kẻ thù.\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The big fish looks at the cloud. Where is dinner?\"",
+     "vi": "\"Con cá to mải nhìn đám mây. Bữa tối đâu mất rồi?\"",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Gone!\" shouted Minh.",
+     "vi": "\"Chuồn rồi!\" Minh hét.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Some jellyfish flash to surprise a hungry animal.\"",
+     "vi": "\"Có loài sứa loé sáng làm con vật đang đói giật mình.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan flashed the flashlight in Minh's face and ran.",
+     "vi": "Lan chiếu đèn pin vào mặt anh rồi bỏ chạy.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am a squid!\" she called. \"You can't catch me!\"",
+     "vi": "\"Em là mực đây!\" em gọi. \"Đố anh bắt được!\"",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh chased the squid round and round Grandma.",
+     "vi": "Minh đuổi theo chú mực, chạy vòng vòng quanh bà.",
+     "audio": "audio/l60.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🏙️ 💡 😔",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Minh caught three fireflies in a glass jar.",
+     "vi": "Minh bắt được ba con đom đóm bỏ vào lọ thủy tinh.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My own lamp!\" he said.",
+     "vi": "\"Đèn riêng của cháu!\" bạn nói.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Grandma did not smile.",
+     "vi": "Bà không cười.",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"In there, they can't look for their friends.\"",
+     "vi": "\"Nhốt trong đó, chúng không đi tìm bạn được.\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Minh watched the three lights. He opened the lid.",
+     "vi": "Minh ngắm ba đốm sáng một lúc, rồi mở nắp.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Were there more fireflies when you were small?\" he asked.",
+     "vi": "\"Hồi bà còn bé, đom đóm có nhiều hơn không ạ?\" bạn hỏi.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Many more,\" said Grandma. \"Now the nights are too bright.\"",
+     "vi": "\"Nhiều hơn hẳn,\" bà đáp. \"Giờ đêm sáng quá.\"",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I want to help,\" said Minh.",
+     "vi": "\"Thế thì cháu muốn giúp,\" Minh nói.",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then remember this,\" said Grandma. \"Strong lamps hide their blinking.\"",
+     "vi": "\"Vậy cháu nhớ nhé,\" bà dặn. \"Đèn chói làm chúng khó thấy nhau nháy.\"",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They lose their homes, too, when wet green places disappear.\"",
+     "vi": "\"Chúng còn mất nhà khi những chỗ ẩm, nhiều cây cỏ biến mất.\"",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "night",
+   "art": "🏠 🌑 😴",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, the lamps came back on.",
+     "vi": "Một lát sau, điện có lại.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Hooray!\" said Lan. Then she looked at the garden.",
+     "vi": "\"Hoan hô!\" Lan reo. Rồi em nhìn ra vườn.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The little green lights were hard to see.",
+     "vi": "Mấy đốm xanh giờ khó thấy hẳn.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She walked to the porch and switched the lamp off herself.",
+     "vi": "Em tự ra hiên tắt đèn.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But you don't like the dark,\" said Minh.",
+     "vi": "\"Em ghét bóng tối cơ mà,\" Minh nói.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They like it,\" said Lan.",
+     "vi": "\"Nhưng chúng thích,\" Lan đáp.",
+     "audio": "audio/l76.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, the fireflies came into the garden again.",
+     "vi": "Dần dần, đom đóm lại bay vào vườn.",
+     "audio": "audio/l77.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan lay on her mat and counted them.",
+     "vi": "Lan nằm trên chiếu đếm từng đốm.",
+     "audio": "audio/l78.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She did not ask for a night lamp.",
+     "vi": "Em không đòi đèn ngủ.",
+     "audio": "audio/l79.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "By number twelve, she was asleep.",
+     "vi": "Đếm đến con thứ mười hai thì em ngủ mất.",
+     "audio": "audio/l80.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "wh-glow-q1",
+   "type": "choice",
+   "prompt": "Why was the light of the fireflies not hot?",
+   "promptVi": "Ánh sáng đom đóm sao không nóng?",
+   "img": "🐞",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "It is a cold light made inside their bodies."
+    },
+    {
+     "text": "It comes from the Moon."
+    },
+    {
+     "text": "They carry ice."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "wh-glow-q2",
+   "type": "choice",
+   "prompt": "Why do fireflies blink?",
+   "promptVi": "Đom đóm nháy để làm gì?",
+   "img": "✨",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "To cook dinner."
+    },
+    {
+     "text": "To dry their wings."
+    },
+    {
+     "text": "To find friends."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-glow-q3",
+   "type": "choice",
+   "prompt": "What does the anglerfish use its light for?",
+   "promptVi": "Cá cần câu dùng đèn làm gì?",
+   "img": "🐟",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "To warm the water."
+    },
+    {
+     "text": "To read at night."
+    },
+    {
+     "text": "To bring little fish closer."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-glow-q4",
+   "type": "choice",
+   "prompt": "Why did Minh open the jar?",
+   "promptVi": "Vì sao Minh mở lọ?",
+   "img": "🏙️",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "He wanted to eat them."
+    },
+    {
+     "text": "The jar was broken."
+    },
+    {
+     "text": "So the fireflies could look for friends."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "wh-glow-q5",
+   "type": "choice",
+   "prompt": "Why did Lan turn off the porch lamp?",
+   "promptVi": "Vì sao Lan tắt đèn hiên?",
+   "img": "🏠",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She wanted the fireflies to come back."
+    },
+    {
+     "text": "She was angry with Minh."
+    },
+    {
+     "text": "She wanted to scare the gecko."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "long": true,
+ "series": "why"
+}

@@ -1,0 +1,656 @@
+{
+ "id": "eighty-days-3",
+ "pack": "lib-eighty-days-3",
+ "title": "Eighty Days 3: The Elephant",
+ "titleVi": "80 ngày vòng quanh thế giới 3: Chú voi",
+ "emoji": "🐘",
+ "level": "g5",
+ "origin": "Jules Verne's novel (1872)",
+ "originVi": "Tiểu thuyết của Jules Verne (1872) · Chương 3",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "A kind heart finds time to help.",
+  "vi": "Người có lòng tốt sẽ luôn dành được thời gian để giúp đỡ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "general",
+   "vi": "vị tướng",
+   "img": "🎖️",
+   "audio": "audio/w-general.mp3"
+  },
+  {
+   "word": "railway",
+   "vi": "đường sắt",
+   "img": "🛤️",
+   "audio": "audio/w-railway.mp3"
+  },
+  {
+   "word": "guide",
+   "vi": "người dẫn đường",
+   "img": "🧭",
+   "audio": "audio/w-guide.mp3"
+  },
+  {
+   "word": "jungle",
+   "vi": "rừng rậm",
+   "img": "🌴",
+   "audio": "audio/w-jungle.mp3"
+  },
+  {
+   "word": "owner",
+   "vi": "người chủ",
+   "img": "🙋",
+   "audio": "audio/w-owner.mp3"
+  },
+  {
+   "word": "newspaper",
+   "vi": "tờ báo",
+   "img": "📰",
+   "audio": "audio/w-newspaper.mp3"
+  },
+  {
+   "word": "sugar",
+   "vi": "đường ăn",
+   "img": "🍬",
+   "audio": "audio/w-sugar.mp3"
+  },
+  {
+   "word": "sunrise",
+   "vi": "bình minh",
+   "img": "🌅",
+   "audio": "audio/w-sunrise.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "🚂 🎖️ 👨",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Passepartout lost his shoes in Bombay, but he did not lose the train. Soon they were rolling across India.",
+     "vi": "Passepartout mất giày ở Bombay, nhưng không bị lỡ tàu. Chẳng mấy chốc họ đã bon bon xuyên đất Ấn Độ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "With them sat Sir Francis Cromarty, a kind old general. He met Mr. Fogg on the ship from Suez.",
+     "vi": "Ngồi cùng họ là Sir Francis Cromarty, một vị tướng già tốt bụng. Ông quen ông Fogg trên chuyến tàu thủy từ Suez.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Around the world for a bet?\" said the general. \"What if you meet trouble?\"",
+     "vi": "\"Đi vòng quanh thế giới vì một vụ cá cược ư?\" vị tướng hỏi. \"Nhỡ gặp trắc trở thì sao?\"",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have two days saved,\" said Mr. Fogg. \"Trouble may have one or two of them.\"",
+     "vi": "\"Tôi đang dư hai ngày,\" ông Fogg đáp. \"Trắc trở có thể lấy một hai ngày trong đó.\"",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout looked out of the window. He saw green fields, brown rivers and tall palm trees.",
+     "vi": "Passepartout nhìn ra cửa sổ. Anh thấy những cánh đồng xanh, sông nâu và những cây cọ cao vút.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is this really me?\" he thought. \"Three weeks ago I wanted a quiet room!\"",
+     "vi": "\"Đây đúng là mình sao?\" anh nghĩ. \"Ba tuần trước mình chỉ muốn một căn phòng yên tĩnh thôi mà!\"",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🛤️ 📰 ~😱",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the morning of the twenty-second of October, the train stopped with a great screech near a village called Kholby.",
+     "vi": "Sáng ngày hai mươi hai tháng Mười, đoàn tàu phanh rít lên rồi dừng gần một ngôi làng tên là Kholby.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"All passengers get out!\" shouted the driver.",
+     "vi": "\"Tất cả hành khách xuống tàu!\" người lái tàu hô to.",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout jumped down and looked ahead. The rails simply ended in the grass!",
+     "vi": "Passepartout nhảy xuống và nhìn về phía trước. Đường ray cụt ngủn giữa bãi cỏ!",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"But the newspaper in London said that the railway was finished,\" said the general.",
+     "vi": "\"Nhưng báo ở Luân Đôn nói đường sắt đã làm xong rồi mà,\" vị tướng nói.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The newspaper was wrong, sir,\" said the driver. \"Fifty miles of track are not built yet.\"",
+     "vi": "\"Thưa ngài, báo đăng sai rồi,\" người lái tàu đáp. \"Còn năm mươi dặm đường ray chưa làm.\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then our journey is over!\" groaned Passepartout.",
+     "vi": "\"Thế là chuyến đi của mình xong đời!\" Passepartout rên rỉ.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Not at all,\" said Mr. Fogg. \"I knew that something would stop us.",
+     "vi": "\"Không hề,\" ông Fogg nói. \"Tôi biết thế nào cũng có chuyện cản đường.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "We have two days. Let us walk and look.\"",
+     "vi": "Ta còn hai ngày. Đi xem quanh đây nào.\"",
+     "audio": "audio/l14.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🛖 👨 👣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The other passengers already knew about this. They quickly hired every cart and pony in the village.",
+     "vi": "Những hành khách khác đã biết trước chuyện này. Họ nhanh tay thuê hết xe và ngựa trong làng.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout ran from house to house. The ground was so hot that he hopped like a frog.",
+     "vi": "Passepartout chạy từ nhà này sang nhà khác. Đất nóng đến mức anh nhảy choi choi như ếch.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ow! Ow! Have you got a horse? Ow! A donkey? Anything with legs?\"",
+     "vi": "\"Ui! Ui! Nhà mình có ngựa không? Ui da! Có lừa không? Con gì có chân cũng được!\"",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He found no horse. He did find a pair of soft slippers with pointed toes, and he bought them happily.",
+     "vi": "Ngựa thì không tìm được. Nhưng anh tìm được đôi hài mềm mũi nhọn, và sung sướng mua ngay.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now my feet can travel around the world too,\" he said.",
+     "vi": "\"Giờ thì đôi chân tôi cũng đi vòng quanh thế giới được rồi,\" anh nói.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he came running back. \"Sir! I have seen something very big behind that hut!\"",
+     "vi": "Rồi anh chạy ngược về. \"Ông chủ! Tôi vừa thấy một thứ to lắm sau căn lều kia!\"",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐘 👨 🎩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Behind the hut stood the only ride left in the village. It was an elephant, and his name was Kiouni.",
+     "vi": "Sau căn lều là phương tiện duy nhất còn lại trong làng. Đó là một chú voi, tên chú là Kiouni.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiouni was as big as a small house. He was eating leaves and waving his ears.",
+     "vi": "Kiouni to như một căn nhà nhỏ. Chú đang nhai lá và phe phẩy đôi tai.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I would like to hire him,\" said Mr. Fogg. \"Ten pounds an hour.\"",
+     "vi": "\"Tôi muốn thuê chú voi,\" ông Fogg nói. \"Mười bảng một giờ.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The owner shook his head. \"Twenty?\" No. \"Forty?\" No!",
+     "vi": "Người chủ voi lắc đầu. \"Hai mươi?\" Không. \"Bốn mươi?\" Cũng không!",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Then I will buy him,\" said Mr. Fogg. \"A thousand pounds.\"",
+     "vi": "\"Vậy tôi mua luôn,\" ông Fogg nói. \"Một nghìn bảng.\"",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The owner smiled politely and shook his head again.",
+     "vi": "Người chủ voi mỉm cười lịch sự rồi lại lắc đầu.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg did not stop. \"Fifteen hundred. Eighteen hundred. Two thousand pounds.\"",
+     "vi": "Ông Fogg không dừng. \"Một nghìn rưỡi. Một nghìn tám. Hai nghìn bảng.\"",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes!\" said the owner at once. Passepartout felt ill. \"Two thousand pounds for an elephant!\" he whispered.",
+     "vi": "\"Được!\" người chủ đáp ngay. Passepartout choáng váng. \"Hai nghìn bảng cho một con voi!\" anh thì thào.",
+     "audio": "audio/l28.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐘 🧭 🧳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A clever young Parsee man offered to be their guide. Mr. Fogg promised to pay him very well.",
+     "vi": "Một chàng trai Parsee lanh lợi xin làm người dẫn đường. Ông Fogg hứa trả công anh thật hậu.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The general and Mr. Fogg sat in baskets on each side of the elephant. Passepartout sat in the middle, on Kiouni's back.",
+     "vi": "Vị tướng và ông Fogg ngồi trong hai cái giỏ hai bên mình voi. Passepartout ngồi ở giữa, trên lưng Kiouni.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Off they went. Kiouni walked fast, and Passepartout flew up and down like a ball on a trampoline.",
+     "vi": "Thế là lên đường. Kiouni sải bước nhanh, còn Passepartout nảy lên nảy xuống như quả bóng trên tấm bạt nhún.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Oh! Ow! Oh!\" he cried. \"My teeth will fall out!\"",
+     "vi": "\"Ối! Á! Ối!\" anh kêu. \"Tôi rụng hết răng mất!\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But he laughed too. He took a lump of sugar from his pocket and held it over his shoulder.",
+     "vi": "Nhưng anh cũng cười. Anh lấy trong túi một viên đường và giơ lên qua vai.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiouni reached back with his long trunk, took it gently and did not miss one step.",
+     "vi": "Kiouni vươn chiếc vòi dài ra sau, khẽ lấy viên đường mà không lỡ một bước nào.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐘 💦 ~😂",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At noon, they stopped beside a river. Kiouni ate branches, then walked into the cool water.",
+     "vi": "Đến trưa, họ dừng bên một con sông. Kiouni ăn mấy cành cây, rồi lội xuống dòng nước mát.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout sat on a rock and rubbed his back. \"I am broken into a hundred pieces,\" he said.",
+     "vi": "Passepartout ngồi trên tảng đá xoa lưng. \"Người tôi rã ra thành trăm mảnh rồi,\" anh nói.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Talk to him,\" said the guide. \"He likes people who talk to him.\"",
+     "vi": "\"Anh trò chuyện với nó đi,\" người dẫn đường bảo. \"Nó thích người nào nói chuyện với nó.\"",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Good Kiouni,\" said Passepartout. \"Beautiful Kiouni! Please walk more softly after lunch.\"",
+     "vi": "\"Kiouni ngoan,\" Passepartout nói. \"Kiouni đẹp trai! Ăn trưa xong làm ơn đi êm êm thôi nhé.\"",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiouni listened politely. Then he lifted his trunk and, whoosh, he gave Passepartout a shower.",
+     "vi": "Kiouni lịch sự lắng nghe. Rồi chú giơ vòi lên và, ào một cái, tắm cho Passepartout.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I did not ask for a bath!\" cried Passepartout. The guide laughed until he nearly fell off his rock.",
+     "vi": "\"Tôi có xin được tắm đâu!\" Passepartout kêu lên. Người dẫn đường cười đến suýt ngã khỏi tảng đá.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌴 🌙 🔥",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That night, they stopped in the middle of the jungle. The guide lit a small fire.",
+     "vi": "Đêm ấy, họ nghỉ lại giữa rừng rậm. Người dẫn đường nhóm một đống lửa nhỏ.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The general fell asleep at once. Mr. Fogg slept as quietly as in his own bed in London.",
+     "vi": "Vị tướng ngủ thiếp ngay. Ông Fogg ngủ êm như đang nằm trên giường ở Luân Đôn.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout could not close his eyes. Something growled. Something laughed. Something went crack in the bushes.",
+     "vi": "Passepartout không sao chợp mắt. Có tiếng gầm gừ. Có tiếng như ai cười. Có tiếng rắc trong bụi cây.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What was that?\" he whispered.",
+     "vi": "\"Cái gì thế?\" anh thì thầm.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Only monkeys,\" said the guide.",
+     "vi": "\"Khỉ thôi,\" người dẫn đường nói.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And that?\"",
+     "vi": "\"Còn tiếng kia?\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Also monkeys.\"",
+     "vi": "\"Cũng khỉ.\"",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"And that very big roar?\"",
+     "vi": "\"Còn tiếng gầm to đùng kia?\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The guide listened for a moment. \"Go to sleep,\" he said kindly, and put more wood on the fire.",
+     "vi": "Người dẫn đường lắng nghe một lát. \"Anh ngủ đi,\" chàng ân cần nói rồi chất thêm củi vào lửa.",
+     "audio": "audio/l49.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌴 🤫 🐘",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The next evening, they heard drums and strange singing. The guide stopped Kiouni at once and led him into thick trees.",
+     "vi": "Chiều tối hôm sau, họ nghe tiếng trống và tiếng hát lạ. Người dẫn đường lập tức dừng Kiouni và dắt chú vào rặng cây rậm.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Quiet, please!\" he whispered. \"They must not see us.\"",
+     "vi": "\"Xin đừng lên tiếng!\" chàng thì thầm. \"Không được để họ thấy.\"",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Through the leaves, they saw a long line of people with torches. Some men carried an old king who did not move.",
+     "vi": "Qua kẽ lá, họ thấy một đoàn người dài cầm đuốc. Mấy người đàn ông khiêng một vị vua già nằm bất động.",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Behind him, two women led a young lady. She walked slowly, with her eyes half closed, like a person in a dream.",
+     "vi": "Phía sau, hai người phụ nữ dìu một cô gái trẻ. Cô bước chậm chạp, mắt nhắm hờ, như người đang mơ.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Her green sari shone in the torchlight. Passepartout could not look away.",
+     "vi": "Tấm sari xanh của cô óng lên dưới ánh đuốc. Passepartout không thể rời mắt.",
+     "audio": "audio/l54.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "👩 🧭 🎖️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Who is she?\" asked Mr. Fogg, when the drums were far away.",
+     "vi": "\"Cô ấy là ai?\" ông Fogg hỏi, khi tiếng trống đã xa.",
+     "audio": "audio/l55.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Her name is Aouda,\" said the guide in a low voice. \"Her old husband, the king, has died.",
+     "vi": "\"Tên cô ấy là Aouda,\" người dẫn đường khẽ đáp. \"Chồng cô, ông vua già, vừa qua đời.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Some cruel men say that she must die too, at sunrise, beside him.\"",
+     "vi": "Mấy kẻ tàn nhẫn bảo rằng đến bình minh, cô ấy cũng phải chết theo, bên cạnh ông ta.\"",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Does she want that?\" asked the general.",
+     "vi": "\"Cô ấy có muốn thế không?\" vị tướng hỏi.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No!\" said the guide. \"She tried to run away. They gave her a sleepy drink.",
+     "vi": "\"Không!\" người dẫn đường đáp. \"Cô ấy đã cố bỏ trốn. Họ cho cô uống một thứ nước làm người ta mê man.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The law forbids this, and most people here hate it. But the police are very far away.\"",
+     "vi": "Luật pháp cấm chuyện này, và người dân ở đây đa số đều căm ghét nó. Nhưng cảnh sát thì ở xa lắm.\"",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout's face turned red. \"That is wicked!\" he said.",
+     "vi": "Mặt Passepartout đỏ bừng. \"Thật độc ác!\" anh nói.",
+     "audio": "audio/l61.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🎩 🎖️ ❤️ 🌅",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mr. Fogg took out his watch and looked at it for a long moment.",
+     "vi": "Ông Fogg lấy đồng hồ ra, nhìn hồi lâu.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I have twelve hours to spare,\" he said. \"Let us save her.\"",
+     "vi": "\"Tôi còn dư mười hai tiếng,\" ông nói. \"Ta cứu cô ấy thôi.\"",
+     "audio": "audio/l63.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The general's mouth fell open. \"But it is dangerous! You may lose your bet. You may lose your life!\"",
+     "vi": "Vị tướng há hốc miệng. \"Nhưng nguy hiểm lắm! Ông có thể thua cược. Ông có thể mất mạng!\"",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Perhaps,\" said Mr. Fogg.",
+     "vi": "\"Có thể,\" ông Fogg nói.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Passepartout jumped to his feet. \"I am ready, sir! With shoes or without shoes!\"",
+     "vi": "Passepartout bật dậy. \"Thưa ông, tôi sẵn sàng! Có giày hay không giày cũng được!\"",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The general looked at Mr. Fogg for a long time. \"You have a heart!\" he said softly.",
+     "vi": "Vị tướng nhìn ông Fogg thật lâu. \"Ra là ông có một trái tim!\" ông khẽ nói.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sometimes,\" said Mr. Fogg, \"when I have time.\"",
+     "vi": "\"Thỉnh thoảng,\" ông Fogg đáp, \"khi tôi rảnh.\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And the little group crept into the dark, toward the temple. Sunrise was only a few hours away.",
+     "vi": "Rồi nhóm người nhỏ bé lặng lẽ tiến vào bóng tối, về phía ngôi đền. Chỉ còn vài tiếng nữa là bình minh.",
+     "audio": "audio/l69.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "eighty-days-3-q1",
+   "type": "choice",
+   "prompt": "Why did the train stop at Kholby?",
+   "promptVi": "Vì sao tàu dừng ở Kholby?",
+   "img": "🛤️",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "An elephant stood on the track."
+    },
+    {
+     "text": "The engine was broken."
+    },
+    {
+     "text": "The railway was not finished."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "eighty-days-3-q2",
+   "type": "choice",
+   "prompt": "How much did Mr. Fogg pay for Kiouni?",
+   "promptVi": "Ông Fogg mua Kiouni giá bao nhiêu?",
+   "img": "🐘",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "Forty pounds."
+    },
+    {
+     "text": "Two thousand pounds."
+    },
+    {
+     "text": "Twenty thousand pounds."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-3-q3",
+   "type": "choice",
+   "prompt": "What did Passepartout give to the elephant?",
+   "promptVi": "Passepartout cho voi cái gì?",
+   "img": "🍬",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A lump of sugar."
+    },
+    {
+     "text": "A banana."
+    },
+    {
+     "text": "A bowl of water."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "eighty-days-3-q4",
+   "type": "choice",
+   "prompt": "Why was Aouda walking as if in a dream?",
+   "promptVi": "Vì sao Aouda bước đi như đang mơ?",
+   "img": "👩",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "She was tired after a long dance."
+    },
+    {
+     "text": "Some men gave her a sleepy drink."
+    },
+    {
+     "text": "She was very happy."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "eighty-days-3-q5",
+   "type": "choice",
+   "prompt": "What does Mr. Fogg's plan tell us about him?",
+   "promptVi": "Quyết định của ông Fogg cho thấy điều gì?",
+   "img": "❤️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He likes walking at night."
+    },
+    {
+     "text": "He cares about people more than he says."
+    },
+    {
+     "text": "He wants to lose his bet."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "long": true,
+ "series": "adventure"
+}

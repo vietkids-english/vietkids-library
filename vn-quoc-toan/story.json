@@ -1,0 +1,705 @@
+{
+ "id": "vn-quoc-toan",
+ "pack": "lib-vn-quoc-toan",
+ "title": "Tran Quoc Toan and the Orange",
+ "titleVi": "Trần Quốc Toản bóp nát quả cam",
+ "emoji": "🍊",
+ "level": "g5",
+ "origin": "Vietnamese history and legend \"Tran Quoc Toan\"",
+ "originVi": "Lịch sử và truyền thuyết Việt Nam",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "You are never too young to care about your country. Turn your feelings into brave, useful action.",
+  "vi": "Tuổi nhỏ vẫn có thể lo cho đất nước. Hãy biến cảm xúc thành hành động dũng cảm và có ích.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "orange",
+   "vi": "quả cam",
+   "img": "🍊",
+   "audio": "audio/w-orange.mp3"
+  },
+  {
+   "word": "flag",
+   "vi": "lá cờ",
+   "img": "🚩",
+   "audio": "audio/w-flag.mp3"
+  },
+  {
+   "word": "meeting",
+   "vi": "hội nghị",
+   "img": "🏛️",
+   "audio": "audio/w-meeting.mp3"
+  },
+  {
+   "word": "young",
+   "vi": "nhỏ tuổi",
+   "img": "🧒",
+   "audio": "audio/w-young.mp3"
+  },
+  {
+   "word": "guard",
+   "vi": "lính canh",
+   "img": "💂",
+   "audio": "audio/w-guard.mp3"
+  },
+  {
+   "word": "enemy",
+   "vi": "kẻ thù",
+   "img": "⚔️",
+   "audio": "audio/w-enemy.mp3"
+  },
+  {
+   "word": "army",
+   "vi": "đội quân",
+   "img": "🛡️",
+   "audio": "audio/w-army.mp3"
+  },
+  {
+   "word": "squeeze",
+   "vi": "bóp",
+   "img": "✊",
+   "audio": "audio/w-squeeze.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "palace",
+   "art": "🏯 🌊 ⛵ ~😟",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the year 1282, bad news came to Dai Viet, as Viet Nam was called then.",
+     "vi": "Năm 1282, tin dữ truyền đến Đại Việt, tên nước ta hồi ấy.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The Yuan army, one of the strongest in the world, was getting ready to attack.",
+     "vi": "Quân Nguyên, một trong những đạo quân mạnh nhất thế giới, đang sửa soạn kéo sang.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "King Tran Nhan Tong called the princes and generals to a great meeting at Binh Than.",
+     "vi": "Vua Trần Nhân Tông triệu các vương hầu, tướng lĩnh đến họp lớn ở bến Bình Than.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Boat after boat arrived on the river. Everyone had serious faces.",
+     "vi": "Thuyền nối thuyền cập bến. Ai nấy nét mặt nghiêm trang.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A young noble called Tran Quoc Toan hurried there too. He was only about fifteen.",
+     "vi": "Một vị hầu trẻ tên Trần Quốc Toản cũng vội vã tới. Cậu chỉ khoảng mười lăm tuổi.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"My family has always served this country,\" he said to himself. \"I must be there.\"",
+     "vi": "\"Dòng họ ta đời đời phụng sự đất nước,\" cậu tự nhủ. \"Ta phải có mặt.\"",
+     "audio": "audio/l06.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "💂 🧒 ⛵ ~😤",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The meeting was on the king's boat. A guard stood at the plank with a long spear.",
+     "vi": "Cuộc họp diễn ra trên thuyền rồng. Một người lính canh cầm giáo dài đứng ở ván cầu.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Stop, young sir,\" said the guard. \"Only the grown-ups may go in.\"",
+     "vi": "\"Xin cậu dừng lại,\" người lính nói. \"Chỉ người lớn mới được vào.\"",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am Marquis Hoai Van,\" said Quoc Toan, and he stood on his toes.",
+     "vi": "\"Ta là Hoài Văn Hầu,\" Quốc Toản nói, rồi kiễng chân lên.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Yes, sir. And you are still fifteen,\" said the guard kindly.",
+     "vi": "\"Vâng, thưa cậu. Nhưng cậu vẫn mới mười lăm,\" người lính hiền từ đáp.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you think the enemy will ask my age?\"",
+     "vi": "\"Ông nghĩ giặc có hỏi tuổi ta không?\"",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The guard had no answer. But the spear did not move.",
+     "vi": "Người lính không biết trả lời sao. Nhưng ngọn giáo vẫn không nhúc nhích.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "So the boy waited on the bank under the hot sun, hour after hour.",
+     "vi": "Thế là cậu thiếu niên đứng đợi trên bờ dưới nắng gắt, hết giờ này sang giờ khác.",
+     "audio": "audio/l13.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "👑 🧒 🍊 🙇",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "He could hear loud voices on the water. \"Fight or give in?\" they were asking.",
+     "vi": "Cậu nghe tiếng bàn bạc sôi nổi vọng lên từ mặt nước. \"Đánh hay hàng?\" họ hỏi nhau.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the meeting ended, the king came ashore. Quoc Toan fell to his knees.",
+     "vi": "Họp xong, vua lên bờ. Quốc Toản quỳ sụp xuống.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Your Majesty, please do not give in! Let me fight!\"",
+     "vi": "\"Xin bệ hạ đừng hàng! Xin cho thần được đi đánh giặc!\"",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone went silent. They waited to see if the king was angry.",
+     "vi": "Mọi người im phăng phắc, chờ xem vua có nổi giận không.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the king looked at the red, sweating face, and he smiled.",
+     "vi": "Nhưng vua nhìn khuôn mặt đỏ bừng, nhễ nhại mồ hôi ấy, rồi mỉm cười.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You have a loyal heart,\" he said. \"Stand up.\"",
+     "vi": "\"Khanh có tấm lòng trung,\" vua nói. \"Đứng dậy đi.\"",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he gave the boy a fine orange from his own table.",
+     "vi": "Rồi vua ban cho cậu một quả cam quý trên bàn ngự.",
+     "audio": "audio/l20.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🍊 ✊ 🧒 ~😠",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Now go home,\" said the king gently. \"You are too young for war.\"",
+     "vi": "\"Giờ khanh về đi,\" vua dịu dàng bảo. \"Khanh còn nhỏ, chưa lo việc binh được.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quoc Toan bowed and walked away along the river.",
+     "vi": "Quốc Toản lạy tạ rồi lủi thủi đi dọc bờ sông.",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A fine gift! But he did not want a gift. He wanted to help.",
+     "vi": "Quà quý thật! Nhưng cậu không cần quà. Cậu muốn góp sức.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They think I am a child,\" he thought. \"A child who can be happy with fruit.\"",
+     "vi": "\"Ai cũng coi ta là trẻ con,\" cậu nghĩ. \"Cho quả là vui.\"",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In his mind, he saw the enemy burning villages. His fingers began to squeeze.",
+     "vi": "Cậu hình dung cảnh giặc đốt làng phá xóm. Mấy ngón tay cậu siết dần.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sir,\" said the old guard, \"your sleeve is wet.\"",
+     "vi": "\"Cậu ơi,\" người lính già gọi, \"tay áo cậu ướt kìa.\"",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quoc Toan opened his hand. The orange was crushed flat, and he had not even noticed.",
+     "vi": "Quốc Toản xòe tay ra. Quả cam đã nát bét từ lúc nào mà cậu không hay.",
+     "audio": "audio/l27.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏠 👩 🧒 🚩",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At home, he sat without eating. His mother watched him for a while.",
+     "vi": "Về nhà, cậu ngồi không buồn ăn. Mẹ nhìn cậu một lúc lâu.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You did not go all that way to bring home a squashed orange,\" she said.",
+     "vi": "\"Con đâu đi xa thế chỉ để mang về một quả cam nát,\" bà nói.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Mother, if the king cannot give me soldiers, I will find my own.\"",
+     "vi": "\"Mẹ ơi, vua không cho quân thì con tự mộ lấy.\"",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She was quiet. She was afraid for her only boy.",
+     "vi": "Bà lặng đi. Bà lo cho đứa con trai duy nhất.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"War is not a game,\" she said. \"Arrows do not care who your mother is.\"",
+     "vi": "\"Đánh giặc không phải trò chơi,\" bà nói. \"Mũi tên chẳng cần biết mẹ con là ai.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I know. But if everyone waits to be old enough, who will guard our homes?\"",
+     "vi": "\"Con biết. Nhưng ai cũng đợi đủ lớn thì ai giữ lấy nhà mình?\"",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At last, she opened a chest and took out a roll of red silk.",
+     "vi": "Cuối cùng, bà mở rương, lấy ra một cuộn lụa đỏ.",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🧵 🚩 👩 🧒 🕯️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"Every army needs a flag,\" she said. \"What will yours say?\"",
+     "vi": "\"Đội quân nào cũng cần lá cờ,\" bà nói. \"Cờ của con đề gì?\"",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quoc Toan thought for a long time. Then he chose six words.",
+     "vi": "Quốc Toản nghĩ thật lâu. Rồi cậu chọn sáu chữ.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In English, they mean \"Destroy the strong enemy, repay the king's kindness.\"",
+     "vi": "Đó là \"Phá cường địch, báo hoàng ân\", nghĩa là đánh tan giặc mạnh, đền ơn vua.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They sewed all night with golden thread. The boy pricked his finger again and again.",
+     "vi": "Họ thêu suốt đêm bằng chỉ vàng. Cậu bé bị kim đâm hết lần này đến lần khác.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"You are better with a sword,\" said his mother.",
+     "vi": "\"Con cầm kiếm giỏi hơn cầm kim đấy,\" mẹ cậu nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The needle is a much harder enemy,\" he said, and they both laughed.",
+     "vi": "\"Cái kim là địch thủ khó đánh hơn nhiều,\" cậu đáp, và hai mẹ con cùng cười.",
+     "audio": "audio/l40.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🚩 🧒 👨 🛠️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the morning, the flag flew above the gate. Young people came to look.",
+     "vi": "Sáng hôm sau, lá cờ bay trên cổng. Trai trẻ kéo đến xem.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They were his servants, his cousins and boys from the villages.",
+     "vi": "Đó là gia nô, anh em họ hàng và trai làng.",
+     "audio": "audio/l42.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can you follow a boy?\" Quoc Toan asked them.",
+     "vi": "\"Các anh có theo một đứa trẻ được không?\" Quốc Toản hỏi.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We can follow those six words!\" they shouted.",
+     "vi": "\"Chúng tôi theo sáu chữ kia!\" họ hô vang.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Old history books say that more than a thousand people joined him.",
+     "vi": "Sử cũ chép rằng hơn một nghìn người đã theo cậu.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One was the old guard from the boat. \"I am too old to stop you,\" he said. \"So I will teach you.\"",
+     "vi": "Trong đó có người lính canh trên thuyền. \"Tôi già rồi, không cản được cậu,\" ông nói. \"Để tôi dạy cậu.\"",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They made spears and prepared war boats.",
+     "vi": "Họ rèn giáo mác, đóng thuyền chiến.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The noise of hammers filled the village all day long.",
+     "vi": "Tiếng búa vang khắp làng suốt cả ngày.",
+     "audio": "audio/l48.mp3"
+    }
+   ],
+   "img": "img/p07.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🏹 🌾 🧒 👴 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Every day, from dawn until dark, they trained.",
+     "vi": "Ngày nào họ cũng luyện từ tờ mờ sáng đến tối mịt.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They shot arrows, rode horses and rowed until their arms ached.",
+     "vi": "Họ bắn cung, cưỡi ngựa, chèo thuyền đến rã rời đôi tay.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quoc Toan missed the target ten times in a row.",
+     "vi": "Quốc Toản bắn trượt bia mười lần liền.",
+     "audio": "audio/l51.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Lower your shoulder,\" said the old man. \"Breathe. Don't think about being a hero.\"",
+     "vi": "\"Hạ vai xuống,\" ông già bảo. \"Thở đều. Đừng nghĩ đến chuyện làm anh hùng.\"",
+     "audio": "audio/l52.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The next arrow hit the middle.",
+     "vi": "Mũi tên tiếp theo trúng ngay hồng tâm.",
+     "audio": "audio/l53.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At night, the boy walked among the fires and asked everyone, \"Have you eaten? Are your feet all right?\"",
+     "vi": "Đêm đến, cậu đi quanh các bếp lửa, hỏi từng người: \"Ăn chưa? Chân có đau không?\"",
+     "audio": "audio/l54.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, a crowd of farm boys became a real army.",
+     "vi": "Dần dần, đám trai cày trở thành một đội quân thực thụ.",
+     "audio": "audio/l55.mp3"
+    }
+   ],
+   "img": "img/p08.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "👩 🧒 🍊 👋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, the day came to leave. The whole village stood at the gate.",
+     "vi": "Rồi ngày lên đường cũng đến. Cả làng ra đứng ở cổng.",
+     "audio": "audio/l56.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The red flag snapped in the morning wind above their heads.",
+     "vi": "Lá cờ đỏ phần phật trong gió sớm trên đầu mọi người.",
+     "audio": "audio/l57.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mothers tied rice cakes to their sons' belts. Little brothers cried and then pretended that they did not.",
+     "vi": "Các bà mẹ buộc cơm nắm vào lưng con. Mấy đứa em khóc, rồi giả vờ là mình không khóc.",
+     "audio": "audio/l58.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quoc Toan's mother came last. She put something round into his hand.",
+     "vi": "Mẹ Quốc Toản đến sau cùng. Bà đặt vào tay cậu một vật tròn tròn.",
+     "audio": "audio/l59.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was an orange.",
+     "vi": "Đó là một quả cam.",
+     "audio": "audio/l60.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Try not to squeeze this one,\" she said. Her eyes were wet, but she was smiling.",
+     "vi": "\"Quả này thì đừng bóp nhé,\" bà nói. Mắt bà ướt, nhưng miệng vẫn cười.",
+     "audio": "audio/l61.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I will bring peace home to you, Mother,\" said Quoc Toan.",
+     "vi": "\"Con sẽ mang thái bình về cho mẹ,\" cậu nói.",
+     "audio": "audio/l62.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Bring yourself home,\" she said softly.",
+     "vi": "\"Con về là được rồi,\" bà khẽ bảo.",
+     "audio": "audio/l63.mp3"
+    }
+   ],
+   "img": "img/p09.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "⚔️ 🚩 🐎 🧒 ~💪",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Three years after the meeting, in 1285, the enemy came. They thought that nobody could stop them.",
+     "vi": "Ba năm sau hội nghị, năm 1285, giặc tràn sang. Chúng tưởng không ai cản nổi mình.",
+     "audio": "audio/l64.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, over a hill, they saw a red flag with golden words.",
+     "vi": "Rồi chúng thấy trên đồi hiện ra lá cờ đỏ thêu chữ vàng.",
+     "audio": "audio/l65.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Quoc Toan rode in front of his men. His heart was beating like a drum.",
+     "vi": "Quốc Toản phi ngựa đi đầu đoàn quân. Tim cậu đập như trống trận.",
+     "audio": "audio/l66.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Are you afraid?\" the old soldier asked.",
+     "vi": "\"Cậu có sợ không?\" ông lính già hỏi.",
+     "audio": "audio/l67.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very,\" said Quoc Toan. \"Forward!\"",
+     "vi": "\"Sợ lắm,\" Quốc Toản đáp. \"Xông lên!\"",
+     "audio": "audio/l68.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "His army fought so fiercely that the enemy soldiers stepped back.",
+     "vi": "Đội quân đánh dữ đến nỗi giặc phải lùi.",
+     "audio": "audio/l69.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Soon, when they saw that flag coming, they did not wait for it.",
+     "vi": "Về sau, hễ thấy lá cờ ấy đến là chúng không dám đợi.",
+     "audio": "audio/l70.mp3"
+    }
+   ],
+   "img": "img/p10.webp"
+  },
+  {
+   "scene": "palace",
+   "art": "🎉 🚩 👴 🧒",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "That summer, the Yuan army was driven out of Dai Viet. The whole country cheered.",
+     "vi": "Mùa hè năm ấy, quân Nguyên bị đánh đuổi khỏi Đại Việt. Cả nước reo mừng.",
+     "audio": "audio/l71.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The princes, the generals, the farmers and the young all had a part in it.",
+     "vi": "Vương hầu, tướng lĩnh, nông dân, người trẻ, ai cũng góp phần.",
+     "audio": "audio/l72.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The flag was torn now, but its six words still shone.",
+     "vi": "Lá cờ giờ đã rách, nhưng sáu chữ vẫn sáng.",
+     "audio": "audio/l73.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Today, many streets and schools in Viet Nam carry the name Tran Quoc Toan.",
+     "vi": "Ngày nay, nhiều con đường, trường học ở Việt Nam mang tên Trần Quốc Toản.",
+     "audio": "audio/l74.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Children still tell the story of the orange. It reminds them of something important.",
+     "vi": "Trẻ em vẫn kể chuyện quả cam. Nó nhắc các em một điều quan trọng.",
+     "audio": "audio/l75.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When you care about something, do not only be angry. Get up and do something good.",
+     "vi": "Khi em thật lòng lo cho điều gì, đừng chỉ ấm ức. Hãy đứng dậy làm việc có ích.",
+     "audio": "audio/l76.mp3"
+    }
+   ],
+   "img": "img/p11.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "vn-quoc-toan-q1",
+   "type": "choice",
+   "prompt": "Why did the guard stop Quoc Toan?",
+   "promptVi": "Vì sao lính canh chặn Quốc Toản?",
+   "img": "💂",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He had no boat."
+    },
+    {
+     "text": "He came too late."
+    },
+    {
+     "text": "He was too young."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-quoc-toan-q2",
+   "type": "choice",
+   "prompt": "What did the king give him?",
+   "promptVi": "Vua ban cho cậu thứ gì?",
+   "img": "🍊",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "A horse."
+    },
+    {
+     "text": "A sword."
+    },
+    {
+     "text": "An orange."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-quoc-toan-q3",
+   "type": "choice",
+   "prompt": "Why did the orange break?",
+   "promptVi": "Vì sao quả cam bị nát?",
+   "img": "✊",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "He squeezed it because he was upset."
+    },
+    {
+     "text": "His horse stepped on it."
+    },
+    {
+     "text": "It fell into the river."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vn-quoc-toan-q4",
+   "type": "choice",
+   "prompt": "Who helped him sew the flag?",
+   "promptVi": "Ai giúp cậu thêu cờ?",
+   "img": "🧵",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "The king."
+    },
+    {
+     "text": "The old guard."
+    },
+    {
+     "text": "His mother."
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "vn-quoc-toan-q5",
+   "type": "choice",
+   "prompt": "What kind of person was Quoc Toan?",
+   "promptVi": "Quốc Toản là người thế nào?",
+   "img": "🚩",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "He gave up easily."
+    },
+    {
+     "text": "He only liked gifts."
+    },
+    {
+     "text": "He turned his feelings into action."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "vn"
+}

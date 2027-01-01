@@ -1,0 +1,514 @@
+{
+ "id": "pp-gandhi",
+ "pack": "lib-pp-gandhi",
+ "title": "Gandhi's Peaceful Walk",
+ "titleVi": "Cuộc hành trình hòa bình của Gandhi",
+ "emoji": "🕊️",
+ "level": "g3",
+ "origin": "VietKids English People (original)",
+ "originVi": "Sách người nổi tiếng VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "You can be brave without hurting anyone. A quiet person can change the world.",
+  "vi": "Con có thể dũng cảm mà không làm đau ai. Một người ít nói cũng có thể thay đổi thế giới.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "shy",
+   "vi": "nhút nhát",
+   "img": "😳",
+   "audio": "audio/w-shy.mp3"
+  },
+  {
+   "word": "lawyer",
+   "vi": "luật sư",
+   "img": "⚖️",
+   "audio": "audio/w-lawyer.mp3"
+  },
+  {
+   "word": "train",
+   "vi": "tàu hỏa",
+   "img": "🚂",
+   "audio": "audio/w-train.mp3"
+  },
+  {
+   "word": "salt",
+   "vi": "muối",
+   "img": "🧂",
+   "audio": "audio/w-salt.mp3"
+  },
+  {
+   "word": "step",
+   "vi": "bước chân",
+   "img": "👣",
+   "audio": "audio/w-step.mp3"
+  },
+  {
+   "word": "sea",
+   "vi": "biển",
+   "img": "🌊",
+   "audio": "audio/w-sea.mp3"
+  },
+  {
+   "word": "free",
+   "vi": "tự do",
+   "img": "🕊️",
+   "audio": "audio/w-free.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "field",
+   "art": "🏫 🏃 😳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mohandas was a boy in India.",
+     "vi": "Mohandas là một cậu bé ở Ấn Độ.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was very, very shy.",
+     "vi": "Cậu nhút nhát, nhút nhát lắm.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "When the school bell rang, he took his books.",
+     "vi": "Chuông tan trường vừa reo, cậu vớ lấy sách.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then he ran home as fast as he could.",
+     "vi": "Rồi cậu chạy ù về nhà, nhanh hết mức.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Why did he run?",
+     "vi": "Sao cậu phải chạy?",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He did not want to talk to anyone!",
+     "vi": "Vì cậu không muốn phải nói chuyện với ai!",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"What if they laugh at me?\" he thought.",
+     "vi": "\"Nhỡ các bạn cười mình thì sao?\" cậu nghĩ.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody could guess what this boy would do one day.",
+     "vi": "Chẳng ai đoán được sau này cậu sẽ làm gì.",
+     "audio": "audio/l08.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🚂 🥶 🧳",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mohandas grew up and became a lawyer.",
+     "vi": "Mohandas lớn lên, trở thành luật sư.",
+     "audio": "audio/l09.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He went to work in South Africa.",
+     "vi": "Anh sang Nam Phi làm việc.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One night, he sat in the best part of a train.",
+     "vi": "Một đêm, anh ngồi ở toa hạng nhất trên tàu.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He had the right ticket.",
+     "vi": "Anh có vé đàng hoàng.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But a man wanted him out because of his skin colour.",
+     "vi": "Nhưng có người muốn đuổi anh đi vì màu da của anh.",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Mohandas did not move, so they put him off the train.",
+     "vi": "Mohandas không chịu đi, thế là họ đẩy anh xuống tàu.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He sat in the cold station all night.",
+     "vi": "Anh ngồi suốt đêm trong nhà ga lạnh buốt.",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is wrong,\" he thought. \"I must help. But I will not hit anyone.\"",
+     "vi": "\"Thế này là sai,\" anh nghĩ. \"Mình phải giúp. Nhưng mình sẽ không đánh ai.\"",
+     "audio": "audio/l16.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🧂 💰 📜",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, he went home to India.",
+     "vi": "Về sau, ông trở về Ấn Độ.",
+     "audio": "audio/l17.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At that time, Britain ruled India.",
+     "vi": "Lúc ấy, nước Anh đang cai trị Ấn Độ.",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There was a strange law about salt.",
+     "vi": "Có một luật rất lạ về muối.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Indians could not make their own salt.",
+     "vi": "Người Ấn không được tự làm muối.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They had to buy it and pay a tax.",
+     "vi": "Họ phải mua muối và đóng thuế.",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But the sea was full of salt!",
+     "vi": "Trong khi biển thì đầy muối!",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Rich or poor, everyone needed salt.",
+     "vi": "Giàu hay nghèo, ai cũng cần muối.",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The sea has salt,\" said Gandhi. \"Let's walk to it.\"",
+     "vi": "\"Ngoài biển có muối,\" Gandhi nói. \"Ta cùng đi bộ ra đó.\"",
+     "audio": "audio/l24.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "field",
+   "art": "👣 👣 ☀️",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In 1930, he started to walk.",
+     "vi": "Năm 1930, ông lên đường.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He was sixty years old.",
+     "vi": "Khi ấy ông đã sáu mươi tuổi.",
+     "audio": "audio/l26.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Step, step, step.",
+     "vi": "Bước, bước, bước.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, about eighty people walked with him.",
+     "vi": "Lúc đầu có chừng tám mươi người đi cùng.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In each village, more people came.",
+     "vi": "Qua mỗi làng, người theo lại đông hơn.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Step, step, step.",
+     "vi": "Bước, bước, bước.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They walked for twenty-four days.",
+     "vi": "Họ đi suốt hai mươi bốn ngày.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They walked almost four hundred kilometres.",
+     "vi": "Họ đi gần bốn trăm kilômét.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their feet were tired, but they did not stop.",
+     "vi": "Chân mỏi rã rời, nhưng họ không dừng.",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Step, step, step, all the way to the sea!",
+     "vi": "Bước, bước, bước, đi một mạch ra tới biển!",
+     "audio": "audio/l33.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🌊 🧂 ✋",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At last, they saw the sea.",
+     "vi": "Cuối cùng, biển hiện ra trước mắt.",
+     "audio": "audio/l34.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gandhi bent down slowly.",
+     "vi": "Gandhi từ từ cúi xuống.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "He picked up some salty mud.",
+     "vi": "Ông nhặt lên một nắm bùn mặn.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It was a very small thing.",
+     "vi": "Việc ấy nhỏ xíu thôi.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But he broke the salt law!",
+     "vi": "Nhưng thế là ông đã làm trái luật muối!",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then people all over India made salt too.",
+     "vi": "Rồi người khắp Ấn Độ cũng tự làm muối.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They boiled sea water in pots.",
+     "vi": "Họ đun nước biển trong nồi.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"We can do it too!\" they said.",
+     "vi": "\"Chúng ta cũng làm được!\" họ nói.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One small handful started something very big.",
+     "vi": "Một nắm tay nhỏ đã mở đầu một việc thật lớn.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "field",
+   "art": "🕊️ 🎉 🌍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The police took many people to prison.",
+     "vi": "Cảnh sát bắt rất nhiều người bỏ tù.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Gandhi went to prison too.",
+     "vi": "Gandhi cũng phải vào tù.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "But they did not hit back.",
+     "vi": "Nhưng họ không đánh trả.",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The whole world watched and listened.",
+     "vi": "Cả thế giới dõi theo và lắng nghe.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It took a long time. Step by step, India changed.",
+     "vi": "Phải rất lâu. Từng bước một, Ấn Độ đổi thay.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "In 1947, India became free.",
+     "vi": "Năm 1947, Ấn Độ được tự do.",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "And the shy boy who ran home?",
+     "vi": "Còn cậu bé nhút nhát hay chạy ù về nhà thì sao?",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the whole world knew his quiet voice!",
+     "vi": "Giờ cả thế giới đều biết đến giọng nói nhỏ nhẹ ấy!",
+     "audio": "audio/l50.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pp-gandhi-q1",
+   "type": "choice",
+   "prompt": "Why does young Mohandas run home?",
+   "promptVi": "Vì sao cậu bé Mohandas chạy về nhà?",
+   "img": "😳",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "He wants to play a game."
+    },
+    {
+     "text": "He is shy and does not want to talk."
+    },
+    {
+     "text": "A dog runs after him."
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pp-gandhi-q2",
+   "type": "choice",
+   "prompt": "Where does he sit all night?",
+   "promptVi": "Anh ngồi ở đâu suốt đêm?",
+   "img": "🚂",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "In a cold station"
+    },
+    {
+     "text": "On a boat"
+    },
+    {
+     "text": "In a warm bed"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-gandhi-q3",
+   "type": "choice",
+   "prompt": "What can Indians not make by law?",
+   "promptVi": "Luật cấm người Ấn tự làm gì?",
+   "img": "🧂",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "Bread"
+    },
+    {
+     "text": "Shoes"
+    },
+    {
+     "text": "Salt"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pp-gandhi-q4",
+   "type": "choice",
+   "prompt": "Where do the people walk?",
+   "promptVi": "Mọi người đi bộ đến đâu?",
+   "img": "🌊",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "To the sea"
+    },
+    {
+     "text": "To a castle"
+    },
+    {
+     "text": "To a mountain top"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pp-gandhi-q5",
+   "type": "choice",
+   "prompt": "What happens in 1947?",
+   "promptVi": "Năm 1947 có chuyện gì?",
+   "img": "🕊️",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "The sea goes away."
+    },
+    {
+     "text": "Gandhi starts school."
+    },
+    {
+     "text": "India becomes free."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "people"
+}

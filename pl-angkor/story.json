@@ -1,0 +1,520 @@
+{
+ "id": "pl-angkor",
+ "pack": "lib-pl-angkor",
+ "title": "Angkor Wat",
+ "titleVi": "Đền Angkor Wat",
+ "emoji": "🏛️",
+ "level": "g3",
+ "origin": "VietKids English Places (original)",
+ "originVi": "Sách địa danh VietKids English tự biên soạn",
+ "titleAudio": "audio/title.mp3",
+ "moral": {
+  "en": "Old places stay beautiful when people look after them.",
+  "vi": "Nơi xưa cũ vẫn đẹp khi con người cùng gìn giữ.",
+  "audio": "audio/moral.mp3"
+ },
+ "words": [
+  {
+   "word": "temple",
+   "vi": "ngôi đền",
+   "img": "🏛️",
+   "audio": "audio/w-temple.mp3"
+  },
+  {
+   "word": "tower",
+   "vi": "ngọn tháp",
+   "img": "🗼",
+   "audio": "audio/w-tower.mp3"
+  },
+  {
+   "word": "sunrise",
+   "vi": "bình minh",
+   "img": "🌅",
+   "audio": "audio/w-sunrise.mp3"
+  },
+  {
+   "word": "stone",
+   "vi": "tảng đá",
+   "img": "⛰️",
+   "audio": "audio/w-stone.mp3"
+  },
+  {
+   "word": "elephant",
+   "vi": "con voi",
+   "img": "🐘",
+   "audio": "audio/w-elephant.mp3"
+  },
+  {
+   "word": "dancer",
+   "vi": "vũ công",
+   "img": "💃",
+   "audio": "audio/w-dancer.mp3"
+  },
+  {
+   "word": "root",
+   "vi": "rễ cây",
+   "img": "🌳",
+   "audio": "audio/w-root.mp3"
+  },
+  {
+   "word": "sandal",
+   "vi": "chiếc dép",
+   "img": "👡",
+   "audio": "audio/w-sandal.mp3"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "forest",
+   "art": "⏰ 👡 🌙",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan and Dr. Kim are in Cambodia.",
+     "vi": "Lan và dì Kim đang ở Cam-pu-chia.",
+     "audio": "audio/l01.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Dr. Kim is Lan's aunt. She is a scientist.",
+     "vi": "Tiến sĩ Kim là dì của Lan. Dì là nhà khoa học.",
+     "audio": "audio/l02.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "At four o'clock, the clock rings.",
+     "vi": "Bốn giờ sáng, đồng hồ reo.",
+     "audio": "audio/l03.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Wake up, Lan!\" says Dr. Kim.",
+     "vi": "\"Dậy đi, Lan ơi!\" dì Kim gọi.",
+     "audio": "audio/l04.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is still night,\" says Lan into her pillow.",
+     "vi": "\"Trời còn tối mà dì,\" Lan úp mặt vào gối nói.",
+     "audio": "audio/l05.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do you want to see something wonderful?\" asks Dr. Kim.",
+     "vi": "\"Cháu có muốn xem cảnh tuyệt đẹp không?\" dì Kim hỏi.",
+     "audio": "audio/l06.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan jumps up and puts on her sandals.",
+     "vi": "Lan bật dậy, xỏ dép.",
+     "audio": "audio/l07.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "One sandal is pink, and one is green!",
+     "vi": "Một chiếc màu hồng, một chiếc màu xanh lá!",
+     "audio": "audio/l08.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Very nice,\" says Dr. Kim. \"Let's go!\"",
+     "vi": "\"Đẹp đấy,\" dì Kim nói. \"Đi thôi!\"",
+     "audio": "audio/l09.mp3"
+    }
+   ],
+   "img": "img/p01.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌅 🗼 💧",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They wait by a pond for the sunrise.",
+     "vi": "Họ chờ bên hồ nước để ngắm bình minh.",
+     "audio": "audio/l10.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, the sky turns pink and orange.",
+     "vi": "Dần dần, trời chuyển hồng rồi cam.",
+     "audio": "audio/l11.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Five tall towers come out of the night.",
+     "vi": "Năm ngọn tháp cao hiện ra từ màn đêm.",
+     "audio": "audio/l12.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "There are five towers in the water too!",
+     "vi": "Dưới nước cũng có năm ngọn tháp!",
+     "audio": "audio/l13.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"This is Angkor Wat,\" says Dr. Kim.",
+     "vi": "\"Đây là Angkor Wat,\" dì Kim nói.",
+     "audio": "audio/l14.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"It is a very big old temple.\"",
+     "vi": "\"Một ngôi đền cổ rất lớn.\"",
+     "audio": "audio/l15.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Ten towers!\" says Lan.",
+     "vi": "\"Mười ngọn tháp!\" Lan reo.",
+     "audio": "audio/l16.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Five,\" says Dr. Kim, \"and five wet ones.\"",
+     "vi": "\"Năm thôi,\" dì Kim đáp, \"thêm năm ngọn ướt.\"",
+     "audio": "audio/l17.mp3"
+    }
+   ],
+   "img": "img/p02.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐘 ⛰️ 👑",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "\"About nine hundred years ago, a Khmer king built it.\"",
+     "vi": "\"Khoảng chín trăm năm trước, một vị vua Khmer cho xây đền.\"",
+     "audio": "audio/l18.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Was it his house?\" asks Lan.",
+     "vi": "\"Đó là nhà của vua ạ?\" Lan hỏi.",
+     "audio": "audio/l19.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"No, it was a temple,\" says Dr. Kim.",
+     "vi": "\"Không, đó là đền thờ,\" dì Kim đáp.",
+     "audio": "audio/l20.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"He built it for a god.\"",
+     "vi": "\"Vua xây đền để thờ một vị thần.\"",
+     "audio": "audio/l21.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"The stones came from a mountain far away.\"",
+     "vi": "\"Đá được chở từ một ngọn núi xa.\"",
+     "audio": "audio/l22.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People and elephants worked very hard.\"",
+     "vi": "\"Người và voi làm việc rất vất vả.\"",
+     "audio": "audio/l23.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan tries to push one stone.",
+     "vi": "Lan thử đẩy một tảng đá.",
+     "audio": "audio/l24.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "It does not move at all.",
+     "vi": "Nó chẳng nhúc nhích tí nào.",
+     "audio": "audio/l25.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I need an elephant,\" says Lan.",
+     "vi": "\"Cháu cần một chú voi,\" Lan nói.",
+     "audio": "audio/l26.mp3"
+    }
+   ],
+   "img": "img/p03.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "💃 🙆 📷",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the walls, there are stone dancers.",
+     "vi": "Trên tường có những vũ nữ chạm bằng đá.",
+     "audio": "audio/l27.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "They wear tall crowns and they smile.",
+     "vi": "Họ đội mũ miện cao và mỉm cười.",
+     "audio": "audio/l28.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan stands like a dancer.",
+     "vi": "Lan đứng làm dáng như vũ nữ.",
+     "audio": "audio/l29.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "She lifts one foot and bends her hands.",
+     "vi": "Bạn co một chân, uốn hai bàn tay.",
+     "audio": "audio/l30.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Do not touch the wall,\" says Dr. Kim.",
+     "vi": "\"Đừng sờ vào tường nhé,\" dì Kim dặn.",
+     "audio": "audio/l31.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Old stone needs our care.\"",
+     "vi": "\"Đá cổ cần được giữ gìn.\"",
+     "audio": "audio/l32.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"I am not touching. I am dancing!\" says Lan.",
+     "vi": "\"Cháu có sờ đâu. Cháu đang múa!\" Lan nói.",
+     "audio": "audio/l33.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then she wobbles and sits down. Bump!",
+     "vi": "Rồi Lan loạng choạng ngồi phịch xuống. Bump!",
+     "audio": "audio/l34.mp3"
+    }
+   ],
+   "img": "img/p04.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🌳 🏛️ 🐍",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, they visit a temple called Ta Prohm.",
+     "vi": "Tiếp theo, họ thăm ngôi đền tên là Ta Prohm.",
+     "audio": "audio/l35.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Big trees grow on top of the walls.",
+     "vi": "Cây to mọc ngay trên tường.",
+     "audio": "audio/l36.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Their roots are thick, long and pale.",
+     "vi": "Rễ cây to, dài và bạc phếch.",
+     "audio": "audio/l37.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The roots hug the old stone doors.",
+     "vi": "Rễ cây ôm lấy những khung cửa đá.",
+     "audio": "audio/l38.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"They look like giant snakes!\" says Lan.",
+     "vi": "\"Trông như mấy con rắn khổng lồ!\" Lan nói.",
+     "audio": "audio/l39.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Or like giant arms,\" says Dr. Kim.",
+     "vi": "\"Hoặc như những cánh tay khổng lồ,\" dì Kim nói.",
+     "audio": "audio/l40.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Is the tree holding the temple up?\" asks Lan.",
+     "vi": "\"Cây đang đỡ ngôi đền hả dì?\" Lan hỏi.",
+     "audio": "audio/l41.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Sometimes it helps. Sometimes it breaks the stone,\" says Dr. Kim.",
+     "vi": "\"Lúc thì đỡ, lúc thì làm vỡ đá,\" dì Kim đáp.",
+     "audio": "audio/l42.mp3"
+    }
+   ],
+   "img": "img/p05.webp"
+  },
+  {
+   "scene": "forest",
+   "art": "🐒 👡 👣",
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lan takes off her sandals to rest her feet.",
+     "vi": "Lan tháo dép cho chân được nghỉ.",
+     "audio": "audio/l43.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "A monkey grabs the green one.",
+     "vi": "Một chú khỉ chộp chiếc màu xanh.",
+     "audio": "audio/l44.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Then his friend takes the pink one!",
+     "vi": "Rồi bạn của nó lấy luôn chiếc màu hồng!",
+     "audio": "audio/l45.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Give them back!\" shouts Lan.",
+     "vi": "\"Trả đây!\" Lan hét.",
+     "audio": "audio/l46.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "The monkeys do not listen.",
+     "vi": "Lũ khỉ chẳng thèm nghe.",
+     "audio": "audio/l47.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Now they match,\" says Dr. Kim. \"No sandals at all.\"",
+     "vi": "\"Giờ thì đủ đôi rồi,\" dì Kim nói. \"Không còn chiếc nào.\"",
+     "audio": "audio/l48.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "Lan walks to the bus in Dr. Kim's big socks.",
+     "vi": "Lan đi tất to của dì ra xe buýt.",
+     "audio": "audio/l49.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"People from many countries help to repair these temples,\" says Dr. Kim.",
+     "vi": "\"Người từ nhiều nước đang giúp sửa các ngôi đền,\" dì Kim kể.",
+     "audio": "audio/l50.mp3"
+    },
+    {
+     "who": "narrator",
+     "en": "\"Can they repair my sandals too?\" asks Lan.",
+     "vi": "\"Họ sửa dép cho cháu được không ạ?\" Lan hỏi.",
+     "audio": "audio/l51.mp3"
+    }
+   ],
+   "img": "img/p06.webp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pl-angkor-q1",
+   "type": "choice",
+   "prompt": "What time do Lan and Dr. Kim get up?",
+   "promptVi": "Lan và dì Kim dậy lúc mấy giờ?",
+   "img": "⏰",
+   "audio": "audio/q1.mp3",
+   "choices": [
+    {
+     "text": "At nine o'clock"
+    },
+    {
+     "text": "At twelve o'clock"
+    },
+    {
+     "text": "At four o'clock"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-angkor-q2",
+   "type": "choice",
+   "prompt": "Why does Lan see more towers in the pond?",
+   "promptVi": "Vì sao Lan thấy thêm tháp dưới hồ?",
+   "img": "🌅",
+   "audio": "audio/q2.mp3",
+   "choices": [
+    {
+     "text": "The water shows the towers again."
+    },
+    {
+     "text": "The elephants bring them."
+    },
+    {
+     "text": "A king builds new ones."
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-angkor-q3",
+   "type": "choice",
+   "prompt": "Who had Angkor Wat built?",
+   "promptVi": "Ai cho xây Angkor Wat?",
+   "img": "👑",
+   "audio": "audio/q3.mp3",
+   "choices": [
+    {
+     "text": "A monkey"
+    },
+    {
+     "text": "Dr. Kim"
+    },
+    {
+     "text": "A Khmer king"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-angkor-q4",
+   "type": "choice",
+   "prompt": "What hugs the old doors at Ta Prohm?",
+   "promptVi": "Cái gì ôm khung cửa đền Ta Prohm?",
+   "img": "🌳",
+   "audio": "audio/q4.mp3",
+   "choices": [
+    {
+     "text": "Giant snakes"
+    },
+    {
+     "text": "Tree roots"
+    },
+    {
+     "text": "Stone dancers"
+    }
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-angkor-q5",
+   "type": "choice",
+   "prompt": "Why does Lan go home with no sandals?",
+   "promptVi": "Vì sao Lan về mà không có dép?",
+   "img": "🐒",
+   "audio": "audio/q5.mp3",
+   "choices": [
+    {
+     "text": "She drops them in the pond."
+    },
+    {
+     "text": "She gives them to a dancer."
+    },
+    {
+     "text": "Monkeys take them."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "long": true,
+ "series": "places"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "lib-so-first-day",
+  "strand": "A",
+  "level": "k",
+  "title": "My First Day at School",
+  "titleVi": "Ngày đầu đến trường",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Thư viện truyện. Truyện xã hội VietKids English tự biên soạn: VietKids English tự sáng tác cả cốt truyện và lời. Giọng: Kokoro-82M.",
+  "path": "library/so-first-day",
+  "bytes": 445594,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 502,
+      "sha": "f34a2926ddbcc503"
+    },
+    {
+      "path": "audio/l01.mp3",
+      "bytes": 27885,
+      "sha": "7f4905bb19926497"
+    },
+    {
+      "path": "audio/l02.mp3",
+      "bytes": 24429,
+      "sha": "5c40b82ec6095fac"
+    },
+    {
+      "path": "audio/l03.mp3",
+      "bytes": 22989,
+      "sha": "4fad542f3d473045"
+    },
+    {
+      "path": "audio/l04.mp3",
+      "bytes": 35853,
+      "sha": "fcaeee1047ce416f"
+    },
+    {
+      "path": "audio/l05.mp3",
+      "bytes": 24141,
+      "sha": "702749e541067d06"
+    },
+    {
+      "path": "audio/l06.mp3",
+      "bytes": 22413,
+      "sha": "a8fa789713bdc5de"
+    },
+    {
+      "path": "audio/moral.mp3",
+      "bytes": 30381,
+      "sha": "450cf6ca8af17c34"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13581,
+      "sha": "1bd15d7333370b5e"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 12141,
+      "sha": "5211f2a7c9bb8a8c"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11757,
+      "sha": "eca6ae6352e563a6"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13101,
+      "sha": "124517bd349dc678"
+    },
+    {
+      "path": "audio/w-bag.mp3",
+      "bytes": 9740,
+      "sha": "dba80b01fa335a52"
+    },
+    {
+      "path": "audio/w-friend.mp3",
+      "bytes": 11180,
+      "sha": "53dd742b525303c7"
+    },
+    {
+      "path": "audio/w-school.mp3",
+      "bytes": 11180,
+      "sha": "97c4c7f57dcd653f"
+    },
+    {
+      "path": "audio/w-shy.mp3",
+      "bytes": 10028,
+      "sha": "ac17ab6c44a1b60b"
+    },
+    {
+      "path": "audio/w-teacher.mp3",
+      "bytes": 10316,
+      "sha": "66365f7642022e10"
+    },
+    {
+      "path": "audio/w-wave.mp3",
+      "bytes": 10604,
+      "sha": "ae363d015270fd38"
+    },
+    {
+      "path": "img/v00.webp",
+      "bytes": 16958,
+      "sha": "290196275ba38f67"
+    },
+    {
+      "path": "img/v01.webp",
+      "bytes": 24512,
+      "sha": "7ca99c58757e9da2"
+    },
+    {
+      "path": "img/v02.webp",
+      "bytes": 20706,
+      "sha": "b08e81d79eafa7bc"
+    },
+    {
+      "path": "img/v03.webp",
+      "bytes": 26946,
+      "sha": "10fe09cc9758cb5a"
+    },
+    {
+      "path": "img/v04.webp",
+      "bytes": 34760,
+      "sha": "e948c1c43a6c3065"
+    },
+    {
+      "path": "img/v05.webp",
+      "bytes": 15424,
+      "sha": "dbe01f3cb4b1f7f0"
+    },
+    {
+      "path": "story.json",
+      "bytes": 4067,
+      "sha": "0587a8dfe022cee1"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}
